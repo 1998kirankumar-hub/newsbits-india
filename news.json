@@ -1,10 +1,31 @@
 {
-  "updated_at": "2026-11-29T00:01:32.155697+00:00",
+  "updated_at": "2026-11-29T00:31:10.946937+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
+          {
+            "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+            "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+            "published": "2026-11-29T00:00:47+00:00"
+          },
+          {
+            "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+            "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+            "published": "2026-11-28T23:57:47+00:00"
+          },
+          {
+            "title": "Miraculous rescue of boy from borehole in Indonesia",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
+            "published": "2026-11-28T23:53:41+00:00"
+          },
           {
             "title": "Iowa explosion: No lead detected in drinking water, environmental tests continue",
             "link": "https://timesofindia.indiatimes.com/world/us/iowa-blast-epa-finds-no-lead-contamination-in-drinking-water-further-test-results-awaited/articleshow/136257511.cms",
@@ -81,27 +102,6 @@
             "source": "Times of India",
             "summary": "In a heartwarming display of generosity, high school student Ava Fernandez sold a heifer to raise funds, ultimately donating the proceeds. Her noble act sparked an inspiring movement among local livestock owners, resulting in a collective total of $32,736.84 raised for the Down Syndrome Association of Central California. Ava’s initiative showcases the powerful influence of inclusive education programs and how…",
             "published": "2026-11-29T04:47:00+05:30"
-          },
-          {
-            "title": "Daily essentials may get costlier as festive, wedding demand fuels inflation: FinMin",
-            "link": "https://timesofindia.indiatimes.com/business/india-business/finance-ministry-says-inflation-to-face-upside-risks-in-coming-month/articleshow/136257398.cms",
-            "source": "Times of India",
-            "summary": "Retail inflation in India has surpassed the Reserve Bank of India's target, reaching 6.1% in October. The increase is attributed to rising food prices and ongoing demand from festivals and weddings. While domestic economic activity appears strong, oil prices and imported inflation remain concerns for consumers. The growth in manufacturing is expected to continue amid increased orders and easing input costs.",
-            "published": "2026-11-29T04:45:10+05:30"
-          },
-          {
-            "title": "Smaller urban seats in new Lok Sabha, more focus on civic issues?",
-            "link": "https://timesofindia.indiatimes.com/india/smaller-urban-seats-in-new-lok-sabha-more-focus-on-civic-issues/articleshow/136257375.cms",
-            "source": "Times of India",
-            "summary": "The expansion of Lok Sabha to 850 seats will potentially enhance urban political representation. It aims to address issues such as urban planning, waste management, and public transport in rapidly growing cities. Experts suggest that creating smaller constituencies might help elected officials focus on local civic needs effectively. Additionally, urban constituencies could lead to higher voter engagement by making…",
-            "published": "2026-11-29T04:36:43+05:30"
-          },
-          {
-            "title": "Upper hand for Lower House, Lok Sabha-Rajya Sabha balance to get skewed",
-            "link": "https://timesofindia.indiatimes.com/india/upper-hand-for-lower-house-lok-sabha-rajya-sabha-balance-to-get-skewed/articleshow/136257361.cms",
-            "source": "Times of India",
-            "summary": "The proposed Constitution amendment bill seeks to boost the Lok Sabha's size by 50 percent, leading to a larger Council of Ministers. This shift could alter the dynamics between the Lok Sabha and Rajya Sabha, as an expanded Lok Sabha may hinder the latter's legislative influence. The new Parliament building will support this increase in numbers post-delimitation, potentially elevating the minister count to 127.",
-            "published": "2026-11-29T04:28:09+05:30"
           }
         ],
         "India": [
@@ -192,6 +192,27 @@
         ],
         "World": [
           {
+            "title": "Iran war live: Tanker on fire in Hormuz as fighting in Yemen continues",
+            "link": "https://www.aljazeera.com/news/liveblog/2026/11/29/iran-war-live-tanker-on-fire-in-hormuz-as-fighting-in-yemen-continues?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Iran&#039;s navy has said an oil tanker caught fire after hitting a naval mine east of the Strait of Hormuz.",
+            "published": "2026-11-29T00:00:47+00:00"
+          },
+          {
+            "title": "Iran warns Iraq against becoming Trump’s ‘instrument’ amid border crackdown",
+            "link": "https://www.aljazeera.com/news/2026/11/28/iran-warns-iraq-against-becoming-trumps-instrument-amid-border-crackdown?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Iraq&#039;s unofficial border crossings are part of a broader campaign to combat oil smuggling.",
+            "published": "2026-11-28T23:57:47+00:00"
+          },
+          {
+            "title": "Miraculous rescue of boy from borehole in Indonesia",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/miraculous-rescue-of-boy-from-borehole-in-indonesia?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "A 12-year-old boy was rescued after being trapped for more than three hours in a 30-metre-deep borehole in Indonesia.",
+            "published": "2026-11-28T23:53:41+00:00"
+          },
+          {
             "title": "Neo-Nazi organisation marches through Sweden’s capital",
             "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
             "source": "Al Jazeera",
@@ -253,27 +274,6 @@
             "source": "Al Jazeera",
             "summary": "Prime ministerial hopeful Eisenkot and caretaker leader Netanyahu agree to meet for coalition talks on Sunday.",
             "published": "2026-11-28T18:48:52+00:00"
-          },
-          {
-            "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-            "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
-            "published": "2026-11-28T18:27:22+00:00"
-          },
-          {
-            "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-            "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-            "published": "2026-11-28T18:06:10+00:00"
-          },
-          {
-            "title": "Argentina's bid to stop Falklands oil drilling rejected",
-            "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-            "published": "2026-11-28T18:01:05+00:00"
           }
         ],
         "Business": [
@@ -634,11 +634,11 @@
             "published": "2026-11-29T12:56:22+05:30"
           },
           {
-            "title": "विश्व चैंपियनशिप: गुकेश और सिंदारोव के बीच लगातार चौथा मुकाबला ड्रॉ, स्कोर 2-2 से बराबर",
-            "link": "https://www.amarujala.com/sports/gukesh-and-sindarov-settle-for-fourth-consecutive-draw-in-world-chess-championship-2026-11-29",
+            "title": "जंग: रूस के हमलों में यूक्रेन के 10 नागरिकों की मौत, मॉस्को का दावा- एक रात में 1200+ यूक्रेनी ड्रोन किए ढेर",
+            "link": "https://www.amarujala.com/world/russia-ukraine-war-at-least-10-reported-killed-across-ukraine-as-russia-downs-near-record-number-of-drones-2026-11-29",
             "source": "Amar Ujala",
             "summary": "",
-            "published": "2026-11-29T12:26:56+05:30"
+            "published": "2026-11-29T12:54:29+05:30"
           },
           {
             "title": "आज का शब्द: अमिय और उर्मिल सत्यभूषण की कविता- कस्तूरी गंध अपनी थी",
@@ -653,6 +653,27 @@
             "source": "Amar Ujala",
             "summary": "",
             "published": "2026-11-29T12:23:14+05:30"
+          },
+          {
+            "title": "कानपुर का विनीत मिनोचा हत्याकांड: पुलिस ने पेश की 3455 पन्नों की चार्जशीट, बेटा सुब्रत और दो सुपारी किलर आरोपी",
+            "link": "https://www.amarujala.com/uttar-pradesh/kanpur/vineet-minocha-murder-case-police-file-3-455-page-charge-sheet-2026-11-28",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-11-29T12:17:04+05:30"
+          },
+          {
+            "title": "मन की बात का 140वां एपिसोड आज:जनगणना की शुरुआत, सर्दियों में देखभाल और AI पर विचार रख सकते हैं पीएम मोदी",
+            "link": "https://www.bhaskar.com/g/national/news/pm-modi-mann-ki-baat-140-episode-census-ai-winter-care-delhi-139827887.html",
+            "source": "Dainik Bhaskar",
+            "summary": "",
+            "published": "2026-11-29T00:02:00+00:00"
+          },
+          {
+            "title": "राजस्थान का फतेहपुर मैदानी इलाकों में सबसे ठंडा, पारा@4°C:घने कोहरे के कारण दिल्ली-बिहार में फरवरी तक 45 ट्रेनें कैंसिल; जानें देशभर का मौसम और हेल्थ टिप",
+            "link": "https://www.bhaskar.com/national/news/delhi-bihar-train-cancellation-fog-weather-alert-cold-wave-139827676.html",
+            "source": "Dainik Bhaskar",
+            "summary": "",
+            "published": "2026-11-29T00:00:00+00:00"
           },
           {
             "title": "खबर हटके- लोकल ट्रेन में प्री-वेडिंग सेलिब्रेशन:बालकनी से गिरा कुत्ता बिजली के खंभे पर अटका; हॉकी ग्राउंड में फैंस ने फेंके हजारों टैडी बियर",
@@ -676,13 +697,6 @@
             "published": "2026-11-28T23:10:00+00:00"
           },
           {
-            "title": "कर्नाटक: ओजोन ग्रुप मनी लॉन्ड्रिंग मामले में ईडी का शिकंजा, आठ आरोपियों के खिलाफ दाखिल की चार्जशीट",
-            "link": "https://www.amarujala.com/india-news/karnataka-ed-files-chargesheet-against-8-accused-in-ozone-group-money-laundering-case-2026-11-29",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-11-29T04:03:43+05:30"
-          },
-          {
             "title": "इस्राइल: आइजेनकोट पहले बनेंगे पीएम? नेतन्याहू को मिला 24 घंटे का समय; गठबंधन की सरकार बनाने की कोशिशें तेज",
             "link": "https://www.amarujala.com/world/if-likud-is-ready-for-genuine-unity-eisenkot-invites-netanyahu-for-accelerated-coalition-talks-2026-11-29",
             "source": "Amar Ujala",
@@ -695,20 +709,6 @@
             "source": "Dainik Bhaskar",
             "summary": "",
             "published": "2026-11-28T21:43:23+00:00"
-          },
-          {
-            "title": "मौसम का हाल: छह दिन तक 10 राज्यों में बारिश के आसार, बर्फबारी बढ़ाएगी ठिठुरन; दिल्ली में आज सुबह हल्का कोहरा",
-            "link": "https://www.amarujala.com/delhi-ncr/weather-update-rain-expected-in-10-states-over-the-next-six-days-2026-11-29",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-11-29T03:03:02+05:30"
-          },
-          {
-            "title": "परिसीमन के बाद: दिल्ली विधानसभा में 70 से बढ़कर 105 हो सकती हैं सीटें, बदलेगा सियासी समीकरण, नई चुनौतियां भी",
-            "link": "https://www.amarujala.com/delhi-ncr/after-delimitation-number-of-seats-in-delhi-legislative-assembly-could-increase-from-70-to-105-2026-11-29",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-11-29T02:50:46+05:30"
           }
         ],
         "Entertainment": [
@@ -804,6 +804,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "પીએમ મોદી હઝારિકા જન્મ શતાબ્દી કાર્યક્રમના સમાપન સમારોહમાં જશે:ભારત મંડપમમાં કાર્યક્રમ; ભૂપેનને 2019માં મરણોત્તર ભારત રત્ન અપાયો હતો",
+            "link": "https://www.divyabhaskar.co.in/national/news/pm-modi-bhupen-hazarika-birth-centenary-delhi-bharat-mandapam-139830836.html",
+            "source": "Divya Bhaskar",
+            "summary": "",
+            "published": "2026-11-29T00:19:06+00:00"
+          },
+          {
             "title": "મોર્નિંગ ન્યૂઝ બ્રીફ:સીમાંકન બિલના સમર્થનમાં 4 વિપક્ષી દળ, રાહુલે કહ્યું - આ લોકશાહીને ખતમ કરી દેશે; ભારતમાં રામાયણની કમાણી ₹1000 કરોડ પાર",
             "link": "https://www.divyabhaskar.co.in/local/gujarat/news/divya-bhaskar-morning-news-brief-rahul-gandhi-bjp-pm-modi-delimitation-bill-139826904.html",
             "source": "Divya Bhaskar",
@@ -879,13 +886,6 @@
             "source": "Divya Bhaskar",
             "summary": "",
             "published": "2026-11-28T11:33:15+00:00"
-          },
-          {
-            "title": "પાકિસ્તાનમાં પત્ની-સંતાનોને મળવા ભારતીય પિતાએ નદીમાં ઝપલાવ્યું, જીવતા પરિવારને ન મળી શક્યા, મોત બાદ મૃતદેહ મળ્યો",
-            "link": "https://www.bbc.com/gujarati/articles/cme392lee14ro?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Gujarati",
-            "summary": "",
-            "published": "2026-11-28T11:20:08+00:00"
           }
         ]
       }
@@ -1072,53 +1072,74 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "అణ్వస్త్ర ఉపగ్రహ ప్రయోగానికి రష్యా రెడీ?",
-            "link": "https://www.sakshi.com/telugu-news/international/russia-could-launch-nuclear-armed-satellite-sputnik-s-earth-orbit-2973066",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-11-28T23:57:59+00:00"
-          },
-          {
-            "title": "KTR: పునర్విభజన బిల్లుకు అనుకూలంగా ఓటేస్తాం - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNkdic3laSXFhWExEODl2WXhCaDloMlBua2RRYnA2aXFNY3g1TWtfVGNQNFN2azJ0OFJrbmtSaHo3YjRKeFF1Z1VndG5Bdm9NYTdISGhQRkFfSzFDQ1FZeDUzNGJ1N011QWhmWFEzSjFoSVZSdXo1YVBFcWkzeThLMURfRnZ1N2RhcC1SMzc5V3lFRTJuZlHSAZYBQVVfeXFMUDZHYnN5WklxYVhMRDg5dll4Qmg5aDJQbmtkUWJwNmlxTWN4NU1rX1RjUDRTdmsydDhSa25rUmh6N2I0SnhRdWdVZ3RuQXZvTWE3SEhoUEZBX0sxQ0NRWXg1MzRidTdNdUFoZlhRM0oxaElWUnV6NWFQRXFpM3k4SzFEX0Z2dTdkYXAtUjM3OVd5RUUybmZR?oc=5",
+            "title": "ఉద్యోగంలో చేరాక.. తూచ్‌! - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdFR5dEZIVnFER1ljRERSalJLWmQybWFleDVVaHp3dDVBa0J3ZmdWWXdId1ZnR3J2TUs3MXpBVlQ3VXVtNjdJN0FqY1JBSjh4TTVKVDRxWEN3S3Axb2F4NHRfR3JwZEFxYjhHbENYdVVnVW9kSkNvMFB0a2pvekVBcg?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-11-28T23:51:36+00:00"
+            "published": "2026-11-29T00:13:48+00:00"
           },
           {
-            "title": "చదువుపై ధ్యాస.. వైకల్యంతో 4 కి.మీ. నడక - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtMFpZREd0NV95Njc2aV9JUHVDUDB2VkpieF9xd2Y1ZUEyQU0yZjNTS0VUemxqM2NOUVlRM3BzdjhkaHBvNGNaNUdkdnVqQUFPcTRpeDA0U3ppRUptaHhUTW5wb2RRVDYtOFN1eWZlMk1hdk5OUnfSAXZBVV95cUxQLTBaWURHdDVfeTY3NmlfSVB1Q1AwdlZKYnhfcXdmNWVBMkFNMmYzU0tFVHpsajNjTlFZUTNwc3Y4ZGhwbzRjWjVHZHZ1akFBT3E0aXgwNFN6aUVKbWh4VE1ucG9kUVQ2LThTdXlmZTJNYXZOTlJ3?oc=5",
+            "title": "ఉపాధ్యాయుడిపై పోక్సో కేసు నమోదు - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BcFhvaWJvZjFtd2dSWWlyenhuUW9iYTZNY0N0Y2hRcVFJVGdDMUZ3VFpkblJaWnhzLUEwckxQQmw3UzVkTlUyUjJkRTZpT3BsaWlJMmV6U0xoemhiQTNaZTBWVTZjX0FsSGt0VlFfUDfSAXBBVV95cUxNQXBYb2lib2YxbXdnUllpcnp4blFvYmE2TWNDdGNoUXFRSVRnQzFGd1RaZG5SWlp4cy1BMHJMUEJsN1M1ZE5VMlIyZEU2aU9wbGlpSTJlelNMaHpoYkEzWmUwVlU2Y19BbEhrdFZRX1A3?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-11-28T23:46:26+00:00"
+            "published": "2026-11-29T00:09:29+00:00"
           },
           {
-            "title": "నైట్‌ కోర్టుల ఏర్పాటు ప్రతిపాదన సరికాదు - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aOWIwSVZTNXhDb3ljMXQ5bElFSlJWeTJpaFJtVUJaeHRvc1U3RndfMGc5cHJXQWpWSEJVejJYRVY0ZGdhNzFOSUpGM2VpLWgwVEpTeUk1ZDFiOC1wTXJHZEhVY3o4SEJtM19wVUhxS2pZdWVzZF81OEoxejXSAXxBVV95cUxNWjliMElWUzV4Q295YzF0OWxJRUpSVnkyaWhSbVVCWnh0b3NVN0Z3XzBnOXByV0FqVkhCVXoyWEVWNGRnYTcxTklKRjNlaS1oMFRKU3lJNWQxYjgtcE1yR2RIVWN6OEhCbTNfcFVIcUtqWXVlc2RfNThKMXo1?oc=5",
+            "title": "రేపు లోక్‌సభలో 3 బిల్లులు - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UbDhYYzRMWENDNS16VU1PMG1uTGlidzFoMTh3QTBtcGREZ2wwaEpRUjVYYTZyem13Vkg1RUU1R0tFc2VQNWt6VU1NbjFQSXZQcjdDa1NJNlgwUUhpVzVsQjhnSjlJTldyRE9CemRHNzDSAXBBVV95cUxPVGw4WGM0TFhDQzUtelVNTzBtbkxpYncxaDE4d0EwbXBkRGdsMGhKUVI1WGE2cnptd1ZINUVFNUdLRXNlUDVrelVNTW4xUEl2UHI3Q2tTSTZYMFFIaVc1bEI4Z0o5SU5XckRPQnpkRzcw?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-11-28T23:45:56+00:00"
+            "published": "2026-11-29T00:03:30+00:00"
           },
           {
-            "title": "Telangana News: ‘రూ.500 గ్యాస్‌’కు ఆధార్‌ అనుసంధానం - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORklOVHRBVkxJWnVIbnhFWVI4N1hLcnBsOWJwZWZ6NVRfSEkycW9UcDZwTHBUM25EbmJVTW1iU1NzejUtTUV3STVhZTdnX3dGYTRjNTVmYWxDejFnWFllc3doMm5sZDR3V1E0bThSYWloSnhjaERwajVfLV9kd3lPNFpKYm1ZYV9PNXVQY013dWs2Ty1POXpla3NTdklsanlXSWVqdGh5NDfSAagBQVVfeXFMTkZJTlR0QVZMSVp1SG54RVlSODdYS3JwbDlicGVmejVUX0hJMnFvVHA2cExwVDNuRG5iVU1tYlNTc3o1LU1Fd0k1YWU3Z193RmE0YzU1ZmFsQ3oxZ1hZZXN3aDJubGQ0d1dRNG04UmFpaEp4Y2hEcGo1Xy1fZHd5TzRaSmJtWWFfTzV1UGNNd3VrNk8tTzl6ZWtzU3ZJbGp5V0llanRoeTQ3?oc=5",
+            "title": "రాజ్యాంగ విలువలపై పెరుగుతున్న దాడి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE91WlBFMzNoMVcybS1pOUFwVTd3OWZjbExrV2FVR1VvY1RtMWc3bVFscnlxZHRhM3BrWExuM2JuWEt0amJCdWVtYzU2VURsbk03eXFCMU9YdXRyODBIY0NJRXZlUVBIMmh5UFF5TDJ5NkXSAXBBVV95cUxPdVpQRTMzaDFXMm0taTlBcFU3dzlmY2xMa1dhVUdVb2NUbTFnN21RbHJ5cWR0YTNwa1hMbjNiblhLdGpiQnVlbWM1NlVEbG5NN3lxQjFPWHV0cjgwSGNDSUV2ZVFQSDJoeVBReUwyeTZF?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-11-28T23:45:23+00:00"
+            "published": "2026-11-29T00:02:03+00:00"
           },
           {
-            "title": "ISRO: భారీ రాకెట్ల ప్రయోగాలకు ఇస్రో సన్నాహాలు - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNmNUSDZrMHpQZmdwQUxJWnd0MUxXTnNKTjBJVnBsRGtmVHh3MnAwRXlrR3R5LW5CNzZqckNEOXBIY19xQzNZd2oweG5CRk92ZWJSaVdMYnVVTHJZNEw2enVjeEZsZ1U2Tkpzd3drcHNqWUxJQmdJT28xVXFoS01DcXlUT2xZa2RXWVUtSk9YaVU4NGtaZm8wMk04Vm8xaldaaEpfbmdwbjdXNlpYQ2Jj0gGvAUFVX3lxTFA2Y1RINmswelBmZ3BBTElad3QxTFdOc0pOMElWcGxEa2ZUeHcycDBFeWtHdHktbkI3NmpyQ0Q5cEhjX3FDM1l3ajB4bkJGT3ZlYlJpV0xidVVMclk0TDZ6dWN4RmxnVTZOSnN3d2twc2pZTElCZ0lPbzFVcWhLTUNxeVRPbFlrZFdZVS1KT1hpVTg0a1pmbzAyTThWbzFqV1poSl9uZ3BuN1c2WlhDYmM?oc=5",
+            "title": "ఆటోపే మాయాజాలం - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY1IwWWg3RVJ4TFl1OFBPYnNoaFVjeW5KbDZWa2RpWmRJeHJETUhmbGsxdklTQUNlVXVUVTRVMVg4RzJ1dm40ejZnazVGbXN4QlVJMlNGZ1lyUlExQnFUdkVqMmFLZTJ3UzRSM0ItVUNMdWV1dkkyd0JBZDF5Rkticw?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-11-28T23:45:14+00:00"
+            "published": "2026-11-28T23:59:30+00:00"
           },
           {
-            "title": "మన్యంలో చలి పంజా - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfMVRRbTRFTXhEYXZPdXhhWUNqdWpndGFBR0tlTDFkazZDSUJrd21GTXdjc1hxdWRVejYtRENENy04NDZPOUc0MjQybW1IMjNUYTZjV2tzUS1pYS0yX2xzRnV1aTVKdEJCeXZ2SVE1eXY1QVB3YmZjQWVDSErSAXxBVV95cUxQXzFUUW00RU14RGF2T3V4YVlDanVqZ3RhQUdLZUwxZGs2Q0lCa3dtRk13Y3NYcXVkVXo2LURDRDctODQ2TzlHNDI0Mm1tSDIzVGE2Y1drc1EtaWEtMl9sc0Z1dWk1SnRCQnl2dklRNXl2NUFQd2JmY0FlQ0hK?oc=5",
+            "title": "Eluru: సర్పంచి పదవికి రూ.కోటి అడ్వాన్స్‌ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbWdxdC1BU0RNcmJLekppTXd6aThiTUFQNjRTc0ZvZ3oxRDRPZDhRNE45S0tsMjlMTlI5eS1Za1RDMDR4U0gtNS15RXV3WEJfWk9rN0tjOFhxMWZIX2o1WUNjQUtuODRsQ1hydUgxd3p5LTBBNy1BSkRLWHp6V213V09IRWNfbWlfa09zb2VMd1NCdUV1bU1xeHhHTFRIMHBvQmFaZExVS29WRVBYLWfSAa4BQVVfeXFMUG1ncXQtQVNETXJiS3pKaU13emk4Yk1BUDY0U3NGb2d6MUQ0T2Q4UTROOUtLbDI5TE5SOXktWWtUQzA0eFNILTUteUV1d1hCX1pPazdLYzhYcTFmSF9qNVlDY0FLbjg0bENYcnVIMXd6eS0wQTctQUpES1h6eldtd1dPSEVjX21pX2tPc29lTHdTQnVFdW1NcXh4R0xUSDBwb0JhWmRMVUtvVkVQWC1n?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-11-28T23:44:07+00:00"
+            "published": "2026-11-28T23:53:49+00:00"
+          },
+          {
+            "title": "UPI ID: దొంగ యూపీఐ ఐడీతో ఖాతా ఖాళీ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVHBuWFR3WVlyT245X2JVNjVER3pqWVFwWnA4UVhhTmt5T1dPVTdFazN0WHRDeVlBNU9iSnNYYjMzVVQtcWR6NGVBZG9sYk00cGFPX2drM2tIYkhsVXBVTy1ISkpKcE5Uc3Fsc0VRMjJfYVNFdEx2RE5sc0Fkemk4b0N2X1c5Y1V2UzV2U2pGSk1TX2tEclpVc0ZoTUhtTnV5blB1TXExaHFXT3p5NFlyYnpaZ29nQ0IzaEJfRktxQ0FSZXPSAcMBQVVfeXFMUFRwblhUd1lZck9uOV9iVTY1REd6allRcFpwOFFYYU5reU9XT1U3RWszdFh0Q3lZQTVPYkpzWGIzM1VULXFkejRlQWRvbGJNNHBhT19nazNrSGJIbFVwVU8tSEpKSnBOVHNxbHNFUTIyX2FTRXRMdkRObHNBZHppOG9Ddl9XOWNVdlM1dlNqRkpNU19rRHJaVXNGaE1IbU51eW5QdU1xMWhxV096eTRZcmJ6WmdvZ0NCM2hCX0ZLcUNBUmVz?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-11-28T23:49:31+00:00"
+          },
+          {
+            "title": "ఇంటి పేరు చెప్పి.. ఆస్తి పన్ను ఎగ్గొట్టి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORVpmbnZ6UlRGRS1KN0duTWtscGw1NWszcFM1YnNsMnZFcTdnQjNWUktzN0VuN0hWR3dZUk5FOWg4eFpyZDY4c09PWTdibW9BdERWRG1BR3B4WUdxdjlYZ0l6eGdMYkdwWHJKelpHWmFlZUlZNVlPYVpDNzBkbHRuOQ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-11-28T23:49:08+00:00"
+          },
+          {
+            "title": "Chandrababu: విపత్తు నష్టాలకు పెట్టుబడి సాయం త్వరగా చెల్లించాలి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPVG9tTEpCQ1B3RlJXWk9xenlMVW5rOTQ5eWdtaXNEQ2hicXJSek9rR0E0QmZtd1kwMXJZaDh6QlZKTVJPWU9BMGpUeXF6aEJoV1EyVlQ5dGd1NllHRnJvelpObVBrRjVMUmVIeTcwQTFReWxzZHhmcndxUFNtc1RzU0pMcmpXR05tVlRzRjRrcHp4ZV8wQnZLRUZmOGdqN29fQnBSTDdBa3g5OFUwRHZEX3RwTFNxZ0VPdkZzcGxyNHdmblF3TE1nWDVTZ2w0aWhxYkVxR0M0VEVRbEVycGJ30gHfAUFVX3lxTE9Ub21MSkJDUHdGUldaT3F6eUxVbms5NDl5Z21pc0RDaGJxclJ6T2tHQTRCZm13WTAxclloOHpCVkpNUk9ZT0EwalR5cXpoQmhXUTJWVDl0Z3U2WUdGcm96Wk5tUGtGNUxSZUh5NzBBMVF5bHNkeGZyd3FQU21zVHNTSkxyaldHTm1WVHNGNGtwenhlXzBCdktFRmY4Z2o3b19CcFJMN0FreDk4VTBEdkRfdHBMU3FnRU92RnNwbHI0d2ZuUXdMTWdYNVNnbDRpaHFiRXFHQzRURVFsRXJwYnc?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-11-28T23:48:52+00:00"
+          },
+          {
+            "title": "అన్ని గ్యాస్‌ కబుర్లే! - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcWM4UC1fZGp5NXRaRzJaYzJNRnhYbmd6djRTSFFmcjBtZ1pHNmlWb1k5SzBfQ1puU0M4UXpjUUhieFdPczFILUFSMDNPLW9ycmZNUFoyc3V1bFJlb19YUHBGOGwwTy1iczJzbUpDZ2gtNWxfXzY4d1d6NFducjY0cw?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-11-28T23:39:00+00:00"
           },
           {
             "title": "రెండో దశ పంచాయతీ ఎన్నికల్ని సీరియస్‌గా తీసుకోవాలి - Eenadu",
@@ -1128,32 +1149,11 @@
             "published": "2026-11-28T23:37:10+00:00"
           },
           {
-            "title": "మూడు రోజులు తేలికపాటి నుంచి ఓ మోస్తరు వర్షాలు - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPSTNqMVlFakJDZUxTeGJpWFBERjVBbllKQTI5NWRVSUZVdXBxUlFfYVh1Y3VjRGNTNXVPQ01kcGNRX1czcWQ1Y3FBbm1yamF5aGp0aEVKZDRiVVRKNjl2SVNXY3dwU01HTmRsQ1dCYkV6RXp4bnExclpzUFLSAXxBVV95cUxQT0kzajFZRWpCQ2VMU3hiaVhQREY1QW5ZSkEyOTVkVUlGVXVwcVJRX2FYdWN1Y0RjUzV1T0NNZHBjUV9XM3FkNWNxQW5tcmpheWhqdGhFSmQ0YlVUSjY5dklTV2N3cFNNR05kbENXQmJFekV6eG5xMXJac1BS?oc=5",
+            "title": "ఓట్ల లెక్కింపునకు 160 మంది నియామకం - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTMVlmX3R5TG1sZ1ByYWdFOTdJdlV4Wlpra2c0eEtJN0NFRzQ0aUQ4NXJkeVZ2U3pSZ0p6RFdRbzZGUnd6ZTBrZGF2TDVGQ2VRcm1PLWFYZkNJaUhsTm5lWHBRc3BudFhaLThjYkl4R0dTeUFFQnB0Y09VSQ?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-11-28T23:35:31+00:00"
-          },
-          {
-            "title": "తిట్లకు తాళలేక.. తాయిలాలు వెనక్కి - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ZZkNDZTliUExlejlZd3NidEVsUlVkQm5ER05JWl82ME1aWllTQ2VCZFUwd3ZrMDVkWE5LWldJUTAtcDRNaFAtUlJnYVNZeU1JME9sWS1sVHNCWV9ZNG1zdTlPZzIyY0YtMDBiWDhmaGhDVXQtMjZHbHpyN2rSAXxBVV95cUxOWWZDQ2U5YlBMZXo5WXdzYnRFbFJVZEJuREdOSVpfNjBNWlpZU0NlQmRVMHd2azA1ZFhOS1pXSVEwLXA0TWhQLVJSZ2FTWXlNSTBPbFktbFRzQllfWTRtc3U5T2cyMmNGLTAwYlg4ZmhoQ1V0LTI2R2x6cjdq?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-11-28T23:34:21+00:00"
-          },
-          {
-            "title": "అతిగా ఫోన్‌తో అనేక అనర్థాలు",
-            "link": "https://www.sakshi.com/telugu-news/family/digital-dementia-impact-screen-time-children-2973065",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-11-28T23:34:00+00:00"
-          },
-          {
-            "title": "ఓడిపోయినా హామీ నిలబెట్టుకున్నారు - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BLWM5SFM4VE1Hb3VjcWl3OHVYd3hHTkZuQXZJMlljTkt0MjBzMlhyYnIwVnZoQ3RKRmd2d1k0MzF6bmM2V19GbENCRy1uSjFpclFmUzY4WVhUMnFfWUhaN0M0UFJTaDdhVUNHZmVnMW0tbXl1T3JpajNXZjDSAXxBVV95cUxOQS1jOUhTOFRNR291Y3Fpdzh1WHd4R05GbkF2STJZY05LdDIwczJYcmJyMFZ2aEN0SkZndndZNDMxem5jNldfRmxDQkctbkoxaXJRZlM2OFlYVDJxX1lIWjdDNFBSU2g3YVVDR2ZlZzFtLW15dU9yaWozV2Yw?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-11-28T23:33:34+00:00"
+            "published": "2026-11-28T23:36:54+00:00"
           }
         ],
         "Entertainment": [
@@ -1426,6 +1426,55 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "আবার চার গোল হজম ম্যাঞ্চেস্টার ইউনাইটেডের! পোচেত্তিনোর অধীনে নতুন লজ্জা, ৮৯ বছর পর ওল্ড ট্র্যাফোর্ডে জিতল ব্রেন্টফোর্ড - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ1pWa2lVVzBnbGxCN0RHSmdoSEpnUTlOUWVRZHd1d0VvRllLaERQTGJCRGFZcmMxblkxWUg1eVBrVE9iYXdTSE5yXzR1NXNISi1SdkFIeHBzLVB3RVVvUHBBM092MThwc3FheWtITU9ieXVIZFFhcGRXNHdXb1VqTHBDVW10YlRJenYyRU1DekRaZnIzc3hrcDhfUWZUaW9USzN4a0FEWmFMd0JRT3I2UnpEblRSZnN1TF9TN3psdGJNeWFJaklnYnZpa9IBywFBVV95cUxQQ1pWa2lVVzBnbGxCN0RHSmdoSEpnUTlOUWVRZHd1d0VvRllLaERQTGJCRGFZcmMxblkxWUg1eVBrVE9iYXdTSE5yXzR1NXNISi1SdkFIeHBzLVB3RVVvUHBBM092MThwc3FheWtITU9ieXVIZFFhcGRXNHdXb1VqTHBDVW10YlRJenYyRU1DekRaZnIzc3hrcDhfUWZUaW9USzN4a0FEWmFMd0JRT3I2UnpEblRSZnN1TF9TN3psdGJNeWFJaklnYnZpaw?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-11-28T17:36:43+00:00"
+          },
+          {
+            "title": "আবার এশিয়া সেরা ভারত, এই নিয়ে টানা তিন বার, এশিয়াডে রুপো পাওয়া চিনকে হারিয়ে ট্রফি দীপিকাদের - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUjI3X2NWRHJTb2x2em05eFA5V0l0Q1NkcUZidGwzcjdnaTdUdm1GVUhXdHlCUVRGM2RWYnVCYlVHaXUtcVN1SzNLc0poLVBRcFl2WTc4NFFPVldtaTdKSUxZTHpKM3daQlJYSnRQNW5mNzdWSmJ3MTB0OXEtQXZwVHdTaEJnX1did1RxSkhmYWZ3eTZzWEdZU0MwUlhwQVRFaWEwZ1pn0gGrAUFVX3lxTE1ZSElIMGI0RUZYcEpWMF82eTdJNEFwdjVrdWtOdWtEaVdIZVFFMS1oc2M3WFZmNlFvNzJLT0xCTWJfSlZVSGc4bXNtT0pFbG0tQkNnNGZ3c3VmcTFMd0RsMldTQ2sxLVVoTVZ3SU04c21ZaElfU2hPWUoxWjdWX2dQanFKT1BOSU52VVZiUEtXdGdaR2xSY3EtbWVaeHNZVEFiYzJRVTFzWU00WQ?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-11-28T17:13:22+00:00"
+          },
+          {
+            "title": "ডিজে-র দাপটের প্রতিবাদ করতে গিয়ে নিগৃহীত নবদ্বীপ রামকৃষ্ণ মিশনের সন্ন্যাসী, গলার গেরুয়া উত্তরীয় ধরে টানাটানি! ধৃত ১ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcVRTakQxS1lBN2l2ajV0SDZFNkFyVVQwdHIxdzU0aDRDUWU2WFA1TmdfM1FVc1hCQ2tZTjBNZm9mMTEwVlIyNzV3c3NId2txVnVSV2lMc29lOHRsSVFFUFNGcWpUNVl3Wk9wZGlzYU1CQVB5TGtTaHFQSGptc3hrb1pJQndtTllWcmtXSVo2RWczakNRYUNOX2M3cGhOQXBIMURTTzJpMi15TGVyNm1KclJzYVZQb084eW04V0txaXB5ZUMxVkV3UkJLLV90dDZtQzEtZXNEVFZpY3hnNEdzNHFLc1FCb2VFWUZLRFBlRmo4SlNjN2xDdFlQLUbSAfwBQVVfeXFMTnFUU2pEMUtZQTdpdmo1dEg2RTZBclVUMHRyMXc1NGg0Q1FlNlhQNU5nXzNRVXNYQkNrWU4wTWZvZjExMFZSMjc1d3NzSHdrcVZ1UldpTHNvZTh0bElRRVBTRnFqVDVZd1pPcGRpc2FNQkFQeUxrU2hxUEhqbXN4a29aSUJ3bU5ZVnJrV0laNkVnM2pDUWFDTl9jN3BoTkFwSDFEU08yaTIteUxlcjZtSnJSc2FWUG9POHltOFdLcWlweWVDMVZFd1JCSy1fdHQ2bUMxLWVzRFRWaWN4ZzRHczRxS3NRQm9lRVlGS0RQZUZqOEpTYzdsQ3RZUC1G?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-11-28T16:17:53+00:00"
+          },
+          {
+            "title": "আসন পুনর্বিন্যাস বিলে ম্যাজিক সংখ্যা প্রায় নাগালে, লক্ষ্যপূরণ কি হবে মোদীর? - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRDJvdDhyMjcyb0d4cVpFcDV0UTA1enAxUXVVNS1uX3ZRMmJYUFhjV2dlel91OEZnVmFxT1JJaUtOcTk3dkpNV1ZzYW51THgtVEQ0R2xra1B6dmJpQllWeXhmcElkNlBDTGtKU0RUZXVlWUpzbHg1NGM3RUZwXzdhZ1hmNmVONW9Ha0xWbjZwcy1JdU5GN3huU2ZDWGhzaGZVbm1iX3RhcFk4Q2FvQ2RUWTZFQ1dfOHRuZHp3aHkzZVZZMUZhQjl5U1g1TFVvWXZxQjBaSDJUdHE?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-11-28T15:52:00+00:00"
+          },
+          {
+            "title": "সোভিয়েত আমলের পর সবচেয়ে ‘দামি’ প্রতিরক্ষা বাজেট পাস করল রাশিয়া, ইউক্রেন সংঘাত বাড়ার সঙ্কেত? - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTWpvM1l6dng4NzNFUFFxa3ZyM2Rwdk0tZzk4LUVFZV9KTTZmRGNVWTZQYnNVN2QtbGJaMHdqTm5Dbmg0X1F3MkhVdExZZzQ0ZU9PLUlkYnN2OUU3MFpYdTlncW1vT1BQdDV1QkhTVkozRzd0ZzdtS1JUVVpEMW9Xb3U4ZEhLZ2ZzSm56Ul9wakhiOWlQcmsyNWcwY1RMa1RvQThjZmxYVXAtaXlMTzRobmpkbXVMd9IBtgFBVV95cUxOTWpvM1l6dng4NzNFUFFxa3ZyM2Rwdk0tZzk4LUVFZV9KTTZmRGNVWTZQYnNVN2QtbGJaMHdqTm5Dbmg0X1F3MkhVdExZZzQ0ZU9PLUlkYnN2OUU3MFpYdTlncW1vT1BQdDV1QkhTVkozRzd0ZzdtS1JUVVpEMW9Xb3U4ZEhLZ2ZzSm56Ul9wakhiOWlQcmsyNWcwY1RMa1RvQThjZmxYVXAtaXlMTzRobmpkbXVMdw?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-11-28T15:11:19+00:00"
+          },
+          {
+            "title": "ডার্বির আগে আচমকা ভারত ছাড়লেন মিগুয়েল! রবিবার ইস্টবেঙ্গলের বিরুদ্ধে খেলবেন না মোহনবাগানের বিদেশি - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWXhrY2RPTVEtRUd1eW1mQnV6LTNNTVd5YThQaUpZWFMyLUlHYi1yVllSTmZhSDhZb0phczFzUEJHX1JIcGdvWk1TVHlyUTgtdGp5ZDQyNjRmaDFqSGFiS2h3SnlvZDc1UVNkR3FiZEhYSTRxSFFWRGNFNFBkWlRZWFVfMHozY0daUEJLbjZUa2pYc01mZkQ2eEhpSGtlX05MYWVmVnNzTXQ2endfOTVDNkozbDItUDk1WEliVEx0TWVJWDVUc0ZFQkhZQVVOc29PRVdGbkxrTVkxNmJuMUZ3a2JLUlRhT2pP0gHoAUFVX3lxTE9ZeGtjZE9NUS1FR3V5bWZCdXotM01NV3lhOFBpSllYUzItSUdiLXJWWVJOZmFIOFlvSmFzMXNQQkdfUkhwZ29aTVNUeXJROC10anlkNDI2NGZoMWpIYWJLaHdKeW9kNzVRU2RHcWJkSFhJNHFIUVZEY0U0UGRaVFlYVV8wejNjR1pQQktuNlRralhzTWZmRDZ4SGlIa2VfTkxhZWZWc3NNdDZ6d185NUM2SjNsMi1QOTVYSWJUTHRNZUlYNVRzRkVCSFlBVU5zb09FV0ZuTGtNWTE2Ym4xRndrYktSVGFPak8?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-11-28T13:59:19+00:00"
+          },
+          {
+            "title": "‘এআই দিয়ে জাল ভিডিয়ো বানিয়ে দেখানো হয়েছে’! অভিষেকের বিরুদ্ধে কালনা থানায় এফআইআর দায়ের পুলিশের - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXg2cTkzZEtaS21iMEFsN0dRZEdVU1d6d2dRdFdOZy0zLTNHWHhBX3ZJTm4wVUpYMVJDVEFwYklQb1NTV2VURzVoQ1FYSmZQYy1RYkp0XzB5b0JHbXpkdzlwX2xvZWdLdTZkSkFBNWVJa0NKUHNGbWpUWWExNTQ0RWNFQV92aXVkQ1hZYTBiUlduSkZBN0lFbG52bkw2YU5VTi1QZDBtT0Vxa1V3SjNVSnRUX2FPNTBjVFkzTVRselJEMy1f0gHEAUFVX3lxTE1heDZxOTNkS1pLbWIwQWw3R1FkR1VTV3p3Z1F0V05nLTMtM0dYeEFfdklObjBVSlgxUkNUQXBiSVBvU1NXZVRHNWhDUVhKZlBjLVFiSnRfMHlvQkdtemR3OXBfbG9lZ0t1NmRKQUE1ZUlrQ0pQc0ZtalRZYTE1NDRFY0VBX3ZpdWRDWFlhMGJSV25KRkE3SUVsbnZuTDZhTlVOLVBkMG1PRXFrVXdKM1VKdFRfYU81MGNUWTNNVGx6UkQzLV8?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-11-28T13:58:53+00:00"
+          },
+          {
             "title": "ফকল্যান্ডসে তেল অনুসন্ধান বন্ধ করতে আর্জেন্টিনার আবেদন প্রত্যাখ্যান",
             "link": "https://www.bbc.com/bengali/articles/cqm2jzyrglkyo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Bangla",
@@ -1433,81 +1482,32 @@
             "published": "2026-11-28T13:56:38+00:00"
           },
           {
-            "title": "এলএনজি ঘিরে 'বড় সংকটের' আশঙ্কা গবেষণায়",
-            "link": "https://www.bbc.com/bengali/articles/cmvg2rnln0w1o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজ জন্মদিন হলে ( ২৯ নভেম্বর ২০২৬ ) - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53aU52TXVrTzlHQTNBd3h2eURUM2VzOTlzMjU5cDl6SnFwV1VQVExRR2NRY1JXSEdyMG5Tam5mQ2tUYU51dGRib0JBYllxWWJ4S2tsbnhNZ2cwb0lvU3VVSE5EMU9SOEZ0VTAzcXVrektvRXVFWmhOSdIBfkFVX3lxTE1paVdjUDhYZjQ3WjJjQThQZk5nTTc3MWZqOVh3QUl2bGtxQjYzX3hoOXdRZnE3c0tkTDhmUXA5U2NIZWI0a3dBQ3R4QzVCUWJYNFY1cjVWM3B5eUloSUxsLTRmSzlFTHMtZWFqU3FOODFrQXNkTjE5a3FIR2hOZw?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-11-28T12:35:02+00:00"
+            "published": "2026-11-28T13:47:24+00:00"
           },
           {
-            "title": "পশ্চিমবঙ্গের এসআইআরে বাদ দেওয়া ভোটারদের নথি যাচাইয়ে বাড়ি বাড়ি পুলিশ",
-            "link": "https://www.bbc.com/bengali/articles/c5x2wxv88vrpo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আপনার আজকের দিন- ২৯ নভেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWh4eV9UbDAwLTE2anFzaGR2U1dwT2hlZHo1aXZYLTNoRWs1UUg1TWMzaEFFUlVabmd2T3NERGx2NF9Ca1JERC1CWmNrNEZpLS1VbUtVdTNiMWlLRzZqYzh1X0tQVXIzQ05uQ21zUENCQko5WGF2X0tuVzFCNmF6cFVTWmE2bWg0aXdlWXEyTzc4TWpUYmhHVVp4bkptdy1WcUl2ZkNNQmc5eFBSb19hNlVSS1lTSVhzNEZRYdIBwgFBVV95cUxOakVQRE9zSWszLUR6SFAzZ0xXNEhsWlgteVlFblFwVGl3Y1IwWEtmT25PLU1nckZrS1Z2ZklCQ3FPYjZUc2xVVm83d1ZxdUJiWFNqU3pxSUdsMzY1WGwzRzN1dTBCdUFPSkpVX3lUaVBSSFhzalh1Qi0wZlY2V2MxeDZsVXVyYlgzWE0yci03ZVo3WEZCWHJMTXpacDYtSXdBd0x2YjdzZWxaclRYa0J4MWVGc0hOZ2YxWVVlN3VOdUtLQQ?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-11-28T09:41:35+00:00"
+            "published": "2026-11-28T13:42:09+00:00"
           },
           {
-            "title": "কেন রোহিঙ্গাদের ফেরত নিতে মিয়ানমারকে চাপ দিচ্ছে না ভারত?",
-            "link": "https://www.bbc.com/bengali/articles/cx8dve0ljm1zo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মীন রাশি- ২৯ নভেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNVR3NDRlR1VtUDUtY21QWmVRXy0xbURSSnIwck50Z0Iwcl94allIRGk0OGJOQkZGSjFFeUNWVk9wRnNtNFdOYjNwXzgtX0NTcFN0MG5Lc2NiQndkb015WWJkZVlGMlBKa1ZSSFVmR2J3VzZUV21XZVhNUGktM0tyT0o5bTdoaTB5Qk1INDBrSm1Xby1tcEl2Mkk5UE45ZmtMQk1oTlhpbkFOdnVocEHSAbMBQVVfeXFMTVd6djVQQklJbmZTdHFqOG9KcU9zTkVuUEJZYWNWQlFMbTl2NzEtMnFzSm0zT09Dd2pQWjVYNUI1bTNhLWhPNDh0Mmt3YUN0eU1aakp0RjktcGNrU2dSeDBTUVFaOU05UDhucDI5Nk1mdDRhbW4wYUNOLXlWV044bWpiU1JsS0Q5b1JXcE5uczhVXzZralY4dlU5alB3MThEMjM1QXlkZFR1bXlUVzFuc0o4YW8?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-11-28T05:55:38+00:00"
+            "published": "2026-11-28T13:41:22+00:00"
           },
           {
-            "title": "ঝড়ে বিপর্যস্ত যুক্তরাষ্ট্র, বিদ্যুৎহীন কয়েক লাখ মানুষ",
-            "link": "https://www.bbc.com/bengali/articles/c6y80r9m433mo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন কুম্ভ রাশি- ২৯ নভেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVlpQazlTcjZkOXRNeEdycHZGSExoSWM3MDBVU1RZa1RPUVBhams1SWF3R29nYWVVRjFRTU1pYTVDMWVJSHllcmQ0WUw5RHY5enpydUtOZUFZME1fZTZES29ZLWxPMUlaUDA1LWt4RnRaSld3OGVuVURFX2o1STBacmdBQnc2ak96QU1nMVFHaFNRc3NoMm00SGlJamhXcndxck1sRmcxMkh4UHhPdllJRmhB0gG3AUFVX3lxTE9aZ3lNdEJZaV80dTFpMmwzcjNHMDNQVngwVnVIWkNrT1lYT2FlUVdIdWVDczBBQnRKTmthU3ZMRjYwZ1MzX2ltdVhOWk85ZUsxRGQ1cjJ5U0dXRzBTdExnV2xSQWRlRmt1QVlnS3JDcDlSbHZJa1J1emE0UWxKeHFfcGd1emMwU29zV0JJcWwxcnVaVEo5VWpPOFJqRmRydFAwdmFlWmlKVUFuaG5LS2FobXo2bDZPOA?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-11-28T04:04:57+00:00"
-          },
-          {
-            "title": "পত্রিকা: 'গোপালগঞ্জে এবার বিদ্যুৎ বন্ধের সতর্কতা, আরও এক মামলায় আসামি পাঁচ সহস্রাধিক'",
-            "link": "https://www.bbc.com/bengali/articles/cj5y1q3k6nygo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2026-11-28T02:50:39+00:00"
-          },
-          {
-            "title": "ভারতে আওয়ামী লীগ নেতারা কেন বাংলাদেশের সাথে সীমান্ত এলাকায় ঘুরে বেড়াচ্ছেন?",
-            "link": "https://www.bbc.com/bengali/articles/c6kgde905zeeo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2026-11-28T01:46:04+00:00"
-          },
-          {
-            "title": "আইসিজে'র রায়ের পর মিয়ানমারে ফেরার প্রশ্নে কী বলছেন রোহিঙ্গারা",
-            "link": "https://www.bbc.com/bengali/articles/ckd71yvr020eo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2026-11-27T12:28:38+00:00"
-          },
-          {
-            "title": "ভারতের টেস্ট একাদশ থেকে মুহাম্মদ সিরাজ আবার বাদ, দল নির্বাচন নিয়ে বিতর্ক চরমে",
-            "link": "https://www.bbc.com/bengali/articles/cwj3kl20d682o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2026-11-27T10:13:13+00:00"
-          },
-          {
-            "title": "নড়াইলে বিএনপির দুই নেতা নিহতের ঘটনা ঘিরে যা যা ঘটেছিল",
-            "link": "https://www.bbc.com/bengali/articles/ck8dv65y12rgo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2026-11-27T08:30:38+00:00"
-          },
-          {
-            "title": "দিল্লিসহ বিদেশে বাংলাদেশের যেকোনো মিশনে গেলেই শেখ হাসিনাকে কি গ্রেফতার করতে পারবে?",
-            "link": "https://www.bbc.com/bengali/articles/c6x29v8n299jo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2026-11-27T01:51:16+00:00"
-          },
-          {
-            "title": "ট্রাম্পের নতুন শুল্ক ভারত-মার্কিন বাণিজ্য চুক্তিতে কী প্রভাব ফেলবে?",
-            "link": "https://www.bbc.com/bengali/articles/c5x2wxye4pw3o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2026-11-26T14:00:28+00:00"
+            "published": "2026-11-28T13:40:07+00:00"
           }
         ]
       }
