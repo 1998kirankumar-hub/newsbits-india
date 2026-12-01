@@ -1,16 +1,79 @@
 {
-  "updated_at": "2026-12-01T21:01:21.571154+00:00",
+  "updated_at": "2026-12-01T21:31:10.477040+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
+            "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+            "link": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
+            "published": "2026-12-01T21:13:49+00:00"
+          },
+          {
+            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+            "published": "2026-12-01T21:10:26+00:00"
+          },
+          {
+            "title": "Nvidia CEO tells Congress he did nothing wrong",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Reinstated Nvidia CEO Jensen Huang denies wrongdoing amid national security breach allegations.",
+            "published": "2026-12-01T21:08:37+00:00"
+          },
+          {
+            "title": "Bangladesh PM Tarique Rahman urges people to resist 'sinister force'",
+            "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-pm-tarique-rahman-urges-people-to-resist-sinister-force/articleshow/136348151.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-02T02:37:23+05:30"
+          },
+          {
+            "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
+            "link": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Building on momentum from the 2026 midterm election, Ahmed Moor has launched an early bid for Senate in the 2028 race.",
+            "published": "2026-12-01T21:06:24+00:00"
+          },
+          {
+            "title": "Who is Chuck Schumer, US Senate majority leader?",
+            "link": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Schumer, 76, secures another term as Democrat caucus leader, a role the New York senator has held for nearly a decade.",
+            "published": "2026-12-01T21:02:33+00:00"
+          },
+          {
+            "title": "'To streamline working', NMC's draft rules seek to give chief immense power",
+            "link": "https://timesofindia.indiatimes.com/india/to-streamline-working-nmcs-draft-rules-seek-to-give-chief-immense-power/articleshow/136348091.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-02T02:29:38+05:30"
+          },
+          {
+            "title": "Paraguay’s former first lady arrested over Ueno Bank scandal",
+            "link": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Leticia Ocampos Villate, the wife of former President Santiago Pena, is among dozens of people arrested in case.",
+            "published": "2026-12-01T20:54:35+00:00"
+          },
+          {
             "title": "SpiceJet asked to sell tickets only for DGCA-approved schedule",
             "link": "https://timesofindia.indiatimes.com/business/india-business/spicejet-asked-to-sell-tickets-only-for-dgca-approved-schedule/articleshow/136348032.cms",
             "source": "Times of India",
             "summary": "",
             "published": "2026-12-02T02:24:30+05:30"
+          },
+          {
+            "title": "\"Defeat For Democracy\": Shashi Tharoor Slams Centre As Delimitation Bill Passes",
+            "link": "https://www.ndtv.com/india-news/shashi-tharoor-slams-centre-as-delimitation-bill-passes-12404286#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "Shashi Tharoor claimed that Rahul Gandhi was expected to speak before Prime Minister Narendra Modi's reply and the subsequent voting but was not allowed to do so.",
+            "published": "2026-12-02T02:20:44+05:30"
           },
           {
             "title": "Heavy rain pummels California in US as millions face flood risk",
@@ -39,78 +102,36 @@
             "source": "Times of India",
             "summary": "",
             "published": "2026-12-02T02:13:07+05:30"
-          },
-          {
-            "title": "Tech Life",
-            "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Technology",
-            "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
-            "published": "2026-12-01T20:30:00+00:00"
-          },
-          {
-            "title": "Georgia couple's $2k tree-debris fight turns legal; insurer owes no defence",
-            "link": "https://timesofindia.indiatimes.com/world/us/a-georgia-couples-dispute-with-neighbours-over-tree-debris-quoted-at-2000-to-remove-led-to-federal-litigation-an-appeals-court-upheld-a-ruling-that-their-insurer-owed-no-defence-in-the-original-lawsuit/articleshow/136319147.cms",
-            "source": "Times of India",
-            "summary": "Benjamin and Margaret Johnson's disagreement with their neighbors, Roland and Nancy Disinger, resulted in a legal battle over debris removal. The dispute escalated when the Disingers claimed debris was improperly left on their property. After multiple notices, Auto-Owners Insurance Company denied coverage due to late notification from the Johnsons. The 11th Circuit upheld the federal court's ruling that the insurer…",
-            "published": "2026-12-02T01:59:00+05:30"
-          },
-          {
-            "title": "Australia home values fall 1.7% in November, $81k wiped off median home",
-            "link": "https://timesofindia.indiatimes.com/real-estate/news/australian-home-values-fell-1-7-in-november-and-are-now-8-5-below-their-peak-wiping-about-81000-off-the-median-home-in-what-cotality-calls-the-countrys-worst-housing-downturn-in-40-years/articleshow/136314498.cms",
-            "source": "Times of India",
-            "summary": "In November, Australian property prices experienced a notable decline, with national home values dropping by 1.7 percent. Cities like Brisbane and Perth faced particularly steep losses as demand from buyers weakened. An increase in property supply has favored buyers, causing a reduction in sales activity. Coupled with rising borrowing costs and modifications in investor tax incentives, this decline reflects a…",
-            "published": "2026-12-02T01:57:00+05:30"
-          },
-          {
-            "title": "Delimitation Bills: Cross-voting, absentees help Govt. reach two-thirds majority",
-            "link": "https://www.thehindu.com/news/national/delimitation-bills-cross-voting-absentees-help-govt-reach-two-thirds-majority/article71766595.ece",
-            "source": "The Hindu",
-            "summary": "The effective strength in the Lok Sabha was 539 after the demise of BJP MP from West Bengal Abhijit Gangopadhyay. Of these MPs, 530 members voted, excluding the Speaker, and 363 MPs were in favour of the Bill, while 166 opposed it with one abstention from AIMIM chief Asaduddin Owaisi",
-            "published": "2026-12-02T01:55:46+05:30"
-          },
-          {
-            "title": "Florida man finds abandoned kitten with 3 ears, names him Chance after pet loss",
-            "link": "https://timesofindia.indiatimes.com/world/us/florida-man-rescues-an-abandoned-kitten-struggling-to-survive-in-backyard-discovers-it-has-three-ears-names-the-unusual-feline-chance-after-losing-another-pet/articleshow/136319666.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-02T01:49:00+05:30"
-          },
-          {
-            "title": "\"Not Looking For Agreement\": Trump Rules Out Deal With Iran",
-            "link": "https://www.ndtv.com/world-news/donald-trump-rules-out-deal-with-iran-12404215#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Clarifying Washington's posture towards Tehran's leadership against this backdrop, the US President noted that while he is not actively seeking a change of leadership in Iran, he would raise no objection if a political upheaval were to unfold.",
-            "published": "2026-12-02T01:33:07+05:30"
-          },
-          {
-            "title": "50k new HIV infections, 18k deaths in '26: Report",
-            "link": "https://timesofindia.indiatimes.com/india/50k-new-hiv-infections-18k-deaths-in-26-report/articleshow/136347225.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-02T01:31:22+05:30"
-          },
-          {
-            "title": "Keralam CM, LoP flay passing of Delimitation Bill",
-            "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-lop-flay-passing-of-delimitation-bill/article71766732.ece",
-            "source": "The Hindu",
-            "summary": "The Union government has challenged the principles of Indian democracy and the federal system by pushing through the Delimitation Bill, Satheesan says",
-            "published": "2026-12-02T01:29:38+05:30"
-          },
-          {
-            "title": "SC to examine petition to ban website on ways to take one's life",
-            "link": "https://timesofindia.indiatimes.com/india/sc-to-examine-petition-to-ban-website-on-ways-to-take-ones-life/articleshow/136347186.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-02T01:27:44+05:30"
           }
         ],
         "India": [
+          {
+            "title": "Bangladesh PM Tarique Rahman urges people to resist 'sinister force'",
+            "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-pm-tarique-rahman-urges-people-to-resist-sinister-force/articleshow/136348151.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-02T02:37:23+05:30"
+          },
+          {
+            "title": "'To streamline working', NMC's draft rules seek to give chief immense power",
+            "link": "https://timesofindia.indiatimes.com/india/to-streamline-working-nmcs-draft-rules-seek-to-give-chief-immense-power/articleshow/136348091.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-02T02:29:38+05:30"
+          },
           {
             "title": "SpiceJet asked to sell tickets only for DGCA-approved schedule",
             "link": "https://timesofindia.indiatimes.com/business/india-business/spicejet-asked-to-sell-tickets-only-for-dgca-approved-schedule/articleshow/136348032.cms",
             "source": "Times of India",
             "summary": "",
             "published": "2026-12-02T02:24:30+05:30"
+          },
+          {
+            "title": "\"Defeat For Democracy\": Shashi Tharoor Slams Centre As Delimitation Bill Passes",
+            "link": "https://www.ndtv.com/india-news/shashi-tharoor-slams-centre-as-delimitation-bill-passes-12404286#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "Shashi Tharoor claimed that Rahul Gandhi was expected to speak before Prime Minister Narendra Modi's reply and the subsequent voting but was not allowed to do so.",
+            "published": "2026-12-02T02:20:44+05:30"
           },
           {
             "title": "Crack down on buyers of stolen public property, PM Modi tells officials",
@@ -127,6 +148,13 @@
             "published": "2026-12-02T02:13:07+05:30"
           },
           {
+            "title": "Delimitation Bills: AIMIM member resigns over Owaisi's absence during Lok Sabha vote",
+            "link": "https://www.thehindu.com/news/national/uttar-pradesh/delimitation-bills-aimim-member-resigns-over-owaisis-absence-during-lok-sabha-vote/article71766745.ece",
+            "source": "The Hindu",
+            "summary": "Pawan Rao Ambedkar, resigning as general secretary and spokesperson of the Uttar Pradesh unit, wrote that abstaining from voting on the delimitation Bill was not in the nation's interest",
+            "published": "2026-12-02T02:05:08+05:30"
+          },
+          {
             "title": "Georgia couple's $2k tree-debris fight turns legal; insurer owes no defence",
             "link": "https://timesofindia.indiatimes.com/world/us/a-georgia-couples-dispute-with-neighbours-over-tree-debris-quoted-at-2000-to-remove-led-to-federal-litigation-an-appeals-court-upheld-a-ruling-that-their-insurer-owed-no-defence-in-the-original-lawsuit/articleshow/136319147.cms",
             "source": "Times of India",
@@ -160,37 +188,51 @@
             "source": "NDTV",
             "summary": "Clarifying Washington's posture towards Tehran's leadership against this backdrop, the US President noted that while he is not actively seeking a change of leadership in Iran, he would raise no objection if a political upheaval were to unfold.",
             "published": "2026-12-02T01:33:07+05:30"
-          },
-          {
-            "title": "50k new HIV infections, 18k deaths in '26: Report",
-            "link": "https://timesofindia.indiatimes.com/india/50k-new-hiv-infections-18k-deaths-in-26-report/articleshow/136347225.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-02T01:31:22+05:30"
-          },
-          {
-            "title": "Keralam CM, LoP flay passing of Delimitation Bill",
-            "link": "https://www.thehindu.com/news/national/kerala/keralam-cm-lop-flay-passing-of-delimitation-bill/article71766732.ece",
-            "source": "The Hindu",
-            "summary": "The Union government has challenged the principles of Indian democracy and the federal system by pushing through the Delimitation Bill, Satheesan says",
-            "published": "2026-12-02T01:29:38+05:30"
-          },
-          {
-            "title": "SC to examine petition to ban website on ways to take one's life",
-            "link": "https://timesofindia.indiatimes.com/india/sc-to-examine-petition-to-ban-website-on-ways-to-take-ones-life/articleshow/136347186.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-02T01:27:44+05:30"
-          },
-          {
-            "title": "Zero plan fund allotment forces Kochi Corporation to opt for overdraft",
-            "link": "https://www.thehindu.com/news/national/kerala/zero-plan-fund-allotment-forces-kochi-corporation-to-opt-for-overdraft/article71765458.ece",
-            "source": "The Hindu",
-            "summary": "Mayor proposes to draw an overdraft of ₹5 crore against the Corporation’s fixed deposit to prevent the financial stalemate caused by zero funding from affecting development and welfare projects",
-            "published": "2026-12-02T01:26:28+05:30"
           }
         ],
         "World": [
+          {
+            "title": "US advocacy group refers Trump and Rubio to ICC over Gaza, sanctions",
+            "link": "https://www.aljazeera.com/news/2026/12/1/us-advocacy-group-refers-trump-and-rubio-to-icc-over-gaza-sanctions?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Washington, DC-based group submits evidence to ICC it says shows US aided war crimes, sought to subvert justice.",
+            "published": "2026-12-01T21:13:49+00:00"
+          },
+          {
+            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+            "published": "2026-12-01T21:10:26+00:00"
+          },
+          {
+            "title": "Nvidia CEO tells Congress he did nothing wrong",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/nvidia-ceo-tells-congress-he-did-nothing-wrong?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Reinstated Nvidia CEO Jensen Huang denies wrongdoing amid national security breach allegations.",
+            "published": "2026-12-01T21:08:37+00:00"
+          },
+          {
+            "title": "Can a progressive born in Gaza unseat pro-Israel Senator John Fetterman?",
+            "link": "https://www.aljazeera.com/news/2026/12/1/can-a-progressive-born-in-gaza-unseat-pro-israel-senator-john-fetterman?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Building on momentum from the 2026 midterm election, Ahmed Moor has launched an early bid for Senate in the 2028 race.",
+            "published": "2026-12-01T21:06:24+00:00"
+          },
+          {
+            "title": "Who is Chuck Schumer, US Senate majority leader?",
+            "link": "https://www.aljazeera.com/news/2026/12/1/who-is-chuck-schumer-us-senate-majority-leader?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Schumer, 76, secures another term as Democrat caucus leader, a role the New York senator has held for nearly a decade.",
+            "published": "2026-12-01T21:02:33+00:00"
+          },
+          {
+            "title": "Paraguay’s former first lady arrested over Ueno Bank scandal",
+            "link": "https://www.aljazeera.com/news/2026/12/1/paraguays-former-first-lady-arrested-over-ueno-bank-scandal?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Leticia Ocampos Villate, the wife of former President Santiago Pena, is among dozens of people arrested in case.",
+            "published": "2026-12-01T20:54:35+00:00"
+          },
           {
             "title": "Heavy rain pummels California in US as millions face flood risk",
             "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss",
@@ -232,48 +274,6 @@
             "source": "BBC World",
             "summary": "The International Organization for Migration says the move comes after Cameroon refused to improve the conditions of migrants deported there.",
             "published": "2026-12-01T19:24:34+00:00"
-          },
-          {
-            "title": "14 years after Sandy Hook, could US assault weapons bans be overturned?",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/14-years-after-sandy-hook-could-us-assault-weapons-bans-be-overturned?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "The US Supreme Court is hearing new challenges to assault weapons bans.",
-            "published": "2026-12-01T19:08:48+00:00"
-          },
-          {
-            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-            "published": "2026-12-01T19:04:12+00:00"
-          },
-          {
-            "title": "Russia and Pakistan seek to expand economic cooperation",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/aje-onl-nf_russia-and-pakistan-seek-to-expand-economic-ties-011226?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Russian President Vladimir Putin and visiting Prime Minister of Pakistan Shehbaz Sharif discussed closer economic ties.",
-            "published": "2026-12-01T19:01:13+00:00"
-          },
-          {
-            "title": "Independent team probes lead contamination after US Army Iowa detonations",
-            "link": "https://www.aljazeera.com/news/2026/12/1/independent-team-probes-lead-contamination-after-us-army-iowa-detonations?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Investigators are searching Iowa&#039;s soil for a fuller account of what the blasts left behind, to ensure public safety.",
-            "published": "2026-12-01T18:53:33+00:00"
-          },
-          {
-            "title": "Chile arrests French athletes for desecrating archaeological site",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/1/chile-arrests-french-athletes-for-desecrating-archaeological-site?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Chile has arrested 14 French runners for allegedly trespassing at a protected archaeological site.",
-            "published": "2026-12-01T18:47:17+00:00"
-          },
-          {
-            "title": "Manchester United: Can protests and relegation threat lead to more change?",
-            "link": "https://www.aljazeera.com/sports/2026/12/1/manchester-united-can-protests-and-relegation-threat-lead-to-more-change?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "With football director Jason Wilcox&#039;s departure and arrival of manager Mauricio Pochettino, what&#039;s next for crisis club?",
-            "published": "2026-12-01T18:31:13+00:00"
           }
         ],
         "Business": [
@@ -282,7 +282,7 @@
             "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Business",
             "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-            "published": "2026-12-01T19:04:12+00:00"
+            "published": "2026-12-01T21:10:26+00:00"
           },
           {
             "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
@@ -450,8 +450,15 @@
         ],
         "Technology": [
           {
+            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Technology",
+            "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+            "published": "2026-12-01T21:10:26+00:00"
+          },
+          {
             "title": "Tech Life",
-            "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyy?at_medium=RSS&at_campaign=rss",
+            "link": "https://www.bbc.co.uk/sounds/play/live:bbc_world_service_west_africa?at_medium=RSS&at_campaign=rss",
             "source": "BBC Technology",
             "summary": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
             "published": "2026-12-01T20:30:00+00:00"
@@ -462,13 +469,6 @@
             "source": "BBC Technology",
             "summary": "Ottawa says unauthorised activity was detected on one of its web-based systems last week, prompting fresh precautions.",
             "published": "2026-12-01T19:35:47+00:00"
-          },
-          {
-            "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-            "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Technology",
-            "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-            "published": "2026-12-01T19:04:12+00:00"
           },
           {
             "title": "Nvidia, SpaceX Partner to Bring AI Data Centres Into Orbit With Kyber Galaxy",
@@ -1072,11 +1072,25 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "భారత జట్టు కెప్టెన్‌గా భవ్య - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MUWVsSEtCV3pvZXFTYTZNeEowd2p3WGtUb0FYT3dRdm92Nno1ak5rN1NFUm9rZnhteFZiWllZSHNVcHNfUU5FX1lwVlMtVGl6cUlkemdVLW5aZ0M3azVrQ0FjZENtR2h5djQ3a1diRzh3Z9IBckFVX3lxTE9MUWVsSEtCV3pvZXFTYTZNeEowd2p3WGtUb0FYT3dRdm92Nno1ak5rN1NFUm9rZnhteFZiWllZSHNVcHNfUU5FX1lwVlMtVGl6cUlkemdVLW5aZ0M3azVrQ0FjZENtR2h5djQ3a1diRzh3Zw?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-01T21:16:00+00:00"
+          },
+          {
             "title": "ఎంపీలకు రూ.130 కోట్ల ఆఫర్‌ రోహిత్‌ పవార్‌ ఆరోపణ - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHeDZ3cEJzT05tOHRMSDdqdU9HdmlRdlpWQUhUMVZEZ1I4N0t2S2xCR0U2UHhORTAxMnQzV1JEN04ybGxUb2kzelp2dmgxNGxPRUcwbU5ZUlJ2RDJzaG9nZ00wQ0VVekpZLW1YSTdCYnBtczFrNHJhVTlR?oc=5",
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-01T20:38:07+00:00"
+          },
+          {
+            "title": "రీగల్‌ సినిమా థియేటర్‌ పునరుద్ధరణ పనులకు హైకోర్టు అనుమతి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVYjduMGpsLThIMGtaWVN4Mmx2MndEcFN5SmtQakk4MUI0eG9YX1NqWFlMbWpBUFZBbEFEc0ZONHQzOVp1WTVPZG1qX05KT1JSUS1vdjJ6OFlDeXJVdDVZQjJvbG5JSjBhVm9MLVF3a1psX25QbUJvdQ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-01T20:26:07+00:00"
           },
           {
             "title": "బాలసాహిత్యానికీ ‘బుకర్‌’ - Eenadu",
@@ -1140,20 +1154,6 @@
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-01T17:57:18+00:00"
-          },
-          {
-            "title": "తెలంగాణలో SIR గడువు మరోసారి పొడిగింపు.. డిసెంబర్ 5 వరకు ఛాన్స్..",
-            "link": "https://telugu.oneindia.com/news/telangana/sir-telangana-news-deadline-for-sir-in-telangana-extended-opportunity-available-until-december-5-517313.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-01T23:13:09+05:30"
-          },
-          {
-            "title": "అరుదైన ఘనత సాధించిన హైదరాబాద్ వైద్యులు.. ఒకే కిడ్నీలో 272 రాళ్లను తొలగించి..",
-            "link": "https://telugu.oneindia.com/news/telangana/hyderabad-doctors-achieve-a-rare-feat-by-removing-272-stones-from-a-single-kidney-hyderabad-doctors-517311.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-01T22:49:55+05:30"
           }
         ],
         "Entertainment": [
@@ -1447,6 +1447,13 @@
             "published": "2026-12-01T17:09:00+00:00"
           },
           {
+            "title": "উচ্চপ্রাথমিকে কোথায় কত শিক্ষক, কার বয়স কত! বাধ্যতামূলক টেট-এর আগে রিপোর্ট চায় স্কুলশিক্ষা দফতর - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWk53V0YtQk9rbmtVdTVtMnVJcXF4N052TV95U1BCY3JFeW9ueGxIRVpiQmlibVF1LUZseWZBbTJlckpfUFdWMlFNNFByeGhzVTRydlJYNU1ZemtvUnZfTFFiYUh6c2FtTnd1WGxENE9jeTM5a2xNZHNWdUpWSnF1S2Y4T0tWcUFGZm42NUFRLWMxdGtaRHZ4RG9LZzF3dVg2ZWJjVENVREJmWUs1U0JCSVM2OFdJZ09WN21oN2wzNkNxR3NubUhkOVZPVDhCNVFpX0t0MjdCZGxDdDBLVXRYUy1wdWZnYkJabjBNNmVibG9xeWJER0JlX1RMUdIBgAJBVV95cUxQS3p1TzIwd2o0SURSLWN1a1VJaHBrbTQ1dXFWSDJOUC1zRi1IcmpoN2NuaTduaVZmRjNOamRiSGNybTEwbndlMmQwajVydDU0VEZib0NYRkdPcWtBbEFYQlAtLVJENlFGeVZzdmdCeW5TaHJLWHAyb2xpTmhFWTdnUVVSX1VsdVBpczJFbHJjRVdsWkwzSHJXa0o1RHZUS05MSXJyYzFNZmJYQndSQkpYVndPUGtjcURUSGtEZDdHdFdqSFdFZ3gxZV82clVTbTFfbEpBeHM4azdRaG5LMUYzejJaa01JNV8tR2w2Zzd5MTY1S3NoLU9yeklEekRzYUd1?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-01T16:56:21+00:00"
+          },
+          {
             "title": "দু’সপ্তাহ পেরিয়েও মেডিক্যাল কাণ্ডে গ্রেফতারি শূন্য! শাসক দলের ঘনিষ্ঠ বলেই কি ছাড় - Anandabazar Patrika",
             "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNmZaQnItSEdmbFpRa1ZRRGF4MHM3bkR4ckpPUGFFMVRlOHpDUTk5M3RkSFVGVWFGdTIzUFVSZmRnemZWaEZFMjJSclZnWDdHOGU1OXl5c2g2QzYtY2pUd1JLMFJzSHFQOEs2OWFaUUN1SGk2LXZqd0hLMFFaMVcyTnNDZnBfaHJtenlRdWttbGhxX3BnaG9veGY4eUp1LUFLM09FNkh2Zi04YlE?oc=5",
             "source": "Anandabazar Patrika",
@@ -1501,13 +1508,6 @@
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-01T13:30:24+00:00"
-          },
-          {
-            "title": "আজকের দিন মীন রাশি- ০২ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdlY5SDR6WGd5cWNQeVZnbGNDWm1obWpUMlRUSWhETDNRMlo0UVcyazJxVVMtT2ZLRzloLS10ck55Z0hIV0tMQUdKbzBrTGdoY3oxZDM1TU5jVXB1ZWxyN09iVzVYYV9WY1gta2F0QXpGOXpGVFE3cXZ6ZUhYb1Q5M3EzUUg3OF9qb0NNTzU0azJyWmFrYzZ5RGc4Q0h2amF0Zm9WWkt6bWdORWRyeUHSAbMBQVVfeXFMTjlMTkNaanY3ZGF2M3VWeXU2QU94dnJIak0zNG02WmhXTEQyVndsV2JCdlhRNkZOc25UMmJ4QVl5bWJLZ3preEVjZ2E4azB3ZmdxTHFlZi1jLVFfb29pbkZSMWhLRU5MVnJrV25IYkw3Q29NSlg4eUgtVG5YVVFWVF9HdzU1TFhwNU1PbHUxbFdya3gzeHFXWC1mZW5HSkdWSXU1VzVHc1BJSmVwb2dUV1VPR2M?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-01T13:29:43+00:00"
           }
         ]
       }
