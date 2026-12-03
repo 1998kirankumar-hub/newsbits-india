@@ -1,110 +1,180 @@
 {
-  "updated_at": "2026-12-03T09:31:12.205024+00:00",
+  "updated_at": "2026-12-03T10:01:22.600360+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
-            "title": "Nepal confirms thousands more deaths from August floods",
-            "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Grieving families of around 4,000 victims previously listed as missing will no longer be stuck in legal limbo.",
-            "published": "2026-12-03T09:28:18+00:00"
+            "title": "Special Parliament session, LIVE: Voting underway in Rajya Sabha on the Constitution (132nd Amendment) Bill, 2026",
+            "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+            "source": "The Hindu",
+            "summary": "177 MPs in Rajya Sabha voted in favour of motion to consider Constitution Amendment Bill; 65 voted against it",
+            "published": "2026-12-03T15:20:54+05:30"
           },
           {
-            "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-            "link": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-            "published": "2026-12-03T09:25:15+00:00"
-          },
-          {
-            "title": "Ramdas Athawale's 'Congress Ki Pitai' Jibe In Poetic Delimitation Speech",
-            "link": "https://www.ndtv.com/india-news/ramdas-athawales-congress-ki-pitai-jibe-in-poetic-delimitation-speech-12411688#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Ramdas Athawale predicted dire electoral consequences for Congress in the 2029 general election over their opposition to the legislation.",
-            "published": "2026-12-03T14:51:27+05:30"
-          },
-          {
-            "title": "Government confirms 'historic' £1.7bn rail fleet deal",
+            "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
             "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Business",
             "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-            "published": "2026-12-03T09:20:42+00:00"
+            "published": "2026-12-03T09:50:12+00:00"
           },
           {
-            "title": "Amit Shah's 'One Nation, One Person' Swipe At Congress In Rajya Sabha",
-            "link": "https://www.ndtv.com/india-news/amit-shahs-one-nation-one-person-swipe-at-congress-in-rajya-sabha-12411637#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "He further claimed that even with a system of whips in place, Congress members did not follow Rahul Gandhi's directions and instead listened only to \"Madam\".",
-            "published": "2026-12-03T14:49:44+05:30"
+            "title": "Law and order has collapsed in Tamil Nadu under TVK rule: T.T.V. Dhinakaran",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/law-and-order-has-collapsed-in-tamil-nadu-under-tvk-rule-ttv-dhinakaran/article71772284.ece",
+            "source": "The Hindu",
+            "summary": "He accused the govt. of protecting the party’s Kallakurichi MLA, who has been accused of sexual harassment by a woman IAS officer",
+            "published": "2026-12-03T15:19:45+05:30"
           },
           {
-            "title": "Government to examine welfare benefits, ID cards for local journalists: Minister",
-            "link": "https://www.hindustantimes.com/india-news/government-to-examine-welfare-benefits-id-cards-for-local-journalists-minister-101796289575980.html",
-            "source": "Hindustan Times",
-            "summary": "",
-            "published": "2026-12-03T14:49:35+05:30"
+            "title": "Weatherald misses out as selectors prepare to name extra batter",
+            "link": "https://www.cricinfo.com/ci/content/story/1565536.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "Gabe Bell starred on the opening day in Adelaide as he claimed four wickets but SA fought back",
+            "published": "2026-12-03T09:49:32+00:00"
+          },
+          {
+            "title": "Record-breaking El Niño pushes global temperatures to new heights",
+            "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+            "published": "2026-12-03T09:49:12+00:00"
+          },
+          {
+            "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+            "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+            "published": "2026-12-03T09:48:56+00:00"
+          },
+          {
+            "title": "Rajya Sabha adopts motion to consider Constitution Amendment Bill to implement women's quota",
+            "link": "https://www.thehindu.com/news/national/delimitation-bill-women-quota-rajya-sabha-voting-parliament-special-session/article71772502.ece",
+            "source": "The Hindu",
+            "summary": "As many as 177 members of the upper house voted in favour of the motion, with 65 MPs opposing it. There were no abstentions",
+            "published": "2026-12-03T15:18:43+05:30"
           },
           {
             "title": "Congress ‘anti-women’: Amit Shah assures Rajya Sabha there won’t be any reduction of seats for SC, ST",
             "link": "https://www.thehindu.com/news/national/special-session-of-parliament-rajya-sabha-amit-shah-delimitation-bills/article71772422.ece",
             "source": "The Hindu",
             "summary": "Interjecting in the debate on the Constitution Amendment Bill along with bills to implement women quota through delimitation, he asserted that the BJP does not engage in horse-trading and that Members of Parliament have voted in favour of women from their hearts",
-            "published": "2026-12-03T14:41:14+05:30"
-          },
-          {
-            "title": "Special Parliament session, LIVE: Rajya Sabha votes on Delimitation Bill",
-            "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
-            "source": "The Hindu",
-            "summary": "During the electronic voting on the Delimitation Bill in the Rajya Sabha, 136 members voted in favour and 48 voted against, out of a total of 184 votes cast",
-            "published": "2026-12-03T14:41:00+05:30"
-          },
-          {
-            "title": "Rapid Morris shines with rapid comeback but Philippe's ton lifts New South Wales",
-            "link": "https://www.cricinfo.com/ci/content/story/1565534.html?ex_cid=OTC-RSS",
-            "source": "ESPN Cricinfo",
-            "summary": "The fast bowler was used in short spells on a very hot day in Sydney and, after an expensive start, caused plenty of problems",
-            "published": "2026-12-03T09:09:57+00:00"
-          },
-          {
-            "title": "US Man Charged Over Threatening Voicemail To Hindu Temple In North Carolina",
-            "link": "https://www.ndtv.com/world-news/us-man-charged-over-threatening-voicemail-to-hindu-temple-in-north-carolina-12411514#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The News & Observer of Raleigh reported that the man was arrested on Monday and charged with communicating a threat of mass violence at a place of worship and ethnic intimidation, citing a Cary police news release.",
-            "published": "2026-12-03T14:38:23+05:30"
-          },
-          {
-            "title": "'He doesn't tell lie': Rohit Pawar backs Rahul's horse-trading claim amid delimitation vote",
-            "link": "https://timesofindia.indiatimes.com/india/he-doesnt-tell-lie-rohit-pawar-backs-rahul-gandhis-horse-trading-claim-amid-delimitation-vote/articleshow/136406933.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-03T14:37:21+05:30"
+            "published": "2026-12-03T15:17:07+05:30"
           },
           {
             "title": "Super South Africa look to continue hot streak",
             "link": "https://www.cricinfo.com/ci/content/story/1565549.html?ex_cid=OTC-RSS",
             "source": "ESPN Cricinfo",
             "summary": "Bangladesh must win in Gqeberha to keep the series alive",
-            "published": "2026-12-03T09:05:56+00:00"
+            "published": "2026-12-03T09:46:53+00:00"
           },
           {
-            "title": "'They Didn't Even Read It': AAP MP Suspended For Voting For Delimitation Bill",
-            "link": "https://www.ndtv.com/india-news/malvinder-kang-aap-mp-who-voted-in-favour-of-delimitation-bill-suspended-12410401#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "AAP's Malvinder Kang, who represents Punjab's Sri Anandpur Sahib constituency, cross-voted in favour of the delimitation bill despite the party's instructions to its MPs to oppose it.",
-            "published": "2026-12-03T14:35:48+05:30"
+            "title": "Supreme Court refuses to entertain plea alleging ‘Ramayana’ film distorts Valmiki’s epic",
+            "link": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
+            "source": "The Hindu",
+            "summary": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
+            "published": "2026-12-03T15:12:14+05:30"
           },
           {
-            "title": "'Hope I've led the country well': Marsh reflects on tough challenge",
-            "link": "https://www.cricinfo.com/ci/content/story/1565519.html?ex_cid=OTC-RSS",
-            "source": "ESPN Cricinfo",
-            "summary": "Australia's T20I captain, who made back-to-back centuries against England, was still unsure whether he would take part in the 2018 forum",
-            "published": "2026-12-03T09:04:20+00:00"
+            "title": "180 kmph underwater: DRDO explores high-speed platform to counter submarine threats",
+            "link": "https://timesofindia.indiatimes.com/defence/news/180-kmph-underwater-drdo-explores-high-speed-platform-to-counter-submarine-threats/articleshow/136406663.cms",
+            "source": "Times of India",
+            "summary": "The Defence Research and Development Organisation (DRDO) is exploring a high-speed underwater platform for countering threats. This platform is expected to achieve speeds exceeding 50 metres per second and operate at various depths. The project includes evaluating different propulsion concepts, including water jet and super-cavitation systems. DRDO plans to assess individual subsystems and their integration into a…",
+            "published": "2026-12-03T15:11:24+05:30"
+          },
+          {
+            "title": "Tech companies issue urgent call for advanced security over AI threat",
+            "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+            "published": "2026-12-03T09:38:03+00:00"
+          },
+          {
+            "title": "Parliament passes Constitution amendment bill to implement delimitation-linked women's quota",
+            "link": "https://www.hindustantimes.com/india-news/parliament-passes-constitution-amendment-bill-to-implement-delimitation-linked-womens-quota-101796287733683.html",
+            "source": "Hindustan Times",
+            "summary": "The Rajya Sabha cleared the bill on the fourth and final day of a special sitting of Parliament. &nbsp;",
+            "published": "2026-12-03T15:07:16+05:30"
+          },
+          {
+            "title": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights",
+            "link": "https://www.aljazeera.com/news/2026/12/3/where-do-you-go-pakistans-farm-workers-hold-economy-up-without-rights?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Millions work in Pakistan’s fields, but many remain outside labour laws and social protection, a new HRW report says.",
+            "published": "2026-12-03T09:36:05+00:00"
           }
         ],
         "India": [
+          {
+            "title": "Special Parliament session, LIVE: Voting underway in Rajya Sabha on the Constitution (132nd Amendment) Bill, 2026",
+            "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
+            "source": "The Hindu",
+            "summary": "177 MPs in Rajya Sabha voted in favour of motion to consider Constitution Amendment Bill; 65 voted against it",
+            "published": "2026-12-03T15:20:54+05:30"
+          },
+          {
+            "title": "Law and order has collapsed in Tamil Nadu under TVK rule: T.T.V. Dhinakaran",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/law-and-order-has-collapsed-in-tamil-nadu-under-tvk-rule-ttv-dhinakaran/article71772284.ece",
+            "source": "The Hindu",
+            "summary": "He accused the govt. of protecting the party’s Kallakurichi MLA, who has been accused of sexual harassment by a woman IAS officer",
+            "published": "2026-12-03T15:19:45+05:30"
+          },
+          {
+            "title": "Rajya Sabha adopts motion to consider Constitution Amendment Bill to implement women's quota",
+            "link": "https://www.thehindu.com/news/national/delimitation-bill-women-quota-rajya-sabha-voting-parliament-special-session/article71772502.ece",
+            "source": "The Hindu",
+            "summary": "As many as 177 members of the upper house voted in favour of the motion, with 65 MPs opposing it. There were no abstentions",
+            "published": "2026-12-03T15:18:43+05:30"
+          },
+          {
+            "title": "Congress ‘anti-women’: Amit Shah assures Rajya Sabha there won’t be any reduction of seats for SC, ST",
+            "link": "https://www.thehindu.com/news/national/special-session-of-parliament-rajya-sabha-amit-shah-delimitation-bills/article71772422.ece",
+            "source": "The Hindu",
+            "summary": "Interjecting in the debate on the Constitution Amendment Bill along with bills to implement women quota through delimitation, he asserted that the BJP does not engage in horse-trading and that Members of Parliament have voted in favour of women from their hearts",
+            "published": "2026-12-03T15:17:07+05:30"
+          },
+          {
+            "title": "Supreme Court refuses to entertain plea alleging ‘Ramayana’ film distorts Valmiki’s epic",
+            "link": "https://www.thehindu.com/entertainment/movies/supreme-court-dismisses-plea-seeking-to-suspend-certification-of-movie-ramayana-rise-of-a-legend/article71772255.ece",
+            "source": "The Hindu",
+            "summary": "The plea alleged distortion of facts in the movie, arguing that it portrayed several characters and events contrary to the account in Valmiki Ramayana",
+            "published": "2026-12-03T15:12:14+05:30"
+          },
+          {
+            "title": "180 kmph underwater: DRDO explores high-speed platform to counter submarine threats",
+            "link": "https://timesofindia.indiatimes.com/defence/news/180-kmph-underwater-drdo-explores-high-speed-platform-to-counter-submarine-threats/articleshow/136406663.cms",
+            "source": "Times of India",
+            "summary": "The Defence Research and Development Organisation (DRDO) is exploring a high-speed underwater platform for countering threats. This platform is expected to achieve speeds exceeding 50 metres per second and operate at various depths. The project includes evaluating different propulsion concepts, including water jet and super-cavitation systems. DRDO plans to assess individual subsystems and their integration into a…",
+            "published": "2026-12-03T15:11:24+05:30"
+          },
+          {
+            "title": "Parliament passes Constitution amendment bill to implement delimitation-linked women's quota",
+            "link": "https://www.hindustantimes.com/india-news/parliament-passes-constitution-amendment-bill-to-implement-delimitation-linked-womens-quota-101796287733683.html",
+            "source": "Hindustan Times",
+            "summary": "The Rajya Sabha cleared the bill on the fourth and final day of a special sitting of Parliament. &nbsp;",
+            "published": "2026-12-03T15:07:16+05:30"
+          },
+          {
+            "title": "Aga Khan V gifts two rare Mughal miniatures to Humayun Tomb Museum in Delhi",
+            "link": "https://www.hindustantimes.com/india-news/aga-khan-v-gifts-rare-mughal-era-paintings-to-humayun-s-tomb-world-heritage-site-museum-in-delhi-101796290368958.html",
+            "source": "Hindustan Times",
+            "summary": "The two 17th-century miniatures gifted by Aga Khan V include a rare contemporary portrait of Dara Shukoh, painted 19 years before his death.",
+            "published": "2026-12-03T15:02:48+05:30"
+          },
+          {
+            "title": "Illinois court overturns $166,670 judgment in brothers' family construction business dispute",
+            "link": "https://timesofindia.indiatimes.com/world/us/two-illinois-brothers-fought-over-their-family-construction-business-after-their-mothers-death-an-appeals-court-has-overturned-a-166670-judgment-for-one-brother-and-ordered-a-new-valuation-of-his-shares/articleshow/136385982.cms",
+            "source": "Times of India",
+            "summary": "Following their mother's death, Robert and Kenneth Koons engaged in a legal dispute concerning Triple K Konstruction Company. Kenneth alleged that Robert sold corporate assets without properly notifying him and violating corporate law. The trial court initially ruled in favor of Kenneth, awarding him a total of $166,670. However, the Illinois Appellate Court later reversed this judgment due to errors in share…",
+            "published": "2026-12-03T14:59:50+05:30"
+          },
+          {
+            "title": "Dal gets costlier: Tur, urad, and gram prices rise sharply amid tight supplies",
+            "link": "https://timesofindia.indiatimes.com/business/india-business/tur-dal-prices-hit-rs-157/kg-in-mumbai-and-rs-150-in-delhi-as-prices-rise-19-nationally-urad-and-gram-prices-rise-up-to-19-in-a-year-as-weather-hit-crops-and-limited-imports-add-to-pulse-supply-concerns/articleshow/136407982.cms",
+            "source": "Times of India",
+            "summary": "India imported more than 72 lakh tonnes of pulses in 2024-25, even as domestic production reached 256.8 lakh tonnes. Tur (arhar) dal has recorded the sharpest rise, with its average retail price across India reaching Rs 136.60 per kg, compared with Rs 114.95 per kg a year earlier. This marks an increase of 19%. Urad dal became 12% costlier at Rs 127 per kg,",
+            "published": "2026-12-03T14:59:21+05:30"
+          },
           {
             "title": "Ramdas Athawale's 'Congress Ki Pitai' Jibe In Poetic Delimitation Speech",
             "link": "https://www.ndtv.com/india-news/ramdas-athawales-congress-ki-pitai-jibe-in-poetic-delimitation-speech-12411688#publisher=newsstand",
@@ -113,84 +183,35 @@
             "published": "2026-12-03T14:51:27+05:30"
           },
           {
-            "title": "Amit Shah's 'One Nation, One Person' Swipe At Congress In Rajya Sabha",
-            "link": "https://www.ndtv.com/india-news/amit-shahs-one-nation-one-person-swipe-at-congress-in-rajya-sabha-12411637#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "He further claimed that even with a system of whips in place, Congress members did not follow Rahul Gandhi's directions and instead listened only to \"Madam\".",
-            "published": "2026-12-03T14:49:44+05:30"
-          },
-          {
-            "title": "Government to examine welfare benefits, ID cards for local journalists: Minister",
-            "link": "https://www.hindustantimes.com/india-news/government-to-examine-welfare-benefits-id-cards-for-local-journalists-minister-101796289575980.html",
-            "source": "Hindustan Times",
-            "summary": "",
-            "published": "2026-12-03T14:49:35+05:30"
-          },
-          {
-            "title": "Congress ‘anti-women’: Amit Shah assures Rajya Sabha there won’t be any reduction of seats for SC, ST",
-            "link": "https://www.thehindu.com/news/national/special-session-of-parliament-rajya-sabha-amit-shah-delimitation-bills/article71772422.ece",
-            "source": "The Hindu",
-            "summary": "Interjecting in the debate on the Constitution Amendment Bill along with bills to implement women quota through delimitation, he asserted that the BJP does not engage in horse-trading and that Members of Parliament have voted in favour of women from their hearts",
-            "published": "2026-12-03T14:41:14+05:30"
-          },
-          {
-            "title": "Special Parliament session, LIVE: Rajya Sabha votes on Delimitation Bill",
-            "link": "https://www.thehindu.com/news/national/parliament-session-on-delimitation-bill-rajya-sabha-voting-debate-live-updates-december-3-2026/article71771703.ece",
-            "source": "The Hindu",
-            "summary": "During the electronic voting on the Delimitation Bill in the Rajya Sabha, 136 members voted in favour and 48 voted against, out of a total of 184 votes cast",
-            "published": "2026-12-03T14:41:00+05:30"
-          },
-          {
-            "title": "US Man Charged Over Threatening Voicemail To Hindu Temple In North Carolina",
-            "link": "https://www.ndtv.com/world-news/us-man-charged-over-threatening-voicemail-to-hindu-temple-in-north-carolina-12411514#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The News & Observer of Raleigh reported that the man was arrested on Monday and charged with communicating a threat of mass violence at a place of worship and ethnic intimidation, citing a Cary police news release.",
-            "published": "2026-12-03T14:38:23+05:30"
-          },
-          {
-            "title": "'He doesn't tell lie': Rohit Pawar backs Rahul's horse-trading claim amid delimitation vote",
-            "link": "https://timesofindia.indiatimes.com/india/he-doesnt-tell-lie-rohit-pawar-backs-rahul-gandhis-horse-trading-claim-amid-delimitation-vote/articleshow/136406933.cms",
+            "title": "'Why drag patriotism into it?' Ashwin slams Gambhir; says India coach 'crossed line'",
+            "link": "https://timesofindia.indiatimes.com/sports/cricket/news/why-drag-patriotism-into-it-ashwin-hits-out-at-gautam-gambhir-says-india-coach-crossed-line/articleshow/136410747.cms",
             "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-03T14:37:21+05:30"
-          },
-          {
-            "title": "'They Didn't Even Read It': AAP MP Suspended For Voting For Delimitation Bill",
-            "link": "https://www.ndtv.com/india-news/malvinder-kang-aap-mp-who-voted-in-favour-of-delimitation-bill-suspended-12410401#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "AAP's Malvinder Kang, who represents Punjab's Sri Anandpur Sahib constituency, cross-voted in favour of the delimitation bill despite the party's instructions to its MPs to oppose it.",
-            "published": "2026-12-03T14:35:48+05:30"
-          },
-          {
-            "title": "\"1971 Parliament Can't Serve 2026 India\": Raghav Chadha On Delimitation Bill",
-            "link": "https://www.ndtv.com/india-news/1971-parliament-cant-serve-2026-india-bjps-raghav-chadha-on-delimitation-bill-12411547#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Raghav Chadha said India's population has grown from around 55 crore in 1971 to nearly 150 crore today, but the number of Lok Sabha seats has remained unchanged at 543.",
-            "published": "2026-12-03T14:31:39+05:30"
-          },
-          {
-            "title": "Traffic curbs on key central Delhi roads for PM Modi’s visit to BJP headquarters",
-            "link": "https://www.thehindu.com/news/national/pm-modi-bjp-headquarters-delimitation-women-reservation-bills-felicitation-traffic-advisory/article71772408.ece",
-            "source": "The Hindu",
-            "summary": "The Prime Minister is scheduled to reach party headquarters, where he will be felicitated by BJP leaders amid expectations of a large gathering of women and party workers",
-            "published": "2026-12-03T14:29:05+05:30"
-          },
-          {
-            "title": "Drought’s bitter harvest of debt in Telangana | The Hindu Ground report",
-            "link": "https://www.thehindu.com/videos/droughts-bitter-harvest-of-debt-in-telangana-the-hindu-ground-report/article71772416.ece",
-            "source": "The Hindu",
-            "summary": "A failed monsoon has pushed farmers across Telangana into a deepening crisis. With crops withering, debts mounting and groundwater levels falling, farmers are battling an uncertain future. A ground report from the drought-hit districts of the State, tracing the human cost of drought, debt and farmer suicides.",
-            "published": "2026-12-03T14:28:29+05:30"
-          },
-          {
-            "title": "ED conducts searches at various locations in Chennai in gold export scam",
-            "link": "https://www.thehindu.com/news/cities/chennai/ed-conducts-searches-at-various-locations-in-chennai-in-gold-export-scam/article71772357.ece",
-            "source": "The Hindu",
-            "summary": "Searches were also conducted in Rajkot and Kolkata; the case involves four Chennai-based jewellery firms and customs officials",
-            "published": "2026-12-03T14:26:26+05:30"
+            "summary": "\"Why is it that if you don't pick someone, don't win the match, or if someone asks why this player wasn't picked, you then have to start talking about patriotism? What does that have to do with patriotism?\" Ashwin said on his YouTube channel.",
+            "published": "2026-12-03T14:51:03+05:30"
           }
         ],
         "World": [
+          {
+            "title": "Record-breaking El Niño pushes global temperatures to new heights",
+            "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
+            "published": "2026-12-03T09:49:12+00:00"
+          },
+          {
+            "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+            "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+            "published": "2026-12-03T09:48:56+00:00"
+          },
+          {
+            "title": "‘Where do you go?’: Pakistan’s farm workers hold economy up without rights",
+            "link": "https://www.aljazeera.com/news/2026/12/3/where-do-you-go-pakistans-farm-workers-hold-economy-up-without-rights?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Millions work in Pakistan’s fields, but many remain outside labour laws and social protection, a new HRW report says.",
+            "published": "2026-12-03T09:36:05+00:00"
+          },
           {
             "title": "Nepal confirms thousands more deaths from August floods",
             "link": "https://www.bbc.co.uk/news/articles/crvg2xldnkk8o?at_medium=RSS&at_campaign=rss",
@@ -204,6 +225,13 @@
             "source": "BBC World",
             "summary": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
             "published": "2026-12-03T09:25:15+00:00"
+          },
+          {
+            "title": "Five-year-old boy drowns in Gaza as winter storm floods worsen",
+            "link": "https://www.aljazeera.com/news/2026/12/3/five-year-old-boy-drowns-in-gaza-as-winter-storm-floods-worsen?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Thousands of tents have been flooded, forcing families to flee their shelters as harsh weather continues.",
+            "published": "2026-12-03T09:21:16+00:00"
           },
           {
             "title": "Nvidia’s Jensen Huang to face the US Senate: What to know, what’s at stake",
@@ -246,50 +274,29 @@
             "source": "Al Jazeera",
             "summary": "MPs will continue talks with Gadi Eisenkot independently after Bennett threatened to veto a new minority government.",
             "published": "2026-12-03T08:23:55+00:00"
-          },
-          {
-            "title": "Spain’s far-right turn is about more than politics",
-            "link": "https://www.aljazeera.com/opinions/2026/12/3/spains-far-right-turn-is-about-more-than-politics?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Vox wants to reshape Spain’s social and ethnic makeup, and the PP appears willing to help.",
-            "published": "2026-12-03T08:18:53+00:00"
-          },
-          {
-            "title": "Murdoch nephew resigns from board roles after Australia child sex abuse survivor comments",
-            "link": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Matt Handbury admitted saying Grace Tame \"must be looking to be raped again\" because of the way she was dressed.",
-            "published": "2026-12-03T08:10:06+00:00"
-          },
-          {
-            "title": "Jailed Lebanese Sunni scholar may soon walk free",
-            "link": "https://www.aljazeera.com/news/2026/12/3/ahmed-al-assir-lebanons-most-notorious-prisoner-to-be-released?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Sunni preacher&#039;s potential release highlights longstanding grievances and Lebanon&#039;s shifting balance of power.",
-            "published": "2026-12-03T08:09:44+00:00"
-          },
-          {
-            "title": "Lamine Yamal shines in Barcelona’s 2-1 win over Atletico Madrid",
-            "link": "https://www.aljazeera.com/sports/2026/12/3/lamine-yamal-shines-in-barcelonas-2-1-win-over-atletico-madrid?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Barcelona are six points clear at the top of La Liga table, with Real Madrid second after their 4-0 win over Sociedad.",
-            "published": "2026-12-03T08:06:50+00:00"
           }
         ],
         "Business": [
           {
-            "title": "Government confirms 'historic' £1.7bn rail fleet deal",
+            "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
             "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Business",
             "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-            "published": "2026-12-03T09:20:42+00:00"
+            "published": "2026-12-03T09:50:12+00:00"
+          },
+          {
+            "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+            "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+            "published": "2026-12-03T09:48:56+00:00"
           },
           {
             "title": "Tech companies issue urgent call for advanced security over AI threat",
             "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
             "source": "BBC Business",
             "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
-            "published": "2026-12-03T08:15:21+00:00"
+            "published": "2026-12-03T09:38:03+00:00"
           },
           {
             "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
@@ -318,13 +325,6 @@
             "source": "Economic Times",
             "summary": "Defence stocks gained up to 4% on Thursday, extending their monthly rally. Brokerages remain optimistic about the sector's medium-term prospects, citing strong order books, rising indigenisation, healthy execution and sustained government spending.",
             "published": "2026-12-03T11:30:36+05:30"
-          },
-          {
-            "title": "US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing",
-            "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
-            "published": "2026-12-03T05:14:35+00:00"
           },
           {
             "title": "Shakti Pumps shares jump 12% on Rs 472 crore order from Maharashtra Discom for 20,000 solar water pumps",
@@ -364,18 +364,25 @@
         ],
         "Sports": [
           {
-            "title": "Rapid Morris shines with rapid comeback but Philippe's ton lifts New South Wales",
-            "link": "https://www.cricinfo.com/ci/content/story/1565534.html?ex_cid=OTC-RSS",
+            "title": "Weatherald misses out as selectors prepare to name extra batter",
+            "link": "https://www.cricinfo.com/ci/content/story/1565536.html?ex_cid=OTC-RSS",
             "source": "ESPN Cricinfo",
-            "summary": "The fast bowler was used in short spells on a very hot day in Sydney and, after an expensive start, caused plenty of problems",
-            "published": "2026-12-03T09:09:57+00:00"
+            "summary": "Gabe Bell starred on the opening day in Adelaide as he claimed four wickets but SA fought back",
+            "published": "2026-12-03T09:49:32+00:00"
           },
           {
             "title": "Super South Africa look to continue hot streak",
             "link": "https://www.cricinfo.com/ci/content/story/1565549.html?ex_cid=OTC-RSS",
             "source": "ESPN Cricinfo",
             "summary": "Bangladesh must win in Gqeberha to keep the series alive",
-            "published": "2026-12-03T09:05:56+00:00"
+            "published": "2026-12-03T09:46:53+00:00"
+          },
+          {
+            "title": "Rapid Morris shines on comeback but Philippe's ton lifts New South Wales",
+            "link": "https://www.cricinfo.com/ci/content/story/1565534.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "The fast bowler was used in short spells on a very hot day in Sydney and, after an expensive start, caused plenty of problems",
+            "published": "2026-12-03T09:28:45+00:00"
           },
           {
             "title": "'Hope I've led the country well': Marsh reflects on tough challenge",
@@ -439,16 +446,30 @@
             "source": "NDTV Sports",
             "summary": "Chelsea Green opens up about WWE backstage concerns over her dangerous Money in the Bank 2024 fall, revealing Michael Hayes' involvement and why she rejected IYO SKY's participation. She also shares surprising details about WWE house shows.",
             "published": "2026-12-03T13:39:31+05:30"
-          },
-          {
-            "title": "Rey Mysterio Could Face A Brutal WWE Betrayal During His Final Match In Mexico City",
-            "link": "https://sports.ndtv.com/us/wwe/rey-mysterio-could-face-a-brutal-wwe-betrayal-during-his-final-match-in-mexico-city-12411355#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Tommy Dreamer has a surprising WWE retirement match idea for Rey Mysterio. Instead of Dominik Mysterio, the ECW legend wants Royce Keys to retire the luchador in Mexico City, even suggesting a controversial angle involving Rey's iconic mask.",
-            "published": "2026-12-03T13:38:59+05:30"
           }
         ],
         "Technology": [
+          {
+            "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+            "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Technology",
+            "summary": "The Nvidia boss is set to be questioned again by US lawmakers on Thursday - this time at a livestreamed public hearing.",
+            "published": "2026-12-03T09:48:56+00:00"
+          },
+          {
+            "title": "Tech companies issue urgent call for advanced security over AI threat",
+            "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Technology",
+            "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
+            "published": "2026-12-03T09:38:03+00:00"
+          },
+          {
+            "title": "Lava Bold N4 5G, Bold N4 Pro to Debut in India on December 9; Shark 3 5G, Virat V2 Series Launch Timeline Revealed",
+            "link": "https://www.gadgets360.com/mobiles/news/lava-bond-n4-5g-pro-shark-3-virat-v2-power-india-launch-date-announced-design-availability-specifications-features-12411513",
+            "source": "Gadgets 360",
+            "summary": "Lava Bold N4 5G and Bold N4 Pro 4G will be launched in India on December 9 at 12 pm IST, the company has announced. Apart from this, the company has confirmed that the Lava Shark 3 5G will be launched in India later this month. The phone will be offered in 4GB + 64GB and 4GB + 128GB RAM and storage configurations. It will pack a 6,000mAh battery and sport a 6.75-inch HD+ display. It will get the same AI assistant…",
+            "published": "2026-12-03T14:18:29+05:30"
+          },
           {
             "title": "iPhone 20 Pro May Not Get Fully Bezel-Less Display Due to Manufacturing Challenges, Tipster Claims",
             "link": "https://www.gadgets360.com/mobiles/news/apple-20th-anniversary-iphone-bezel-less-display-dynamic-island-tipped-12411481",
@@ -469,13 +490,6 @@
             "source": "Gadgets 360",
             "summary": "Samsung's One UI 9.5 system files reportedly contain several references to One UI 10, including version identifiers and feature compatibility checks. A tipster says the examined code does not mention Galaxy OS, the name that has featured in recent rebranding rumours. Samsung is currently testing One UI 9.5, which is expected to arrive with the Galaxy S27 series in early 2027. One UI 10 could follow later in the…",
             "published": "2026-12-03T14:15:48+05:30"
-          },
-          {
-            "title": "Tech companies issue urgent call for advanced security over AI threat",
-            "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Technology",
-            "summary": "OpenAI, Anthropic, Microsoft and Google are among a group of tech giants calling for organisations to strengthen encryption standards.",
-            "published": "2026-12-03T08:15:21+00:00"
           },
           {
             "title": "iQOO 16s India Launch Confirmed; Design Teased Ahead of Official Debut",
@@ -518,20 +532,6 @@
             "source": "Gadgets 360",
             "summary": "Google is renaming its Preferred Sources feature to Favourites and expanding its availability across more of its services, including Search, Discover and Google News. The feature, first introduced earlier this year, allows users to select the news outlets and publishers they prefer to read. According to the tech giant, the chosen sources can then appear more prominently in Search results, including Top Stories, as…",
             "published": "2026-12-03T12:33:30+05:30"
-          },
-          {
-            "title": "iOS 27.3 Could Bring Enhanced StandBy Mode, New Customisation Features for iPhone Duo, More",
-            "link": "https://www.gadgets360.com/mobiles/news/ios-27-3-iphone-update-new-features-customisation-options-12410975",
-            "source": "Gadgets 360",
-            "summary": "Apple is currently testing iOS 27.3. iOS 27.3 is said to include new StandBy enhancements and iPhone Duo customisations. It could bring a new Adaptive Dark mode and Global Privacy Control to compatible iPhone models.",
-            "published": "2026-12-03T12:32:43+05:30"
-          },
-          {
-            "title": "Xiaomi 18 Launch Nears as Firm Unveils Design and Key Camera Capabilities",
-            "link": "https://www.gadgets360.com/mobiles/news/xiaomi-18-launch-timeline-design-camera-confirmed-specifications-features-12410909",
-            "source": "Gadgets 360",
-            "summary": "Xiaomi 18 design has been revealed by the tech giant, along with its camera features. The phone is shown to sport a flat rear panel, with the square-shaped camera module placed in the top-right corner. The centred Xiaomi branding will be placed at the bottom of the panel. Apart from this, the phone is shown with the Leica branding, confirming that it will debut with a Leica-tuned rear camera system. The camera…",
-            "published": "2026-12-03T12:25:19+05:30"
           }
         ],
         "Entertainment": [
@@ -627,18 +627,39 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "Delimitation Bill Rajya Sabha Passed: लोकसभा के बाद राज्यसभा में भी परिसीमन बिल पास, पक्ष में 177 वोट पड़े",
+            "link": "https://hindi.oneindia.com/news/india/delimitation-bill-passed-in-rajya-sabha-177-mps-vote-in-favour-after-lok-sabha-approval-1696709.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-03T15:25:04+05:30"
+          },
+          {
+            "title": "गौतम गंभीर के बयान पर BCCI का पहला रिएक्शन, क्या हेड कोच पर होगा एक्शन?",
+            "link": "https://hindi.oneindia.com/news/sports/cricket/bcci-unhappy-with-gautam-gambhirs-nri-commentators-remark-seeks-explanation-1696735.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-03T15:16:23+05:30"
+          },
+          {
+            "title": "ओवैसी और चंद्रशेखर आज़ाद ने परिसीमन बिल पर जो स्टैंड लिया, उसका यूपी चुनाव पर क्या असर होगा?",
+            "link": "https://www.bbc.com/hindi/articles/c94gnlxk8pmmo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Hindi",
+            "summary": "",
+            "published": "2026-12-03T09:34:21+00:00"
+          },
+          {
+            "title": "'सबके डसने का तरीका अलग है', MMS विवाद वाली प्रियंका पंडित ने क्या कहा? प्रेमानंद महाराज से जुड़ा कनेक्शन?",
+            "link": "https://hindi.oneindia.com/news/entertainment/priyanka-pandit-mms-said-everyone-has-different-way-of-biting-connection-to-premananda-maharaj-1696719.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-03T15:01:02+05:30"
+          },
+          {
             "title": "15 साल के वैभव सूर्यवंशी होंगे मालामाल, बड़ी कंपनी के साथ की डील, अब होगी पैसों की बारिश",
             "link": "https://hindi.oneindia.com/news/sports/cricket/vaibhav-sooryavanshi-signs-multi-year-puma-deal-becomes-brands-newest-star-1696701.html",
             "source": "Oneindia Hindi",
             "summary": "",
             "published": "2026-12-03T14:59:00+05:30"
-          },
-          {
-            "title": "Delimitation Bill Rajya Sabha Passed: लोकसभा के बाद राज्यसभा में भी परिसीमन बिल पास, पक्ष में 177 वोट पड़े",
-            "link": "https://hindi.oneindia.com/news/india/delimitation-bill-passed-in-rajya-sabha-177-mps-vote-in-favour-after-lok-sabha-approval-1696709.html",
-            "source": "Oneindia Hindi",
-            "summary": "",
-            "published": "2026-12-03T14:52:08+05:30"
           },
           {
             "title": "CM Yogi Hikes Sugarcane Price: पंजाब-हरियाणा को पछाड़, यूपी में ₹450/क्विंटल ईख, खाते में आएंगे ₹4,500 करोड़",
@@ -688,30 +709,16 @@
             "source": "Dainik Bhaskar",
             "summary": "लोकसभा में महिला आरक्षण और परिसीमन विधेयक के दौरान आरजेडी के तीन सांसदों द्वारा पार्टी लाइन से हटकर वोटिंग करने के बाद राजनीतिक गलियारों में खलबली मच गई है। इस घटना से आरजेडी सुप्रीमो लालू प्रसाद यादव बेहद नाराज हैं और उन्होंने इस पर तेजस्वी यादव से भी तीखी बातचीत की है। इस पूरे घटनाक्रम ने इंडिया गठबंधन के भीतर भी एक गंभीर संकट पैदा कर दिया है। गठबंधन के सहयोगी दलों में आपसी अविश्वास का माहौल बन गया है, जिसके चलते कांग्रेस ने एनसीपी (एसपी) प्रमुख शरद पवार पर तीखा हमला करते हुए उन्हें 'कटप्पा' तक कह दिया है। इतना ही नहीं, मीसा भारती को लेकर भी गद्दार जैसे गंभीर आरोप लगाए गए हैं। वहीं दूसरी तरफ, आम आदमी पार्टी ने अपने सांसद मलविंदर सिंह कंग को अनुशासनात्मक कार्रवाई करते हुए सस्पेंड कर दिया है। यह घटना विपक्षी एकजुटता के दावों की धज्जियां उड़ाने वाली है, क्योंकि संसद के महत्वपूर्ण फैसलों के दौरान सहयोगियों का अलग रुख अख्तियार करना गठबंधन के भविष्य पर कई बड़े सवाल खड़े कर रहा है। यह विवाद आने वाले समय में इंडिया ब्लॉक की रणनीति और एकता को और अधिक कमजोर कर सकता है।",
             "published": "2026-12-03T06:49:57+00:00"
-          },
-          {
-            "title": "संसद: 'ये नकली आदमी, चरित्र हमें मालूम...', रिजिजू की टिप्पणी पर भड़के खरगे-सिब्बल; राज्यसभा में मचा घमासान",
-            "link": "https://www.amarujala.com/india-news/kiren-rijiju-fake-man-remark-sparks-heated-exchange-with-kapil-sibal-and-mallikarjun-kharge-in-rajya-sabha-2026-12-03",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-03T12:17:16+05:30"
-          },
-          {
-            "title": "Gold Silver Rate Today 3 December: 2 दिनों में सोना ₹2,700, चांदी ₹8,000 उछली, AI शेयरों की कमजोरी से बढे भाव",
-            "link": "https://hindi.oneindia.com/news/business/gold-silver-rate-today-december-3-2026-mcx-sona-chandi-price-jump-36-hours-us-fed-impact-1696617.html",
-            "source": "Oneindia Hindi",
-            "summary": "पिछले 36 घंटों में वैश्विक आर्थिक अनिश्चितता के कारण सोने और चांदी की कीमतों में भारी उछाल दर्ज किया गया है, जिसने बाजार में हलचल पैदा कर दी है। एमसीएक्स पर सोने के दाम 2,700 रुपये और चांदी की कीमतों में 8,000 रुपये से अधिक की तेजी देखी गई है। विशेषज्ञों का मानना है कि एआई यानी आर्टिफिशियल इंटेलिजेंस से जुड़ी कंपनियों के शेयरों में आई कमजोरी और वैश्विक निवेशकों के रुख में बदलाव के कारण कीमती धातुओं के दाम तेजी से बढ़े हैं। 3 दिसंबर 2026 तक के आंकड़ों के अनुसार, सोने और चांदी की ये दरें आम खरीदारों की जेब पर भारी पड़ रही हैं। निवेशकों की नजर अब 9 दिसंबर को होने वाले फेडरल रिजर्व के अपडेट पर टिकी है, जो बाजार की अगली दिशा तय करेगा। बाजार में अनिश्चितता के बीच सुरक्षित निवेश के तौर पर लोग फिर से सोना और चांदी की ओर आकर्षित हो रहे हैं। सोने और चांदी के 24 कैरेट और 22 कैरेट के ताजा भाव को देखकर यह स्पष्ट है कि अगले कुछ दिनों तक उतार-चढ़ाव बना रहेगा। जो लोग निवेश करना चाहते हैं या आभूषण खरीदने की सोच रहे हैं, उनके लिए यह समय काफी चुनौतीपूर्ण है।",
-            "published": "2026-12-03T11:58:51+05:30"
-          },
-          {
-            "title": "दिल्ली: डीएमके सांसद कनिमोझी और ए. राजा के आवास के बाहर लिखा 'गद्दार', पुलिस ने दर्ज की दो एफआईआर",
-            "link": "https://www.amarujala.com/delhi-ncr/delhi-police-registers-two-firs-after-traitor-outside-residences-of-dmk-mps-kanimozhi-and-a-raja-2026-12-03",
-            "source": "Amar Ujala",
-            "summary": "दिल्ली के लुटियंस जोन में स्थित द्रमुक (DMK) के वरिष्ठ नेताओं और सांसदों, कनिमोझी और ए. राजा के आधिकारिक आवासों के बाहर 'गद्दार' शब्द लिखे जाने की घटना से हड़कंप मच गया है। यह विवादित घटना तब सामने आई जब अज्ञात लोगों ने उनके सरकारी बंगलों के गेट और दीवारों पर आपत्तिजनक भाषा का इस्तेमाल किया, जिससे राजनीतिक गलियारों में खलबली मच गई। इस मामले की गंभीरता को देखते हुए दिल्ली पुलिस ने त्वरित कार्रवाई करते हुए दो अलग-अलग प्राथमिकी (FIR) दर्ज की हैं। पुलिस अब इलाके के सीसीटीवी फुटेज खंगाल रही है ताकि इन शब्दों को लिखने वाले उपद्रवियों की पहचान की जा सके और उनके इरादों का पता लगाया जा सके। कनिमोझी और ए. राजा जैसे बड़े नेताओं के आवास पर इस तरह की हरकत सुरक्षा व्यवस्था पर भी गंभीर सवाल खड़े करती है। इस घटना के बाद से क्षेत्र में सुरक्षा कड़ी कर दी गई है। यह मामला राजनीतिक विरोध के तरीके और सार्वजनिक हस्तियों की सुरक्षा से जुड़ा एक बड़ा संवेदनशील विषय बन गया है, जिसकी जांच अभी जारी है।",
-            "published": "2026-12-03T11:56:58+05:30"
           }
         ],
         "Entertainment": [
+          {
+            "title": "'सबके डसने का तरीका अलग है', MMS विवाद वाली प्रियंका पंडित ने क्या कहा? प्रेमानंद महाराज से जुड़ा कनेक्शन?",
+            "link": "https://hindi.oneindia.com/news/entertainment/priyanka-pandit-mms-said-everyone-has-different-way-of-biting-connection-to-premananda-maharaj-1696719.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-03T15:01:02+05:30"
+          },
           {
             "title": "करिश्मा कपूर, कैटरीना कैफ, कियारा आडवाणी को कोर्ट का नोटिस, प्रिया गोल्ड बिस्किट विवाद में क्यों फंसीं तीनों?",
             "link": "https://hindi.oneindia.com/news/entertainment/karisma-kapoor-katrina-kaif-kiara-advani-court-notice-3-actresses-in-priya-gold-biscuit-controversy-1696633.html",
@@ -788,13 +795,6 @@
             "source": "Oneindia Hindi",
             "summary": "",
             "published": "2026-12-01T19:50:26+05:30"
-          },
-          {
-            "title": "बेटी राहा कपूर की परवरिश को लेकर ये क्या बोल गईं मां Alia Bhatt? एक्ट्रेस का इंस्टाग्राम पोस्ट हुआ वायरल",
-            "link": "https://hindi.oneindia.com/news/entertainment/alia-bhatt-instagram-post-viral-she-shared-a-statement-about-raising-her-daughter-raha-kapoor-1695353.html",
-            "source": "Oneindia Hindi",
-            "summary": "",
-            "published": "2026-12-01T18:13:06+05:30"
           }
         ]
       }
@@ -804,18 +804,18 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "રાજ્યસભા: સીમાંકન બિલ પર વિચાર કરવાના પ્રસ્તાવને મંજૂરી, સમર્થનમાં પડ્યા 177 મત - ન્યૂઝ અપડેટ",
+            "link": "https://www.bbc.com/gujarati/articles/cm04wv4qk7l7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Gujarati",
+            "summary": "",
+            "published": "2026-12-03T09:41:07+00:00"
+          },
+          {
             "title": "ભારત વિદેશમાં રાખેલું સોનું કેમ પાછું લાવી રહ્યું છે, દેશમાં કઈ જગ્યાએ સોનાનો સંગ્રહ થાય છે",
             "link": "https://www.bbc.com/gujarati/articles/cmzx9nxkekxko?at_medium=RSS&at_campaign=rss",
             "source": "BBC Gujarati",
             "summary": "",
             "published": "2026-12-03T08:03:32+00:00"
-          },
-          {
-            "title": "ગૌતમ ગંભીર પર હવે ભડક્યા શ્રીકાંત, શું કહ્યું? - ન્યૂઝ અપડેટ",
-            "link": "https://www.bbc.com/gujarati/articles/cm04wv4qk7l7o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Gujarati",
-            "summary": "",
-            "published": "2026-12-03T07:41:07+00:00"
           },
           {
             "title": "બાહુબલીના પોસ્ટરમાં શરદ પવાર 'કટપ્પા':મીસા ભારતી-પપ્પુ યાદવને 'ગદ્દાર' ગણાવ્યા, ક્રોસ વોટિંગ પર કોંગ્રેસે સવાલ ઉઠાવ્યા; તેજસ્વીની ખુરશી ખતરામાં",
@@ -881,7 +881,7 @@
             "published": "2026-12-03T02:25:17+00:00"
           },
           {
-            "title": "સીમાંકન અને મહિલા અનામત બિલ રાજ્યસભામાં પાસ:242માંથી 177 મત પક્ષમાં પડ્યા, બહુમતી માટે 162ની જરૂર હતી; 15 વધુ મળ્યા",
+            "title": "સીમાંકન- મહિલા અનામત બિલ રાજ્યસભામાં પાસ:242માંથી 177 મત પક્ષમાં પડ્યા, 162 જરૂરી હતા; 174નું સમર્થન પહેલેથી હતું, 3 વધુ મળ્યા",
             "link": "https://www.divyabhaskar.co.in/national/news/rajyasabha-delimitation-bill-voting-amit-shah-statement-139870729.html",
             "source": "Divya Bhaskar",
             "summary": "રાજ્યસભામાં હાલમાં સીમાંકન અને મહિલા અનામત બિલને લઈને ગરમાગરમ ચર્ચા ચાલી રહી છે, જેમાં ગૃહમંત્રી અમિત શાહે મહત્વપૂર્ણ સ્પષ્ટતા કરી છે. શાહે ભારપૂર્વક જણાવ્યું હતું કે સીમાંકનનું બિલ કોઈ રાજકીય એજન્ડા નથી, પરંતુ તે દેશના ઇતિહાસમાં એક મહત્વનું ડગલું છે જે મહિલાઓને સમાન અધિકાર અપાવવામાં મદદરૂપ થશે. તેમણે ખાતરી આપી હતી કે ઉત્તર પ્રદેશનું વિભાજન કરવામાં આવશે નહીં અને તે એક અખંડ રાજ્ય તરીકે રહેશે. આ ઉપરાંત, દક્ષિણ ભારતની રાજ્યોની બેઠકો ઘટશે નહીં તેવી સ્પષ્ટતા પણ તેમણે કરી હતી. શાહે ઉમેર્યું કે, સીમાંકન બાદ બેઠકોની સંખ્યામાં વધારો થશે અને વધેલી બેઠકો વર્ષ ૨૦૫૧ સુધી સ્થિર રાખવામાં આવશે. વિપક્ષી દળો દ્વારા કરવામાં આવતા આક્ષેપોનો જવાબ આપતા તેમણે કહ્યું કે ભાજપ ક્યારેય સાંસદોની ખરીદ-વેચાણ કરવામાં માનતી નથી, અને તેમણે અટલ બિહારી વાજપેયીની સરકારનું ઉદાહરણ આપીને પોતાની નૈતિકતા સ્પષ્ટ કરી હતી. શાહે તમામ વિપક્ષી સભ્યોને આ ઐતિહાસિક બિલના સમર્થનમાં આગળ આવવા માટે વિનંતી કરી હતી, જેથી દેશની સંસદીય પ્રણાલીમાં મહિલાઓની ભાગીદારીને સુનિશ્ચિત કરી શકાય.",
@@ -895,11 +895,11 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "தொகுதி மறுவரையறை மசோதா குறித்து மாநிலங்களவையில் கமல்ஹாசன், ப. சிதம்பரம், தம்பிதுரை பேசியது என்ன?",
+            "title": "தொகுதி மறுவரையறை மசோதா மாநிலங்களவையில் நிறைவேறியது - கமல்ஹாசன், ப. சிதம்பரம், தம்பிதுரை பேசியது என்ன?",
             "link": "https://www.bbc.com/tamil/articles/ck62p0j1lgqlo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Tamil",
             "summary": "",
-            "published": "2026-12-03T09:15:25+00:00"
+            "published": "2026-12-03T09:58:05+00:00"
           },
           {
             "title": "80 வீரர்கள்.. சிஎஸ்கே மைதானத்தில் கூடிய பயிற்சியாளர் குழு.. ஆட்டமே இப்போ தான் கலை கட்டிருக்கு!",
@@ -1072,18 +1072,25 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "Rajya Sabha: డీలిమిటేషన్ బిల్లులకు రాజ్యసభ గ్రీన్ సిగ్నల్- వాట్ నెక్ట్స్ ?",
+            "link": "https://telugu.oneindia.com/news/india/delimitation-bills-pass-rajya-sabha-with-177-65-vote-clearing-path-for-33-womens-reservation-what-ne-517555.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-03T15:08:50+05:30"
+          },
+          {
+            "title": "ఢిల్లీ రాజకీయాల్లో బిగ్ ట్విస్ట్.. పవార్ కుటుంబానికి మోదీ ఆఫర్?",
+            "link": "https://telugu.oneindia.com/news/india/supriya-sule-and-praful-patel-in-modi-cabinet-buzz-grows-over-reshuffle-and-maharashtra-shift-deta-517559.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-03T15:05:35+05:30"
+          },
+          {
             "title": "మీకు ఎంత ధైర్యం, నేను భారతీయుడిని: రాజ్యసభలో కమల్ హాసన్ ఆగ్రహం..!!",
             "link": "https://telugu.oneindia.com/news/india/kamal-haasan-expresses-strong-anger-during-rajya-sabha-debate-on-delimitation-bill-details-here-517557.html",
             "source": "Oneindia Telugu",
             "summary": "",
             "published": "2026-12-03T14:55:45+05:30"
-          },
-          {
-            "title": "Rajya Sabha: డీలిమిటేషన్ బిల్లులకు రాజ్యసభ గ్రీన్ సిగ్నల్- ఎన్ని ఓట్లంటే..!",
-            "link": "https://telugu.oneindia.com/news/india/delimitation-bills-pass-rajya-sabha-with-177-65-vote-clearing-path-for-33-womens-reservation-517555.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-03T14:55:40+05:30"
           },
           {
             "title": "ప్రధాని పర్యటనకు ముందు ఏపీకి కేంద్రం రూ.694 కోట్ల వరం!",
@@ -1114,6 +1121,13 @@
             "published": "2026-12-03T14:35:18+05:30"
           },
           {
+            "title": "CM Vijay: దివ్యాంగ బాలలతో ఆప్యాయంగా సీఎం విజయ్‌.. వీడియో వైరల్‌ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxON3NOSHdidThVeWJneWdfRVhZdUswemZnX2paTVBQRjJXNjR5Ym9UZllEd0E2d2ZHTG1ScHJ0WUVEbnpBcUVtX3JLNmJvV1JUWVlOUUZMLUZ4X2lya2U5eUpLOTdBNWRJSVppd2NVWmtlUFF0UmROQ3k3QW1PRHlBOUNQMzhWNDE5R21fbmlLZldMbE1YVkNINEZyemQwRXdRREZyakJzTEtRamkxR0NBYVgxOFl0Y1FLU2lGb0d1YkNGbkpqY2Q2ajNzeWhZcGtiTWc1bXYxUWQwV0ZSZFB3c9IB4AFBVV95cUxON3NOSHdidThVeWJneWdfRVhZdUswemZnX2paTVBQRjJXNjR5Ym9UZllEd0E2d2ZHTG1ScHJ0WUVEbnpBcUVtX3JLNmJvV1JUWVlOUUZMLUZ4X2lya2U5eUpLOTdBNWRJSVppd2NVWmtlUFF0UmROQ3k3QW1PRHlBOUNQMzhWNDE5R21fbmlLZldMbE1YVkNINEZyemQwRXdRREZyakJzTEtRamkxR0NBYVgxOFl0Y1FLU2lGb0d1YkNGbkpqY2Q2ajNzeWhZcGtiTWc1bXYxUWQwV0ZSZFB3cw?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-03T09:04:55+00:00"
+          },
+          {
             "title": "విజయ్ కు నోబెల్ కమిటీ అరుదైన ఆహ్వానం..! కేంద్రం వెళ్లనిస్తుందా ?",
             "link": "https://telugu.oneindia.com/news/india/tamil-nadu-cm-vijay-invited-to-2026-nobel-peace-prize-events-in-oslo-awaits-centres-clearance-517545.html",
             "source": "Oneindia Telugu",
@@ -1140,23 +1154,16 @@
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-03T08:39:14+00:00"
-          },
-          {
-            "title": "Crime News - Viral Video: CCTV దృశ్యాలు: గోడకు కన్నమేసి జ్యువెలరీ దుకాణంలో భారీ చోరీ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbTh5TjlycS1USGY2ZXFNVDRyOUV5VlA5VU1McXltZTZHV3lBelJIN2hDaUZfT0FqOTFCNHN4SFNNVXduV1dsSTZDN3Fpd2J5TkhzTGpzdV91bkYyLVpHanhJUER0Nkgtbld5UVJvR2NJamtXR1YyLXhIT3d6bGxkZFpKeng5bjAxSXcxRnVnZjJmSmlyUkJn0gGXAUFVX3lxTE1tOHlOOXJxLVRIZjZlcU1UNHI5RXlWUDlVTUxxeW1lNkdXeUF6Ukg3aENpRl9PQWo5MUI0c3hIU01Vd25XV2xJNkM3cWl3YnlOSHNManN1X3VuRjItWkdqeElQRHQ2SC1uV3lRUm9HY0lqa1dHVjIteEhPd3psbGRkWkp6eDluMDFJdzFGdWdmMmZKaXJSQmc?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-03T08:24:01+00:00"
-          },
-          {
-            "title": "Ap News: దిల్లీలో ఏపీ మంత్రులు, ఎమ్మెల్యేల పర్యటన.. ఫొటోలు - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdkt3bk1RcGs2U18xWjdGdlZkV0dGUmRLMDlLX2RhTkUzZFpzSnZEcXI5d2FCMDRlRWR0YVdEWVRVaGUxcEZwOTl1SDNQQzlYUGo5b3Z3UzV2MXZhd1VOeDRKOE0xR0RKdTJ3VlhfS19sWWE2M3JkTTN5U0dkS0s4ZVBOVTBpc012WC1Id9IBjAFBVV95cUxPdkt3bk1RcGs2U18xWjdGdlZkV0dGUmRLMDlLX2RhTkUzZFpzSnZEcXI5d2FCMDRlRWR0YVdEWVRVaGUxcEZwOTl1SDNQQzlYUGo5b3Z3UzV2MXZhd1VOeDRKOE0xR0RKdTJ3VlhfS19sWWE2M3JkTTN5U0dkS0s4ZVBOVTBpc012WC1Idw?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-03T08:17:29+00:00"
           }
         ],
         "Entertainment": [
+          {
+            "title": "59 మంది బలి.. ఓటీటీలో సంచలనమైన థ్రిల్లర్ సినిమా",
+            "link": "https://telugu.oneindia.com/entertainment/ott-sensation-a-gripping-thriller-film-that-chronicles-the-loss-of-59-lives-517553.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-03T15:00:26+05:30"
+          },
           {
             "title": "దుమ్ము దులిపేసిన మాధురి రాథోడ్.. యూట్యూబ్ షేక్ అవుతోంది",
             "link": "https://telugu.oneindia.com/entertainment/madhuri-rathod-is-taking-the-internet-by-storm-with-her-viral-youtube-sensation-517517.html",
@@ -1233,13 +1240,6 @@
             "source": "Oneindia Telugu",
             "summary": "",
             "published": "2026-12-02T14:51:36+05:30"
-          },
-          {
-            "title": "అభిమానులకు మెగాస్టార్ అదిరిపోయే సర్‌ప్రైజ్.. చిరంజీవి స్పెషల్ ప్రోమో రిలీజ్(వీడియో)",
-            "link": "https://telugu.oneindia.com/entertainment/megaverse-talk-show-megastar-chiranjeevi-special-promo-released-on-netflix-streaming-from-dec-18-517375.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-02T14:10:38+05:30"
           }
         ]
       }
@@ -1253,7 +1253,21 @@
             "link": "https://kannada.oneindia.com/news/india/3-key-bills-including-delimitation-bill-clear-rajya-sabha-as-bjp-led-nda-gets-177-votes-what-happen-476463.html",
             "source": "Oneindia Kannada",
             "summary": "",
-            "published": "2026-12-03T14:58:44+05:30"
+            "published": "2026-12-03T15:17:41+05:30"
+          },
+          {
+            "title": "ಕಾಂಗ್ರೆಸ್ ವಿರುದ್ಧ ಕಮಲ್ ಹಾಸನ್ ವಾಗ್ದಾಳಿ; ತಮಿಳಿಗರು ಪ್ರತ್ಯೇಕತಾವಾದಿ - ದೇಶದ್ರೋಹಿಗಳಲ್ಲ, ತಮಿಳುನಾಡಿನ ಕ್ಷಮೆಯಾಚಿಸಲು ಆಗ್ರಹ",
+            "link": "https://kannada.oneindia.com/news/india/kamal-haasan-slams-congress-tamils-are-not-separatists-or-traitors-demands-apology-to-tamil-nadu-476467.html",
+            "source": "Oneindia Kannada",
+            "summary": "",
+            "published": "2026-12-03T15:10:01+05:30"
+          },
+          {
+            "title": "ಕಾನೂನು ಎಲ್ಲರಿಗೂ ಒಂದೇ, ತಪ್ಪು ಮಾಡಿದವರಿಗೆ ಶಿಕ್ಷೆ: ಚೌಹಾಣ್ ಪುತ್ರನ ಕೇಸ್‌ ಬಗ್ಗೆ ವಿಪಕ್ಷ ನಾಯಕ ಮಹತ್ವದ ಹೇಳಿಕೆ!",
+            "link": "https://kannada.oneindia.com/news/karnataka/r-ashoka-defends-prabhu-chauhan-over-sons-arrest-in-deepak-patil-case-hits-out-at-congress-govt-476465.html",
+            "source": "Oneindia Kannada",
+            "summary": "",
+            "published": "2026-12-03T15:02:31+05:30"
           },
           {
             "title": "ಗೃಹಲಕ್ಷ್ಮಿ ಫಲಾನುಭವಿಗಳಿಗೆ ಶಾಕ್‌! 2000 ಹಣ ಕೇಳುವಂತಿಲ್ಲ ಎಂದ ಸರ್ಕಾರ; ಆರ್. ಅಶೋಕ್ ಆಕ್ರೋಶ",
@@ -1317,20 +1331,6 @@
             "source": "Oneindia Kannada",
             "summary": "ರಾಜ್ಯಸಭೆಯಲ್ಲಿ ಮಾತನಾಡಿದ ಪ್ರಧಾನಿ ನರೇಂದ್ರ ಮೋದಿ ಅವರು, ಕಾಂಗ್ರೆಸ್ ಪಕ್ಷದ ವಿರುದ್ಧ ತೀವ್ರ ವಾಗ್ದಾಳಿ ನಡೆಸಿದ್ದಾರೆ. ವಿಶೇಷವಾಗಿ ಡಿಲಿಮಿಟೇಶನ್ ಮತ್ತು ಮಹಿಳಾ ಮೀಸಲಾತಿ ಮಸೂದೆಯ ಕುರಿತು ನಡೆದ ಚರ್ಚೆಯಲ್ಲಿ ಪ್ರಧಾನಿಯವರು ತಮ್ಮ ಹಳೆಯ ಕಹಿ ನೆನಪುಗಳನ್ನು ಮೆಲುಕು ಹಾಕಿದರು. ಏಪ್ರಿಲ್ ತಿಂಗಳಲ್ಲಿ ಈ ಮಸೂದೆಯನ್ನು ಜಾರಿಗೆ ತರಲು ಸರ್ಕಾರ ಮಾಡಿದ ಪ್ರಯತ್ನ ವಿಫಲವಾದಾಗ, ಹಲವರು ತಾವು ಸೋತಿದ್ದಕ್ಕೆ ಸಂಭ್ರಮಿಸಿದ್ದರು ಎಂದು ಮೋದಿ ವ್ಯಂಗ್ಯವಾಡಿದರು. ವಿರೋಧ ಪಕ್ಷಗಳ ನಕಾರಾತ್ಮಕ ಧೋರಣೆಯನ್ನು ಟೀಕಿಸಿದ ಅವರು, ತಾವು ಸೋತಾಗ ಸಂಭ್ರಮಿಸಿದವರನ್ನು ಎನ್‌ಡಿಎ ಎಂದಿಗೂ ದೇಶದ್ರೋಹಿಗಳೆಂದು ಕರೆದಿಲ್ಲ ಎಂದು ಸ್ಪಷ್ಟಪಡಿಸಿದರು. ಪ್ರಜಾಪ್ರಭುತ್ವದಲ್ಲಿ ಭಿನ್ನಾಭಿಪ್ರಾಯಗಳು ಸಹಜವಾದರೂ, ದೇಶದ ಹಿತಾಸಕ್ತಿಯ ವಿಷಯಗಳಲ್ಲಿ ಒಮ್ಮತ ಮೂಡಿಸುವುದು ಮುಖ್ಯ ಎಂದು ಅವರು ಪ್ರತಿಪಾದಿಸಿದರು. ಪ್ರಧಾನಿಯವರ ಈ ಹೇಳಿಕೆಯು ರಾಜಕೀಯ ವಲಯದಲ್ಲಿ ಕಾಂಗ್ರೆಸ್ ಮತ್ತು ಬಿಜೆಪಿ ನಡುವಿನ ಆರೋಪ-ಪ್ರತ್ಯಾರೋಪಗಳನ್ನು ಮತ್ತಷ್ಟು ಹೆಚ್ಚಿಸಿದೆ. ಸಂಸತ್ತಿನಲ್ಲಿ ಸರ್ಕಾರ ತನ್ನ ಕಾರ್ಯಸೂಚಿಯನ್ನು ಸಮರ್ಥಿಸಿಕೊಳ್ಳುತ್ತಿದ್ದರೆ, ವಿಪಕ್ಷಗಳು ಸರ್ಕಾರದ ಧೋರಣೆಯನ್ನು ವಿರೋಧಿಸುತ್ತಿವೆ. ಒಟ್ಟಾರೆಯಾಗಿ, ರಾಷ್ಟ್ರೀಯ ವಿಷಯಗಳ ಮೇಲೆ ರಾಜಕೀಯ ಪಕ್ಷಗಳ ನಡುವೆ ನಡೆಯುತ್ತಿರುವ ಶೀತಲ ಸಮರಕ್ಕೆ ಪ್ರಧಾನಿಯವರ ಈ ಭಾಷಣ ಮತ್ತೊಂದು ಸಾಕ್ಷಿಯಾಗಿದೆ.",
             "published": "2026-12-03T09:03:19+05:30"
-          },
-          {
-            "title": "ಕಾಯಿನ್ಸ್ ನಡೆಯಲ್ಲ ಎನ್ನುವವರಿಗೆ RBI ಖಡಕ್ ಸಂದೇಶ: ಹಳೇಯ 50ಪೈಸೆ- ₹20 ನಾಣ್ಯಗಳು ರದ್ದಾಗಿಲ್ಲ! ನಕಲಿ ಬಗ್ಗೆ ಎಚ್ಚರ!",
-            "link": "https://kannada.oneindia.com/news/india/rbi-clarifies-coins-from-50-paise-to-rs-20-are-valid-warns-traders-and-public-against-fake-coins-476433.html",
-            "source": "Oneindia Kannada",
-            "summary": "ಭಾರತೀಯ ರಿಸರ್ವ್ ಬ್ಯಾಂಕ್ (RBI) ಚಲಾವಣೆಯಲ್ಲಿರುವ ನಾಣ್ಯಗಳ ಕುರಿತು ಮಹತ್ವದ ಸ್ಪಷ್ಟನೆಯನ್ನು ನೀಡಿದೆ. ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಕೆಲವರು 50 ಪೈಸೆ ನಾಣ್ಯಗಳಿಂದ ಹಿಡಿದು 20 ರೂಪಾಯಿಗಳ ವರೆಗಿನ ನಾಣ್ಯಗಳು ಇನ್ನು ಮುಂದೆ ನಡೆಯುವುದಿಲ್ಲ ಎಂದು ಹರಡುತ್ತಿರುವ ಸುಳ್ಳು ಸುದ್ದಿಯನ್ನು ಆರ್‌ಬಿಐ ಬಲವಾಗಿ ತಳ್ಳಿಹಾಕಿದೆ. ಈ ಎಲ್ಲಾ ನಾಣ್ಯಗಳು ಸದ್ಯಕ್ಕೆ ಸಂಪೂರ್ಣವಾಗಿ ಕಾನೂನುಬದ್ಧವಾಗಿವೆ ಮತ್ತು ಅವುಗಳನ್ನು ವಹಿವಾಟಿಗೆ ಬಳಸಲು ಯಾವುದೇ ಅಡೆತಡೆಯಿಲ್ಲ ಎಂದು ಬ್ಯಾಂಕ್ ತಿಳಿಸಿದೆ. ಸಾರ್ವಜನಿಕರಲ್ಲಿ ಜಾಗೃತಿ ಮೂಡಿಸಲು ಆರ್‌ಬಿಐ ವಿಶೇಷ ವಿಡಿಯೋ ಒಂದನ್ನು ಸಹ ಬಿಡುಗಡೆ ಮಾಡಿದೆ. ಇತ್ತೀಚಿನ ದಿನಗಳಲ್ಲಿ ನಕಲಿ ನಾಣ್ಯಗಳ ಹಾವಳಿ ಹೆಚ್ಚುತ್ತಿರುವ ಬಗ್ಗೆ ಎಚ್ಚರಿಕೆ ನೀಡಿರುವ ಆರ್‌ಬಿಐ, ವ್ಯಾಪಾರಿಗಳು ಮತ್ತು ಗ್ರಾಹಕರು ನಕಲಿ ನಾಣ್ಯಗಳ ಬಗ್ಗೆ ಜಾಗರೂಕರಾಗಿರಬೇಕೆಂದು ಸೂಚಿಸಿದೆ. ಒಂದು ವೇಳೆ ಯಾರಾದರೂ ನಾಣ್ಯಗಳನ್ನು ಸ್ವೀಕರಿಸಲು ನಿರಾಕರಿಸಿದರೆ, ಅದು ಆರ್‌ಬಿಐ ನಿಯಮಗಳ ಉಲ್ಲಂಘನೆಯಾಗುತ್ತದೆ. ವ್ಯವಹಾರಗಳಲ್ಲಿ ಗೊಂದಲ ಉಂಟುಮಾಡುವ ಇಂತಹ ವದಂತಿಗಳಿಗೆ ಕಿವಿಗೊಡದಂತೆ ಬ್ಯಾಂಕ್ ಮನವಿ ಮಾಡಿದೆ. ಜನರು ಅಧಿಕೃತ ಮಾಹಿತಿಗಾಗಿ ಆರ್‌ಬಿಐನ ವೆಬ್‌ಸೈಟ್ ಅನ್ನು ಪರಿಶೀಲಿಸುವುದು ಸೂಕ್ತವಾಗಿದೆ. ದೈನಂದಿನ ಆರ್ಥಿಕ ವಹಿವಾಟುಗಳಿಗೆ ನಾಣ್ಯಗಳ ಅಗತ್ಯವಿರುವಾಗ ಇಂತಹ ಸ್ಪಷ್ಟನೆಗಳು ಜನಸಾಮಾನ್ಯರಿಗೆ ನೆಮ್ಮದಿ ತಂದಿವೆ.",
-            "published": "2026-12-03T08:22:39+05:30"
-          },
-          {
-            "title": "ಕರ್ನಾಟಕಕ್ಕೆ ಭರ್ಜರಿ ಹೂಡಿಕೆ ನಿರೀಕ್ಷೆ: ದಕ್ಷಿಣ ಕೊರಿಯಾ 2 ಪ್ರಮುಖ ಕಂಪನಿಗಳಿಂದ ರಾಜ್ಯದಲ್ಲಿ ಉತ್ಪಾದನೆ ಘಟಕ! ಎಂಬಿ ಪಾಟೀಲ್",
-            "link": "https://kannada.oneindia.com/news/karnataka/mb-patil-holds-investment-talks-with-ls-electric-gc-biopharma-interested-to-build-units-in-karnatak-476429.html",
-            "source": "Oneindia Kannada",
-            "summary": "ಕರ್ನಾಟಕದ ಕೈಗಾರಿಕಾ ಕ್ಷೇತ್ರಕ್ಕೆ ಉತ್ತೇಜನ ನೀಡುವ ನಿಟ್ಟಿನಲ್ಲಿ ರಾಜ್ಯ ಸರ್ಕಾರ ಮಹತ್ವದ ಹೆಜ್ಜೆ ಇಟ್ಟಿದೆ. ಕೈಗಾರಿಕಾ ಸಚಿವ ಎಂಬಿ ಪಾಟೀಲ್ ಅವರು ಇತ್ತೀಚೆಗೆ ದಕ್ಷಿಣ ಕೊರಿಯಾಕ್ಕೆ ಭೇಟಿ ನೀಡಿದ್ದು, ಅಲ್ಲಿನ ಪ್ರಮುಖ ಕಂಪನಿಗಳಾದ ಎಲ್ಎಸ್ ಎಲೆಕ್ಟ್ರಿಕ್ (LS Electric) ಮತ್ತು ಜಿಸಿ ಬಯೋಫಾರ್ಮಾ (GC Biopharma) ಜೊತೆಗೆ ಉತ್ಪಾದನಾ ಘಟಕಗಳ ಸ್ಥಾಪನೆ ಕುರಿತು ಮಾತುಕತೆ ನಡೆಸಿದ್ದಾರೆ. ಈ ಭೇಟಿಯು ರಾಜ್ಯಕ್ಕೆ ಬೃಹತ್ ಪ್ರಮಾಣದ ಹೂಡಿಕೆಗಳನ್ನು ಆಕರ್ಷಿಸುವಲ್ಲಿ ಯಶಸ್ವಿಯಾಗಲಿದೆ ಎಂಬ ವಿಶ್ವಾಸವನ್ನು ಸಚಿವರು ವ್ಯಕ್ತಪಡಿಸಿದ್ದಾರೆ. ಈ ಕಂಪನಿಗಳು ಕರ್ನಾಟಕದಲ್ಲಿ ತಮ್ಮ ಉತ್ಪಾದನಾ ಘಟಕಗಳನ್ನು ಸ್ಥಾಪಿಸಿದರೆ, ರಾಜ್ಯದ ಆರ್ಥಿಕತೆಗೆ ದೊಡ್ಡ ಬಲ ಸಿಗುವುದಲ್ಲದೆ, ಸ್ಥಳೀಯರಿಗೆ ಉದ್ಯೋಗಾವಕಾಶಗಳು ಸೃಷ್ಟಿಯಾಗಲಿವೆ. ತಂತ್ರಜ್ಞಾನ ಮತ್ತು ಆರೋಗ್ಯ ವಲಯದಲ್ಲಿ ಮುಂಚೂಣಿಯಲ್ಲಿರುವ ಈ ಕಂಪನಿಗಳ ಆಗಮನದಿಂದ ರಾಜ್ಯವು ಕೈಗಾರಿಕಾ ಅಭಿವೃದ್ಧಿಯಲ್ಲಿ ಮತ್ತಷ್ಟು ವೇಗ ಪಡೆಯಲಿದೆ. ಸಚಿವರ ಈ ವಿದೇಶಿ ಪ್ರವಾಸವು ಕೇವಲ ಭೇಟಿಗೆ ಸೀಮಿತವಾಗದೆ, ಹೂಡಿಕೆ ಒಪ್ಪಂದಗಳ ರೂಪದಲ್ಲಿ ರಾಜ್ಯದ ಕೈಗಾರಿಕಾ ನೀತಿಯನ್ನು ಬಲಪಡಿಸುವ ಉದ್ದೇಶವನ್ನು ಹೊಂದಿದೆ. ರಾಜ್ಯದಲ್ಲಿ ಹೂಡಿಕೆದಾರರಿಗೆ ಪೂರಕವಾದ ವಾತಾವರಣ ಕಲ್ಪಿಸಲು ಸರ್ಕಾರ ಸಜ್ಜಾಗಿದೆ ಎಂದು ಪಾಟೀಲ್ ತಿಳಿಸಿದ್ದಾರೆ. ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ಈ ಕಂಪನಿಗಳೊಂದಿಗಿನ ಮಾತುಕತೆಗಳು ಅಧಿಕೃತ ಒಪ್ಪಂದಗಳಿಗೆ ದಾರಿ ಮಾಡಿಕೊಡಲಿದ್ದು, ರಾಜ್ಯದ ಕೈಗಾರಿಕಾ ಚಿತ್ರಣ ಬದಲಾಗುವ ಸಾಧ್ಯತೆ ಇದೆ.",
-            "published": "2026-12-03T07:10:45+05:30"
           }
         ],
         "Entertainment": [
@@ -1426,6 +1426,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "সন্ধ্যাবেলার মুড়িমাখায় চিনেবাদাম মেশান? কোলেস্টেরলের রোগীদের জন্য এই অভ্যাস ভাল না কি খারাপ? - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPRHZEVDRKS2FNVjFFNkpBTGJuQkpielRSV19RSm9mRXZZUU9JbU1ubU9MUFhXbDdmejJoZHFXRFB4Tkc2TXBvcG1WdzZOTllfQjU0b1h6c2lleE5xbVhGNlNUR2FnVFNycFJpb3dMRUtxOFNUQ0VBMlljdmM1M3gyWGRSRUNmWDBVWGFGXzVEcHpCR1ZLbTRTX3djb0tzd1MwLUdzbUoxWEpmX0c4WlphMlJjZC03aWlDX1lraVNqclFaY0YwTFl6RVlDYzFNZVZmdGIzaURXbGrSAd4BQVVfeXFMTlRDbC05LUcwNUtrRzBBTlAtajhGbnVyZFlMZElHUnl2c01QSERSZy0tckVIVG1sVGVkX3JUTmN1NnM2a2hyR3FjTzVFaGMxQVpDU08xSjlsQzZPdmUtbjZLTjdSSllhdGd4S0JISlF2RkhUZFRTT0YwYzNqWVpzNk5UeXVra1Q5UEpBNEpJNFVOM0VjcWJJMEUwbWNpcHZvb2tvV3hVN1JKRUJieV9hWXJpSWtZUVlYbWx5REgySzJ2Q1NuRnd1SVYxcjNIU3hvVVJjb0hwaWRiekFvTWh3?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-03T09:43:42+00:00"
+          },
+          {
             "title": "১৬ তারিখ 'বিমান নেই' দাবি করে ডিসেম্বরের মধ্যেই ফেরার কথা বলছেন শেখ হাসিনা",
             "link": "https://www.bbc.com/bengali/articles/cmz9dvp9lyn2o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Bangla",
@@ -1461,8 +1468,8 @@
             "published": "2026-12-03T05:43:33+00:00"
           },
           {
-            "title": "লালবাঁধের সংস্কার,ঝোপে ঠাঁই নিয়ে ফাঁদে পরিযায়ীরা - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYi1jZUZySUhNV21SXzZhS1o3LXZYVmxZdVozbHYtVVEyczhkeF9saVluc2pOV3Vaa0FhRG1QaTRzQ3dYUmhSTWN4Wnlmc1FIajdraUh3bWR6VnVwSm1MclY4Rk54NEtyZlcyWm9lOVNNcEM0S0l2M0tsQWhrV05TQ3NXNWhjMjhFVUFTV3FReDgtdjllcTRUSjltb3FuUnRXckV3eFNKOGZIcUY5NEowejJCc2hmMFdHaFR4Sw?oc=5",
+            "title": "লালবাঁধের সংস্কার,ঝোপে ঠাঁই নিয়ে ফাঁদে পরিযায়ীরা - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMXlQWjJiMXdZUWhUdVpZMzdvNENmUmppQjR3Wl9LRDVaYmk0X0hMVklydGFmRHN4UW1May1CRVJvSzUyZVJLUElRLXNrd29BRDZlVEttVkFpdHRzNVpxT29WVklabEotUW1EU3pVWC1MZzhDWGpIVnZ4bk5FY2ktM3R5MGM2Sk4wWE9rTWJJYVIyV1daWG1mQWNDZlYwYXVsR2NuZEp5eXVYelk1elNaQzVKejN3ZVd3RTdKSlBEbndZUdIBwgFBVV95cUxOMXlQWjJiMXdZUWhUdVpZMzdvNENmUmppQjR3Wl9LRDVaYmk0X0hMVklydGFmRHN4UW1May1CRVJvSzUyZVJLUElRLXNrd29BRDZlVEttVkFpdHRzNVpxT29WVklabEotUW1EU3pVWC1MZzhDWGpIVnZ4bk5FY2ktM3R5MGM2Sk4wWE9rTWJJYVIyV1daWG1mQWNDZlYwYXVsR2NuZEp5eXVYelk1elNaQzVKejN3ZVd3RTdKSlBEbndZUQ?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-03T05:14:12+00:00"
@@ -1501,13 +1508,6 @@
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-03T04:16:26+00:00"
-          },
-          {
-            "title": "কাকলিদের বাড়ির সামনে বিক্ষোভে যুব কংগ্রেস, ধৃতও - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRUNtdlFKeG5uZUZOQ1JST25tMlFCUHJSc2V1cTlBMnpReVlIaG1XX0FXRkJjSDBraU1kbE9YWlJhWVBzSW82RWowLTM4cVFBX3dGQ09xX2wxWWMyMExYQTBEd1V6elJzNENfbHMtam9UQml6SDNKQkN0WFotbi10S014aW9rM2kyVzlwNVppbG92bndpcDl3a0RfaTcxOWVnZFZWOXFVRkxXQQ?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-03T04:11:34+00:00"
           }
         ]
       }
