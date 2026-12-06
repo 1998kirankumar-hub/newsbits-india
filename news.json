@@ -1,10 +1,17 @@
 {
-  "updated_at": "2026-12-06T00:55:09.935734+00:00",
+  "updated_at": "2026-12-06T01:01:23.140464+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
+          {
+            "title": "Do you need a back-up bank account? Why millions of people already have one",
+            "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+            "published": "2026-12-06T00:57:49+00:00"
+          },
           {
             "title": "For want of a groyne: Livelihood struggle of Kanniyakumari fishermen",
             "link": "https://www.thehindu.com/news/national/tamil-nadu/for-want-of-a-groyne/article71781657.ece",
@@ -32,6 +39,13 @@
             "source": "Times of India",
             "summary": "Australian Wildlife Conservancy has successfully acquired Wooleen Station in Western Australia for A$4 million. This significant move aims to enhance wildlife conservation and restore the land by 2028. Housing 228 species, including five that are nationally threatened, the station will benefit from AWC's dedicated efforts. The previous owners had started regenerative practices, and AWC seeks to welcome visitors…",
             "published": "2026-12-06T05:53:00+05:30"
+          },
+          {
+            "title": "Cars swept away as floods devastate Portugal’s Azores",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+            "published": "2026-12-06T00:21:19+00:00"
           },
           {
             "title": "New gravity theory claims to ease Hubble tension, but study isn't peer-reviewed",
@@ -88,20 +102,6 @@
             "source": "Times of India",
             "summary": "A Texas inheritance dispute arose after the death of Charles Long in 2020 regarding four family trusts. His daughter, Barbara Ann Zazulak, claimed the trusts had terminated when the beneficiaries turned 30. However, other family members argued the trusts had continued through subsequent agreements. The Supreme Court of Texas has now ordered the lower courts to reconsider the case due to procedural issues.",
             "published": "2026-12-06T04:58:00+05:30"
-          },
-          {
-            "title": "Unreleased OpenAI, Anthropic AI models uncover weaknesses in encryption systems",
-            "link": "https://timesofindia.indiatimes.com/business/international-business/unreleased-openai-anthropic-ai-models-uncover-weaknesses-in-encryption-systems-raising-security-concerns/articleshow/136491392.cms",
-            "source": "Times of India",
-            "summary": "OpenAI and Anthropic have discovered weaknesses in encryption systems through their advanced AI models, raising security concerns. These vulnerabilities could potentially affect online services such as banking and private messaging. The companies have reported their findings to the US government while collaborating on responsible disclosure. Although the findings are not an immediate threat, authorities emphasize…",
-            "published": "2026-12-06T04:53:58+05:30"
-          },
-          {
-            "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-            "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-            "published": "2026-12-05T23:09:51+00:00"
           }
         ],
         "India": [
@@ -192,6 +192,13 @@
         ],
         "World": [
           {
+            "title": "Cars swept away as floods devastate Portugal’s Azores",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+            "published": "2026-12-06T00:21:19+00:00"
+          },
+          {
             "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
             "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
             "source": "Al Jazeera",
@@ -267,16 +274,16 @@
             "source": "Al Jazeera",
             "summary": "More than 1,000 demonstrators marched in Rome, waving Palestinian flags and opposing Italy&#039;s new anti-Semitism law.",
             "published": "2026-12-05T21:44:31+00:00"
-          },
-          {
-            "title": "Al Mayadeen correspondent struck by rubber bullets live on air",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/al-mayadeen-correspondent-struck-by-rubber-bullets-live-on-air?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Al Mayadeen correspondent Abbas Sabbagh was struck by rubber bullets while reporting live from Hezbollah protests",
-            "published": "2026-12-05T21:37:14+00:00"
           }
         ],
         "Business": [
+          {
+            "title": "Do you need a back-up bank account? Why millions of people already have one",
+            "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+            "published": "2026-12-06T00:57:49+00:00"
+          },
           {
             "title": "People going without heating due to 'diabolical' price of oil",
             "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
@@ -353,13 +360,6 @@
             "source": "BBC Business",
             "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
             "published": "2026-12-05T02:08:26+00:00"
-          },
-          {
-            "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-            "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-            "published": "2026-12-05T01:32:28+00:00"
           }
         ],
         "Sports": [
@@ -1072,46 +1072,11 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "కన్యాకుమారి టు కారకోరం",
-            "link": "https://www.sakshi.com/telugu-news/family/runner-sufiya-sufi-completed-5000-km-run-kanyakumari-karakoram-2980239",
-            "source": "Sakshi",
+            "title": "నాకూ బ్యాంక్‌ ఖాతా - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84WmZXVXRXMmFHNV9DeUgwRzFIZnlXY2pMUENLSmplQ0ZzcEt6ajhRb3dudWxTWmZ3S2EtdWlJSjJFYjBhQVhWQWtpcmRKVTFtR2MxM3dvUWpaX2VUMWVpdlRpRTVJTFRpSnJwSkhNTUTSAXBBVV95cUxPOFpmV1V0VzJhRzVfQ3lIMEcxSGZ5V2NqTFBDS0pqZUNGc3BLemo4UW93bnVsU1pmd0thLXVpSUoyRWIwYUFYVkFraXJkSlUxbUdjMTN3b1FqWl9lVDFlaXZUaUU1SUxUaUpycEpITU1E?oc=5",
+            "source": "Eenadu",
             "summary": "",
-            "published": "2026-12-06T00:51:50+00:00"
-          },
-          {
-            "title": "డిష్‌ వాషర్‌... అలా పుట్టింది!",
-            "link": "https://www.sakshi.com/telugu-news/family/josephine-cochrane-invented-first-water-spray-dishwasher-illinois-2980238",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-06T00:46:45+00:00"
-          },
-          {
-            "title": "వింటర్‌ సెంటిమెంట్లు",
-            "link": "https://www.sakshi.com/telugu-news/family/strange-customs-worldwide-cold-weather-2980237",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-06T00:41:57+00:00"
-          },
-          {
-            "title": "డీఎస్సీ రూటులోనే ఫారెస్ట్‌ కోటా!",
-            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/endless-delay-filling-691-forest-posts-2980236",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-06T00:35:55+00:00"
-          },
-          {
-            "title": "పాజిటివిటీని ఫార్మింగ్‌ చేద్దాం!",
-            "link": "https://www.sakshi.com/telugu-news/family/jackie-shroff-exclusive-interview-sakshi-2980235",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-06T00:35:14+00:00"
-          },
-          {
-            "title": "రుణాల రీషెడ్యూల్‌పై రైతుల విముఖత !",
-            "link": "https://www.sakshi.com/telugu-news/telangana/good-news-telangana-farmers-crop-loan-rescheduling-2980234",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-06T00:34:01+00:00"
+            "published": "2026-12-06T00:56:20+00:00"
           },
           {
             "title": "హర్మూజ్‌లో కూలిన అమెరికా యుద్ధ విమానం - Eenadu",
@@ -1135,25 +1100,60 @@
             "published": "2026-12-06T00:30:17+00:00"
           },
           {
-            "title": "‘ప్రమాణాలకు’ పాతర",
-            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/baseline-test-incomplete-educational-standards-2980233",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-06T00:28:51+00:00"
-          },
-          {
-            "title": "మొదట సీఎల్పీ.. ఆ తరువాత కేబినెట్‌!",
-            "link": "https://www.sakshi.com/telugu-news/telangana/clp-meeting-assembly-committee-hall-telangana-2980232",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-06T00:27:54+00:00"
-          },
-          {
             "title": "ఉక్రెయిన్‌తో యుద్ధంలో 6 లక్షల మంది రష్యన్‌ సైనికుల మృతి - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhVXpKLW93S3dmZXROYUYwbXVtdUxkU1RvVm11Wmx3bGYtT015MmtuS0hlXy03al9iRU9VOFNodjlxMk1oYWEyTUNHbl9vS1dJdXFMUTd1cGtMSlkyU0NvOWttVnFXUjkxZ1k4ZUQtYzLSAXBBVV95cUxQYVV6Si1vd0t3ZmV0TmFGMG11bXVMZFNUb1ZtdVpsd2xmLU9NeTJrbktIZV8tN2pfYkVPVThTaHY5cTJNaGFhMk1DR25fb0tXSXVxTFE3dXBrTEpZMlNDbzlrbVZxV1I5MWdZOGVELWMy?oc=5",
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-06T00:27:10+00:00"
+          },
+          {
+            "title": "హూతీ, సౌదీ పరస్పర దాడులు - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kR25oQ3ZBLURhQktocmM0MW11dUJMaElxdnpnR0Zja1A1UWxHTDZGQnpUV3BlLWN6eHQ1QVdyTlc4YjNjVlc5UHVuV3B2Z2tvWngzTUJFVHhFZGN5ZjlFWlFFdkxKR3N4QTIweF9zYlfSAXBBVV95cUxNZEduaEN2QS1EYUJLaHJjNDFtdXVCTGhJcXZ6Z0dGY2tQNVFsR0w2RkJ6VFdwZS1jenh0NUFXck5XOGIzY1ZXOVB1bldwdmdrb1p4M01CRVR4RWRjeWY5RVpRRXZMSkdzeEEyMHhfc2JX?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-06T00:26:44+00:00"
+          },
+          {
+            "title": "ప్రయాణికులకు ఉపయుక్తంగా ‘ఫాస్ట్‌ ట్రాక్‌ ఇమిగ్రేషన్‌’ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GcVdKNkdmNEFSZEI3UGhFQWdaOGlla3dxNHk2SGExYmxVNXZLdlNPdWZMSHpFb0tsdUwzOFJuczhoRTV1cUhRLTJOYnV3X20yYkhmemJBUmxtTkg2dEZRbXMybDdyN1ZvcTdsenBEVkstUnRsekHSAXZBVV95cUxORnFXSjZHZjRBUmRCN1BoRUFnWjhpZWt3cTR5NkhhMWJsVTV2S3ZTT3VmTEh6RW9LbHVMMzhSbnM4aEU1dXFIUS0yTmJ1d19tMmJIZnpiQVJsbU5INnRGUW1zMmw3cjdWb3E3bHpwRFZLLVJ0bHpB?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-06T00:03:30+00:00"
+          },
+          {
+            "title": "Ys Jagan: తెదేపా ప్రైవేటు సైన్యంలా మారిన పోలీసు వ్యవస్థ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTi1LRFJ4RWJWVGhib2JYaWRtOGlZcUZNN0F2cXVCdVp5T28zQ2d3dHFOaTJyazlNeGJmbFNuMkFkTUxaUGpKdTV0UWt2bm8xeTFMbHo0WFVtaWhqVENJWE9RVVZOem1XaGdzWGwyblJHd2pycmFJam4ySnlIdC1Yb1ZGNVROYWRuaFhoVDVHVDNnUkxCdDdKNm4wYUFnVGhnR2Zib1RkUi1iZWlFOVVLQjVTdHFoUzU1aVNIX3MzeENld9IBwgFBVV95cUxPTi1LRFJ4RWJWVGhib2JYaWRtOGlZcUZNN0F2cXVCdVp5T28zQ2d3dHFOaTJyazlNeGJmbFNuMkFkTUxaUGpKdTV0UWt2bm8xeTFMbHo0WFVtaWhqVENJWE9RVVZOem1XaGdzWGwyblJHd2pycmFJam4ySnlIdC1Yb1ZGNVROYWRuaFhoVDVHVDNnUkxCdDdKNm4wYUFnVGhnR2Zib1RkUi1iZWlFOVVLQjVTdHFoUzU1aVNIX3MzeENldw?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-05T23:42:28+00:00"
+          },
+          {
+            "title": "అమెరికాలో డాక్టర్‌ రెడ్డీస్‌ కొత్త ఔషధాలు - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xTThoRlFpYnJyOFUxVXo5bjlfbWNOSFdLZkZfVzRma0ZQZWxHRUEzZng2RGZwck9KTkdEUTBxWUpqa0NheUdZWHZMQ2pOQ1dUY0dhN0M4ZlhnYUpnMmhXVFpfbmIzU2RDQUVyMXg3XzctOW560gF0QVVfeXFMTnFNOGhGUWlicnI4VTFVejluOV9tY05IV0tmRl9XNGZrRlBlbEdFQTNmeDZEZnByT0pOR0RRMHFZSmprQ2F5R1lYdkxDak5DV1RjR2E3QzhmWGdhSmcyaFdUWl9uYjNTZENBRXIxeDdfNy05bno?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-05T22:49:57+00:00"
+          },
+          {
+            "title": "Nellore: కొడవలితో ఉన్మాది దాడి.. ఒకరి మృతి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSEtXZ2plNExadlozTGdfbFJDSjZ4cEJVTXhPbVFtOHBpazlGSjNjdW9kTHBDaHlINl94RGtxUG1WZGtuLWF0NVQwdWo2UzQ3dVZxSXlXcUZKSnItLWRPWm9USnhfMTF2SU1pakg5TzI5d1YzQXA0d2t3Wk5hRHdvR2pIRG03UGpxSm9XbXlqWG05SHZJUExyem91aUJzZGRNdUluMXNINS1mZ05JX29YRTlmUTZISmtpVWgwWnNlWW0zcGdVR011amJHTTbSAcwBQVVfeXFMTkhLV2dqZTRMWnZaM0xnX2xSQ0o2eHBCVU14T21RbThwaWs5RkozY3VvZExwQ2h5SDZfeERrcVBtVmRrbi1hdDVUMHVqNlM0N3VWcUl5V3FGSkpyLS1kT1pvVEp4XzExdklNaWpIOU8yOXdWM0FwNHdrd1pOYUR3b0dqSERtN1BqcUpvV215alhtOUh2SVBMcnpvdWlCc2RkTXVJbjFzSDUtZmdOSV9vWEU5ZlE2SEpraVVoMFpzZVltM3BnVUdNdWpiR002?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-05T22:42:08+00:00"
+          },
+          {
+            "title": "Vandalur Zoo: వండలూర్‌ జూ నుంచి తప్పించుకున్న పులి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2dPNElYVVZ2VG1YRDZGaVJEdzJPaDlZYzRKZ2dNaG5mSjVTajI3X3NHdkZmYTN0aEcwYUVUSzBjTVVmVm1kSjlSSmN1N3h2bGRIQ1BkS1ppb1FqeFZ0RlRGN090aGtEV0xOakpjdVZzbUdsNmJzNHlKWFdaM2VfZ2dfa0UzdkxjRUdTYngzQ2rSAZABQVVfeXFMTUtnTzRJWFVWdlRtWEQ2RmlSRHcyT2g5WWM0SmdnTWhuZko1U2oyN19zR3ZGZmEzdGhHMGFFVEswY01VZlZtZEo5UkpjdTd4dmxkSENQZEtaaW9RanhWdEZURjdPdGhrRFdMTmpKY3VWc21HbDZiczR5SlhXWjNlX2dnX2tFM3ZMY0VHU2J4M0Nq?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-05T22:41:03+00:00"
+          },
+          {
+            "title": "తల్లితో సహజీవనం..కూతురిపై లైంగికదాడి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KS28ycjhsV25mZ19lVlhJdHBOMFRBWWhkSVFKOUhpcm82dndDVlMxNXRJMGF4YUZtdmEzd1p3bzV4ZHU4a3RhTFQ0d2EzY0lVd1FFTU9hR2VsNDU0azRLSTNwbVRiaVBNMXAxZkg0ZVJybkt1Z1VBWUVB?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-05T22:10:09+00:00"
           }
         ],
         "Entertainment": [
@@ -1433,32 +1433,11 @@
             "published": "2026-12-05T19:55:06+00:00"
           },
           {
-            "title": "আজকের দিন বৃশ্চিক রাশি- ০৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdGVCRGxoaE5wMHRFbVl2UkdULXhIYUNWUXM3TGw2QjJndkVVOTF3eFVsazVmeElPajhVWXBBQWkxajFXZ3NnelAtUTY4Q19ua2RMRjVRWFR2UkIyeVh5eUpaUE9NUVJBdzFCcnRTZ3N6UFhSel9KVnNCaTd5Mk5iOGp3UFlnbTVvdFJkMmR5RVJ4M3kxT3NNS25PUG5LLWdFT0VKcUdqOXd5V1JqWm1SY2lQUV9BZ9IBuwFBVV95cUxOeDFHMGFsa3FFR1JpamJCZkkteEF4Q09yeG0xQlA1S2hjak9IRW9ZRGNRNlhLMktNMDJLZ2c5a040NVRzbHlHZmY4cVl2NWRaTTJxM1pJSlZFaVIxUWZGOGFYMEh5b0lFdUNTNEJaWXVfc1ZkWWE3SjFhLWNZLVQtb2FMWXBYeW9TRU5TWnd1dlh3T3k4WWN6MFVGN2xYOHUyRGQ3LTBFLXA2WUF1Q3VGSDBBY0RIbDFLcmw0?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-05T19:41:08+00:00"
-          },
-          {
             "title": "ঝোপ থেকে টোটোচালকের রক্তাক্ত দেহ উদ্ধার! নেপথ্যে লুকিয়ে কী কারণ, তদন্তে রাজারহাট থানার পুলিশ - Anandabazar Patrika",
             "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMXBweC00MnVDZEo4QWxpZDBFZzQzaUtfdVVXemJXbFVDQ3hNQmtwbGxOVHZYV3IyQ0xoN2xkR0JvaXRjV3FQOWtwZWZ0U3JIbDNCX01kdkFiYTVhdHhZRFhBbXk3SkpSd2pkYldwanZlSXA2TkJ4OWswSUFyT09Xb09LcG1hRmMxcm9UVHk1UVNaazRncVRQeWN0UDYzazFBZXdrVW9VSG1mRnB3YVFjdHlR0gG3AUFVX3lxTE5aNFJucjByY3VmT1ZLTzRJcHU0SjhnOWo2UmR1NGFtbjVqaDNMcngtVFl0TjhqY1BESWxBeE5ZbHpwdWFEY2hFVWxaSTdERkxPRkN2RWlLM0plSEhnTnV2SUxOdzZxUm5IbWJGd3FvNWthc041S0JMQTR6R1pXQ2lCbkFnVnBLRUpfTDlmV09uTmFhVUdrSUd2WUE3ZDFKTE5iZnVhNUJabFpOa0Nya1FTQ1h3eWxMRQ?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-05T19:40:57+00:00"
-          },
-          {
-            "title": "আজকের দিন সিংহ রাশি- ০৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc19ZcG5jS0NQTlhCMm9GUkhrbV9xczZQcmgyc1hTMWNpVHQyT0JqeVIxbG1BN19iZE5pT190RllIZVpxTjU4MEFvbnRJX3AzaUhQZVVSTnhRQWdvdzVsYlpfaTVrNWtvTWc3UTVGUGVpeWxieXc5T3drbmJOaWtuRWhNUlVIMVRteTF6WTloV0Zoclk2Qkw4RXBaSlplNEZpWDB2TXBqVzB0UWQ10gGyAUFVX3lxTE5VWjktZVZUV193WWE5MDJna0dnem1wTDh4S3JKSnZvTG1KR1NMWDVfb3RobVBUZ2FvQ1ZJUjV2eHl6RW1aWVRTdmxMejR5a3ZTbEhtTjl1UTNOMXVsTE1RS2FVVmJLTEhFU3R2OFZqOGpLX1l5UEpBUXJGem1iVkY0Nk5CazgtdUZzNXktYksxX3RWV1FiU2hvVnJVNzBkWHRQZWRQN0VlTzc4S2NMMmo4NUE?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-05T19:39:03+00:00"
-          },
-          {
-            "title": "রিঙ্কুর পর বিয়ের সানাই বাজল আরও এক ক্রিকেটারের, বান্ধবীর সঙ্গে বাগ্‌দান সারলেন ভারতীয় দলের ক্রিকেটার - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWlJHRW13Qi1mSWtVZkk3ZkhfOGo0YmdFVEQ4T1laVXBteW1GMTlGV0V3cFUyeHA0cE9ud3JRMzBLejVJNWRJT19Ba3dSSUtTSC1BemlzVnppeUh2T05QWFZQY2pmbGdicG1QMzVUaUFJMWhJeVVySGhNQ19DNjhjTDdnTV9zYW5RUE8wVWtvUTFDWG04LXBwdjdfcmFkWEk1cWJ5ZEgtMnVQU2RLWFBZVkVPWVdjSER1NlNva3E0dFV2Z3ZlaEMzVmNxdm04LW_SAc8BQVVfeXFMTlpSR0Vtd0ItZklrVWZJN2ZIXzhqNGJnRVREOE9ZWlVwbXltRjE5RldFd3BVMnhwNHBPbndyUTMwS3o1STVkSU9fQWt3UklLU0gtQXppc1Z6aXlIdk9OUFhWUGNqZmxnYnBtUDM1VGlBSTFoSXlVckhoTUNfQzY4Y0w3Z01fc2FuUVBPMFVrb1ExQ1htOC1wcHY3X3JhZFhJNXFieWRILTJ1UFNkS1hQWVZFT1lXY0hEdTZTb2txNHRVdmd2ZWhDM1ZjcXZtOC1v?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-05T17:32:21+00:00"
           },
           {
             "title": "গাওস্করদের নিয়ে গম্ভীরের মন্তব্যে ক্ষিপ্ত আজহারউদ্দিন, ভারতের কোচের বিরুদ্ধে বোর্ডকে কড়া ব্যবস্থা নিতে অনুরোধ প্রাক্তন অধিনায়কের - Anandabazar Patrika",
@@ -1503,11 +1482,32 @@
             "published": "2026-12-05T11:46:59+00:00"
           },
           {
-            "title": "আপনার এই সপ্তাহ বৃশ্চিক রাশি— ০৬ ডিসেম্বর, ২০২৬ থেকে ১২ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV015Um1WOHY4V2hMd2NDWWo3QnNCeTRhbldpeTAtU0hHaW9lZk9KMXdxWHZFRWdMYXVCMC1LMWJEVGh6TjQxTWJ0RGRfNEw0b0NaQzRMVjR4NHJMMjhpblVQelprZTNxOXhsLWZpOWIzaTNiVGE2YnVGdVdzNDR5ZVhSMVA3WmhaZEl6ZlpKLUJRZG55R1d1UG9ZRG91elBpX0xIVU9QUzQ1SzBYTkHSAbMBQVVfeXFMT1hfQ21td0w2eThNekFudkVtcVpnWjVGTnBrMzJCRnB2dms4MVhybWFKclAtNWJTTS1NaGkzb2tTUjBmNzRXN3pCaXdtZkM2UmdoZ3ItRHM3UGJURHFoNEI4UC1iOTIxVWVIWjBfTmxZMnFReEpzdjgzSjJacEt1M0tSWjBERDZCN0phLXFTTDlxQlpURF9vRVlGTzlSS1JqX3d4NVk0SVVGMjduVlI0a2phUEE?oc=5",
+            "title": "আপনার এই সপ্তাহ মেষ রাশি— ০৬ ডিসেম্বর, ২০২৬ থেকে ১২ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmRzVUY4amVDZU9iN1VDZWZmWi1jTmRjN21rV1ZObzdCV19PWGZZYUx6ODNDYVhXYlQtdEpwVHlSbTRyTnhMX0RWcE84c0owNHhEQ1JsTGdOZ3RzbU1qcVB3RWZuTWFpWmNMRWotOGI3eDN3bHJXUnhXRVZXR0ZUeV9feG9WYlp2U1BCMXkyMVRicXk3OHVvTEFnTEFnSXpobDdxRdIBqgFBVV95cUxQaFB3NDZpb19DenFnNTVLcHhoR25aU3VyLVQtUExFd29mVklFQVRmcDh6MENDaVRTUmpRcHFtU2d5OVpucWt5WEJsczBQN3hZX0c3dDl2YjhfdDBZMDBvaGhoYU1qQjhnc0ZobTB1UGM1YTcyRHU3bzlzM2RCS2VGemVqbUNGU2JBdVpERnlfUGYzR3RhdE9UN1NaY2ZxU0N0MndvcklyLVNHZw?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-05T11:42:50+00:00"
+            "published": "2026-12-05T11:39:13+00:00"
+          },
+          {
+            "title": "বান্দরবান সীমান্তে অভিযান চলছে, স্বরাষ্ট্রমন্ত্রী বললেন দুই দেশ জড়িত, নতুন ভিডিও কেএনএফ-এর",
+            "link": "https://www.bbc.com/bengali/articles/cj20qlw5kwxro?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
+            "summary": "",
+            "published": "2026-12-05T11:25:57+00:00"
+          },
+          {
+            "title": "আপনার আজকের দিন- ০৬ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbkpGZ2pPUG9kck5ESUxWWEJIMGZfN29RRUhCYnVDMnJXUGR1d0xYNHprWEY0Q25aU1RxZ3k5ZjlydVJWTWFKdlo0SUl3a2QxMzU1c2JxbzRRazFOUHRBbmJyTlZGcThVTlpTSE5tT3VueTNCWHlhWjFaLWI1cXBpS3dQak9LaFFJLU5MOGVHbHh6QnlnODhhM0xnZUVSZnRTRF95WDU2TVNteEhaZ2VYNzgwQVBSLTZJZEpMONIBwgFBVV95cUxQSlp4RkdHSEY4WmZrVE1WeGhPeFM1VHB2dmoxVHBRUDd1Z0t0ZWJNS04xbU9LOG5CRV9LLUhiaHZ3ZDRiUml6M0E2NDdIXzd0d1JDTWo0ajQ3NlZPRzZxN1BJVzVkMVlYNDBaU3lDRVFJalVHb0p2b0lBSTRuR0h0Tk96U0lSUk1XR1c1UTMzTWJzSEczS0pfdW9EdkJKQzJNOUZjdFJ0elFGMnFpUElEemU4bzlrNnJfNDAzQUptZjRRQQ?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-05T11:18:17+00:00"
+          },
+          {
+            "title": "আজকের দিন মীন রাশি- ০৬ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSnRTWWZ0Sk5sczBnd0R5NjNSQkV3cEFJeHlHbEtPSkRKNkl1WEFtS09vNDNGQjJ5N1hRUXZ4azFZNi1EUm1RVV9XY2NhcjRSZ3pWVGVLdGx3a0V1dWdNQU4zX3ZhWGhpX3NvN3I1VTkwOThVLUZrVjBFQVlZSkdsbkRkcXluZUtXMEozVEVvSUhXTmMzNFo2Z3dLTWp2X0dRMnlVTE9YLTNoSjdLM0HSAbMBQVVfeXFMT0hVX3hoWWlnYkVYblAtYThlaEZPQVQyU0xacVdjNGtMTFBlYlVER294cnZMdWVCcmdSY0E2MW5ZNzJPREd0b1FnTmlFMUZtQUlvRllzZkVTT0JtMGNqSDRYNjhZYmw4aTQ1SzNTYmVBV2tidzY3RW54aWRlbmRCZEloOTlDRHk1blRJdzJEOWd3cXNRNmdNN3FLZnVSQmV5UTN3WGpVaUNzQVNGS0p0bDBtQVU?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-05T11:14:58+00:00"
           }
         ]
       }
