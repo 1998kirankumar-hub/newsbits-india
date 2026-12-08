@@ -1,10 +1,31 @@
 {
-  "updated_at": "2026-12-08T23:01:44.685243+00:00",
+  "updated_at": "2026-12-08T23:31:18.913931+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
+          {
+            "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+            "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Technology",
+            "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+            "published": "2026-12-08T23:21:10+00:00"
+          },
+          {
+            "title": "What we know about New York subway killing of chef Liang Jie Cai",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+            "published": "2026-12-08T23:10:52+00:00"
+          },
+          {
+            "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+            "link": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
+            "published": "2026-12-08T22:58:28+00:00"
+          },
           {
             "title": "High-traffic toll plazas to get priority for barrierless tolling",
             "link": "https://timesofindia.indiatimes.com/india/high-traffic-toll-plazas-to-get-priority-for-barrierless-tolling/articleshow/136576189.cms",
@@ -81,27 +102,6 @@
             "source": "Times of India",
             "summary": "",
             "published": "2026-12-09T03:45:00+05:30"
-          },
-          {
-            "title": "Rape-murder convict, condemned to jail till death, set free by Supreme Court",
-            "link": "https://timesofindia.indiatimes.com/india/rape-murder-convict-condemned-to-jail-till-death-set-free-by-supreme-court/articleshow/136574001.cms",
-            "source": "Times of India",
-            "summary": "After over a decade of imprisonment, the Supreme Court has acquitted a man in a rape-cum-murder case. The court highlighted multiple loopholes in the prosecution's case, including potential DNA tampering. The young victim went missing in 2010, and her body was found soon after. Convicted in 2015, the man's life sentence was upheld by the High Court in 2021.",
-            "published": "2026-12-09T03:17:04+05:30"
-          },
-          {
-            "title": "What we know about New York subway killing of chef Liang Jie Cai",
-            "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-            "published": "2026-12-08T21:42:10+00:00"
-          },
-          {
-            "title": "Saudi Coalition Says It Intercepted 2 Houthi Missiles Fired At Riyadh",
-            "link": "https://www.ndtv.com/world-news/saudi-coalition-says-intercepted-2-houthi-missiles-fired-at-riyadh-12436948#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The Saudi-led coalition fighting Yemen's Houthis said it had intercepted two missiles fired at Riyadh, hours after the group threatened on Tuesday to strike a prominent landmark there.",
-            "published": "2026-12-09T03:10:47+05:30"
           }
         ],
         "India": [
@@ -176,21 +176,35 @@
             "published": "2026-12-09T03:03:57+05:30"
           },
           {
+            "title": "Four Nipah deaths confirmed in Telangana, surveillance stepped up",
+            "link": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
+            "source": "The Hindu",
+            "summary": "Telangana Government has established a State-level 24×7 Control Room for public health preparedness, emergency response and coordination. Citizens can call 7330733166 for information and sharing concerns.",
+            "published": "2026-12-09T02:57:05+05:30"
+          },
+          {
             "title": "Path cleared for trial court proceedings in Herald case",
             "link": "https://timesofindia.indiatimes.com/india/path-cleared-for-trial-court-proceedings-in-herald-case/articleshow/136573724.cms",
             "source": "Times of India",
             "summary": "Delhi High Court has permitted Subramanian Swamy to withdraw his plea against the Gandhi family. This withdrawal paves the way for trial court proceedings to resume after a lengthy delay. Swamy had sought to present certain evidence in the National Herald case, which was previously denied by the trial court. The trial court had stated that the evidence application would be considered later.",
             "published": "2026-12-09T02:53:35+05:30"
-          },
-          {
-            "title": "Kalyan Banerjee meets Rahul Gandhi, lauds his fight against BJP",
-            "link": "https://www.thehindu.com/news/national/kalyan-banerjee-meets-rahul-gandhi-lauds-his-fight-against-bjp/article71792528.ece",
-            "source": "The Hindu",
-            "summary": "“I am with the Trinamool and will continue to do so till Didi (Mamata Banerjee) wants,” the veteran MP told media persons after the meeting",
-            "published": "2026-12-09T02:50:52+05:30"
           }
         ],
         "World": [
+          {
+            "title": "What we know about New York subway killing of chef Liang Jie Cai",
+            "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+            "published": "2026-12-08T23:10:52+00:00"
+          },
+          {
+            "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
+            "link": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
+            "published": "2026-12-08T22:58:28+00:00"
+          },
           {
             "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
             "link": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss",
@@ -211,13 +225,6 @@
             "source": "Al Jazeera",
             "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
             "published": "2026-12-08T22:18:21+00:00"
-          },
-          {
-            "title": "What we know about New York subway killing of chef Liang Jie Cai",
-            "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-            "published": "2026-12-08T21:42:10+00:00"
           },
           {
             "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
@@ -267,13 +274,6 @@
             "source": "Al Jazeera",
             "summary": "The president of the Jewish Students&#039; Union of Germany, disrupted the vote to elect the state premier of Saxony-Anhalt.",
             "published": "2026-12-08T20:20:39+00:00"
-          },
-          {
-            "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
-            "link": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Mamdani proposes tax hikes on millionaires and businesses to fund universal childcare and free buses in New York City.",
-            "published": "2026-12-08T19:51:10+00:00"
           }
         ],
         "Business": [
@@ -450,6 +450,13 @@
         ],
         "Technology": [
           {
+            "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+            "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Technology",
+            "summary": "Families of two teenagers want more awareness of what young people may face if they treat AI as a friend.",
+            "published": "2026-12-08T23:21:10+00:00"
+          },
+          {
             "title": "Tech Life",
             "link": "https://www.bbc.co.uk/sounds/play/w3ct8jyz?at_medium=RSS&at_campaign=rss",
             "source": "BBC Technology",
@@ -525,13 +532,6 @@
             "source": "Gadgets 360",
             "summary": "After months of anticipation, Once More is set to land on OTT soon. The film was released in theatres on August 28 and reportedly earned approximately Rs. 3.14 crore at the box office. The 2026 Tamil-language romantic musical is written and directed by debutant Vignesh Srikanth. Produced by Million Dollar Studios, the film stars Arjun Das and Aditi Shankar in the lead roles. It also features S. Danushan and Sona…",
             "published": "2026-12-08T17:04:55+05:30"
-          },
-          {
-            "title": "Portronics Beem 590 Projector Launched in India With Android 12, Built in 5W Speaker: Price, Specifications",
-            "link": "https://www.gadgets360.com/tv/news/portronics-beem-590-projector-price-in-india-launch-specifications-features-12434383",
-            "source": "Gadgets 360",
-            "summary": "Portronics has launched a new smart LED projector called the Beam 590. The brand claims its new projector manages 6,000 lumens of brightness and offers a 1080p resolution. It is powered by Android 12 and also comes with several built-in OTT apps. The device also comes equipped with Bluetooth and Wi-Fi.",
-            "published": "2026-12-08T17:01:45+05:30"
           }
         ],
         "Entertainment": [
@@ -634,11 +634,25 @@
             "published": "2026-12-09T12:56:03+05:30"
           },
           {
-            "title": "तनाव गहराया: अफगानिस्तान का पाकिस्तान पर पलटवार, बलूचिस्तान में आईएसआई के ठिकाने पर हमले का दावा",
+            "title": "बुड़ैल जेल में हुनर से बदलाव की कोशिश: मिट्टी की मूर्तियों से नया जीवन संवारने की कोशिश, नई राह पकड़ने की आस",
+            "link": "https://www.amarujala.com/chandigarh/attempts-to-transform-burail-jail-through-skill-clay-sculptures-to-create-a-new-life-2026-12-09",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-09T03:24:13+05:30"
+          },
+          {
+            "title": "अफगानिस्तान का पाकिस्तान पर पलटवार: बलूचिस्तान में आईएसआई के ठिकाने को बनाया निशाना, कई सैनिकों की मौत का दावा",
             "link": "https://www.amarujala.com/world/afghanistan-retaliate-against-pakistan-air-strike-target-isi-2026-12-09",
             "source": "Amar Ujala",
             "summary": "",
             "published": "2026-12-09T03:23:05+05:30"
+          },
+          {
+            "title": "अंतरिक्ष: तारों की हलचल बताएगी कहां छिपी है दूसरी धरती, देवस्थल की दूरबीन में लगेगा अत्याधुनिक स्पेक्ट्रोग्राफ",
+            "link": "https://www.amarujala.com/uttarakhand/nainital/space-stellar-movements-will-reveal-where-another-earth-is-hidden-2026-12-09",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-09T03:12:38+05:30"
           },
           {
             "title": "दिल्ली: भारत-अमेरिका रक्षा सौदे के नाम पर 150 करोड़ रुपये से अधिक की ठगी, मास्टरमाइंड समेत दो आरोपी गिरफ्तार",
@@ -695,20 +709,6 @@
             "source": "Oneindia Hindi",
             "summary": "",
             "published": "2026-12-08T22:29:16+05:30"
-          },
-          {
-            "title": "26/11 Mumbai Attack: हाफिज सईद, लखवी समेत कौन-कौन 7 भगोड़ा घोषित हुए? भारत-PAK के अखबारों में छपेंगे चेहरे!",
-            "link": "https://hindi.oneindia.com/news/india/26-11-mumbai-attack-hafiz-saeed-zakiur-rehman-lakhvi-among-7-declared-fugitives-news-hindi-1700547.html",
-            "source": "Oneindia Hindi",
-            "summary": "",
-            "published": "2026-12-08T22:15:23+05:30"
-          },
-          {
-            "title": "Lawrence Bishnoi के पिता का निधन, क्यों वापस ली कस्टडी पैरोल? भाई भी जेल में, कब-कहां और कौन देगा मुखाग्नि?",
-            "link": "https://hindi.oneindia.com/news/india/lawrence-bishnoi-father-death-reason-why-was-custody-parole-withdrawn-funeral-update-news-hindi-1700523.html",
-            "source": "Oneindia Hindi",
-            "summary": "",
-            "published": "2026-12-08T21:58:09+05:30"
           }
         ],
         "Entertainment": [
@@ -1072,88 +1072,88 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "ఆప్‌ పాలన ఒక శాపం",
-            "link": "https://www.sakshi.com/telugu-news/national/pm-modi-speech-during-sadbhavna-rally-moga-punjab-2982383",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-08T23:01:14+00:00"
-          },
-          {
-            "title": "డబ్ల్యూటీసీ ఫైనల్‌ లక్ష్యంగా...",
-            "link": "https://www.sakshi.com/telugu-news/sports/australias-first-test-against-new-zealand-starts-today-2982382",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-08T23:00:29+00:00"
-          },
-          {
-            "title": "ఫేవరెట్‌గా స్మృతి సేన",
-            "link": "https://www.sakshi.com/telugu-news/sports/test-match-between-indian-womens-cricket-team-vs-south-africa-begins-today",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-08T22:53:37+00:00"
-          },
-          {
-            "title": "సింధు... మళ్లీ సాధించేనా!",
-            "link": "https://www.sakshi.com/telugu-news/sports/world-tour-finals-tournament-begins-today-2982380",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-08T22:50:05+00:00"
-          },
-          {
-            "title": "హైదరాబాద్‌ వన్డే జట్టు కెప్టెన్‌గా తిలక్‌ వర్మ",
-            "link": "https://www.sakshi.com/telugu-news/sports/tilak-varma-named-captain-hyderabad-odi-team-2982379",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-08T22:47:17+00:00"
-          },
-          {
-            "title": "..",
-            "link": "https://www.sakshi.com/web-stories/astrology/rasi-phalalu-daily-horoscope-09-12-2026-telugu-2982378",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-08T22:46:57+00:00"
-          },
-          {
-            "title": "‘క్రమశిక్షణ తప్పవద్దు’",
-            "link": "https://www.sakshi.com/telugu-news/sports/amit-shahs-suggestion-vaibhav-suryavanshi-2982377",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-08T22:44:31+00:00"
-          },
-          {
-            "title": "ఈ రాశి వారికి అదనపు ఆదాయం కలుగుతుంది",
-            "link": "https://www.sakshi.com/telugu-news/astrology/rasi-phalalu-daily-horoscope-09-12-2026-telugu-2982376",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-08T22:44:27+00:00"
-          },
-          {
-            "title": "Cartoons News, Headlines, Breaking News, Articles1 - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MaldvckwyX1EzRW9hc3I2UWplOTRNaEl4NnFITk1VT09IMjJpdFlBYngyZE9oVklSM2oxV2diaXJZbUh1R3haRUgwVFVGN3pBZThKa3lGN0NRZw?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-08T22:42:56+00:00"
-          },
-          {
-            "title": "రెండేళ్లలో 1000 క్రీడా అకాడమీలు",
-            "link": "https://www.sakshi.com/telugu-news/sports/1000-sports-academies-two-years-says-mansukh-mandaviya-2982375",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-08T22:42:46+00:00"
-          },
-          {
-            "title": "ఆటలో ఎదిగి..",
-            "link": "https://www.sakshi.com/telugu-news/family/national-javelin-championships-kalyani-secures-22nd-place-2982374",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-08T22:41:51+00:00"
-          },
-          {
             "title": "వచ్చేస్తోంది ఈనాడు క్రికెట్‌ - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53RnRVLWkydmcyY09zSXlxYWsyQnV6LVU5ZU5FTGdOd3hMTmxfckFNQW5YejJFa0pvRWxXNmxYM3BMQ0JIWU9RckY3aUwxUlgwQ1Jubml3b1JIbmFMd1hvS19CRHVJVlVXY1c0QThUeVlRUTBSTFBROGlB?oc=5",
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-08T22:11:23+00:00"
+          },
+          {
+            "title": "ముంబయిలో ముగించారు - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rU1FlNi02ZXBMZm1KMHJld2V0TkdhOGRtRTdmSVJ5WGlBVFRvWGJjZ2pmNWlmWGFPUnBZV0NiZGY3dzc3UU9oak0wSjB1dENtb3p6RzljZzJBTXcxeXlRUnExWlh5RWFKbEw4UWdEYWVRUdIBckFVX3lxTE5rU1FlNi02ZXBMZm1KMHJld2V0TkdhOGRtRTdmSVJ5WGlBVFRvWGJjZ2pmNWlmWGFPUnBZV0NiZGY3dzc3UU9oak0wSjB1dENtb3p6RzljZzJBTXcxeXlRUnExWlh5RWFKbEw4UWdEYWVRUQ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T21:58:38+00:00"
+          },
+          {
+            "title": "ఏప్రిల్‌లో జాన్వీ లగ్‌ జా గలే? - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9sbFlUTjhBUXY2X0YyRjFPRnpoMldFaVl1M3ROVEJvdFBLcmFaQ3JVLXBXbjhNSU9VU0VVUHlDNDROZEVLM0hDbHA5US1zcjZnUFQ0cnVOZ0ZGZThrdHl6bEMzeVg0bWpvYjU3VGdCT0JyQdIBckFVX3lxTE9sbFlUTjhBUXY2X0YyRjFPRnpoMldFaVl1M3ROVEJvdFBLcmFaQ3JVLXBXbjhNSU9VU0VVUHlDNDROZEVLM0hDbHA5US1zcjZnUFQ0cnVOZ0ZGZThrdHl6bEMzeVg0bWpvYjU3VGdCT0JyQQ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T21:46:39+00:00"
+          },
+          {
+            "title": "Idupu Kayitham: నిర్మాతగా నా నమ్మకాన్ని నిలబెట్టే చిత్రమిది - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1lRd3hNNl9XNWRlYWdsTHhuR1dUMUZXZzVpTlFwa3NxRnhEdGpnTkFQR21IbThBR2pROVA3UTFGSHNUUWxubjVVOWwtZ1FxNkF3ZXBHVnJzY0ZmNVhuTzZGOXM0U3BnVTRBX1Y4U25ULUhHd1JXSVV6TWVyMFRISTl5bUY1YktQRGZWSWxvZ01jb1lCVFk1blRkY9IBmwFBVV95cUxQN1lRd3hNNl9XNWRlYWdsTHhuR1dUMUZXZzVpTlFwa3NxRnhEdGpnTkFQR21IbThBR2pROVA3UTFGSHNUUWxubjVVOWwtZ1FxNkF3ZXBHVnJzY0ZmNVhuTzZGOXM0U3BnVTRBX1Y4U25ULUhHd1JXSVV6TWVyMFRISTl5bUY1YktQRGZWSWxvZ01jb1lCVFk1blRkYw?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T21:27:48+00:00"
+          },
+          {
+            "title": "Gukesh: గుకేశ్‌ ఓటమి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLW11aE90Sk55R0c1b01YaE1kY3pUajNLdFVPVWdENnZLUzljTEdVVVZpUXYwYWhzcHc4YTNVN0FVdTJoWVJfVm13QU41SURTWkJ1UUlPYU1rYVRRcEQ1WTdVZjdsYUd0UGZtQ2pnU2hBSjY1LXZsQnlzcDZVbGxaOGlRRlpQY1ZaQlAwd0ZlT29EUkdNNk5JRWFhUFQwel9JWVJjY0txSTdJY2xMV2xPUGdxTXbSAbQBQVVfeXFMUC1tdWhPdEpOeUdHNW9NWGhNZGN6VGozS3RVT1VnRDZ2S1M5Y0xHVVVWaVF2MGFoc3B3OGEzVTdBVXUyaFlSX1Ztd0FONUlEU1pCdVFJT2FNa2FUUXBENVk3VWY3bGFHdFBmbUNqZ1NoQUo2NS12bEJ5c3A2VWxsWjhpUUZaUGNWWkJQMHdGZU9vRFJHTTZOSUVhYVBUMHpfSVlSY2NLcUk3SWNsTFdsT1BncU12?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T21:18:57+00:00"
+          },
+          {
+            "title": "హైదరాబాద్‌ సారథిగా తిలక్‌ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5xQjhBT0EtMmhxUHcxb1gtSzhod0dvZTFteklPajZEdmhQNWlyaFdkQ29OVm51VkxtVFdDTHZ0TnoxdDdlSjd3NTBvYTJfNDgtTy1HUlg0RnBUcVZEYWltZWtWQ0puNDRDRVR3V25nSHdHQdIBckFVX3lxTE5xQjhBT0EtMmhxUHcxb1gtSzhod0dvZTFteklPajZEdmhQNWlyaFdkQ29OVm51VkxtVFdDTHZ0TnoxdDdlSjd3NTBvYTJfNDgtTy1HUlg0RnBUcVZEYWltZWtWQ0puNDRDRVR3V25nSHdHQQ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T21:16:10+00:00"
+          },
+          {
+            "title": "వెండి కోసం దిల్లీలో వృద్ధురాలి హత్య - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ZelVkRThpRnhTVDVtc1lFUGFBUzI4UTMtT1dsZ2ZEcDJOZEVxMkdTMUVhYnV1UU5JSUJDajdNbGxfX2VsQlZRUk5kaXJDU2tNR3M0NnpzN0VnbzZETTlVMWJSRHowZ2xVNUJjSkxIbmYtdXFvQ1dlMQ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T20:41:49+00:00"
+          },
+          {
+            "title": "WhatsApp Scam Alert: ఆన్‌లైన్‌ మోసాలకు చెక్‌.. వాట్సప్‌లో స్కామ్‌ అలర్ట్‌ ఫీచర్‌ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQWZuNG9FX3g2cFAtLUNVbTdiand0WDhubU5LRGtHampSQnNJWjdDdDFZbDNVTEVvMFU3RUoxZkQ2VTRwZ1o2RFBfOFJLTXV5Zm9wWFh5WXVZLUZjbF83V0pVWDZhZzRRRDNmaDA5RHo0NmN5bDFaUG5wcWRCU2NxdVZTUnRnbWNJMmVNQzk2S0plWHJrcjA2aTMtR0JxVW1xcDMyWHZUd9IBpwFBVV95cUxNQWZuNG9FX3g2cFAtLUNVbTdiand0WDhubU5LRGtHampSQnNJWjdDdDFZbDNVTEVvMFU3RUoxZkQ2VTRwZ1o2RFBfOFJLTXV5Zm9wWFh5WXVZLUZjbF83V0pVWDZhZzRRRDNmaDA5RHo0NmN5bDFaUG5wcWRCU2NxdVZTUnRnbWNJMmVNQzk2S0plWHJrcjA2aTMtR0JxVW1xcDMyWHZUdw?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T19:28:00+00:00"
+          },
+          {
+            "title": "అక్షర క్రమంపై పట్టు... మార్కులకు వరం - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8zMThWMnZTVGw4RGZLelluTy0wcG8tTk5TRVJGV0R6eWtoQi1kS3BISlBwQ2Rla052azdnM01vQk82aFpUd2o3Q1RLVmZ5MkdNZExnTjAzTWVwcnIydk9mY1hjdzEwRlNrY196T1VsYVZsNEo0Qkd3TnpR0gF6QVVfeXFMTzMxOFYydlNUbDhEZkt6WW5PLTBwby1OTlNFUkZXRHp5a2hCLWRLcEhKUHBDZGVrTnZrN2czTW9CTzZoWlR3ajdDVEtWZnkyR01kTGdOMDNNZXBycjJ2T2ZjWGN3MTBGU2tjX3pPVWxhVmw0SjRCR3dOelE?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T19:00:37+00:00"
+          },
+          {
+            "title": "Amit Shah on Rahul: నేనేమైనా రాహుల్‌ గాంధీనా: అమిత్‌ షా - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZXVBTmYtU3lva3ZqbVZ1Tk5CU2V1WjI2Sm0zYTdaaWRnS3Q5Z0g1UGhvUmRwOFFleVhvSHVNQUJoYk02R2poSkRQQXZnbGhtdUlNM0h1TVBaMzhYdGt4VTM2YXhac1pnM1cwVXlvbXRZaUdMLXoyVHpHdVduVWozWkJNRno3RjFlV0xKdmFDdUdlWkhkeTdwTUpqcWs5d2c2WVp1QlJwSGpHOWxLa1cxemdzSnJtRHYxWjNoZXZ30gG-AUFVX3lxTFBldUFOZi1TeW9rdmptVnVOTkJTZXVaMjZKbTNhN1ppZGdLdDlnSDVQaG9SZHA4UWV5WG9IdU1BQmhiTTZHamhKRFBBdmdsaG11SU0zSHVNUFozOFh0a3hVMzZheFpzWmczVzBVeW9tdFlpR0wtejJUekd1V25VajNaQk1GejdGMWVXTEp2YUN1R2VaSGR5N3BNSmpxazl3ZzZZWnVCUnBIakc5bEtrVzF6Z3NKcm1EdjFaM2hldnc?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T19:00:00+00:00"
+          },
+          {
+            "title": "సంప్రదాయ చేతి వృత్తులకు విశ్వకర్మ చేయూత - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGaENROVNPbm9RX3BJYzZlTDdJOFJWSWY1Qzh5dFRLaXdYWjdYY253OHpON3JjNTBZdnNQa01JWFU3TTFXdkVFYmU4OGs4Sk5PX1dmQ0plbTZRSVZ4TFlOQmd1elZtTHJYdkMxYWJsRklNbzh3WUYzQ19R0gF6QVVfeXFMUEZoQ1E5U09ub1FfcEljNmVMN0k4UlZJZjVDOHl0VEtpd1haN1hjbnc4ek43cmM1MFl2c1BrTUlYVTdNMVd2RUViZTg4azhKTk9fV2ZDSmVtNlFJVnhMWU5CZ3V6Vm1Mclh2QzFhYmxGSU1vOHdZRjNDX1E?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T18:59:42+00:00"
+          },
+          {
+            "title": "కరెంట్‌ అఫైర్స్‌ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5uak1KNzc5QWJzOEUyWjhjeXpMM18zRDRLQ1Q4VnloUm1zWS1vTmFMVmhXLU5NY0F1aGhKZ2dZWlh3ZVZqS2t6ZVE4NEVXV0l6bnlnRUc1RE5jRnlQSml3V0lQOVdxYl93VXBfeld3NHBsVEVfeEowemlR0gF6QVVfeXFMTm5qTUo3NzlBYnM4RTJaOGN5ekwzXzNENEtDVDhWeWhSbXNZLW9OYUxWaFctTk1jQXVoaEpnZ1laWHdlVmpLa3plUTg0RVdXSXpueWdFRzVETmNGeVBKaXdXSVA5V3FiX3dVcF96V3c0cGxURV94SjB6aVE?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T18:56:49+00:00"
           }
         ],
         "Entertainment": [
@@ -1426,88 +1426,88 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "ক্রেডিট বা ডেবিট কার্ডে আন্তর্জাতিক লেনদেনে ৩০০ ডলারের সীমা কোথায়?",
-            "link": "https://www.bbc.com/bengali/articles/cvj6lpkkky71o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "মাঝনদীতে নৌকাডুবি বিহারে! মৃত্যু ছয় নাবালক-সহ অন্তত ন’জনের, আর্থিক সাহায্যের ঘোষণা মুখ্যমন্ত্রীর - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNX3RmMERSQ1Vlckk1cXUxNFZiVDY5eVpYQndnbWpWLUdrdklqX3prcmpoNWNkbEZMMEtYb1dkdmx3RWRTeWU1YXAwQjhud2dxNk5NbHJyRGZoMUdGLTNKMi01a0pPRUNiWDdBY042VkJFd1NCYkFlenVVMTlvdlQ3THRsMUNvWXc0dTRTQ1RwcHl1QXk1R1ZUM1hlX0zSAZwBQVVfeXFMTV90ZjBEUkNVZXJJNXF1MTRWYlQ2OXlaWEJ3Z21qVi1Ha3ZJal96a3JqaDVjZGxGTDBLWG9XZHZsd0VkU3llNWFwMEI4bndncTZOTWxyckRmaDFHRi0zSjItNWtKT0VDYlg3QWNONlZCRXdTQmJBZXp1VTE5b3ZUN0x0bDFDb1l3NHU0U0NUcHB5dUF5NUdWVDNYZV9M?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-08T12:01:56+00:00"
+            "published": "2026-12-08T19:05:05+00:00"
           },
           {
-            "title": "ভারতে বিমানের জ্বালানি খরচ ১৭ শতাংশ কমলেও টিকিটের দাম কি কমবে?",
-            "link": "https://www.bbc.com/bengali/articles/cqe87jkz868no?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "ইন্দোনেশিয়ার পাপুয়ার বিদ্রোহীদের মদতে গোষ্ঠীহিংসা, নিহত ৬০! বিমান-অভিযানে উদ্ধার সাড়ে তিন হাজারের বেশি মানুষ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZE1GUklIRmViV1dvU2V4R2VEYy1BMWtkN043MGpuRmxHOUFMUnJTcUZEN3hrdVBqY1FPRWIwZUphYUh6RV9sYWdodmh4V0pYMU51RVpQek1QY0RNXzNZd1dCMHVUUDYzZ2J6UmNTUU01WHF4eWtKTGtjNkFWaVB4UXJSeEFRRDFjSHlUTXBFcFNhNzRoNzBXMUxsT3Z3MmpnMXUyMEtmd0ZyN2VMSXFhNjJmaG43MGNacXktR3NDcFRrZVkxcUdz0gHMAUFVX3lxTFBYSEtzNWh4YTVYZ0pONks4SUxGU0NuazlPUUhNekYtZmE2SUh3dlZPVHU3M0N2YnFlbkdrNGo0RDNwQ3RDMU9mdEthc1g1czAzVmdfa2xfbWQxZFVOQmt6OGpleHNVX2NwY0dOZWItcENoYnlLN2dlaFo3VzE1MXV6a3lFNW5QTTZsS25JR1lRZFJobXV5b09IdXFyUjQ0YzZ4dy1DQ3Fwb2x4NU1lRUxWSThVVmN2SnRmMnhZdW1heDluNFZYWHItYTQ5cA?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-08T10:04:34+00:00"
+            "published": "2026-12-08T18:54:27+00:00"
           },
           {
-            "title": "আড়াই বছরে শেখ হাসিনা একবারও প্রকাশ্যে এলেন না কেন?",
-            "link": "https://www.bbc.com/bengali/articles/cqn0d8k1y681o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "সপ্তাহান্তে কলকাতা-সহ গোটা রাজ্যেই বৃষ্টির সম্ভাবনা! জেলায় জেলায় থাকবে কুয়াশার দাপট - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSndNVnlxVGluUU1LOUxyM3pnSF9vX0prbjRsYTI0TlFxY2VQcEYzd3BRdE1pcVFJVmJCTXFxOUJrVXNEMUtCVzVBTUtmZjdOOFJ4MGVndFgxNHVVMEpyU1AtR1J4V3YwTGVMUjVHb2kxVWlnX2t6YVcwUElLVnR2TTFjeHVyYkpFR0d5N3hFOGlsdF9zdWl2YVRlbWhHbDZrX3doeGVTbFZ5T2ZfTmVIbkZBbU0yOHo4UDFmMGlzVDZ1UFJZaDJkcU9zTm0ycDBNX1hKVjhzNEpKcnM20gHcAUFVX3lxTE5Kd01WeXFUaW5RTUs5THIzemdIX29fSmtuNGxhMjROUXFjZVBwRjN3cFF0TWlxUUlWYkJNcXE5QmtVc0QxS0JXNUFNS2ZmN044UngwZWd0WDE0dVUwSnJTUC1HUnhXdjBMZUxSNUdvaTFVaWdfa3phVzBQSUtWdHZNMWN4dXJiSkVHR3k3eEU4aWx0X3N1aXZhVGVtaEdsNmtfd2h4ZVNsVnlPZl9OZUhuRkFtTTI4ejhQMWYwaXNUNnVQUlloMmRxT3NObTJwME1fWEpWOHM0SkpyczY?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-08T05:20:13+00:00"
+            "published": "2026-12-08T17:58:19+00:00"
           },
           {
-            "title": "নতুন মহাকাশ টেলিস্কোপে তোলা মহাবিশ্বের প্রথম ছবি প্রকাশ করলো নাসা",
-            "link": "https://www.bbc.com/bengali/articles/cry8613l24w1o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "অভিনয়ে দুর্বলতা ঢাকতে শ্রবণশক্তির সমস্যার অজুহাত দিচ্ছেন ইব্রাহিম? ওরির বিস্ফোরক দাবিতে বিতর্ক - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQWptNmNkSlZ5eUtlMEtFNlFjUnhHZjdVYjhudlJaU2VCQWVvT2ZrRkFrYk01UG0wOTRrbFYteTBlYW9kTG1MaVF1MXVKRnhBMjZrMVZnVTNzZW5HU04wQmJDN2ZOeVJweHlSYjQyMy1laEVwaV9ObXhHaEp4UkdGMFJ3SjhNN1d2RjRFRkUzTXFVSzQ5eUd3WW5IZldOUUNVdl9EcW9KR2dUWTdIODlfQWNhcDh2UjEyMFozT05LVFJNQXlyX2F1V0ZaV3o0UGQ40gHQAUFVX3lxTFBBam02Y2RKVnl5S2UwS0U2UWNSeEdmN1ViOG52UlpTZUJBZW9PZmtGQWtiTTVQbTA5NGtsVi15MGVhb2RMbUxpUXUxdUpGeEEyNmsxVmdVM3NlbkdTTjBCYkM3Zk55UnB4eVJiNDIzLWVoRXBpX05teEdoSnhSR0YwUndKOE03V3ZGNEVGRTNNcVVLNDl5R3dZbkhmV05RQ1V2X0Rxb0pHZ1RZN0g4OV9BY2FwOHZSMTIwWjNPTktUUk1BeXJfYXVXRlpXejRQZDg?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-08T03:23:03+00:00"
+            "published": "2026-12-08T15:35:20+00:00"
           },
           {
-            "title": "পত্রিকা: 'জিম্মি রেখে স্বতন্ত্র আঞ্চলিক পরিষদ দাবি কেএনএফের'",
-            "link": "https://www.bbc.com/bengali/articles/c6jd78mx5z2mo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "থাইরয়েড গ্রন্থিকে সক্রিয় রাখতে প্রয়োজন ৯টি পুষ্টিকর উপাদান, কোনটির জন্য কী কী খাবেন - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWlkemRNM1pXaktlOEplV3RVcFAtZkVma2tiSVdXNGZpVVJiOW9GcTRHUThranIwSVlfTFJpXzVmN2F4TkhkVS15TWoxMUJMSVJnZEpMWm4ta1FQblcwQjdENUJVVWFqajlBTzZaeDlIbWNGTzRtUW1nMTFYMHZvb3NvN0hSanhoY1VCVVlYRVZGS3RnTzhWQWRFRVZmb280WU5wZXlNRHlZUdIBrwFBVV95cUxPbndGczg2OXY4QU5fX01MNFNENG5yUWhCZnZ4bVF5MndZeldEb0lhZk1pUmhNUmIxQkU5QnpLN1VEOGZNUlp2M2hUa1pES1VYQVQtWVJPVmF4SjgxeVdOakJuenRVN1dHQm1SUzloRll6UG83eTZVTEZENWtlX0R2cWtMbUxfMGJnOG0xaGFISzdTb1hyUU1pa1RMR3N0bjRMZVo4dTNOME12S21ZRm9z?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-08T02:39:48+00:00"
+            "published": "2026-12-08T14:22:14+00:00"
           },
           {
-            "title": "ইনফ্লুয়েঞ্জা ভ্যাকসিন কী? চিকিৎসকেরা কেন টিকা নেওয়ার পরামর্শ দেন?",
-            "link": "https://www.bbc.com/bengali/articles/ck5y1q2e9ny3o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "রাগি মল্ট থেকে হট কোকো, শীতে শরীর উষ্ণ রাখবে ৫ পানীয়, চা-কফির বদলে খেলে লিভারও ভাল থাকবে - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNjFGcEVnUWs2TWJJUmhpODBESnRiRHA3TXpwTXdiOW5KVlhVWHhtdEJGNFhiVDRURDdPdDV5RXZsWDhwZTByQ2pJQk1FcjZ6QUEzVkJXWkNPR29EQzJORUpPOXpMdVJCTkpUUlA0Y0FIdUFVZ0gyTXhFa2RGSUhRXzlBMTNwbFZFY2VERW8tU0VRN0FwUW9EcVU3SHdpWlFDRjB1UXZFYjR4OUszUVN3WGV5aU96blJYdkVLakV4WmMyQmQxdW45TjUtbXZmTS1aNm4teVFocE1BRlVpU2NtX9IB4AFBVV95cUxPNjFGcEVnUWs2TWJJUmhpODBESnRiRHA3TXpwTXdiOW5KVlhVWHhtdEJGNFhiVDRURDdPdDV5RXZsWDhwZTByQ2pJQk1FcjZ6QUEzVkJXWkNPR29EQzJORUpPOXpMdVJCTkpUUlA0Y0FIdUFVZ0gyTXhFa2RGSUhRXzlBMTNwbFZFY2VERW8tU0VRN0FwUW9EcVU3SHdpWlFDRjB1UXZFYjR4OUszUVN3WGV5aU96blJYdkVLakV4WmMyQmQxdW45TjUtbXZmTS1aNm4teVFocE1BRlVpU2NtXw?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-08T02:01:53+00:00"
+            "published": "2026-12-08T13:49:08+00:00"
           },
           {
-            "title": "কেএনএফ-এর সাথে আলোচনা কীভাবে হচ্ছে, কী জানা যাচ্ছে",
-            "link": "https://www.bbc.com/bengali/articles/cqe9kmdy7zgxo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "২০ হাজার পুণ্যার্থীর থাকার ব্যবস্থা, পাঁচটি ‘হোল্ডিং জ়োন’, গঙ্গাসাগর মেলার আগে সাজছে বাবুঘাট - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1Z2VVFNbENzaF80QlpyV0gxRGtRbk02QmtaMklyYVNOb3pqWkRMSE4yc2RsOWltRnREZWwwR01JdXF3dFhrVGthU3BsYUsyNWJfRTNZc1liUGN1NUJtbzItU2phUVd4ZDNoYzFycDJzOHBDcGNDVTI1V21EenQwdkd4dWFDUnYxVGdmaGd0d1MxQ0JoaEYwWFlCRDNMOFBPZVZmTnVFcU5DdlBwcHc?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-07T10:44:45+00:00"
+            "published": "2026-12-08T13:31:00+00:00"
           },
           {
-            "title": "শেখ হাসিনার দেশে ফেরার প্রশ্নে ভারতের সাথে সমঝোতায় যেতে চায় না বিএনপি সরকার",
-            "link": "https://www.bbc.com/bengali/articles/cq8j4x44lmp1o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজ জন্মদিন হলে ( ০৯ ডিসেম্বর ২০২৬ ) - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1DMDJaRjEzQ2s5X0lPSF9CMzhLUU5rVEgxMk5nZ1FvUjJhcXlPdjJHUC0yWTExd1VFWW1sRl9mRnU3d0I3b2R4NDN6dXpuTEhYVVVMcmhuYUlmV0tvLXM0cl9GSVhoYk9POG5SV0NKYmFHX3k0dl9ZTdIBfkFVX3lxTE9BemZMaldheXNISzJEWWRMbjk0UXdKVUw5anZXOFByX25IMU45ZTZfMktzYTJvczBBMnFxWXpiNXRBbWJMSWpkX3pTb1VFLVdWOVF6aWxoMlZiR3N1YVEwV3pZNG9MQjJ1bm5DR1ZlSzhEMFlNWWRWeW9wUVB1QQ?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-07T05:35:13+00:00"
+            "published": "2026-12-08T12:44:54+00:00"
           },
           {
-            "title": "কেএনএফ যেভাবে বারবার আলোচনায় এসেছে",
-            "link": "https://www.bbc.com/bengali/articles/c9gkl2r543vgo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আপনার আজকের দিন- ০৯ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObXZwZHZRZUt4T2RxZ0xYR1NkaHgwemN3RTRYQi1QbVdHTXNfdERXTF9ZWWdoTzBJTVNMeHQ2ZWNsTG5pUG1NSjhmMnA4YUJKbW5IQlBlblh1OF9udGVUZ2pIM3ZwUjBJTTJ4aXZoYXFCdkh1VmxYeF9mSS1QcW1MVDRobVpUTzNDM3lQWm9tY3ZFd01iazBQSHpsUVMzdlMwdjRkYldxa0sybTNJRzlFUTNENENlbVMtWmV3TtIBwgFBVV95cUxPQVM3YWx5YU9PallSd2NMeGxfWklGQ0pIaGtlRTNXSHczV3hxSzZQY1dVQmphSWhiQ0YyWmtYbzJlZmhxN2dSdFBKSm9YeF95V2tBc1lyV3l1ZVNxaHFBYW5lQWZJODVXeWw4RDd4NVYtSmxNcm5HZGF5eWprUGpISU9HV00weXd4LXQwc3BJM01JME93akNYa3lFU1BFUjJzdzdYMy02MmR6ekVDbk5IR1FMaXZHZWdicUw1Q2NpQVRsUQ?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-06T06:25:58+00:00"
+            "published": "2026-12-08T12:35:26+00:00"
           },
           {
-            "title": "ওয়ারেন বাফেটের বিনিয়োগ কৌশল কি বাংলাদেশের শেয়ারবাজারে কাজ করবে?",
-            "link": "https://www.bbc.com/bengali/articles/cwg5rg9z2qd6o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মীন রাশি- ০৯ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTERodnUtNXpxR1RZWGloaEozSnQ0Tl9EUHgzSWdZZHpSTWZyUnVsM0NoWDlWUHQxWTFsNzhHa295T3N6Ukc0VlgwaUFDQjZJMW5GaVZXN0VGVmVkc1lhUHhxQTY1N2dacF93d1RhQldCY3JLWUplWlVfOHp0SHpWQkFkUUJhRHBtYjlIbTJUWUZsaUpMZ01HTWR0Nm10cWRwbkRaSGd6RmdjYlltRUHSAbMBQVVfeXFMTWYyXzluN1JOMEp4bF92Y0NsYVNaX0cySEx5cWtneEFzQU5JTEVETDVfMzhmeGM3VmJLOXhVXzVKMUVJQ25LLUVZT0ZFM1FOZkIzUnViVWEyNkdDWnVHZnNoQTFjTWxSQWNta05OWHBydFpjWVBaRGN3UmwtbzVrNkZMeXJLM2NLMXM4MG9tWFlLMEJhUWpDM2tBVEd0MC1oaE01bFZnRzFUdW9FOVk2QWEzRjA?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-05T01:50:44+00:00"
+            "published": "2026-12-08T12:34:45+00:00"
           },
           {
-            "title": "হঠাৎ 'কালেমা তাইয়্যেবা' প্রদর্শনের নির্দেশনা কেন দিলো বিএনপি সরকার?",
-            "link": "https://www.bbc.com/bengali/articles/c5pv97pxe1wko?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন কুম্ভ রাশি- ০৯ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSjJ2MjdZOS1tVDZDaHJ6N0NSTkpZOVBMakVVRXdpNFJkUkYyV1NmNmJ3cjdJNUFaT1FyQ0FrNlJwTUdUT1o2bXJ5MGR3WjZ6N2ZDek1EVEFGQUIzS1hHRE5ZbXV6TlVQOXIwNnhkSElIalIyaERZck82Y3gyZmw5aEtXR3dOMjExTC1vRmFhbHdqeElSSnFuazRhMHdhS2trSWNvODlEWmVBUjNSYnFXYUtR0gG3AUFVX3lxTE9MNTJTckJaV18xUmNQdldCWWxJR20wYkFOazY3a2tYa25RZmttXzVpdExkOEQ0OXRnLUpBR0Ftd1VRVFR6TUxpOFFQR0Q0eFloQzU3aHh4OV9oNVJQcU1jQkxQVUxJaVVYS0FRWUZFMzcwdW43dHJXa0x2WWxHSG9DS3Npd3lBSWhDUF9ZZGRjaG94ZllpZ09Jc0xvNHBmR1piXzVnOWduU0hLSWRRWi01V2RYbHoyNA?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-04T10:34:21+00:00"
+            "published": "2026-12-08T12:33:28+00:00"
           },
           {
-            "title": "রিজাল আল-ফজর: আলজেরিয়া থেকে মুসলিম বিশ্বে দ্রুত ছড়িয়ে পড়া এই আন্দোলন কিছু দেশে কেন বিতর্কিত হয়ে উঠেছে?",
-            "link": "https://www.bbc.com/bengali/articles/cq1md7974n27o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মকর রাশি- ০৯ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOE9nMDY0VlE5LS05eGJYb3Rxbk1LTlBEZ0hBbWhZcjg2Z3dWNlpSVlFNV1JQOU9ZZEc5eUdVLTZVSjFMZTJ3Vk5PelZRbWdDam1weW1qVUN6ZGoyOUZLTklHVUhDcU0tZ1hHcjZSTXVtcF93bGN6U2hac0pvN3hTdHhwTkNxODVQWmdweWViSlQ3aXZGTWZhNWlyNFd0NG5ra1JvVTVmVDVqREdEWGtIQU5sONIBuAFBVV95cUxQejludzFIb0xMNGRUWFBMQlktempKd1V3ZUUxNzhWaGhfaXhISGJSeHcwMGhRc01Sc1V6NllqSmIybTR5NlBLV3hCU2hvS1BLeDNYT2VTVFhrd1VfMGdyeDRhODd5S3NfZ3E0Z0ZiN3l4bF9zb3JlYTNfV3dCUkQ0QWpsZ0VOT19EZENqeU45b2JYbDdPUzRGU3pEeFNTT3FZQjI5alctSFBFbnUyaDhBZjl3QjR4aHBN?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-03T10:37:09+00:00"
+            "published": "2026-12-08T12:32:11+00:00"
           }
         ]
       }
