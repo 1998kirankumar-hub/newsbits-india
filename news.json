@@ -1,23 +1,79 @@
 {
-  "updated_at": "2026-12-08T01:01:24.046595+00:00",
+  "updated_at": "2026-12-08T01:31:07.648406+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
+            "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+            "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+            "published": "2026-12-08T01:09:29+00:00"
+          },
+          {
+            "title": "Indian IT stocks rally over 4% as Nvidia concerns trigger global fund rotation",
+            "link": "https://economictimes.indiatimes.com/markets/stocks/news/indian-it-stocks-rally-4-6-as-nvidia-concerns-trigger-global-fund-rotation/articleshow/136545119.cms",
+            "source": "Economic Times",
+            "summary": "Shares of India's software exporters rose significantly as investors moved funds from AI hardware to software services. The Nifty IT index increased by 4.62% amidst a sell-off in Taiwanese stocks. Nvidia's decision to review shipments has raised concerns about supply chain disruptions and earnings growth. Analysts indicate that the rally reflects stronger deal pipelines and improving demand in the sector.",
+            "published": "2026-12-08T06:36:51+05:30"
+          },
+          {
+            "title": "350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district",
+            "link": "https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
+            "source": "The Hindu",
+            "summary": "Toddy collection, sale and consumption temporarily banned; special isolation facilities also arranged at government hospitals",
+            "published": "2026-12-08T06:29:28+05:30"
+          },
+          {
+            "title": "Trump's Iran war in strategic limbo: US military still figuring what 'victory' means",
+            "link": "https://timesofindia.indiatimes.com/world/us/trumps-iran-war-in-strategic-limbo-us-military-still-figuring-what-victory-means/articleshow/136545074.cms",
+            "source": "Times of India",
+            "summary": "The US military is attempting to establish a clear definition of victory amid ongoing conflict with Iran. Uncertainty surrounding President Trump's strategy has raised concerns about the military's operational effectiveness. Recent intelligence assessments suggest that Iran believes it can endure the economic pressure imposed by the US. Diplomatic efforts have not yielded significant results, further complicating…",
+            "published": "2026-12-08T06:29:26+05:30"
+          },
+          {
+            "title": "Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
+            "link": "https://www.thehindu.com/news/national/karnataka/bill-to-regulate-use-of-government-premises-proposal-on-reversing-anti-conversion-act-likely-to-be-brought-before-congress-legislature-party/article71788762.ece",
+            "source": "The Hindu",
+            "summary": "There was discussion on the proposed Karnataka Regulation of Use of Government Premises and Public Property Bill and the proposal to reverse the Karnataka Protection of Right to Freedom of Religion Act, 2022",
+            "published": "2026-12-08T06:26:19+05:30"
+          },
+          {
+            "title": "Can Milestone Gears IPO deliver long-term growth for high-risk investors?",
+            "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-milestone-gears-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136545053.cms",
+            "source": "Economic Times",
+            "summary": "Milestone Gears plans to raise ₹800 crore through an IPO to repay debt and fund capital expenditures. The company's revenue increased to ₹728.1 crore, while net profit surged to ₹33.5 crore in FY26. Operating margins have improved, yet are still lower than industry peers. The company faces high client concentration, with top ten customers contributing over 90% of revenue.",
+            "published": "2026-12-08T06:25:46+05:30"
+          },
+          {
+            "title": "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
+            "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines/articleshow/136545039.cms",
+            "source": "Economic Times",
+            "summary": "Asian stocks fell for a third consecutive day as Nvidia's issues raised concerns about the artificial intelligence sector. Wall Street benchmarks also retreated, with Nvidia declining and Tesla dropping significantly after merger talks ended. Economic uncertainty remains high, especially with upcoming Federal Reserve decisions impacting market stability. Japan's economy contracted more than expected, and its…",
+            "published": "2026-12-08T06:25:15+05:30"
+          },
+          {
+            "title": "Delimitation bill ratified by 5 states; more to follow",
+            "link": "https://www.hindustantimes.com/india-news/delimitation-bill-ratified-by-5-states-more-to-follow-101796690670776.html",
+            "source": "Hindustan Times",
+            "summary": "At least 13 more states are expected to consider the bills this week. Maharashtra tabled its resolution on Monday and is expected to vote Tuesday.",
+            "published": "2026-12-08T06:23:05+05:30"
+          },
+          {
+            "title": "How Global Arms Sales Hit Record $766 Billion: All You Need To Know",
+            "link": "https://www.ndtv.com/world-news/how-global-arms-sales-hit-record-766-billion-all-you-need-to-know-12431884#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "The Stockholm International Peace Research Institute, or SIPRI, said the revenues of the 100 largest arms makers grew to $766 billion in 2025, the highest figure it has ever recorded, despite fears over supply-chain bottlenecks.",
+            "published": "2026-12-08T06:12:39+05:30"
+          },
+          {
             "title": "Beed farmer's first capsicum crop earns ₹19 lakh in sales; employs 40 women",
             "link": "https://timesofindia.indiatimes.com/life-style/people/a-postgraduate-farmer-in-drought-prone-beed-chose-farming-over-a-salaried-job-and-expanded-capsicum-cultivation-to-seven-acres-his-first-harvest-brought-in-rs-19-lakh-in-sales-and-work-for-around-40-village-women/articleshow/136518819.cms",
             "source": "Times of India",
             "summary": "Balasaheb Thorat, a postgraduate farmer from Dhakephal village in Beed, is cultivating capsicum on seven acres. He has installed solar-powered irrigation and uses drip irrigation to manage water effectively. His first harvest from the expanded cultivation generated approximately Rs 19 lakh in sales. The initiative has provided regular employment to around 40 women, positively impacting their households. Thorat's…",
             "published": "2026-12-08T06:02:00+05:30"
-          },
-          {
-            "title": "HDFC AMC raises Rs 1800 crore in select opportunities fund at first close",
-            "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-amc-raises-rs-1800-crore-in-select-opportunities-fund-at-first-close/articleshow/136544885.cms",
-            "source": "Economic Times",
-            "summary": "HDFC Asset Management Company has successfully secured over ₹1,800 crore for its Select Opportunities Fund, with plans to build a total corpus of ₹2,500 crore. Temasek leads this venture alongside contributions from HDFC Bank, reflecting significant institutional confidence. Targeting 40-60 scaling businesses with established product-market fit, the fund has already warehoused seven investments across diverse…",
-            "published": "2026-12-08T06:00:33+05:30"
           },
           {
             "title": "Kansas woman, 80, loses nearly $700k in 19 days; court revives suit vs banks",
@@ -46,65 +102,44 @@
             "source": "Times of India",
             "summary": "A medical professional engaged in paediatrics who runs a hospital and provides consultancy services, filed her income tax return for assessment year 2017-18 on October 29, 2017. She declared a total income of over Rs 44 lakh. Her return was selected for limited scrutiny to examine high-value cash deposits during the demonetisation period, from November 9 to December 30, 2016.",
             "published": "2026-12-08T05:50:00+05:30"
-          },
-          {
-            "title": "Higher bond yields open up fresh opportunities in fixed-income funds",
-            "link": "https://economictimes.indiatimes.com/markets/bonds/higher-bond-yields-open-up-fresh-opportunities-in-fixed-income-funds/articleshow/136544604.cms",
-            "source": "Economic Times",
-            "summary": "The rise in bond yields prompts investors to consider increasing allocations to fixed income strategies. Short- to medium-duration debt funds may help limit the effects of interest rate fluctuations. Experts suggest focusing on accrual-oriented strategies for steady income through interest payments. The RBI's rate hike cycle may be nearing an end, creating potential opportunities for investment.",
-            "published": "2026-12-08T05:42:08+05:30"
-          },
-          {
-            "title": "Carlsberg India eyes Rs 6,600-6,700 crore IPO launch next week; price band likely on Dec 9",
-            "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-likely-to-launch-700-million-ipo-next-week/articleshow/136544652.cms",
-            "source": "Economic Times",
-            "summary": "Carlsberg India is set to launch its $700 million IPO, with tentative dates planned between December 14 and 16. The IPO involves an offer for sale of 8.64 crore shares by promoter South Asian Breweries. Regulatory filings reveal a revenue decline due to changes in excise policies in Uttar Pradesh in FY26. However, revenue increased by 18.3% year-on-year in the first quarter of 2027.",
-            "published": "2026-12-08T05:40:50+05:30"
-          },
-          {
-            "title": "Heather Knight retires from professional cricket",
-            "link": "https://www.cricinfo.com/ci/content/story/1565993.html?ex_cid=OTC-RSS",
-            "source": "ESPN Cricinfo",
-            "summary": "Former England Women's captain confirms ends of playing career after final WBBL stint",
-            "published": "2026-12-08T00:10:36+00:00"
-          },
-          {
-            "title": "Rare Eloise doll with Harry Winston diamonds goes up for sale at up to $30k",
-            "link": "https://timesofindia.indiatimes.com/world/us/in-2000-a-rare-eloise-doll-wearing-real-harry-winston-diamonds-was-created-for-a-charity-auction-at-new-yorks-plaza-hotel-26-years-later-the-original-buyers-family-is-offering-it-for-up-to-30000/articleshow/136526824.cms",
-            "source": "Times of India",
-            "summary": "An exquisite Madame Alexander Eloise doll, treasured for 26 years, is set to go under the hammer at Bonhams starting December 7, 2026, with a remarkable estimated value of $30,000. This unique lot features chic fashion accessories and a signed edition of The Absolutely Essential Eloise. Initially crafted for a 2000 Make-A-Wish charity auction, this event aligns with the Plaza Hotel's anticipated four-year…",
-            "published": "2026-12-08T05:40:00+05:30"
-          },
-          {
-            "title": "Early investors, PEs pull out Rs 9,100 crore from new-age companies",
-            "link": "https://economictimes.indiatimes.com/markets/stocks/news/early-investors-pes-pull-out-rs-9100-crore-from-new-age-companies/articleshow/136544732.cms",
-            "source": "Economic Times",
-            "summary": "Several new-age companies have recently experienced significant block deals, totaling ₹9,100 crore. Investors, including private equity firms, have sold parts of their stakes for profits. Notable transactions involved companies such as One97 Communications, Lenskart Solutions, and Meesho. Early investors are cashing in on their investments, as stock prices have risen significantly. This selling activity is expected…",
-            "published": "2026-12-08T05:38:48+05:30"
-          },
-          {
-            "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-            "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-            "published": "2026-12-08T00:00:20+00:00"
-          },
-          {
-            "title": "Iran war live: Tehran wants a ‘real peace’ deal; missile downed over Riyadh",
-            "link": "https://www.aljazeera.com/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Iran&#039;s top diplomat calls for a deal that ensures &#039;real peace&#039; and warns the country is prepared to fight back hard.",
-            "published": "2026-12-08T00:00:00+00:00"
-          },
-          {
-            "title": "Instant loans mean little if borrowers can’t repay: RBI",
-            "link": "https://timesofindia.indiatimes.com/business/india-business/instant-loans-mean-little-if-borrowers-cant-repay-rbi/articleshow/136544572.cms",
-            "source": "Times of India",
-            "summary": "RBI deputy governor J Swaminathan highlighted the need for consumer protection amidst technological advancements in financial services. He pointed out that quick loan disbursal is not an achievement if repayment becomes challenging. Swaminathan expressed concerns regarding the potential risks for vulnerable borrowers from instant credit offerings. He also addressed regulatory challenges arising from AI acting on…",
-            "published": "2026-12-08T05:03:53+05:30"
           }
         ],
         "India": [
+          {
+            "title": "350 under surveillance after two suspected Nipah deaths in Telangana’s Jagtial district",
+            "link": "https://www.thehindu.com/news/national/telangana/350-under-surveillance-after-two-suspected-nipah-deaths-in-telanganas-jagtial-district/article71787315.ece",
+            "source": "The Hindu",
+            "summary": "Toddy collection, sale and consumption temporarily banned; special isolation facilities also arranged at government hospitals",
+            "published": "2026-12-08T06:29:28+05:30"
+          },
+          {
+            "title": "Trump's Iran war in strategic limbo: US military still figuring what 'victory' means",
+            "link": "https://timesofindia.indiatimes.com/world/us/trumps-iran-war-in-strategic-limbo-us-military-still-figuring-what-victory-means/articleshow/136545074.cms",
+            "source": "Times of India",
+            "summary": "The US military is attempting to establish a clear definition of victory amid ongoing conflict with Iran. Uncertainty surrounding President Trump's strategy has raised concerns about the military's operational effectiveness. Recent intelligence assessments suggest that Iran believes it can endure the economic pressure imposed by the US. Diplomatic efforts have not yielded significant results, further complicating…",
+            "published": "2026-12-08T06:29:26+05:30"
+          },
+          {
+            "title": "Bill to regulate use of government premises, proposal on reversing anti-conversion Act in Karnataka likely to be brought before Congress Legislature Party",
+            "link": "https://www.thehindu.com/news/national/karnataka/bill-to-regulate-use-of-government-premises-proposal-on-reversing-anti-conversion-act-likely-to-be-brought-before-congress-legislature-party/article71788762.ece",
+            "source": "The Hindu",
+            "summary": "There was discussion on the proposed Karnataka Regulation of Use of Government Premises and Public Property Bill and the proposal to reverse the Karnataka Protection of Right to Freedom of Religion Act, 2022",
+            "published": "2026-12-08T06:26:19+05:30"
+          },
+          {
+            "title": "Delimitation bill ratified by 5 states; more to follow",
+            "link": "https://www.hindustantimes.com/india-news/delimitation-bill-ratified-by-5-states-more-to-follow-101796690670776.html",
+            "source": "Hindustan Times",
+            "summary": "At least 13 more states are expected to consider the bills this week. Maharashtra tabled its resolution on Monday and is expected to vote Tuesday.",
+            "published": "2026-12-08T06:23:05+05:30"
+          },
+          {
+            "title": "How Global Arms Sales Hit Record $766 Billion: All You Need To Know",
+            "link": "https://www.ndtv.com/world-news/how-global-arms-sales-hit-record-766-billion-all-you-need-to-know-12431884#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "The Stockholm International Peace Research Institute, or SIPRI, said the revenues of the 100 largest arms makers grew to $766 billion in 2025, the highest figure it has ever recorded, despite fears over supply-chain bottlenecks.",
+            "published": "2026-12-08T06:12:39+05:30"
+          },
           {
             "title": "Beed farmer's first capsicum crop earns ₹19 lakh in sales; employs 40 women",
             "link": "https://timesofindia.indiatimes.com/life-style/people/a-postgraduate-farmer-in-drought-prone-beed-chose-farming-over-a-salaried-job-and-expanded-capsicum-cultivation-to-seven-acres-his-first-harvest-brought-in-rs-19-lakh-in-sales-and-work-for-around-40-village-women/articleshow/136518819.cms",
@@ -141,53 +176,18 @@
             "published": "2026-12-08T05:40:00+05:30"
           },
           {
-            "title": "Instant loans mean little if borrowers can’t repay: RBI",
-            "link": "https://timesofindia.indiatimes.com/business/india-business/instant-loans-mean-little-if-borrowers-cant-repay-rbi/articleshow/136544572.cms",
-            "source": "Times of India",
-            "summary": "RBI deputy governor J Swaminathan highlighted the need for consumer protection amidst technological advancements in financial services. He pointed out that quick loan disbursal is not an achievement if repayment becomes challenging. Swaminathan expressed concerns regarding the potential risks for vulnerable borrowers from instant credit offerings. He also addressed regulatory challenges arising from AI acting on…",
-            "published": "2026-12-08T05:03:53+05:30"
+            "title": "Delimitation Bill stand may adversely impact AIMIM, ASP prospects in U.P. polls: observers",
+            "link": "https://www.thehindu.com/news/national/uttar-pradesh/delimitation-bill-stand-may-adversely-impact-aimim-asp-prospects-in-up-polls-observers/article71786725.ece",
+            "source": "The Hindu",
+            "summary": "Samajik Parivartan Morcha is aiming to consolidate Scheduled Caste and minority voters in the State",
+            "published": "2026-12-08T05:38:07+05:30"
           },
           {
-            "title": "Travis Kelce’s $5.35m Ohio mansion reveals a secret about his property ownership",
-            "link": "https://timesofindia.indiatimes.com/sports/nfl/news/travis-kelces-5-35-million-ohio-mansion-purchase-through-a-newly-formed-llc-reveals-an-interesting-detail-about-his-property-ownership/articleshow/136528096.cms",
-            "source": "Times of India",
-            "summary": "Travis Kelce purchased his $5.35 million Ohio mansion in March 2026 through a newly formed LLC rather than directly under his name. Public records reviewed by USA Today also connect the property to his longtime business manager, André Eanes, who received tax correspondence. The arrangement highlights how wealthy buyers structure property ownership, although there is no confirmed evidence that Kelce used the LLC…",
-            "published": "2026-12-08T05:02:00+05:30"
-          },
-          {
-            "title": "SWAT trucks spotted near Microsoft HQ as police respond to 'priority safety incident'",
-            "link": "https://timesofindia.indiatimes.com/technology/tech-news/swat-trucks-spotted-near-microsoft-campus-in-washington-bellevue-police-respond-to-priority-safety-incident/articleshow/136544518.cms",
-            "source": "Times of India",
-            "summary": "Bellevue police responded to a shooting incident that occurred around 1:14 p.m. at an apartment complex, near Microsoft Campus in Washington. Officers were reportedly dispatched to the scene after receiving numerous 911 calls regarding shots fired. The police department utilized drone technology to locate the suspect inside his apartment.",
-            "published": "2026-12-08T04:46:01+05:30"
-          },
-          {
-            "title": "US State Department Payment Tool 'SHIFTS' Shuts Down After Hack: Report",
-            "link": "https://www.ndtv.com/world-news/us-state-department-payment-tool-shifts-shuts-down-after-hack-report-12431806#publisher=newsstand",
+            "title": "New York City Teens Charged With Murder In Killing Of Chinese Chef",
+            "link": "https://www.ndtv.com/world-news/new-york-city-teens-charged-with-murder-in-killing-of-chinese-chef-jie-cai-liang-12431854#publisher=newsstand",
             "source": "NDTV",
-            "summary": "A US State Department payment tool that sends money worldwide was breached two weeks ago, NBC News reported on Monday, citing two people familiar with the incident.",
-            "published": "2026-12-08T04:40:23+05:30"
-          },
-          {
-            "title": "Nasa unveils first images from Roman Space Telescope, captures 300m stars in Milky Way",
-            "link": "https://timesofindia.indiatimes.com/science/nothing-short-of-magical-nasa-unveils-first-images-from-roman-space-telescope-captures-300-million-stars-in-milky-way/articleshow/136544397.cms",
-            "source": "Times of India",
-            "summary": "Nasa has unveiled initial images from the Nancy Grace Roman Space Telescope, highlighting its capability to explore the universe. This telescope aims to map cosmic structures, search for exoplanets, and investigate dark matter and dark energy. Its field of view is over 100 times larger than that of the Hubble Space Telescope. With a planned operational duration of at least 22 years, significant discoveries are…",
-            "published": "2026-12-08T04:32:09+05:30"
-          },
-          {
-            "title": "Delhi Drone Policy Proposes Rs 5 Crore Subsidy, Tax Breaks For Manufacturers",
-            "link": "https://www.ndtv.com/delhi-news/delhis-new-drone-policy-offers-rs-5-crore-in-subsidies-tax-breaks-12431791#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Drones were allegedly part of a larger terror conspiracy, according to the National Investigation Agency (NIA), which has since chargesheeted 13 accused in the Red Fort blast case.",
-            "published": "2026-12-08T04:20:27+05:30"
-          },
-          {
-            "title": "\"We Will Never Forget\": Trump Marks 85 Years Of Pearl Harbor Attack",
-            "link": "https://www.ndtv.com/world-news/donald-trump-marks-85-years-of-pearl-harbor-attack-12431769#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "In a White House statement, Trump recalled that \"a peaceful Sunday morning on the Hawaiian island of Oahu was shattered when Imperial Japanese air and naval forces launched an unprovoked surprise attack on the United States Pacific Fleet at Pearl Harbor.\"",
-            "published": "2026-12-08T03:56:47+05:30"
+            "summary": "In the days following the attack, police arrested a 17-year-old boy, a 15-year-old girl, and another boy who had turned 13 but was 12 at the time of the attack.",
+            "published": "2026-12-08T05:35:53+05:30"
           }
         ],
         "World": [
@@ -278,11 +278,32 @@
         ],
         "Business": [
           {
-            "title": "HDFC AMC raises Rs 1800 crore in select opportunities fund at first close",
-            "link": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-amc-raises-rs-1800-crore-in-select-opportunities-fund-at-first-close/articleshow/136544885.cms",
+            "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+            "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+            "published": "2026-12-08T01:09:29+00:00"
+          },
+          {
+            "title": "Indian IT stocks rally over 4% as Nvidia concerns trigger global fund rotation",
+            "link": "https://economictimes.indiatimes.com/markets/stocks/news/indian-it-stocks-rally-4-6-as-nvidia-concerns-trigger-global-fund-rotation/articleshow/136545119.cms",
             "source": "Economic Times",
-            "summary": "HDFC Asset Management Company has successfully secured over ₹1,800 crore for its Select Opportunities Fund, with plans to build a total corpus of ₹2,500 crore. Temasek leads this venture alongside contributions from HDFC Bank, reflecting significant institutional confidence. Targeting 40-60 scaling businesses with established product-market fit, the fund has already warehoused seven investments across diverse…",
-            "published": "2026-12-08T06:00:33+05:30"
+            "summary": "Shares of India's software exporters rose significantly as investors moved funds from AI hardware to software services. The Nifty IT index increased by 4.62% amidst a sell-off in Taiwanese stocks. Nvidia's decision to review shipments has raised concerns about supply chain disruptions and earnings growth. Analysts indicate that the rally reflects stronger deal pipelines and improving demand in the sector.",
+            "published": "2026-12-08T06:36:51+05:30"
+          },
+          {
+            "title": "Can Milestone Gears IPO deliver long-term growth for high-risk investors?",
+            "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-milestone-gears-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136545053.cms",
+            "source": "Economic Times",
+            "summary": "Milestone Gears plans to raise ₹800 crore through an IPO to repay debt and fund capital expenditures. The company's revenue increased to ₹728.1 crore, while net profit surged to ₹33.5 crore in FY26. Operating margins have improved, yet are still lower than industry peers. The company faces high client concentration, with top ten customers contributing over 90% of revenue.",
+            "published": "2026-12-08T06:25:46+05:30"
+          },
+          {
+            "title": "Global Market Today: Asian stocks drop on AI trade woes, oil declines",
+            "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-drop-on-ai-trade-woes-oil-declines/articleshow/136545039.cms",
+            "source": "Economic Times",
+            "summary": "Asian stocks fell for a third consecutive day as Nvidia's issues raised concerns about the artificial intelligence sector. Wall Street benchmarks also retreated, with Nvidia declining and Tesla dropping significantly after merger talks ended. Economic uncertainty remains high, especially with upcoming Federal Reserve decisions impacting market stability. Japan's economy contracted more than expected, and its…",
+            "published": "2026-12-08T06:25:15+05:30"
           },
           {
             "title": "Higher bond yields open up fresh opportunities in fixed-income funds",
@@ -290,13 +311,6 @@
             "source": "Economic Times",
             "summary": "The rise in bond yields prompts investors to consider increasing allocations to fixed income strategies. Short- to medium-duration debt funds may help limit the effects of interest rate fluctuations. Experts suggest focusing on accrual-oriented strategies for steady income through interest payments. The RBI's rate hike cycle may be nearing an end, creating potential opportunities for investment.",
             "published": "2026-12-08T05:42:08+05:30"
-          },
-          {
-            "title": "Carlsberg India eyes Rs 6,600-6,700 crore IPO launch next week; price band likely on Dec 9",
-            "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-likely-to-launch-700-million-ipo-next-week/articleshow/136544652.cms",
-            "source": "Economic Times",
-            "summary": "Carlsberg India is set to launch its $700 million IPO, with tentative dates planned between December 14 and 16. The IPO involves an offer for sale of 8.64 crore shares by promoter South Asian Breweries. Regulatory filings reveal a revenue decline due to changes in excise policies in Uttar Pradesh in FY26. However, revenue increased by 18.3% year-on-year in the first quarter of 2027.",
-            "published": "2026-12-08T05:40:50+05:30"
           },
           {
             "title": "Early investors, PEs pull out Rs 9,100 crore from new-age companies",
@@ -311,13 +325,6 @@
             "source": "BBC Business",
             "summary": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
             "published": "2026-12-08T00:00:20+00:00"
-          },
-          {
-            "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
-            "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.",
-            "published": "2026-12-07T23:31:46+00:00"
           },
           {
             "title": "UK social media ban for under-16s to start on 26 May",
@@ -353,13 +360,6 @@
             "source": "BBC Business",
             "summary": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
             "published": "2026-12-07T14:52:24+00:00"
-          },
-          {
-            "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-            "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-            "published": "2026-12-07T14:50:45+00:00"
           }
         ],
         "Sports": [
@@ -450,11 +450,11 @@
         ],
         "Technology": [
           {
-            "title": "Finding out about Huang's affair was 'not good', Nvidia's top lawyer says",
+            "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
             "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Technology",
-            "summary": "Nvidia's top lawyer Tim Teter was questioned before Congress last week about the Jensen Huang affair.",
-            "published": "2026-12-07T23:31:46+00:00"
+            "summary": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+            "published": "2026-12-08T01:09:29+00:00"
           },
           {
             "title": "Seven key questions about the UK's social media ban for under-16s",
@@ -627,6 +627,27 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "यूपी: सतीश चंद्र मिश्रा के साथ अब बेटे कपिल बनेंगे बसपा के नए 'चाणक्य', आकाश संग मिली प्रचार की जिम्मेदारी",
+            "link": "https://www.amarujala.com/lucknow/up-along-with-satish-chandra-mishra-his-son-kapil-will-now-emerge-as-the-new-chanakya-for-the-bsp-he-has-2026-12-07",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-08T06:53:18+05:30"
+          },
+          {
+            "title": "एक्सप्लेनर: वंदे भारत में खाना नहीं लेने पर भी क्यों कैटरिंग चार्ज लेने की तैयारी; वजह कमाई बढ़ाना या कुछ और?",
+            "link": "https://www.amarujala.com/india-news/vande-bharat-new-catering-rules-irctc-mandatory-food-charges-39-trains-effected-states-explainer-2026-12-07",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-08T06:39:15+05:30"
+          },
+          {
+            "title": "पीएम मोदी का पंजाब दौरा: बीजेपी प्रदेश अध्यक्ष ढिल्लों बोले- ढाई लाख लोगों के पहुंचने की संभावना",
+            "link": "https://www.amarujala.com/punjab/chandigarh-punjab/pm-modi-visit-to-moga-punjab-2026-12-07",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-08T06:29:17+05:30"
+          },
+          {
             "title": "क्या डिंपल कपाड़िया के प्यार में पागल थे Sunny Deol? उनके रिश्ते पर सुजाता मेहता का चौंकाने वाला खुलासा",
             "link": "https://hindi.oneindia.com/news/entertainment/sunny-deol-and-dimple-kapadia-relationship-actor-madly-in-love-with-her-sujata-mehta-reveal-truth-1699557.html",
             "source": "Oneindia Hindi",
@@ -655,6 +676,13 @@
             "published": "2026-12-08T05:44:42+05:30"
           },
           {
+            "title": "आज के दिन: भाजपा-शिअद की रैली में पहुंचेंगे पीएम मोदी, 2027 के चुनावों को लेकर भाजपा मुख्यालय में अहम बैठक",
+            "link": "https://www.amarujala.com/india-news/aaj-ke-din-big-news-of-the-day-headlines-today-8-december-2026-events-updates-2026-12-08",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-08T05:43:11+05:30"
+          },
+          {
             "title": "पंजाब चुनाव को लेकर PM मोदी की रैली आज:अकाली+भाजपा गठबंधन के बाद पहला दौरा; 5 राज्यों की CM भी शामिल होंगे",
             "link": "https://www.bhaskar.com/local/punjab/moga/news/pm-modi-moga-rally-punjab-election-akali-bjp-alliance-visit-139917624.html",
             "source": "Dainik Bhaskar",
@@ -662,11 +690,11 @@
             "published": "2026-12-08T00:00:00+00:00"
           },
           {
-            "title": "मौसम: पहाड़ों पर बर्फबारी, सोनमर्ग में पारा शून्य से 10.6 डिग्री नीचे, मैदानी इलाकों में भी बढ़ेगी ठिठुरन?",
-            "link": "https://www.amarujala.com/india-news/weather-updates-imd-forecast-snowfall-temperature-cold-wave-rain-2026-12-08",
+            "title": "पीएम विद्यालक्ष्मी योजना: 22 बैंकों ने एक भी शिक्षा ऋण नहीं दिया, 7,669 करोड़ स्वीकृत, बांटे सिर्फ 1387 करोड़",
+            "link": "https://www.amarujala.com/india-news/pm-vidya-lakshmi-scheme-22-banks-under-the-central-scheme-did-not-issue-a-single-education-loan-2026-12-08",
             "source": "Amar Ujala",
             "summary": "",
-            "published": "2026-12-08T05:29:04+05:30"
+            "published": "2026-12-08T05:05:00+05:30"
           },
           {
             "title": "कश्मीर के सोनमर्ग में पारा -10.6 डिग्री पर पहुंचा:हिमाचल-उत्तराखंड में भी बर्फबारी, एमपी में 10 दिसंबर से पड़ेगी तेज सर्दी",
@@ -681,34 +709,6 @@
             "source": "Dainik Bhaskar",
             "summary": "",
             "published": "2026-12-07T23:35:00+00:00"
-          },
-          {
-            "title": "रिपोर्ट- भारत में एआई से 20 लाख जॉब जाएंगी:40 लाख नई नौकरियां बनने का अनुमान; इसके लिए नए हुनर सीखने होंगे",
-            "link": "https://www.bhaskar.com/g/national/news/india-ai-job-market-report-new-skills-training-opportunities-139921235.html",
-            "source": "Dainik Bhaskar",
-            "summary": "",
-            "published": "2026-12-07T23:26:00+00:00"
-          },
-          {
-            "title": "बांग्लादेश सीमा के पास जुटे हसीना की पार्टी के छात्र नेता: सड़क मार्गों का लिया जायजा; क्या है अगला कदम?",
-            "link": "https://www.amarujala.com/india-news/student-leaders-of-sheikh-hasinas-party-gather-near-bangladesh-border-2026-12-08",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-08T04:52:27+05:30"
-          },
-          {
-            "title": "स्पाइसजेट संकट का असर: महंगा हुआ हवाई सफर, दो समूहों के पास 90 फीसदी बाजार; 600 मार्गों पर किसका दबदबा?",
-            "link": "https://www.amarujala.com/india-news/spicejet-crisis-impact-air-travel-becomes-expensive-two-groups-control-90-percent-market-2026-12-08",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-08T04:41:24+05:30"
-          },
-          {
-            "title": "मॉर्निंग न्यूज ब्रीफ:बिहार में कांग्रेस-राजद गठबंधन खत्म; परिसीमन और महिला आरक्षण बिल MP-बिहार विधानसभा से पास; दिल्ली से प्रदूषण गायब, आसमान नीला",
-            "link": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-bihar-congress-rjd-alliance-ends-delimitation-women-reservation-bill-139918409.html",
-            "source": "Dainik Bhaskar",
-            "summary": "",
-            "published": "2026-12-07T23:10:00+00:00"
           }
         ],
         "Entertainment": [
@@ -1072,11 +1072,60 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "అలిపిరి కాలినడక మార్గంలో",
+            "link": "https://telugu.oneindia.com/news/andhra-pradesh/hyderabad-based-company-donated-robot-dog-to-ttd-deploy-patrolling-alipiri-footpath-near-by-forest-518209.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-08T06:51:29+05:30"
+          },
+          {
+            "title": "ఇక.. అన్నీ డిజిటల్‌ చెల్లింపులే - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ESVlmd2t6dzB4Q3FwVDJDdXEwdXZmOTl3elRtdElNWVhIRW1OMXR4WVVmLVh2b1BocGZaUUs2Z3Z2aWU1VWdTQW8wcDctbnpCOV9DSFRDS2REWkxOdTkwSDk4NFpMNUdMS0UtTk1FSF85NmJTYzhRejV3?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T01:10:10+00:00"
+          },
+          {
+            "title": "కశ్మీర్‌ మాతా ఖీర్‌ భవానీ ఆలయంలో రాహుల్, ప్రియాంక పూజలు - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tY1d1UUY4d0lnSktsb1dBU2ZQUS0yalV2R01aVVREeGNyYjl4WW0yR1FkaUhSWTlQTS14WXNGY1VtNi1YbEY4Ymp6VFF3eUR3cVl0LUsycGM2N3otSnFraEZvT21ELVRIai1pNmtQRW_SAXBBVV95cUxNLWNXdVFGOHdJZ0pLbG9XQVNmUFEtMmpVdkdNWlVURHhjcmI5eFltMkdRZGlIUlk5UE0teFlzRmNVbTYtWGxGOGJqelRRd3lEd3FZdC1LMnBjNjd6LUpxa2hGb09tRC1USGotaTZrUEVv?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T00:39:58+00:00"
+          },
+          {
+            "title": "లాలూ, పవార్‌ పార్టీలకు ‘నో ఎంట్రీ’ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uOFd6MTFOTXBReWJzZDIzN2o3MDVSMXdoNE1JXzhld0NXNjh0LU0ybmN1QldUamhkV0NYM3JBazRzdEZjRjFLSTVoeUxiYkxxd29EVjlWcFhvOHllWW9hNjBPSlBwZ040R2VtVWpEZHrSAXBBVV95cUxNbjhXejExTk1wUXlic2QyMzdqNzA1UjF3aDRNSV84ZXdDVzY4dC1NMm5jdUJXVGpoZFdDWDNyQWs0c3RGY0YxS0k1aHlMYmJMcXdvRFY5VnBYbzh5ZVlvYTYwT0pQcGdONEdlbVVqRGR6?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-08T00:31:10+00:00"
+          },
+          {
+            "title": "Amaravati: మహాక్రతువులో మనం సైతం - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSW90UGJDU3JPVTg2MUFjRUgybVZUY1RqeUM1M0l0TzZHeWhNRFp5ZTZwanZtQm55Q01JOFZodjFsZy1ibjN4Sk1JRlRKT2ctS0VVeGJZOUU1aXIyN1c4czdKSkF2WEZHN3lRczEzZXRwQ2RGTnUyeEdjSlotY2EtLTk1SndmcnNMZFRmWFJ0eHIzeUZhNUZNTXlCTDRKUHI5Q05TTG1UYUVwU2VxazNmRlN4eEs4bzg0RDdrR3llS1F1T3hrcEZGZ2lRc9IBywFBVV95cUxOSW90UGJDU3JPVTg2MUFjRUgybVZUY1RqeUM1M0l0TzZHeWhNRFp5ZTZwanZtQm55Q01JOFZodjFsZy1ibjN4Sk1JRlRKT2ctS0VVeGJZOUU1aXIyN1c4czdKSkF2WEZHN3lRczEzZXRwQ2RGTnUyeEdjSlotY2EtLTk1SndmcnNMZFRmWFJ0eHIzeUZhNUZNTXlCTDRKUHI5Q05TTG1UYUVwU2VxazNmRlN4eEs4bzg0RDdrR3llS1F1T3hrcEZGZ2lRcw?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-07T23:45:00+00:00"
+          },
+          {
+            "title": "మెడికల్‌ పీజీకి స్థానికురాలిగా గుర్తించండి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85RGNXRUh5LW1zalhGTHhhblE5Y1UtSDdoNkZkb0pqYnkyU2U4cW5tMG9aWXV6X0pBYWFSa3RwaWxteVlUUnlnVEZWck5NTTJaZlA4N0JCOXV1NVBfY1l5dlhSZnhiOFdkTEt3eWRwdk5waTJvMnFTRnJQZjHSAXxBVV95cUxPOURjV0VIeS1tc2pYRkx4YW5ROWNVLUg3aDZGZG9KamJ5MlNlOHFubTBvWll1el9KQWFhUmt0cGlsbXlZVFJ5Z1RGVnJOTU0yWmZQODdCQjl1dTVQX2NZeXZYUmZ4YjhXZExLd3lkcHZOcGkybzJxU0ZyUGYx?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-07T23:41:14+00:00"
+          },
+          {
             "title": "నిపా వైరస్‌పై అప్రమత్తంగా ఉండండి - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9PSU9vMTBLeVZnOF9qWnNqSTByNDlLMENMQzBfUTM4ZkZNZ1NnTDRiQkQ0OVpZWmVaMC1pZDVRMHZVSFJUdDg1NjZRRGdzWTNHbGU2ZHV2aDQ4eEIyT1pXcC1ldlV5ZENaSEQ0SnRlX3NHMW5CbzhkRWVTRnLSAXxBVV95cUxPT0lPbzEwS3lWZzhfalpzakkwcjQ5SzBDTEMwX1EzOGZGTWdTZ0w0YkJENDlaWVplWjAtaWQ1UTB2VUhSVHQ4NTY2UURnc1kzR2xlNmR1dmg0OHhCMk9aV3AtZXZVeWRDWkhENEp0ZV9zRzFuQm84ZEVlU0Zy?oc=5",
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-07T23:38:39+00:00"
+          },
+          {
+            "title": "అధికార, ప్రతిపక్ష పార్టీల మద్దతు ఏపీలోనే.. - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE81T194QUhKOENZcFFiSnhZWDNYRFR1cW5yRlVyUUtQLU0xQ0VNdkMwcHh4bWc2c1JTcHBBNlYxcWV0Y3VFUkdtSXl3WWowVEVoYkY0SGlmc2I5V2kxSnVGSTA0ZklITGtpdnZoTkFmWmNzRGR6S1piRy05Nl_SAXxBVV95cUxPNU9feEFISjhDWXBRYkp4WVgzWERUdXFuckZVclFLUC1NMUNFTXZDMHB4eG1nNnNSU3BwQTZWMXFldGN1RVJHbUl5d1lqMFRFaGJGNEhpZnNiOVdpMUp1RkkwNGZJSExraXZ2aE5BZlpjc0RkektaYkctOTZf?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-07T23:38:20+00:00"
           },
           {
             "title": "పెన్షన్‌ ప్రయోజనాలను 2011 నుంచి వర్తింపజేయాల్సిందే - Eenadu",
@@ -1105,55 +1154,6 @@
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-07T23:27:44+00:00"
-          },
-          {
-            "title": "AP DSC jobs English (Methodology) Bit Bank | Eenadu Pratibha Study Material - eenadu pratibha",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLXZUQWdKMERtZFZFTUktOXpjbEkxUEpmeDhULWZCbGhsZUpCLVg2MTBhdWJYRHduRjJTcG1EcWJHM3BXbFFlZnRoTy1JVkl5Q29NMUJGRzB3Y2k1cTdjZkNaVmdpQTNMUTFDd0tqUGNrTE9FR2w0OTRncHFHQWJkVFp6X2lrR0NuaXl0ZUdCYnMyZw?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-07T23:25:58+00:00"
-          },
-          {
-            "title": "Telangana TRT/DSC | BitBank English (Methodology) Lessons & Practice | Study Materials - Eenadu Pratibha - eenadu pratibha",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUWFzLWFxS1I1R0huM1c1TVZ6elg4TzVZUzlRcGpsc2N2dm5rY2dzbmdyWnI3YkNmZDNHWnh4YUV6RnZzMWYydjhGSVI0S1J4T3NTcmFhTXRsOUtyRXFld0FXLXZpU1htWUZCc09BbVV1ZUlnY2NSUWRzOU5pUW1kRTZjTmdWYUdCbWxfVkRtNHk4dw?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-07T23:25:17+00:00"
-          },
-          {
-            "title": "మన్‌ప్రీత్‌.. 58 లక్షలతో - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ZZktHZEd1MTNmSG1vQThVb2FrZWlOOVlDN2s0emdhdEdabTRWd0ZMcTRHTUpETXBGLTBuWE1SU0d4OTBqU05XdmFSODhBOVpyT2pibmE4Tjd1WWRBMWNrQUVEckkwSDVzVUptbDZKMUdCd9IBckFVX3lxTE9ZZktHZEd1MTNmSG1vQThVb2FrZWlOOVlDN2s0emdhdEdabTRWd0ZMcTRHTUpETXBGLTBuWE1SU0d4OTBqU05XdmFSODhBOVpyT2pibmE4Tjd1WWRBMWNrQUVEckkwSDVzVUptbDZKMUdCdw?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-07T23:22:18+00:00"
-          },
-          {
-            "title": "లార్డ్స్‌ గెలుపు స్ఫూర్తితో.. - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zWUYzNTZQS2tRSjhhOGc4ZGxaVlE5dFAxMTdRSWQ0akJxVG5pZGhMZmY3d2Y4Sm0ybWVyUDNxTlgzVTNBZTZwUGVlRmg0OHVnaElmR2libVZyZGpDREJna0pOUzcxZWduY1FkcTZBQ0Etd9IBckFVX3lxTE9zWUYzNTZQS2tRSjhhOGc4ZGxaVlE5dFAxMTdRSWQ0akJxVG5pZGhMZmY3d2Y4Sm0ybWVyUDNxTlgzVTNBZTZwUGVlRmg0OHVnaElmR2libVZyZGpDREJna0pOUzcxZWduY1FkcTZBQ0Etdw?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-07T23:15:56+00:00"
-          },
-          {
-            "title": "పొత్తు ధర్మాన్ని దెబ్బతీస్తే సహించం - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JdnhsYUltQy1GYWhPcXpPWURxRTVpNEJmX0hJV3BSYVVtbG5VdXFiWDlqQTJKZmRGOEQ3TDJiOVpaZ2NWcDFndFk1bWNQZm1SQXM4b1RCQVRETTJUMGtvM01wcWJWUG1kbzh2UndkUmxKdUo5ZWNtR21uRHjSAXxBVV95cUxOSXZ4bGFJbUMtRmFoT3F6T1lEcUU1aTRCZl9ISVdwUmFVbWxuVXVxYlg5akEySmZkRjhEN0wyYjlaWmdjVnAxZ3RZNW1jUGZtUkFzOG9UQkFURE0yVDBrbzNNcHFiVlBtZG84dlJ3ZFJsSnVKOWVjbUdtbkR4?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-07T23:12:21+00:00"
-          },
-          {
-            "title": "ML Stalin: సోనియాను 2 గంటలు వేచి ఉండేలా చేసిన స్టాలిన్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONS1OdkpMNjJiTG9SUTBOQ3pheDdGYkU0UWNPV2dCVVFDaHQ0MWNDczlZcVZEaXNNX1hBVU9TMmNLTVE0UDFwVmNXT3pLSHIxR3RLNmpYQ2hvS21SOG9DTnFQeG5oUWROY1NWVjlzTXF5TllOMUI2RjJ3SFp6bGVxYjNOdElnSE9UbXhSeTVXc1l2OVMw0gGUAUFVX3lxTE41LU52Skw2MmJMb1JRME5DemF4N0ZiRTRRY09XZ0JVUUNodDQxY0NzOVlxVkRpc01fWEFVT1MyY0tNUTRQMXBWY1dPektIcjFHdEs2alhDaG9LbVI4b0NOcVB4bmhRZE5jU1ZWOXNNcXlOWU4xQjZGMndIWnpsZXFiM050SWdIT1RteFJ5NVdzWXY5UzA?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-07T23:08:54+00:00"
-          },
-          {
-            "title": "Prakasam: కుమార్తెకు పింఛను కోసం.. అల్లుణ్ని చంపిన మామ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZnp1ZnA4MW1sRDRjTy1tWENjM1l3anhUZkFGaXIxSnVuclBQX0p3R2d1TzJXX0RyVXdpOFlueTdDVUk1aXo0dVdnYl9qLWI1UE1FNXFNVjVRQ1pCaGF0WnA1bExmLUJMRi1BY1BETGRHal9FSWJ2TWZSUDVFVmQ2dFF2UjlmN0RGQ3psU3N0bDlORXJEMWFaZk4wSW5wTVHSAZ8BQVVfeXFMTWZ6dWZwODFtbEQ0Y08tbVhDYzNZd2p4VGZBRmlyMUp1bnJQUF9Kd0dndU8yV19EclV3aThZbnk3Q1VJNWl6NHVXZ2Jfai1iNVBNRTVxTVY1UUNaQmhhdFpwNWxMZi1CTEYtQWNQRExkR2pfRUlidk1mUlA1RVZkNnRRdlI5ZjdERkN6bFNzdGw5TkVyRDFhWmZOMElucE1R?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-07T23:07:55+00:00"
           }
         ],
         "Entertainment": [
@@ -1249,6 +1249,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "ಸ್ವದೇಶಿ ಕಾವೇರಿ ಎಂಜಿನ್ ಪರೀಕ್ಷೆಗೆ ಡಿಆರ್‌ಡಿಒಗೆ ತೇಜಸ್ ಯುದ್ಧ ವಿಮಾನ ನೀಡಿದ ವಾಯುಪಡೆ: ಏರ್ ಚೀಫ್ ಮಹತ್ವದ ಘೋಷಣೆ",
+            "link": "https://kannada.oneindia.com/news/india/iaf-lends-tejas-fighter-airframe-to-drdo-for-ground-testing-indigenous-kaveri-jet-engine-within-1-5-476919.html",
+            "source": "Oneindia Kannada",
+            "summary": "",
+            "published": "2026-12-08T06:58:25+05:30"
+          },
+          {
             "title": "IPL 2027 ಹರಾಜಿನಲ್ಲಿ ಈ 5 ಭಾರತೀಯ ಆಟಗಾರರಿಗೆ ಭಾರೀ ಬೇಡಿಕೆ ಸಾಧ್ಯತೆ",
             "link": "https://kannada.oneindia.com/news/sports/ipl-2027-auction-top-5-indian-players-who-could-trigger-bidding-wars-atharva-taide-to-avesh-khan-476903.html",
             "source": "Oneindia Kannada",
@@ -1324,13 +1331,6 @@
             "source": "Oneindia Kannada",
             "summary": "",
             "published": "2026-12-07T16:31:14+05:30"
-          },
-          {
-            "title": "Karnataka Cold Alert: ಹಗಲು ಒಣಹವೆ, ರಾತ್ರಿ ಗಢಗಢ ಚಳಿ: ರಾಜ್ಯದಲ್ಲಿ ಕನಿಷ್ಠ ತಾಪಮಾನ ಕುಸಿತ ಮುನ್ಸೂಚನೆ",
-            "link": "https://kannada.oneindia.com/news/karnataka/karnataka-weather-update-dry-spell-across-bengaluru-as-imd-warns-of-cold-wave-and-cyclone-shift-476863.html",
-            "source": "Oneindia Kannada",
-            "summary": "",
-            "published": "2026-12-07T16:26:22+05:30"
           }
         ],
         "Entertainment": [
@@ -1426,15 +1426,57 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "আজকের দিন কন্যা রাশি- ০৮ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVU3LUl3NG5aSmFVM3RIX1RLY08yYkt3VDJHV09hR2Y5Qk5rR21tMDVUNW94MVJyc25FeS0yLW9ZbHBLRF8yb3FfS28tdjFTQ1JJTjlYUk9IYVlSMW13RlEtYlZDM0hFNUl2T2VLSlp6UEZIbHQzQjhrUEV2ci1YWkxNUmpKbUVFU2JSVXNwVFpQWmdTTGJwRnJsZlhlWExmSElBd2xpcE1XTkZkdWfSAbMBQVVfeXFMT0NrbTd1aDZGMVlOVGpyQXFlSFFhVTQ2SnNHNW45anBxUDVZZnVjLUF5UlJXRWptTC1uNnFEVE0xRjBLMGVIaGU5VWhUVHZYdXVmdmRsTE4wQ19NSHJEZ3lMdmxVMkw1M0l6X2pES3o5dWl6ZmdMa3dMdExvVUM4dUc1MlA1WHZNblpMQ0hCX0xjTkxZSHZvSlRDeUw1ZEg4RURRMEZNVm9UV19FbTNaRVZLOXM?oc=5",
+            "title": "বেআইনি নির্মাণ ভাঙতে সময়সীমা হাই কোর্টের - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQX2NLSDVvNkdmRGY0UTRXSk1ZRkR0UXBWcXBpZXpFNXNwd3czTHo3OWpHanY5UlNiMnF2TXhLMVY1WnJNUlJDb0JTN1p0YWJWWGVwMXdsSXprZDR3akcxLTRDRzB2Y184NWNJWGZYZnU1OG5rTTMwSzFBUnMzUnBTT1lPUnlWZURnbEdTa2xnZUdNajdqT09ULTVUS2xCV3lqRnRRSExseU9kTHdzVmhETlBuRzRCSDJLLXJZMGdLLUVKMmFVUnc1bjd0c0JYTzcxZUI0Z0dLLUdOMjg3UWVidXR5ZGUwYmRUMkVwQ0xzOGFRclRqLVNFMXRydVlVTGFlTVZETEFvdjJoZUpzTnc?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-08T01:16:49+00:00"
+          },
+          {
+            "title": "পুজোর পুরস্কারের তালিকা থেকে বাদ চোরবাগান - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOOGJfV3ZjazkzSS0wVVdkMWNHNEJoLU9VLWJPcl9acEhlVy04RzhaS3I1cXdrYTJiYUZGSmpKNnEybzRmWHVpblMtd2MydmM3eUhfS3BpbW9xRXAxbHMzSUtJbENGS084NlA1Sm9jWEtBZURyVjFNRmtBTHRzYk9sTGZ6SlpvZUxwWFBwMmhFd01NX1N1RVNtSVR6LWNYa09OaDdyajByNjJKZTUya2lXRkpLdTFLSkVtV0F3NHFxbXB3Y2JvalZIVy1PQkJkQ1Baa25SWC0wZXBYYnI1QklBamE1M1BFNkxNSzNNZFRXTVZnS3ROQWRYa0lIVThudGJhU3AyNjJHWFdWT3dRX0NV0gGPAkFVX3lxTE44Yl9XdmNrOTNJLTBVV2QxY0c0QmgtT1UtYk9yX1pwSGVXLThHOFpLcjVxd2thMmJhRkZKako2cTJvNGZYdWluUy13YzJ2Yzd5SF9LcGltb3FFcDFsczNJS0lsQ0ZLTzg2UDVKb2NYS0FlRHJWMU1Ga0FMdHNiT2xMZnpKWm9lTHBYUHAyaEV3TU1fU3VFU21JVHotY1hrT05oN3JqMHI2MkplNTJraVdGSkt1MUtKRW1XQXc0cXFtcHdjYm9qVkhXLU9CQmRDUFprblJYLTBlcFhicjVCSUFqYTUzUEU2TE1LM01kVFdNVmdLdE5BZFhrSUhVOG50YmFTcDI2MkdYV1ZPd1FfQ1U?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-08T01:14:50+00:00"
+          },
+          {
+            "title": "নতুন মেট্রোয় পরিষেবা খুলে দিতে তোড়জোড় - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZmhYS3JkNEtaUHhyTmcwQ2ItVEFoVmhCdTE5aVhURk51TFFvTUkydjFzbnJTYkpCVi1RenBidFRCMExoa2g3cDdSTTVMZTRtVVpaa1Z0bFdFVkVMMnFMWTVKdGVRNTRoT2JoMmZyTkhOX0t3SGgtblJid0tNRmQ0MHNVdC1pSjU1WkFNbU5IXzBWaVVfQWZLOUYxVXdwNGNJQ2U1aE4tYXVRQzRVNXB1NjJSQ2hMN3k3N29ieDVfdUdEcG5PLVVta2RUc1lMSG1PM3d6TE5tcEdKdFBVMGk0V185ZmRRVlE2SUZtVHRlR080X1HSAfMBQVVfeXFMTWZoWEtyZDRLWlB4ck5nMENiLVRBaFZoQnUxOWlYVEZOdUxRb01JMnYxc25yU2JKQlYtUXpwYnRUQjBMaGtoN3A3Uk01TGU0bVVaWmtWdGxXRVZFTDJxTFk1SnRlUTU0aE9iaDJmck5ITl9Ld0hoLW5SYndLTUZkNDBzVXQtaUo1NVpBTW1OSF8wVmlVX0FmSzlGMVV3cDRjSUNlNWhOLWF1UUM0VTVwdTYyUkNoTDd5NzdvYng1X3VHRHBuTy1VbWtkVHNZTEhtTzN3ekxObXBHSnRQVTBpNFdfOWZkUVZRNklGbVR0ZUdPNF9R?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-08T01:11:40+00:00"
+          },
+          {
+            "title": "শহরে দুর্ঘটনায় লাগাম টানতে বৈঠক পুলিশের - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOMWJsMGpYOEcwYU5yRl9RbEpEUUtwc0dWSHZVTEdlRElDczNDcjUwYkhtWnpXR3AxcDVrazIwZWlWbzBKcVRtYzV1RlBaTEViY0E5SHdmc0RGMDhkVmtpNElUZm5icnFHTWtLOHlJRjVxMlZWWG44aE51NlJtaGFpY25Da0ZfQ1did3FEWWExUklOb2drRkEwdFF1UFlmS0hpSkJnY0t3UmJ3X2VDeUxsZ3VqdG5BUVdFWjRRd1pqdm4yc2VSYV9OTWl1eEJjdG90MzZVVXVQVGF3ZVF2RU9YdVVJSdIB4wFBVV95cUxOMWJsMGpYOEcwYU5yRl9RbEpEUUtwc0dWSHZVTEdlRElDczNDcjUwYkhtWnpXR3AxcDVrazIwZWlWbzBKcVRtYzV1RlBaTEViY0E5SHdmc0RGMDhkVmtpNElUZm5icnFHTWtLOHlJRjVxMlZWWG44aE51NlJtaGFpY25Da0ZfQ1did3FEWWExUklOb2drRkEwdFF1UFlmS0hpSkJnY0t3UmJ3X2VDeUxsZ3VqdG5BUVdFWjRRd1pqdm4yc2VSYV9OTWl1eEJjdG90MzZVVXVQVGF3ZVF2RU9YdVVJSQ?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-08T01:08:10+00:00"
+          },
+          {
+            "title": "প্রোমোটার খুনে ধৃত দুই টোটোচালক - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPa0ZjdVUwSm1HTndoRlU3NWVoYXRsQS1RQmZBYzFXTk5KUGYtLW5NMi00RTdDMl9oVGZFZm9Vbi1GOXEtOVQxdVhCRHVmOHRtSnltQ2ItOXFKdXFFYlZDdmVxZjd0MXhRb2pnLU5yci1PX1h3Z19kb25EWTJWVkhsUjlyTElUUHdudURTbHNkdFhlV3BSREtoOENpMGp0TlFIZmpXbzBnTXFGVV9RZVB3V3BTQUxRSUlJU1pldlBMc3hpaXlRTEFKSnhremVTUFpDT3pMa0xJakQyLVQ10gHcAUFVX3lxTE9rRmN1VTBKbUdOd2hGVTc1ZWhhdGxBLVFCZkFjMVdOTkpQZi0tbk0yLTRFN0MyX2hUZkVmb1VuLUY5cS05VDF1WEJEdWY4dG1KeW1DYi05cUp1cUViVkN2ZXFmN3QxeFFvamctTnJyLU9fWHdnX2RvbkRZMlZWSGxSOXJMSVRQd251RFNsc2R0WGVXcFJES2g4Q2kwanROUUhmaldvMGdNcUZVX1FlUHdXcFNBTFFJSUlTWmV2UExzeGlpeVFMQUpKeGt6ZVNQWkNPekxrTElqRDItVDU?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-08T01:00:57+00:00"
+          },
+          {
+            "title": "সন্তান-সহ উদ্ধার হওয়া তরুণীর ‘মুম্বই-যোগ’, প্রশ্ন - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWnNOcmszd3VjbWoyQjZKRml2aC14R2tqdngxRU5tYlBfX3Bjc2NJTkxiZnZ6ZDh4TEdObkZlcjlIMktWdnZmN3lrbUpOSzlDc25JS2JqajRvaXBCWjMxTXN0QnFHU1Bpc3UtamU5eC1XeUhsd21DakQyZnBUWTd2Um9LTmxZUTZOYXJSeHFmeWxmS296VGlhNFlPWkdhbVl6ajlFZnJhR3lKMjd4OEFmU01QUU9STlZZN3VuUWdGUEFVTC05Y2J4SFA4cUFHQXYzNmxNeDZQWmlucnVFdG8yb1ZPcGNvVWZ6dlc3ZWhaXzlQUVJRLTRyRXZhLVVPNVZhel81SkJQV1dMb0g0RVdld1ZwZE9NT2dSWWc?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-08T00:56:33+00:00"
+          },
+          {
+            "title": "আজকের দিন সিংহ রাশি- ০৮ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFBVcXdOdzdmUUdKX2sweXFEWFBDN1BNNWxMckxqRy1ndHYxV3c5aTVIdU00eDdZRDVtajF5T0hnaFlFYzQtOTIxRUpId3l5ZVVQbUpkUTMzaHlCdmp6dkZtbmhOdUQ3b3dMaXR0WlV3b3VHWG16R3J6UkhNRUw5ZnFYLVVheEpwN3cxVWJiU01EVXJOenF6czdqcC1CUFJ6SVVRa1ZqT0N2clZm0gGyAUFVX3lxTFBUSjBIamo2TG9KRk1LS1JSNy1pN0dub2d4M3BmSTFXNTg4OVl5aENYaWhkRHpuQ3dLY2twZ3FxbmQ0VEE2VXVKSzZVVVQ1Qk9od1hnTHowMkNBT0ZraGgzUVc0Q1V3UWswbmxuSTItVnlxY1pYX2dwcmhuYzQ1eTN4eFpiS3JNTUpoSGRXNmMwTXBKS2hGc3hVb2xGZ1FESjJRMGZXcjBYZ0lXTzJGbWRORmc?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-07T20:58:43+00:00"
           },
           {
-            "title": "আজকের দিন সিংহ রাশি- ০৮ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbFBVcXdOdzdmUUdKX2sweXFEWFBDN1BNNWxMckxqRy1ndHYxV3c5aTVIdU00eDdZRDVtajF5T0hnaFlFYzQtOTIxRUpId3l5ZVVQbUpkUTMzaHlCdmp6dkZtbmhOdUQ3b3dMaXR0WlV3b3VHWG16R3J6UkhNRUw5ZnFYLVVheEpwN3cxVWJiU01EVXJOenF6czdqcC1CUFJ6SVVRa1ZqT0N2clZm0gGyAUFVX3lxTFBUSjBIamo2TG9KRk1LS1JSNy1pN0dub2d4M3BmSTFXNTg4OVl5aENYaWhkRHpuQ3dLY2twZ3FxbmQ0VEE2VXVKSzZVVVQ1Qk9od1hnTHowMkNBT0ZraGgzUVc0Q1V3UWswbmxuSTItVnlxY1pYX2dwcmhuYzQ1eTN4eFpiS3JNTUpoSGRXNmMwTXBKS2hGc3hVb2xGZ1FESjJRMGZXcjBYZ0lXTzJGbWRORmc?oc=5",
+            "title": "আজকের দিন কন্যা রাশি- ০৮ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMVU3LUl3NG5aSmFVM3RIX1RLY08yYkt3VDJHV09hR2Y5Qk5rR21tMDVUNW94MVJyc25FeS0yLW9ZbHBLRF8yb3FfS28tdjFTQ1JJTjlYUk9IYVlSMW13RlEtYlZDM0hFNUl2T2VLSlp6UEZIbHQzQjhrUEV2ci1YWkxNUmpKbUVFU2JSVXNwVFpQWmdTTGJwRnJsZlhlWExmSElBd2xpcE1XTkZkdWfSAbMBQVVfeXFMT0NrbTd1aDZGMVlOVGpyQXFlSFFhVTQ2SnNHNW45anBxUDVZZnVjLUF5UlJXRWptTC1uNnFEVE0xRjBLMGVIaGU5VWhUVHZYdXVmdmRsTE4wQ19NSHJEZ3lMdmxVMkw1M0l6X2pES3o5dWl6ZmdMa3dMdExvVUM4dUc1MlA1WHZNblpMQ0hCX0xjTkxZSHZvSlRDeUw1ZEg4RURRMEZNVm9UV19FbTNaRVZLOXM?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-07T20:58:43+00:00"
@@ -1447,15 +1489,15 @@
             "published": "2026-12-07T20:58:43+00:00"
           },
           {
-            "title": "আজকের দিন বৃশ্চিক রাশি- ০৮ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmkyMXR4M0JfZFRkN21NV2tlUjJoMENMbnJVWjVvYWhDRE9KcjYwdThfT2FWN1N6azlCVjUyZnIyTlhzWnB4TkwxRm5HNmdCWmZlRm1wZV9QQnY0QzV2WDhoSEplSWkxUzRBZ0RuSlU2bFJ4RzdrMUxhYmJKUkNEYlNjcW5vTW9mQ2VmYjFNVTh1YzZlZU42UHRUNU5WdlJ1UzhXOE50R0E5UGxwTHpEdlphTEdjQdIBuwFBVV95cUxPT2VvUW1vX1NXeVM2MWJtcE5HajFnTlNTM180VDExRkZaNkcyYWp1RGpBMHQ5M1d5Zkpwczc0WkhvQ0FxSHFQSkFicUxWY0VrZnB0YUlhWFAzOVliZnd3ejhPQ0wtcjlaeTlZQTFNaUpaRlB2QVBOWThWTVRveUgtaElROUI0bUNRbEwxLWVVQnI3a1BvR0ZVNVpzTjlsbWZ5RFZ2NC1FSUNYLXhHRHlMNHdOQ2hsVmVyR09N?oc=5",
+            "title": "আজকের দিন তুলা রাশি- ০৮ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdS1IMWdBTWI1cWdMaS1SLVBoMUVnMWViTVRGeEgybWEzWnlxZzhTb3JWNHRxbXVYcnRUdlFmN24waXJYNUxOT0ZESlYza0tDU0ZQOGs5aE5WaHRuX29NV2taRUJTY2RPNGZmY1ZBWVVjMGp5WEY3Rk9VN3NsZjl0c1dMNi1ybTZIckd0cUJsYmpkaHN0QjFBSVJNbTJzR0lpeW01UTdxX05UZzJB0gGyAUFVX3lxTE96ZGwteVZ5bjlKdDlxSDU4aU8wQjlJaHBMYTJxUTcwVlpEZWdGZVFYMDVoOXpTNlB6VFZhLTZuSk1Gd2k5ODhoY2JvN0VZRHRzV2FzUUEydVRnWTJhSHNMTlV3cjR4dFhIX0pUQzJPZ0RWR0wtQndibEpjak8zQmhxblY3U3dJdHotWHFfaWZnSkpfM2pPRWNZek51VktQX3JTc3Q5cndXbkJCWVNDWERwZ1E?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-07T20:58:43+00:00"
           },
           {
-            "title": "আজকের দিন তুলা রাশি- ০৮ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdS1IMWdBTWI1cWdMaS1SLVBoMUVnMWViTVRGeEgybWEzWnlxZzhTb3JWNHRxbXVYcnRUdlFmN24waXJYNUxOT0ZESlYza0tDU0ZQOGs5aE5WaHRuX29NV2taRUJTY2RPNGZmY1ZBWVVjMGp5WEY3Rk9VN3NsZjl0c1dMNi1ybTZIckd0cUJsYmpkaHN0QjFBSVJNbTJzR0lpeW01UTdxX05UZzJB0gGyAUFVX3lxTE96ZGwteVZ5bjlKdDlxSDU4aU8wQjlJaHBMYTJxUTcwVlpEZWdGZVFYMDVoOXpTNlB6VFZhLTZuSk1Gd2k5ODhoY2JvN0VZRHRzV2FzUUEydVRnWTJhSHNMTlV3cjR4dFhIX0pUQzJPZ0RWR0wtQndibEpjak8zQmhxblY3U3dJdHotWHFfaWZnSkpfM2pPRWNZek51VktQX3JTc3Q5cndXbkJCWVNDWERwZ1E?oc=5",
+            "title": "আজকের দিন বৃশ্চিক রাশি- ০৮ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWmkyMXR4M0JfZFRkN21NV2tlUjJoMENMbnJVWjVvYWhDRE9KcjYwdThfT2FWN1N6azlCVjUyZnIyTlhzWnB4TkwxRm5HNmdCWmZlRm1wZV9QQnY0QzV2WDhoSEplSWkxUzRBZ0RuSlU2bFJ4RzdrMUxhYmJKUkNEYlNjcW5vTW9mQ2VmYjFNVTh1YzZlZU42UHRUNU5WdlJ1UzhXOE50R0E5UGxwTHpEdlphTEdjQdIBuwFBVV95cUxPT2VvUW1vX1NXeVM2MWJtcE5HajFnTlNTM180VDExRkZaNkcyYWp1RGpBMHQ5M1d5Zkpwczc0WkhvQ0FxSHFQSkFicUxWY0VrZnB0YUlhWFAzOVliZnd3ejhPQ0wtcjlaeTlZQTFNaUpaRlB2QVBOWThWTVRveUgtaElROUI0bUNRbEwxLWVVQnI3a1BvR0ZVNVpzTjlsbWZ5RFZ2NC1FSUNYLXhHRHlMNHdOQ2hsVmVyR09N?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-07T20:58:43+00:00"
@@ -1466,48 +1508,6 @@
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-07T20:58:43+00:00"
-          },
-          {
-            "title": "আজকের দিন বৃশ্চিক রাশি- ০৭ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3BYRzJINjUxVk15ZHlpR2NJRmFFYmdtSmJvZ0h4QVkyd0QwNlhLdUJsNVd3c2lqNW43bUp1elBSNmVSTVNNbElNbTBUbEpndEt6N1RJRXNGdmFkblY1VXVJYXpuTlFUMkdJcFVacTVwcV9LUW4zRWE1bjFFZjJESllnZVhqeUxHUVpwTzV3UEhZakZzM1ZCOFVlZWtiZGZXMGVzZFp3S3J4TXMtSGxCQlVCTTBLQdIBuwFBVV95cUxPbW5DVmg4NGVmTi1FX2p3a1E4N25YSWhFRms4UFVybi1MQm9iTTdmdG1UMmstS0RoaXhpd04tcWpkTWU1UHhVWFFaQzc3TXBseEV3YWc5dDNGTGRnTmNiRFZDWXQyYUY1RlU0RG0yRkJ3aW9hcHQ2YThIejZnbzFmOFM0ZmhBc21UTDQtY2tSeG5weUlpWXVmRU9VSVRfM0F5OTdFdGZKM0JwekVnTC1Xb3RicWxFT0hYQ0R3?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-07T19:35:17+00:00"
-          },
-          {
-            "title": "আজকের দিন মেষ রাশি- ০৭ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdEw2ZzNpUlZBZUtFRF9EclVWMTFvMlhzck1zdHMyWk1hUDFBTHlUM1k2aWM3dzk2N0wyOGJXcU4tVmdPY0V4VGlpbDB0eGpLWEM2LVYxUGRXUFppM2hHRXROeHJDTk14OEdnNVN0V0ZHb2Q5VUU5NXRYMUNLSFFnaXhDdEdicnE0bE9MTXRRS1ViNlpzUjRwSmNFd243cXNmMWhoNGVSRy0wTmJj0gGyAUFVX3lxTFB5bEdGbkxUUVJueUVXVjFyZEVwc0NvbDU0SnJxQjl4Y2h4cXNnelQxZGFya3dnSllULXJybjFxcnBZWko1UDdzMjd0emlrMU9UR19TZDdyVjBqOW5IMWN1azY1S3d6LVczYzF4ZWhsaUtBeUN5WmN1Ui01eEVWTHFyRjBqRWdjM0xHUGhtOEd1UXQ3dzdSRVIyTjdEWVZab0RHOC1DTHVxMWdfUkNCS21GR0E?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-07T19:29:05+00:00"
-          },
-          {
-            "title": "আজকের দিন কর্কট রাশি- ০৮ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWk5RQU1hYWhFOENJbks5Ri1aZVhTS0pxS19NSjdweWw2dTUyb1lzbVdYcW5LQmpKd1R1LTJ1V0tXNlVEVXQ0eFNKclZld3B0Yl91dV9kS1ZGeVY4Q2pjclR0cDBCb1VtY21jV0ZGX0xJWjhnaEZEWWNRSGtYWGl5WGVIOWdFRnN4UEpFQWZDRTZTS2Q5b2dVNkt2RGtWYV9zRk13WWgxYXg5MS1JNzBRZdIBtgFBVV95cUxQZk9lUE9TVnRNSWt6UmhObFIzSXBIUExwSWdRU0gwS2RCUEF6R21ucnRRSGpLU1MxcU9ieW0weWdWVFlTa2x3Qk1zZ3lrYm93Vm9hOVJSeE1BampKR3RlSTdUckdhbzFfRkg2Z25Ua1ByRFBiaVZQOVhuRFFUeXRxaE1YbUd0UW1rNDdyeE5BYkNnUlp0OGtld2ZsR01rdTgxcHZDUEU3WmxlWUVZSm9YVGlRaDVIUQ?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-07T19:28:59+00:00"
-          },
-          {
-            "title": "শান্তিপুরের বিডিও অফিসে মৃত্যু বৃদ্ধার! পরিবারের দাবি, খোঁজ নিতে গিয়েছিলেন বন্ধ হয়ে যাওয়া বার্ধক্য ভাতার - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZkxqVktRdUIwdGVERHE4ZzdwMHpVd3J2UWpSR0lLT01aT0o5Q2lzMHVsMF9QVXpjc3UzYU5heUdGbmlLN2UyRS0zenVTN0k2T0laNTNtZENEcC1hNTh0NFhDVHJ6MUhJZ0FOTDFDeFM2MzBMcXNNSkZFSTB0TEk1bEVWcDE1S0pXRS1WMGE1TFBWX2EzdGVRMlNhWjY2VzFHajVQenZwS3JhNU9FSXFoNHR0a0YwbThV0gG-AUFVX3lxTE9Yck45SUlBRFBQU0VHTHRIR0luTWdsRURlUDg2ZVJ5Z3p2RmE0TU1IWXBjOWNuckVHRGFOWkYyRTlfUDJyM0lacFBJMWRuVE1lZThkdWVacllEbG1QOEpYM1otSTBzdFRZR3d2YXlVdWN2M3lJMjlRRnZkVUhrVlQ3aU5TaWJxNnN4UlhsNFVmdVJySTFkdTNRdnpNS195cUtFWU5IN0tiaWh2UDFHM0FTYTRiWExfRWxaY0pYc1E?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-07T19:07:53+00:00"
-          },
-          {
-            "title": "আজকের দিন মেষ রাশি- ০৮ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd3I3TkNKR2o3NmYzcVQ0VlhJbmNHS0ZZQU9fNnU1bVhqYXRNc1BEWlJrcF9nUy1XR3ZoNU04VVc3UWI5bjhRTUhKcEQ2MGhTS3NIYXpQQzdfUjhoem55Wk1kajNnVXg0V0w5ZVZTUkNKSkRBaG1QajVybjhGbi1LMWl2Sm9kcWhWS3FnRGU1dkxFMV80WTZwa2gta3U5Q2Vodk1oOUo1VnBVSThJ0gGyAUFVX3lxTFBLZEZZX0wteURIcE5XRDRSRk52SzZNYndzS0tqZFM2LVROM3owdUVBOFhUb2NqNWVlOTUyOW9PZEFxZDNBSnZaRm5IRi1pX1BpWkFfRmZWZjlNS0VJRVZkZjJGQzR4bm9VU2JjUXBjVzNHNG53Vm43TDF4dC1aSk05cGdvbWNmcDVnODVXdVN0Wl9EMWFnVkllckExVU01b1lyUHVTazhOMGF2SGptelk5T0E?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-07T19:01:55+00:00"
-          },
-          {
-            "title": "সোমালিয়ার গৃহযুদ্ধে নিহত অন্তত ৪০! সরকারের অভিযোগ আল-শাবাব জঙ্গি সংগঠন মদত দিচ্ছে বিদ্রোহীদের - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPcHZ6b3BHMlhxRmxkMU91ZmJLR2EteVhnWnBmdThmNzVSUTR1NXJQd2ZrZUN4TGE3Wi1yYzVXMVd1WDFwMVZvYkdLaUpDVm5fRnpVT09WZWJKbzNIekd1N0tHUzlWTmQwNGxuR3VpN1pFbG9qTjRNdlpJZnhjdWZiWDhTN2ZGUW9xYURqRU85dzBfSFpOZk1EdV9raFFlSlQwaG93ZUM3WjFBMVdFR25OTUdQVHEzdzdMeFNMZXV1c1ZEb2w1V2xySDR2N1dQWWs0a1JNMFpaTQ?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-07T18:58:12+00:00"
           }
         ]
       }
