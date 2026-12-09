@@ -1,111 +1,160 @@
 {
-  "updated_at": "2026-12-09T19:01:21.944241+00:00",
+  "updated_at": "2026-12-09T19:31:11.986943+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
+            "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+            "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+            "published": "2026-12-09T19:29:10+00:00"
+          },
+          {
+            "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+            "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+            "published": "2026-12-09T19:28:25+00:00"
+          },
+          {
+            "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+            "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+            "published": "2026-12-09T19:19:54+00:00"
+          },
+          {
+            "title": "IRCTC rolls back compulsory meals on 39 Vande Bharat trains after criticism",
+            "link": "https://timesofindia.indiatimes.com/business/india-business/amid-criticism-irctc-rolls-back-compulsory-meals-on-39-vande-bharat-trains-passengers-can-continue-to-opt-out/articleshow/136604046.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-10T00:48:45+05:30"
+          },
+          {
+            "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+            "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+            "published": "2026-12-09T19:12:42+00:00"
+          },
+          {
+            "title": "US Federal Reserve raises interest rates in final meeting of the year",
+            "link": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "The decision comes amid growing rhetorical pressure from the White House to cut rates.",
+            "published": "2026-12-09T19:07:51+00:00"
+          },
+          {
+            "title": "Left teachers’ organisation flay KER amendment",
+            "link": "https://www.thehindu.com/news/national/kerala/left-teachers-organisation-flay-ker-amendment/article71796489.ece",
+            "source": "The Hindu",
+            "summary": "Say public education will be destroyed by the amendment made with commercial interests in mind",
+            "published": "2026-12-10T00:36:56+05:30"
+          },
+          {
+            "title": "Bengaluru’s commercial growth must be matched by investment in roads, public transport, basic civic amenities: Mansoor Ali Khan",
+            "link": "https://www.thehindu.com/news/national/karnataka/bengalurus-commercial-growth-must-be-matched-by-investment-in-roads-public-transportbasic-civic-amenities-mansoor-ali-khan/article71796865.ece",
+            "source": "The Hindu",
+            "summary": "Real estate is local, but the forces shaping it were global and Bengaluru showed how technology, innovation and investment could transform a City, says Lily Chang, FIABCI, Global President",
+            "published": "2026-12-10T00:36:53+05:30"
+          },
+          {
+            "title": "Rahul Gandhi to kick off 2027 poll campaign from western U.P. with rallies in Mathura, Saharanpur",
+            "link": "https://www.thehindu.com/news/national/uttar-pradesh/rahul-gandhi-to-kick-off-2027-poll-campaign-from-western-up-with-rallies-in-mathura-saharanpur/article71796312.ece",
+            "source": "The Hindu",
+            "summary": "Congress leaders said the focus will be on addressing youth grievances over the Uttar Pradesh Public Service Commission (UPPSC) issue, and on exposing the parties and leaders responsible for the passage of the Delimitation Bill",
+            "published": "2026-12-10T00:35:22+05:30"
+          },
+          {
+            "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+            "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+            "published": "2026-12-09T19:05:08+00:00"
+          },
+          {
+            "title": "India is reliable partner in skill development, educational exchange: Benin Ambassador",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/india-is-reliable-partner-in-skill-development-educational-exchange-benin-ambassador/article71795723.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2026-12-10T00:34:56+05:30"
+          },
+          {
+            "title": "'Elevated inflation': US Fed raises interest by 25 basis points; second hike this yr",
+            "link": "https://timesofindia.indiatimes.com/business/international-business/us-federal-reserve-chair-kevin-warsh-led-fomc-raises-interest-rate-to-4-4-25-range/articleshow/136602565.cms",
+            "source": "Times of India",
+            "summary": "The central bank determines short-term interest rates, with policymakers generally relying on economic indicators, including inflation and unemployment, to guide their decisions. Changes in the Fed’s benchmark rate can eventually affect the cost of mortgages, car loans and borrowing by businesses.",
+            "published": "2026-12-10T00:33:48+05:30"
+          },
+          {
+            "title": "History sheeter, friend arrested in Ranipet on extortion charges",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/history-sheeter-friend-arrested-in-ranipet-on-extortion-charges/article71795727.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2026-12-10T00:30:17+05:30"
+          },
+          {
             "title": "Ministers, fishers meet over proposed secretariat at Foreshore Estate",
             "link": "https://www.thehindu.com/news/cities/chennai/ministers-fishers-meet-over-proposed-secretariat-at-foreshore-estate/article71796723.ece",
             "source": "The Hindu",
             "summary": "A meeting was convened at the Chennai District Collectorate",
             "published": "2026-12-10T00:29:55+05:30"
-          },
-          {
-            "title": "Helicopter pilots pass out of INS Rajali in Arakkonam",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/helicopter-pilots-pass-out-of-ins-rajali-in-arakkonam/article71795716.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2026-12-10T00:29:38+05:30"
-          },
-          {
-            "title": "Southern Railway holds trial to increase train speed between Jolarpettai and Coimbatore",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/southern-railway-holds-trial-to-increase-train-speed-between-jolarpettai-and-coimbatore/article71795733.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2026-12-10T00:23:29+05:30"
-          },
-          {
-            "title": "DMK to hold explanatory meetings on delimitation on December 12 and 13",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/dmk-to-hold-explanatory-meetings-on-delimitation-on-december-12-and-13/article71796181.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2026-12-10T00:23:26+05:30"
-          },
-          {
-            "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-            "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
-            "published": "2026-12-09T18:53:01+00:00"
-          },
-          {
-            "title": "IRCTC allows passengers to opt out of meals on 39 Vande Bharat trains",
-            "link": "https://www.hindustantimes.com/india-news/irctc-allows-passengers-to-opt-out-of-meals-on-39-vande-bharat-trains-101796839441536.html",
-            "source": "Hindustan Times",
-            "summary": "The Ministry of Railways has introduced a new catering framework for 39 pairs of Vande Bharat trains, which will also be extended to upcoming services in phases",
-            "published": "2026-12-10T00:14:12+05:30"
-          },
-          {
-            "title": "Obama once ate there: Roscoe's suspends operations at 6 outlets after 51 years",
-            "link": "https://timesofindia.indiatimes.com/world/us/in-1975-a-harlem-native-opened-a-chicken-and-waffles-restaurant-in-los-angeles-that-went-on-to-attract-celebrities-and-even-president-barack-obama-51-years-later-roscoes-has-suspended-operations-across-all-six-locations/articleshow/136564095.cms",
-            "source": "Times of India",
-            "summary": "Roscoe's House of Chicken ’N Waffles has announced that it is suspending operations at all locations. Founded by Herb Hudson in 1975, Roscoe's became a cultural landmark in Los Angeles. The restaurant is well-known for its combination of chicken and waffles, attracting many celebrities over the years. Although the closure is not stated as permanent, the announcement has shocked many loyal customers.",
-            "published": "2026-12-10T00:12:40+05:30"
-          },
-          {
-            "title": "Indian rupee has been a stable currency over the past year, says Matthew Winkler",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/indian-rupee-has-been-a-stable-currency-over-the-past-year-says-matthew-winkler/article71796678.ece",
-            "source": "The Hindu",
-            "summary": "The Editor-in-Chief (Emeritus) of Bloomberg News says the rupee has been stable over the course of the year presumably because of the stable economy",
-            "published": "2026-12-10T00:08:01+05:30"
-          },
-          {
-            "title": "Tom Haines named Sussex's County Championship captain",
-            "link": "https://www.cricinfo.com/ci/content/story/1566281.html?ex_cid=OTC-RSS",
-            "source": "ESPN Cricinfo",
-            "summary": "Batter set for second stint in charge after departure of Ollie Robinson",
-            "published": "2026-12-09T18:37:29+00:00"
-          },
-          {
-            "title": "In UP, 2 Men Were Jailed For Gang Rape. 9 Years Later, Woman Says It Was A Dream",
-            "link": "https://www.ndtv.com/india-news/barabanki-2-men-were-jailed-for-gang-rape-9-years-later-woman-says-it-was-her-dream-12440469#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "A fast-track court has acquitted the two men and initiated legal action against the complainants for filing a false case.",
-            "published": "2026-12-10T00:06:32+05:30"
-          },
-          {
-            "title": "BJP-appointed agents filed 859 false Form 7 applications to delete Muslim voters in Delhi’s Mustafabad, finds probe",
-            "link": "https://www.thehindu.com/news/cities/Delhi/bjp-appointed-agents-filed-859-false-form-7-applications-to-delete-muslim-voters-in-delhis-mustafabad-finds-probe/article71796522.ece",
-            "source": "The Hindu",
-            "summary": "Election Commission officials seek FIRs against BLAs under Section 31 of the RP Act, but Delhi Police register a Non-Cognizable Report stating that the offence ‘made out is non-cognizable’",
-            "published": "2026-12-10T00:05:51+05:30"
-          },
-          {
-            "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
-            "link": "https://www.aljazeera.com/news/2026/12/9/nobel-laureate-almost-certain-israeli-leaders-will-face-trial-over-gaza?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Navi Pillay, who chaired the UN inquiry on Gaza, says ‘high-level perpetrators will be brought to book’ for the genocide.",
-            "published": "2026-12-09T18:34:55+00:00"
-          },
-          {
-            "title": "Florida woman challenges city's $136,200 land valuation; gets $625,000 deal",
-            "link": "https://timesofindia.indiatimes.com/world/us/a-69-year-old-florida-homeowner-challenged-her-citys-136200-valuation-of-land-rights-needed-for-a-floodwall-a-settlement-provides-625000-in-compensation-and-204621-in-legal-fees-and-other-costs/articleshow/136601387.cms",
-            "source": "Times of India",
-            "summary": "Lynn Kluger, a homeowner in St. Augustine, took a stand against the city regarding her property rights. Following a protracted court process, the city consented to pay her approximately $830,000 for loss and legal fees, which is considerably more than initially assessed. This agreement, while facilitating a crucial flood protection project, also delineates constraints on the easement's dimensions and duration…",
-            "published": "2026-12-10T00:04:09+05:30"
-          },
-          {
-            "title": "Sentimental Alex Eala draws huge crowd in Philippines tennis homecoming",
-            "link": "https://www.aljazeera.com/sports/2026/12/9/sentimental-alex-eala-draws-huge-crowd-in-philippines-tennis-homecoming?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "World number 15 Alex Eala attracts a crowd of 31,000 for an exhibition tennis match in her home country.",
-            "published": "2026-12-09T18:32:24+00:00"
           }
         ],
         "India": [
           {
+            "title": "IRCTC rolls back compulsory meals on 39 Vande Bharat trains after criticism",
+            "link": "https://timesofindia.indiatimes.com/business/india-business/amid-criticism-irctc-rolls-back-compulsory-meals-on-39-vande-bharat-trains-passengers-can-continue-to-opt-out/articleshow/136604046.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-10T00:48:45+05:30"
+          },
+          {
+            "title": "Left teachers’ organisation flay KER amendment",
+            "link": "https://www.thehindu.com/news/national/kerala/left-teachers-organisation-flay-ker-amendment/article71796489.ece",
+            "source": "The Hindu",
+            "summary": "Say public education will be destroyed by the amendment made with commercial interests in mind",
+            "published": "2026-12-10T00:36:56+05:30"
+          },
+          {
+            "title": "Bengaluru’s commercial growth must be matched by investment in roads, public transport, basic civic amenities: Mansoor Ali Khan",
+            "link": "https://www.thehindu.com/news/national/karnataka/bengalurus-commercial-growth-must-be-matched-by-investment-in-roads-public-transportbasic-civic-amenities-mansoor-ali-khan/article71796865.ece",
+            "source": "The Hindu",
+            "summary": "Real estate is local, but the forces shaping it were global and Bengaluru showed how technology, innovation and investment could transform a City, says Lily Chang, FIABCI, Global President",
+            "published": "2026-12-10T00:36:53+05:30"
+          },
+          {
+            "title": "Rahul Gandhi to kick off 2027 poll campaign from western U.P. with rallies in Mathura, Saharanpur",
+            "link": "https://www.thehindu.com/news/national/uttar-pradesh/rahul-gandhi-to-kick-off-2027-poll-campaign-from-western-up-with-rallies-in-mathura-saharanpur/article71796312.ece",
+            "source": "The Hindu",
+            "summary": "Congress leaders said the focus will be on addressing youth grievances over the Uttar Pradesh Public Service Commission (UPPSC) issue, and on exposing the parties and leaders responsible for the passage of the Delimitation Bill",
+            "published": "2026-12-10T00:35:22+05:30"
+          },
+          {
+            "title": "India is reliable partner in skill development, educational exchange: Benin Ambassador",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/india-is-reliable-partner-in-skill-development-educational-exchange-benin-ambassador/article71795723.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2026-12-10T00:34:56+05:30"
+          },
+          {
+            "title": "'Elevated inflation': US Fed raises interest by 25 basis points; second hike this yr",
+            "link": "https://timesofindia.indiatimes.com/business/international-business/us-federal-reserve-chair-kevin-warsh-led-fomc-raises-interest-rate-to-4-4-25-range/articleshow/136602565.cms",
+            "source": "Times of India",
+            "summary": "The central bank determines short-term interest rates, with policymakers generally relying on economic indicators, including inflation and unemployment, to guide their decisions. Changes in the Fed’s benchmark rate can eventually affect the cost of mortgages, car loans and borrowing by businesses.",
+            "published": "2026-12-10T00:33:48+05:30"
+          },
+          {
+            "title": "History sheeter, friend arrested in Ranipet on extortion charges",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/history-sheeter-friend-arrested-in-ranipet-on-extortion-charges/article71795727.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2026-12-10T00:30:17+05:30"
+          },
+          {
             "title": "Ministers, fishers meet over proposed secretariat at Foreshore Estate",
             "link": "https://www.thehindu.com/news/cities/chennai/ministers-fishers-meet-over-proposed-secretariat-at-foreshore-estate/article71796723.ece",
             "source": "The Hindu",
@@ -134,69 +183,48 @@
             "published": "2026-12-10T00:23:26+05:30"
           },
           {
-            "title": "IRCTC allows passengers to opt out of meals on 39 Vande Bharat trains",
-            "link": "https://www.hindustantimes.com/india-news/irctc-allows-passengers-to-opt-out-of-meals-on-39-vande-bharat-trains-101796839441536.html",
-            "source": "Hindustan Times",
-            "summary": "The Ministry of Railways has introduced a new catering framework for 39 pairs of Vande Bharat trains, which will also be extended to upcoming services in phases",
-            "published": "2026-12-10T00:14:12+05:30"
-          },
-          {
-            "title": "Obama once ate there: Roscoe's suspends operations at 6 outlets after 51 years",
-            "link": "https://timesofindia.indiatimes.com/world/us/in-1975-a-harlem-native-opened-a-chicken-and-waffles-restaurant-in-los-angeles-that-went-on-to-attract-celebrities-and-even-president-barack-obama-51-years-later-roscoes-has-suspended-operations-across-all-six-locations/articleshow/136564095.cms",
+            "title": "Couple sell £395,000 home to avoid £300 mortgage rise and save £14,400 a year by living in a van",
+            "link": "https://timesofindia.indiatimes.com/world/uk/couple-sell-edwardian-home-after-300-monthly-mortgage-rise-spend-50000-converting-a-mercedes-truck-into-a-family-home-and-claim-to-save-14400-a-year-while-travelling-with-their-three-children/articleshow/136603485.cms",
             "source": "Times of India",
-            "summary": "Roscoe's House of Chicken ’N Waffles has announced that it is suspending operations at all locations. Founded by Herb Hudson in 1975, Roscoe's became a cultural landmark in Los Angeles. The restaurant is well-known for its combination of chicken and waffles, attracting many celebrities over the years. Although the closure is not stated as permanent, the announcement has shocked many loyal customers.",
-            "published": "2026-12-10T00:12:40+05:30"
-          },
-          {
-            "title": "Indian rupee has been a stable currency over the past year, says Matthew Winkler",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/indian-rupee-has-been-a-stable-currency-over-the-past-year-says-matthew-winkler/article71796678.ece",
-            "source": "The Hindu",
-            "summary": "The Editor-in-Chief (Emeritus) of Bloomberg News says the rupee has been stable over the course of the year presumably because of the stable economy",
-            "published": "2026-12-10T00:08:01+05:30"
-          },
-          {
-            "title": "In UP, 2 Men Were Jailed For Gang Rape. 9 Years Later, Woman Says It Was A Dream",
-            "link": "https://www.ndtv.com/india-news/barabanki-2-men-were-jailed-for-gang-rape-9-years-later-woman-says-it-was-her-dream-12440469#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "A fast-track court has acquitted the two men and initiated legal action against the complainants for filing a false case.",
-            "published": "2026-12-10T00:06:32+05:30"
-          },
-          {
-            "title": "BJP-appointed agents filed 859 false Form 7 applications to delete Muslim voters in Delhi’s Mustafabad, finds probe",
-            "link": "https://www.thehindu.com/news/cities/Delhi/bjp-appointed-agents-filed-859-false-form-7-applications-to-delete-muslim-voters-in-delhis-mustafabad-finds-probe/article71796522.ece",
-            "source": "The Hindu",
-            "summary": "Election Commission officials seek FIRs against BLAs under Section 31 of the RP Act, but Delhi Police register a Non-Cognizable Report stating that the offence ‘made out is non-cognizable’",
-            "published": "2026-12-10T00:05:51+05:30"
-          },
-          {
-            "title": "Florida woman challenges city's $136,200 land valuation; gets $625,000 deal",
-            "link": "https://timesofindia.indiatimes.com/world/us/a-69-year-old-florida-homeowner-challenged-her-citys-136200-valuation-of-land-rights-needed-for-a-floodwall-a-settlement-provides-625000-in-compensation-and-204621-in-legal-fees-and-other-costs/articleshow/136601387.cms",
-            "source": "Times of India",
-            "summary": "Lynn Kluger, a homeowner in St. Augustine, took a stand against the city regarding her property rights. Following a protracted court process, the city consented to pay her approximately $830,000 for loss and legal fees, which is considerably more than initially assessed. This agreement, while facilitating a crucial flood protection project, also delineates constraints on the easement's dimensions and duration…",
-            "published": "2026-12-10T00:04:09+05:30"
-          },
-          {
-            "title": "Ganga Water Treaty should not become a casualty of India-Bangladesh political differences: Deve Gowda",
-            "link": "https://www.thehindu.com/news/national/ganga-water-treaty-should-not-become-a-casualty-of-india-bangladesh-political-differences-deve-gowda/article71796885.ece",
-            "source": "The Hindu",
-            "summary": "Former Prime Minister H.D. Deve Gowda, who had signed the treaty in 1996, said it should be renewed for 30 years after taking into consideration the “changing circumstances”",
-            "published": "2026-12-10T00:01:28+05:30"
-          },
-          {
-            "title": "Ukraine Drone, Missile Barrage Kills 8, Wounds 77 In Russia",
-            "link": "https://www.ndtv.com/world-news/ukraine-drone-missile-barrage-kills-8-wounds-77-in-russia-12441861#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The attack hit residential buildings, a high school and factory workshops, among other targets.",
-            "published": "2026-12-09T23:59:23+05:30"
+            "summary": "Facing a £300 monthly mortgage increase, Naomi Gale and her husband Ali sold their £395,000 Edwardian home and moved into a converted Mercedes truck with their three children. They say the switch to van life has cut their annual spending by £14,400, allowing them to travel across Europe and Morocco. But life in a small space has brought financial and relationship challenges.",
+            "published": "2026-12-10T00:18:12+05:30"
           }
         ],
         "World": [
+          {
+            "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+            "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+            "published": "2026-12-09T19:29:10+00:00"
+          },
+          {
+            "title": "US Federal Reserve raises interest rates in final meeting of the year",
+            "link": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "The decision comes amid growing rhetorical pressure from the White House to cut rates.",
+            "published": "2026-12-09T19:07:51+00:00"
+          },
           {
             "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
             "link": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
             "source": "BBC World",
             "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
             "published": "2026-12-09T18:53:01+00:00"
+          },
+          {
+            "title": "Rubio backs Trump’s troop, Ukraine aid threats: ‘Makes all the sense’",
+            "link": "https://www.aljazeera.com/news/2026/12/9/rubio-backs-trumps-troop-ukraine-aid-threats-makes-all-the?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "The top US diplomat doubles down on remarks by President Donald Trump as the country veers towards a shutdown.",
+            "published": "2026-12-09T18:52:51+00:00"
+          },
+          {
+            "title": "Why has the far-right won power in Germany?",
+            "link": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "AfD to govern eastern state after voters reject centrist parties.",
+            "published": "2026-12-09T18:48:59+00:00"
           },
           {
             "title": "Nobel laureate ‘almost’ certain Israeli leaders will face trial over Gaza",
@@ -211,13 +239,6 @@
             "source": "Al Jazeera",
             "summary": "World number 15 Alex Eala attracts a crowd of 31,000 for an exhibition tennis match in her home country.",
             "published": "2026-12-09T18:32:24+00:00"
-          },
-          {
-            "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
-            "link": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "The late princess wore the strapless evening dress to a dinner hours after the then-Prince Charles publicly admitted to an affair during their marriage.",
-            "published": "2026-12-09T18:09:28+00:00"
           },
           {
             "title": "Muslim activist sues Elon Musk’s xAI over deepfakes removing hijab",
@@ -248,55 +269,48 @@
             "published": "2026-12-09T17:40:01+00:00"
           },
           {
-            "title": "Child among two killed in Israeli drone attack on northern Gaza",
+            "title": "Child among three killed in Israeli attacks on Gaza",
             "link": "https://www.aljazeera.com/news/2026/12/9/israeli-drone-attack-kills-two-in-gaza-as-storm-floods-displacement-camps?traffic_source=rss",
             "source": "Al Jazeera",
             "summary": "Local authorities say all displacement camps are disaster zones as more than 120,000 tents are flooded or damaged.",
             "published": "2026-12-09T17:28:18+00:00"
-          },
-          {
-            "title": "Civilians wounded in strikes on eastern DRC",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/civilians-wounded-in-strikes-on-eastern-drc?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Strikes on Luvungi in eastern Democratic Republic of the Congo wounded civilians and damaged homes early on Tuesday.",
-            "published": "2026-12-09T17:18:52+00:00"
-          },
-          {
-            "title": "The 1980s in the Arab World: Politics, Economy and Society",
-            "link": "https://www.aljazeera.com/video/al-jazeera-world/2026/12/9/the-1980s-in-the-arab-world-politics-economy-and-society?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "A pivotal decade in the Arab world: war, new Islamic movements and social change.",
-            "published": "2026-12-09T17:00:00+00:00"
-          },
-          {
-            "title": "Arsenal vs Real Madrid LIVE: UEFA Champions League",
-            "link": "https://www.aljazeera.com/sports/liveblog/2026/12/9/arsenal-vs-real-madrid-live-uefa-champions-league?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Follow updates with live build-up and team news coverage from our text commentary stream as Kylian Mbappe headlines.",
-            "published": "2026-12-09T16:59:56+00:00"
           }
         ],
         "Business": [
+          {
+            "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+            "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+            "published": "2026-12-09T19:28:25+00:00"
+          },
+          {
+            "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+            "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+            "published": "2026-12-09T19:19:54+00:00"
+          },
+          {
+            "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+            "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+            "published": "2026-12-09T19:12:42+00:00"
+          },
           {
             "title": "Businesses told to patch systems over vulnerability in Microsoft software",
             "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
             "source": "BBC Business",
             "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-            "published": "2026-12-09T17:57:17+00:00"
+            "published": "2026-12-09T19:05:08+00:00"
           },
           {
-            "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
-            "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+            "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+            "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Business",
-            "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
-            "published": "2026-12-09T17:56:54+00:00"
-          },
-          {
-            "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
-            "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-            "published": "2026-12-09T16:08:33+00:00"
+            "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+            "published": "2026-12-09T17:45:48+00:00"
           },
           {
             "title": "UK government drops JCB from event after claims it sold diggers to Russia",
@@ -346,20 +360,6 @@
             "source": "BBC Business",
             "summary": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas",
             "published": "2026-12-09T14:56:28+00:00"
-          },
-          {
-            "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
-            "link": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
-            "published": "2026-12-09T14:44:10+00:00"
-          },
-          {
-            "title": "Govt to sell SAIL stake worth up to $462 million via OFS: Report",
-            "link": "https://economictimes.indiatimes.com/markets/stocks/news/govt-to-sell-sail-stake-worth-up-to-462-million-via-ofs-report/articleshow/136596980.cms",
-            "source": "Economic Times",
-            "summary": "The Indian government is planning to sell a stake worth up to 42.79 billion rupees ($462.44 million) in state-run Steel Authority of India, via an offer for sale, with the floor price set at 148 rupees per share, CNBC-TV18 reported on Wednesday.",
-            "published": "2026-12-09T20:12:13+05:30"
           }
         ],
         "Sports": [
@@ -450,18 +450,25 @@
         ],
         "Technology": [
           {
+            "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+            "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Technology",
+            "summary": "Other personal information including names and dates of birth was compromised in the incident.",
+            "published": "2026-12-09T19:19:54+00:00"
+          },
+          {
             "title": "Businesses told to patch systems over vulnerability in Microsoft software",
             "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
             "source": "BBC Technology",
             "summary": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-            "published": "2026-12-09T17:57:17+00:00"
+            "published": "2026-12-09T19:05:08+00:00"
           },
           {
-            "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber attack",
-            "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+            "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+            "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Technology",
-            "summary": "Other personal information including names and dates of birth have been compromised in the incident.",
-            "published": "2026-12-09T17:56:54+00:00"
+            "summary": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+            "published": "2026-12-09T17:45:48+00:00"
           },
           {
             "title": "Ledger Launches Nano Gen5 in India With Enhanced Crypto Security and DeFi Access",
@@ -525,13 +532,6 @@
             "source": "Gadgets 360",
             "summary": "Google introduced Nano Banana 3 as its latest image model on Tuesday. The tech giant has started rolling out the tool. Nano Banana 3 is available to all users in the Gemini app, Google Search, and Gemini Notebook. Google AI Pro, Google AI Ultra, and Google AI Pro for Education subscribers can try the image model in the Google Pics app, Google Docs, Slides, and Drive. In terms of new capabilities, Google’s Nano…",
             "published": "2026-12-09T16:44:55+05:30"
-          },
-          {
-            "title": "iQOO 16, iQOO 16s Launched Globally With Up to 165Hz AMOLED Displays: Price, Specifications",
-            "link": "https://www.gadgets360.com/mobiles/news/iqoo-16-16s-global-launch-price-availability-specifications-features-12439430",
-            "source": "Gadgets 360",
-            "summary": "Both models combine high-refresh-rate AMOLED displays with Android 17 and OriginOS 7, but differ in their processors, camera configurations and battery capacities. The iQOO 16 pairs its Snapdragon chipset with a Q4 gaming chip, offers up to 16GB of RAM and features three 50-megapixel rear cameras. The iQOO 16s uses the Snapdragon 8s Gen 4 processor and has an 8-megapixel ultra-wide camera. Their batteries are rated…",
-            "published": "2026-12-09T16:41:23+05:30"
           }
         ],
         "Entertainment": [
@@ -895,7 +895,7 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "'கொன்றுவிட்டு விபத்தாக சித்தரிப்பு': கோவையில் கர்ப்பிணி உயிரிழந்த வழக்கில் திருப்பம் - பெண் காவலர் உள்பட 3 பேர் கைது",
+            "title": "'கொன்றுவிட்டு விபத்து என நாடகம்': கோவையில் கர்ப்பிணி உயிரிழந்த வழக்கில் திருப்பம் - பெண் காவலர் உள்பட 3 பேர் கைது",
             "link": "https://www.bbc.com/tamil/articles/cm3eg2kjl1x4o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Tamil",
             "summary": "",
@@ -1072,11 +1072,11 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "TDP: తెదేపా సభ్యత్వ నమోదుకు విశేష స్పందన - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVNfNEJLWFc0NGo1YUFIQ1NnRjhXdmR6eV9BaUhLaDRuY3hlTmYxakhaYXdXWlFlYWkta0FZRGFmTFNqQnRKb3ZfaXNtcWQ2SVRvZEJ2RzB5eW43aGFOVzNTWW52NDV4SEVZSlA5WnFwYTU2RFV6dV92N1duR2o2aWs3YnB5QVE3Mm41SlVDM1JqNTVDM0ZTdE41dG1va1Z0VzhEa9IBpAFBVV95cUxQOVNfNEJLWFc0NGo1YUFIQ1NnRjhXdmR6eV9BaUhLaDRuY3hlTmYxakhaYXdXWlFlYWkta0FZRGFmTFNqQnRKb3ZfaXNtcWQ2SVRvZEJ2RzB5eW43aGFOVzNTWW52NDV4SEVZSlA5WnFwYTU2RFV6dV92N1duR2o2aWs3YnB5QVE3Mm41SlVDM1JqNTVDM0ZTdE41dG1va1Z0VzhEaw?oc=5",
+            "title": "Today Horoscope in Telugu: నేటి రాశి ఫలాలు.. 12 రాశుల ఫలితాలు ఇలా... (10/12/2026) - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQU1hRdWRlU1U2TE1UXzFycEIyWDNvVFpOVGI3U2V6d3AzTm12LVVzcURua2xYMDZIMWo3UU9vWVhseFh6RjBjcHFGZFF4M3h3Rk81UWF6WS1BYkdZUkloSVNYS0lBcnV5dFpndlUxZjVQcm5DR2FyclZFdVlwMjNtd19BT2pmbEFhcHBRaWhxVmJPc1NJeHFuN1d0WktiWVd5Z3czQVBwMEI0ZVFIYUZjazBjRdIBswFBVV95cUxQU1hRdWRlU1U2TE1UXzFycEIyWDNvVFpOVGI3U2V6d3AzTm12LVVzcURua2xYMDZIMWo3UU9vWVhseFh6RjBjcHFGZFF4M3h3Rk81UWF6WS1BYkdZUkloSVNYS0lBcnV5dFpndlUxZjVQcm5DR2FyclZFdVlwMjNtd19BT2pmbEFhcHBRaWhxVmJPc1NJeHFuN1d0WktiWVd5Z3czQVBwMEI0ZVFIYUZjazBjRQ?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-12-09T18:28:57+00:00"
+            "published": "2026-12-09T18:31:38+00:00"
           },
           {
             "title": "నిపా వైరస్‌ తో ఐదుగురు మృతి.. హెల్త్ బులెటిన్ రిలీజ్ చేసిన ప్రభుత్వం",
@@ -1098,13 +1098,6 @@
             "source": "Oneindia Telugu",
             "summary": "",
             "published": "2026-12-09T22:39:59+05:30"
-          },
-          {
-            "title": "Divve Neeve song OM movie: ధనుష్‌- శ్రీలీల జంటగా.. ‘ఓం’ నుంచి మరో సాంగ్‌ రిలీజ్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT1ZrSFlPMzhpTWtsVlhBYWtzLTluYlpZTVk2SGtuajFSd1U2X19HN2l0RkdyOW1MNThzajhJVU5yNmJYWjBEYndYUVQtNGJtZmVEY0h2cXM2amFOZnJaNkhKVHJLUEtWa1dYTXRlYUxRYU4tbzRiOUpIR0I3MjdkWHBQTVFZTzlua1Z3Q3dkTjZtYWpkYi1Ibm05QmRqeEZK0gGgAUFVX3lxTE5PVmtIWU8zOGlNa2xWWEFha3MtOW5iWllNWTZIa25qMVJ3VTZfX0c3aXRGR3I5bUw1OHNqOElVTnI2YlhaMERid1hRVC00Ym1mZURjSHZxczZqYU5mclo2SEpUcktQS1ZrV1hNdGVhTFFhTi1vNGI5SkhHQjcyN2RYcFBNUVlPOW5rVndDd2RONm1hamRiLUhubTlCZGp4Rko?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-09T17:07:05+00:00"
           },
           {
             "title": "అత్యాచారం కారణంగా జన్మించిన బిడ్డ కూడా బాధితుడే: సుప్రీంకోర్టు సంచలనం",
@@ -1142,18 +1135,25 @@
             "published": "2026-12-09T15:16:48+00:00"
           },
           {
-            "title": "Crime news: కారు, లారీ ఢీ: వృద్ధ దంపతుల మృతి - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNalZ4aFdzR1FqbW4wUWNnTkktLUJIT2hvRkx2d28yZFNCeEtlVW5BU0x2V0x5bDhvRWQ4MFBOME15ZnphQnN1SVhTQ2x5Q0x1akFoMlFDWXcyd2F4bGQzR3NwTzVVc19aUmRMMXRNRERsM1lpX1Rnd1ZGWjViU2Z0QmptZWtTdU1keE1KTUlKNS1jWVV4QXJvNUJRYVhXd0xkRmdla293?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-09T15:14:24+00:00"
-          },
-          {
             "title": "కలలో సామూహిక అత్యాచారం.. ఇద్దరికీ తొమ్మిదేళ్ల జైలు శిక్ష.. కట్ చేస్తే?",
             "link": "https://telugu.oneindia.com/news/india/gang-rape-case-twist-woman-says-it-was-a-dream-after-9-years-two-men-acquitted-full-details-here-518503.html",
             "source": "Oneindia Telugu",
             "summary": "",
             "published": "2026-12-09T20:26:17+05:30"
+          },
+          {
+            "title": "చట్ట సభల్లో మహిళలకు కోటా దక్కింది.. మరి బీసీల సంగతేంటి?",
+            "link": "https://www.bbc.com/telugu/articles/c3vg2z479yn7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Telugu",
+            "summary": "",
+            "published": "2026-12-09T14:55:10+00:00"
+          },
+          {
+            "title": "అంతలోనే యూటర్న్ ? కేంద్రానికి షాకివ్వబోతున్న డీఎంకే..!",
+            "link": "https://telugu.oneindia.com/news/india/fcra-bill-dmk-may-reconsider-support-as-jpc-hears-concerns-from-christian-bodies-civil-society-518501.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-09T20:23:51+05:30"
           }
         ],
         "Entertainment": [
@@ -1433,18 +1433,18 @@
             "published": "2026-12-09T18:16:23+00:00"
           },
           {
+            "title": "ঘরের মাঠে হার মোহনবাগানের! নির্বিষ ফুটবল খেলে শীর্ষস্থানও খোয়াল পানোসের দল, অভিষেকের আত্মঘাতী গোলে হার - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFB4TzlycHAza3RPZVBhVkM3MmhSdTRmZGg1UzAtR3dqd3IxaVlqVk5NeXBsMW5SQVBTYVA4alppREpxNDlLd0lpRTJaMlB0d1hlUHYzNjhrZnJKY2ZaNDFJdW5tbE5pSV94bXlsQTBVcTNUb19VVG1PWXVOcnUwZXVEY0dxOFZObXZiYURpd2w5VW4xLTZaWk9OQkxScGhEY0lj0gGoAUFVX3lxTE0xX0hVdThiTVRfTDFWV1N4cGZUaG5id2ZOQW1zYm13cXo3ejRGUVQ0SEpNSHZZYVp3MXJvVmg2S2dSTHd0RjdiQThIa015MzBra2tndWphalRTMnljeTlOOTNRWHRUUXFISmhLRHZVRWhNZkZ0RTktaE1XbF9mekRoaWs4NHhON3VNVVNKZWRKYnNUUzZROEtBc1FHczV3V05UX1owTGxHWg?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-09T15:58:26+00:00"
+          },
+          {
             "title": "হামলার অভিযোগ বঙ্গীয় খ্রিস্টীয় সংগঠনের, বাসন্তী ও সুভাষগ্রাম ঘুরে উত্তর খুঁজল আনন্দবাজার ডট কম - Anandabazar Patrika",
             "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbnp1VlNscFB5ZDMzMEFmM1VhYmFhbjZENlp2SGphNlcyOEpZbzBqUFdQZDgwTGUtUTc3WS1iazhJZlFTUkI0RktfN00tX2JmUDNpZTdDOHVyZWY0MnZuR1ZIbjdqMENBN3NrcWNGR1BmRDdJOEhZb0FuMW1yZlkxalV5YXo2T1dONEl3d2lhWENGV0Z6c01QR2NTS1NacXQ1bHIxa3RfYmhxMFRLbi1HRFNnUHh5ZHpMYmZRQ2hFQ2d1MTRjcGxYejUtSmhyMzg?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-09T14:52:00+00:00"
-          },
-          {
-            "title": "মাঠের মধ্যেই দু’বার হৃদ্‌রোগে আক্রান্ত হয়েছিলেন, ফুটবল থেকে অবসর নিলেন ডেনমার্কের সেই ফুটবলার - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcVBYRXZDTWc2elBGcnVpa1ZYUWlYc1dJaW5NWGNnaTdKb2M5SVNKbDNwVVh6d1BhbWcyV0xibC0tT2dTdzQtcmdRM0tidFpKcm1jbnBneFhRUG9PVGEwamdqRkk2U3FBdG8ydlhNMGxmSDBmZmtOaEkyYlVoOFNoeEdOcTRIdm9uQVc4LS15MC16WkdzRER1OTh3ckw4RW1XaFpDX0V3TmJEZ3hWandrZS1jQVVNYzBkSDdJ0gHAAUFVX3lxTE85ZF9XN3RxTVluVjEwREpJTjduZjR5alNueWhoRlFtd3pUSlFGcmVvc2UzYUEzVXpWY1pwQWZBWXZ1X2EyeGdmSUV1SzRuNkdlR0tlcVZaNWdCblN5ZUtGRHh2dmlhSVdWSzJESnBZSFNOVHBPYWFudEI0WDJXMS15TVU4Vmt3YzVVZ1FXLTF5c29teDRRWmVEZ2Z3WlBMQnRaN0FHb2xiZmV4VkNTaFQwcFhrQjBZOVhkTTBzdWIxNQ?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-09T14:41:43+00:00"
           },
           {
             "title": "পঞ্চায়েত: পাস সংশোধনী বিল, মন্ত্রী দিলীপ বললেন, ‘এক পয়সা লুট করতে দেব না, পেট থেকে বার করে নিয়ে আসব’ - Anandabazar Patrika",
