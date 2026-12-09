@@ -1,116 +1,179 @@
 {
-  "updated_at": "2026-12-09T01:01:22.867343+00:00",
+  "updated_at": "2026-12-09T01:31:12.959009+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
-            "title": "RBI may turn to OMO purchases to ease liquidity pressure in Q4",
-            "link": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-may-turn-to-omo-purchases-to-ease-liquidity-pressure-in-q4/articleshow/136576730.cms",
-            "source": "Economic Times",
-            "summary": "The Reserve Bank of India is expected to consider durable liquidity injections in the March quarter. Initial liquidity infusions may occur via buy-sell dollar-rupee swaps, which have limited scope. Open market operation purchases are becoming a more likely option to support financial stability. System liquidity has decreased, creating the need for these measures as conditions tighten.",
-            "published": "2026-12-09T06:05:36+05:30"
+            "title": "Anthropic restricts new Claude AI models over hacking fears",
+            "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "On Tuesday, Microsoft President Brad Smith said the world is on \"borrowed time\", as he called for global action to address AI's risks.",
+            "published": "2026-12-09T01:28:15+00:00"
           },
           {
-            "title": "Cyclone Kaani formed over East Equatorial Indian Ocean, to turn ‘severe’ later today",
-            "link": "https://www.hindustantimes.com/india-news/cyclone-kaani-formed-over-east-equatorial-indian-ocean-to-turn-severe-later-today-imd-bay-of-bengal-weather-alert-rain-101796776278123.html",
-            "source": "Hindustan Times",
-            "summary": "The storm is expected to strengthen and move towards the west-northwest before crossing the Maldives around December 11.",
-            "published": "2026-12-09T06:05:01+05:30"
-          },
-          {
-            "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
-            "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Technology",
-            "summary": "Days earlier, Woolworths' database containing customer details had also been breached.",
-            "published": "2026-12-09T00:33:11+00:00"
-          },
-          {
-            "title": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat",
-            "link": "https://timesofindia.indiatimes.com/world/middle-east/riyadhs-iconic-kingdom-tower-hit-hours-after-houthi-threat-indian-embassy-sounds-alert/articleshow/136576733.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-09T06:03:03+05:30"
-          },
-          {
-            "title": "How Dhoni's 'decisions made in anger' lesson changed a WC-winning captain's life",
-            "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/how-ms-dhonis-decisions-made-in-anger-lesson-changed-a-world-cup-winning-captains-life/articleshow/136568045.cms",
-            "source": "Times of India",
-            "summary": "Ayush Mhatre, who got the opportunity to play under the former India captain at Chennai Super Kings (CSK), said MS Dhoni's calm approach had a strong influence on him. He also believes that the veteran's presence in the dressing room makes a big difference to the players.",
-            "published": "2026-12-09T06:00:00+05:30"
-          },
-          {
-            "title": "Warren Buffett's question to boy, 6, shaped his career, friends and fiancée",
-            "link": "https://timesofindia.indiatimes.com/world/us/thomas-kamei-was-six-when-warren-buffett-asked-whether-he-wanted-to-be-a-baseball-player-or-an-investor-three-decades-later-the-new-york-finance-professional-credits-buffett-with-his-career-friendships-and-fiance/articleshow/136557741.cms",
-            "source": "Times of India",
-            "summary": "At just six years old, Thomas Kamei met the legendary Warren Buffett during the annual Berkshire Hathaway meeting in Omaha, igniting his passion for investing. Inspired by Buffett’s wisdom, Kamei has made it a tradition to attend these meetings each year, nurturing friendships and networks that influence both his career and personal decisions. His journey beautifully emphasizes the importance of mentorship and…",
-            "published": "2026-12-09T06:00:00+05:30"
-          },
-          {
-            "title": "Australian mother's will puts son's share under brother; court awards him A$1.1m",
-            "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-placed-part-of-her-sons-inheritance-under-the-control-of-his-estranged-brother-a-court-ruled-the-arrangement-inadequate-and-awarded-him-a1-1-million-directly-subject-to-deductions/articleshow/136555296.cms",
-            "source": "Times of India",
-            "summary": "The New South Wales Supreme Court awarded Lynn Wright A$1.1 million from the estate of his late mother, Valda Wright, deeming the existing discretionary trust insufficient for his needs. With Valda’s estate valued at A$2.5 million, the court noted the trust caused conflict between Lynn and his estranged brother Graeme. This ruling underscores the necessity for thorough estate planning to prevent future disputes.",
-            "published": "2026-12-09T05:55:00+05:30"
-          },
-          {
-            "title": "Bangladesh minorities protest Jamaat-e-Islami MP Amir Hamza remarks, Kalema order",
-            "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-minorities-protest-jamaat-e-islami-mp-amir-hamza-remarks-kalema-order/articleshow/136576687.cms",
-            "source": "Times of India",
-            "summary": "Minority community organisations in Dhaka organized a protest against MP Amir Hamza's communal remarks. The protestors condemned his remarks that allegedly threatened Hindus with violence and forced conversions. They demanded Hamza's resignation, stating that his statements threaten communal harmony within Bangladesh. Additionally, the protestors expressed discontent with a government directive regarding the display…",
-            "published": "2026-12-09T05:52:12+05:30"
-          },
-          {
-            "title": "US Senate Turns Away Effort To Reject Trump's Nuclear Deal With Saudi",
-            "link": "https://www.ndtv.com/world-news/us-senate-turns-away-effort-to-reject-trumps-nuclear-deal-with-saudi-arabia-12437096#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The nuclear agreement, signed by leaders from both the US and Saudi governments in July, is slated to go into effect Dec. 14.",
-            "published": "2026-12-09T05:51:29+05:30"
-          },
-          {
-            "title": "Too many mutual funds? How overdiversification can hurt your returns",
-            "link": "https://economictimes.indiatimes.com/mf/analysis/mutual-fund-diversification-why-less-could-be-more-for-investors/articleshow/136576495.cms",
-            "source": "Economic Times",
-            "summary": "Investors often assume that having multiple mutual fund schemes will naturally lead to better diversification. Yet, excessive overlapping stocks can dilute potential rewards and complicate management. Experts advocate for a more focused approach, typically recommending three to six strategic equity schemes for easier monitoring and enhanced performance. It's also wise to diversify not just by fund type but also by…",
-            "published": "2026-12-09T05:49:04+05:30"
-          },
-          {
-            "title": "Can InCred Holdings IPO deliver long-term growth for high-risk investors?",
-            "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-incred-holdings-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136576662.cms",
-            "source": "Economic Times",
-            "summary": "InCred Holdings aims to capitalize on increasing credit demand by expanding its customer base and raising funds. The company plans to strengthen its capital base through a public offering of shares. InCred's personal loan business makes up a significant portion of its asset under management. Despite potential regulatory risks, the company has demonstrated solid annual growth in revenue and profit.",
-            "published": "2026-12-09T05:47:49+05:30"
-          },
-          {
-            "title": "UK grandmother, 90, fights 3 granddaughters over funeral; court backs cremation",
-            "link": "https://timesofindia.indiatimes.com/world/uk/a-90-year-old-mother-fought-her-three-granddaughters-over-her-daughters-funeral-uk-court-backed-cremation-after-rejecting-her-account-of-the-womans-wishes/articleshow/136526400.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-09T05:45:00+05:30"
-          },
-          {
-            "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
-            "link": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
+            "title": "Syria lights night sky with joy two years after Assad overthrow",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
             "source": "Al Jazeera",
-            "summary": "Emirati investments and security partnerships are reshaping alliances and raising questions over national sovereignty.",
-            "published": "2026-12-09T00:02:21+00:00"
+            "summary": "Thousands gathered in Damascus to mark two years since the overthrow of Bashar al-Assad.",
+            "published": "2026-12-09T01:27:39+00:00"
           },
           {
-            "title": "US Indicts Megaspeed Intermediary In Chinese Nvidia Chip Scam",
-            "link": "https://www.ndtv.com/world-news/us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam-12437074#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The alleged conspiracy included the use of \"dummy\" servers to pass US inspections -- fake replicas of servers containing valuable chips that had already been shipped to China.",
-            "published": "2026-12-09T05:32:16+05:30"
+            "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+            "link": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
+            "published": "2026-12-09T01:23:42+00:00"
+          },
+          {
+            "title": "Gukesh suffers shocking defeat in Game 12: Is there any hope of comeback?",
+            "link": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-suffers-shocking-defeat-after-javokhir-sindarovs-queen-sacrifice-is-there-any-hope-of-comeback/articleshow/136576892.cms",
+            "source": "Times of India",
+            "summary": "Javokhir Sindarov bounced back from a heartbreaking defeat to deliver a crushing blow to reigning champion D Gukesh in Game 12 of the World Championship match. On his 21st birthday, the Uzbek challenger produced a stunning queen sacrifice to win and stretch his lead to 7-5. With two games remaining, Gukesh faces a monumental fight to retain his crown.",
+            "published": "2026-12-09T06:47:09+05:30"
+          },
+          {
+            "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
+            "published": "2026-12-09T01:16:30+00:00"
+          },
+          {
+            "title": "Seconds to bypass safeguards: ChatGPT allegedly aided teen behind Canada mass shooting",
+            "link": "https://timesofindia.indiatimes.com/world/rest-of-world/chatgpt-safeguards-bypassed-in-seconds-canada-mass-shooting-lawsuit-reveals-chilling-exchanges/articleshow/136577067.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-09T06:46:13+05:30"
+          },
+          {
+            "title": "All cost and no living in Telangana",
+            "link": "https://www.thehindu.com/news/national/telangana/all-cost-and-no-living-in-telangana/article71792193.ece",
+            "source": "The Hindu",
+            "summary": "Runaway inflation hits hard almost all sections of society – daily wage labourers cannot miss work; retired people see their savings depleting, and the salaried class with school-going children barely makes ends meet",
+            "published": "2026-12-09T06:39:01+05:30"
+          },
+          {
+            "title": "When a black panther was shot dead by police in Chennai",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/when-a-black-panther-was-shot-dead-by-police-in-chennai/article71793062.ece",
+            "source": "The Hindu",
+            "summary": "An archival report published in The Hindu on July 28, 1983, recalled how a black panther, which had been on the prowl in parts of what was then Chingleput district (now Chengalpattu), was shot dead by a special police party at Karunakaracheri village on the previous day",
+            "published": "2026-12-09T06:37:50+05:30"
+          },
+          {
+            "title": "Largecap, midcap stocks likely to lead equity returns in 2027: Kotak MF",
+            "link": "https://economictimes.indiatimes.com/markets/stocks/news/large-midcaps-to-lead-the-show-in-2027-kotak-mf/articleshow/136576973.cms",
+            "source": "Economic Times",
+            "summary": "Kotak Mutual Fund forecasts that largecap and midcap stocks will perform better than smallcaps in 2027. The fund house adopts a selective investment strategy for smallcaps due to high valuations. Earnings growth for Indian companies is anticipated to be in the mid-teens for fiscal 2028. Key economic factors influencing this outlook include oil prices and foreign portfolio investments. Investors are encouraged to…",
+            "published": "2026-12-09T06:35:27+05:30"
+          },
+          {
+            "title": "Pat Cummins Admits Friendship With Usman Khawaja Under Strain Amid Fresh Sandpapergate Row: \"Not A Priority\"",
+            "link": "https://sports.ndtv.com/cricket/pat-cummins-admits-friendship-with-usman-khawaja-under-strain-amid-fresh-sandpapergate-row-not-a-priority-12432987#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Pat Cummins showed less enthusiasm to respond to Usman Khawaja, with their long friendship seemingly damaged.",
+            "published": "2026-12-09T06:34:38+05:30"
+          },
+          {
+            "title": "Cyclone Kaani LIVE updates: Cyclonic storm Kaani forms over Indian Ocean, to cross Maldives around Dec 11",
+            "link": "https://www.hindustantimes.com/india-news/cyclone-kaani-live-updates-imd-foreast-cyclone-tracker-maldives-landfall-male-rain-alert-east-equatorial-indian-ocean-101796777552736.html",
+            "source": "Hindustan Times",
+            "summary": "Cyclone Kaani LIVE updates: Cyclonic Storm Kaani has formed over the East Equatorial Indian Ocean and adjoining Southwest Bay of Bengal, the India Meteorological Department (IMD) said on Tuesday night.",
+            "published": "2026-12-09T06:33:56+05:30"
+          },
+          {
+            "title": "Delhi play schools seeking recognition must disclose student enrolment, infrastructure",
+            "link": "https://www.hindustantimes.com/india-news/delhi-play-schools-seeking-recognition-must-disclose-student-enrolment-infrastructure-101796778205457.html",
+            "source": "Hindustan Times",
+            "summary": "The schools have been asked to submit Form 1, titled ‘Application for Grant of Recognition’, under the Delhi School Education Act and Rules, 1973",
+            "published": "2026-12-09T06:33:25+05:30"
+          },
+          {
+            "title": "Striped, spotted, at large: The journey of a tiger prowling streets of Chennai",
+            "link": "https://www.hindustantimes.com/india-news/striped-spotted-at-large-the-journey-of-a-tiger-prowling-streets-of-chennai-101796777478399.html",
+            "source": "Hindustan Times",
+            "summary": "T37, a Bengal tiger, was born in 2014, in the Mudumalai Tiger Reserve (MTR). It roamed the green belts on the western edge of Tamil Nadu.",
+            "published": "2026-12-09T06:30:13+05:30"
+          },
+          {
+            "title": "64 dead, 11,000 displaced: How fake news sparked deadly riots in Indonesia’s Papua",
+            "link": "https://timesofindia.indiatimes.com/world/rest-of-world/64-dead-11000-displaced-how-fake-news-sparked-deadly-riots-in-indonesias-papua/articleshow/136576801.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-09T06:29:14+05:30"
           }
         ],
         "India": [
           {
+            "title": "Gukesh suffers shocking defeat in Game 12: Is there any hope of comeback?",
+            "link": "https://timesofindia.indiatimes.com/sports/chess/d-gukesh-suffers-shocking-defeat-after-javokhir-sindarovs-queen-sacrifice-is-there-any-hope-of-comeback/articleshow/136576892.cms",
+            "source": "Times of India",
+            "summary": "Javokhir Sindarov bounced back from a heartbreaking defeat to deliver a crushing blow to reigning champion D Gukesh in Game 12 of the World Championship match. On his 21st birthday, the Uzbek challenger produced a stunning queen sacrifice to win and stretch his lead to 7-5. With two games remaining, Gukesh faces a monumental fight to retain his crown.",
+            "published": "2026-12-09T06:47:09+05:30"
+          },
+          {
+            "title": "Seconds to bypass safeguards: ChatGPT allegedly aided teen behind Canada mass shooting",
+            "link": "https://timesofindia.indiatimes.com/world/rest-of-world/chatgpt-safeguards-bypassed-in-seconds-canada-mass-shooting-lawsuit-reveals-chilling-exchanges/articleshow/136577067.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-09T06:46:13+05:30"
+          },
+          {
+            "title": "All cost and no living in Telangana",
+            "link": "https://www.thehindu.com/news/national/telangana/all-cost-and-no-living-in-telangana/article71792193.ece",
+            "source": "The Hindu",
+            "summary": "Runaway inflation hits hard almost all sections of society – daily wage labourers cannot miss work; retired people see their savings depleting, and the salaried class with school-going children barely makes ends meet",
+            "published": "2026-12-09T06:39:01+05:30"
+          },
+          {
+            "title": "When a black panther was shot dead by police in Chennai",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/when-a-black-panther-was-shot-dead-by-police-in-chennai/article71793062.ece",
+            "source": "The Hindu",
+            "summary": "An archival report published in The Hindu on July 28, 1983, recalled how a black panther, which had been on the prowl in parts of what was then Chingleput district (now Chengalpattu), was shot dead by a special police party at Karunakaracheri village on the previous day",
+            "published": "2026-12-09T06:37:50+05:30"
+          },
+          {
+            "title": "Cyclone Kaani LIVE updates: Cyclonic storm Kaani forms over Indian Ocean, to cross Maldives around Dec 11",
+            "link": "https://www.hindustantimes.com/india-news/cyclone-kaani-live-updates-imd-foreast-cyclone-tracker-maldives-landfall-male-rain-alert-east-equatorial-indian-ocean-101796777552736.html",
+            "source": "Hindustan Times",
+            "summary": "Cyclone Kaani LIVE updates: Cyclonic Storm Kaani has formed over the East Equatorial Indian Ocean and adjoining Southwest Bay of Bengal, the India Meteorological Department (IMD) said on Tuesday night.",
+            "published": "2026-12-09T06:33:56+05:30"
+          },
+          {
+            "title": "Delhi play schools seeking recognition must disclose student enrolment, infrastructure",
+            "link": "https://www.hindustantimes.com/india-news/delhi-play-schools-seeking-recognition-must-disclose-student-enrolment-infrastructure-101796778205457.html",
+            "source": "Hindustan Times",
+            "summary": "The schools have been asked to submit Form 1, titled ‘Application for Grant of Recognition’, under the Delhi School Education Act and Rules, 1973",
+            "published": "2026-12-09T06:33:25+05:30"
+          },
+          {
+            "title": "Striped, spotted, at large: The journey of a tiger prowling streets of Chennai",
+            "link": "https://www.hindustantimes.com/india-news/striped-spotted-at-large-the-journey-of-a-tiger-prowling-streets-of-chennai-101796777478399.html",
+            "source": "Hindustan Times",
+            "summary": "T37, a Bengal tiger, was born in 2014, in the Mudumalai Tiger Reserve (MTR). It roamed the green belts on the western edge of Tamil Nadu.",
+            "published": "2026-12-09T06:30:13+05:30"
+          },
+          {
+            "title": "64 dead, 11,000 displaced: How fake news sparked deadly riots in Indonesia’s Papua",
+            "link": "https://timesofindia.indiatimes.com/world/rest-of-world/64-dead-11000-displaced-how-fake-news-sparked-deadly-riots-in-indonesias-papua/articleshow/136576801.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-09T06:29:14+05:30"
+          },
+          {
             "title": "Cyclone Kaani formed over East Equatorial Indian Ocean, to turn ‘severe’ later today",
             "link": "https://www.hindustantimes.com/india-news/cyclone-kaani-formed-over-east-equatorial-indian-ocean-to-turn-severe-later-today-imd-bay-of-bengal-weather-alert-rain-101796776278123.html",
             "source": "Hindustan Times",
             "summary": "The storm is expected to strengthen and move towards the west-northwest before crossing the Maldives around December 11.",
             "published": "2026-12-09T06:05:01+05:30"
+          },
+          {
+            "title": "'Younger player always preferred': Ashwin on Samson losing T20I place to Sooryavanshi",
+            "link": "https://timesofindia.indiatimes.com/news/younger-player-is-always-preferred-ashwin-explains-why-sanju-samson-lost-india-t20i-place-to-vaibhav-sooryavanshi/articleshow/136569463.cms",
+            "source": "Times of India",
+            "summary": "Ashwin feels the selectors want to give Vaibhav Sooryavanshi a longer opportunity at the international level after the youngster impressed in his chances against New Zealand. Sanju Samson, meanwhile, has been left out of the squad, with Prabhsimran Singh coming in as his replacement.",
+            "published": "2026-12-09T06:05:00+05:30"
           },
           {
             "title": "Riyadh’s iconic Kingdom Tower hit hours after Houthi threat",
@@ -120,77 +183,49 @@
             "published": "2026-12-09T06:03:03+05:30"
           },
           {
-            "title": "How Dhoni's 'decisions made in anger' lesson changed a WC-winning captain's life",
-            "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/how-ms-dhonis-decisions-made-in-anger-lesson-changed-a-world-cup-winning-captains-life/articleshow/136568045.cms",
-            "source": "Times of India",
-            "summary": "Ayush Mhatre, who got the opportunity to play under the former India captain at Chennai Super Kings (CSK), said MS Dhoni's calm approach had a strong influence on him. He also believes that the veteran's presence in the dressing room makes a big difference to the players.",
-            "published": "2026-12-09T06:00:00+05:30"
-          },
-          {
             "title": "Warren Buffett's question to boy, 6, shaped his career, friends and fiancée",
             "link": "https://timesofindia.indiatimes.com/world/us/thomas-kamei-was-six-when-warren-buffett-asked-whether-he-wanted-to-be-a-baseball-player-or-an-investor-three-decades-later-the-new-york-finance-professional-credits-buffett-with-his-career-friendships-and-fiance/articleshow/136557741.cms",
             "source": "Times of India",
             "summary": "At just six years old, Thomas Kamei met the legendary Warren Buffett during the annual Berkshire Hathaway meeting in Omaha, igniting his passion for investing. Inspired by Buffett’s wisdom, Kamei has made it a tradition to attend these meetings each year, nurturing friendships and networks that influence both his career and personal decisions. His journey beautifully emphasizes the importance of mentorship and…",
             "published": "2026-12-09T06:00:00+05:30"
-          },
-          {
-            "title": "Australian mother's will puts son's share under brother; court awards him A$1.1m",
-            "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-placed-part-of-her-sons-inheritance-under-the-control-of-his-estranged-brother-a-court-ruled-the-arrangement-inadequate-and-awarded-him-a1-1-million-directly-subject-to-deductions/articleshow/136555296.cms",
-            "source": "Times of India",
-            "summary": "The New South Wales Supreme Court awarded Lynn Wright A$1.1 million from the estate of his late mother, Valda Wright, deeming the existing discretionary trust insufficient for his needs. With Valda’s estate valued at A$2.5 million, the court noted the trust caused conflict between Lynn and his estranged brother Graeme. This ruling underscores the necessity for thorough estate planning to prevent future disputes.",
-            "published": "2026-12-09T05:55:00+05:30"
-          },
-          {
-            "title": "Bangladesh minorities protest Jamaat-e-Islami MP Amir Hamza remarks, Kalema order",
-            "link": "https://timesofindia.indiatimes.com/world/south-asia/bangladesh-minorities-protest-jamaat-e-islami-mp-amir-hamza-remarks-kalema-order/articleshow/136576687.cms",
-            "source": "Times of India",
-            "summary": "Minority community organisations in Dhaka organized a protest against MP Amir Hamza's communal remarks. The protestors condemned his remarks that allegedly threatened Hindus with violence and forced conversions. They demanded Hamza's resignation, stating that his statements threaten communal harmony within Bangladesh. Additionally, the protestors expressed discontent with a government directive regarding the display…",
-            "published": "2026-12-09T05:52:12+05:30"
-          },
-          {
-            "title": "US Senate Turns Away Effort To Reject Trump's Nuclear Deal With Saudi",
-            "link": "https://www.ndtv.com/world-news/us-senate-turns-away-effort-to-reject-trumps-nuclear-deal-with-saudi-arabia-12437096#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The nuclear agreement, signed by leaders from both the US and Saudi governments in July, is slated to go into effect Dec. 14.",
-            "published": "2026-12-09T05:51:29+05:30"
-          },
-          {
-            "title": "UK grandmother, 90, fights 3 granddaughters over funeral; court backs cremation",
-            "link": "https://timesofindia.indiatimes.com/world/uk/a-90-year-old-mother-fought-her-three-granddaughters-over-her-daughters-funeral-uk-court-backed-cremation-after-rejecting-her-account-of-the-womans-wishes/articleshow/136526400.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-09T05:45:00+05:30"
-          },
-          {
-            "title": "US Indicts Megaspeed Intermediary In Chinese Nvidia Chip Scam",
-            "link": "https://www.ndtv.com/world-news/us-indicts-megaspeed-intermediary-in-chinese-nvidia-chip-scam-12437074#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The alleged conspiracy included the use of \"dummy\" servers to pass US inspections -- fake replicas of servers containing valuable chips that had already been shipped to China.",
-            "published": "2026-12-09T05:32:16+05:30"
-          },
-          {
-            "title": "Hackers on Dark Web claim access to 2.7bn records of JP Morgan Chase; bank responds",
-            "link": "https://timesofindia.indiatimes.com/technology/tech-news/hackers-on-dark-web-claim-access-to-2-7-billion-records-of-jp-morgan-including-38-million-customer-profiles-bank-denies-report-says-we-have-found-/articleshow/136576556.cms",
-            "source": "Times of India",
-            "summary": "A hacker on the Dark Web claims to be selling JPMorgan Chase's database containing over 2.7 billion records. The bank has issued a statement denying any evidence of a data breach. This claim comes shortly after a cyberattack targeting third-party service providers was confirmed by the bank. Financial institutions are increasingly facing threats from sophisticated cyberattacks, raising concerns about data security.",
-            "published": "2026-12-09T05:30:05+05:30"
-          },
-          {
-            "title": "Saudi Coalition Says Riyadh Tower Damaged In Houthi Attack, 2 Missiles Intercepted",
-            "link": "https://www.ndtv.com/world-news/saudi-coalition-says-intercepted-2-houthi-missiles-fired-at-riyadh-12436948#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The Saudi-led coalition fighting Yemen's Houthis said it had intercepted two missiles fired at Riyadh, hours after the group threatened on Tuesday to strike a prominent landmark there.",
-            "published": "2026-12-09T05:17:09+05:30"
-          },
-          {
-            "title": "US Intelligence Chief Says \"World Does Not Need Iranian Oil\" Amid Fresh Sanctions",
-            "link": "https://www.ndtv.com/world-news/us-intelligence-chief-says-world-does-not-need-iranian-oil-amid-fresh-iran-sanctions-12437046#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Director of National Intelligence Jay Clayton said that for 50 years, Iran had two exports: oil, and terrorism and extortion. Those two exports were linked. Oil revenues financed terrorism and extortion.",
-            "published": "2026-12-09T05:06:15+05:30"
           }
         ],
         "World": [
+          {
+            "title": "Syria lights night sky with joy two years after Assad overthrow",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Thousands gathered in Damascus to mark two years since the overthrow of Bashar al-Assad.",
+            "published": "2026-12-09T01:27:39+00:00"
+          },
+          {
+            "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+            "link": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
+            "published": "2026-12-09T01:23:42+00:00"
+          },
+          {
+            "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
+            "published": "2026-12-09T01:16:30+00:00"
+          },
+          {
+            "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+            "link": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Miller is known for Sin City, 300 and Batman: The Dark Knight Returns, blending noir and manga.",
+            "published": "2026-12-09T00:54:28+00:00"
+          },
+          {
+            "title": "Nigeria decentralises police in bid to counter armed violence",
+            "link": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "The reform establishes national policing standards and independent state police service commissions.",
+            "published": "2026-12-09T00:51:56+00:00"
+          },
           {
             "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
             "link": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss",
@@ -239,44 +274,23 @@
             "source": "Al Jazeera",
             "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
             "published": "2026-12-08T22:38:48+00:00"
-          },
-          {
-            "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory.",
-            "published": "2026-12-08T22:23:32+00:00"
-          },
-          {
-            "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
-            "link": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
-            "published": "2026-12-08T22:18:21+00:00"
-          },
-          {
-            "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
-            "published": "2026-12-08T21:27:41+00:00"
-          },
-          {
-            "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
-            "link": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Macron wants to reduce France&#039;s dependence on fossil fuels, but the first new reactor is more than a decade away.",
-            "published": "2026-12-08T21:09:23+00:00"
-          },
-          {
-            "title": "French government faces no-confidence vote over budget provision",
-            "link": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "The move was the first of a number expected by Prime Minister Lecornu to force through budgets before the year ends.",
-            "published": "2026-12-08T21:03:36+00:00"
           }
         ],
         "Business": [
+          {
+            "title": "Anthropic restricts new Claude AI models over hacking fears",
+            "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "On Tuesday, Microsoft President Brad Smith said the world is on \"borrowed time\", as he called for global action to address AI's risks.",
+            "published": "2026-12-09T01:28:15+00:00"
+          },
+          {
+            "title": "Largecap, midcap stocks likely to lead equity returns in 2027: Kotak MF",
+            "link": "https://economictimes.indiatimes.com/markets/stocks/news/large-midcaps-to-lead-the-show-in-2027-kotak-mf/articleshow/136576973.cms",
+            "source": "Economic Times",
+            "summary": "Kotak Mutual Fund forecasts that largecap and midcap stocks will perform better than smallcaps in 2027. The fund house adopts a selective investment strategy for smallcaps due to high valuations. Earnings growth for Indian companies is anticipated to be in the mid-teens for fiscal 2028. Key economic factors influencing this outlook include oil prices and foreign portfolio investments. Investors are encouraged to…",
+            "published": "2026-12-09T06:35:27+05:30"
+          },
           {
             "title": "RBI may turn to OMO purchases to ease liquidity pressure in Q4",
             "link": "https://economictimes.indiatimes.com/markets/stocks/news/rbi-may-turn-to-omo-purchases-to-ease-liquidity-pressure-in-q4/articleshow/136576730.cms",
@@ -313,11 +327,18 @@
             "published": "2026-12-09T00:00:08+00:00"
           },
           {
-            "title": "US stocks rebound as tech stocks gain ahead of Fed rate decision",
-            "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-rebound-as-tech-stocks-gain-ahead-of-fed-decision-nvidia-steadies/articleshow/136573636.cms",
+            "title": "Aditya Birla Housing Finance to tap group companies' dealers to expand biz",
+            "link": "https://economictimes.indiatimes.com/markets/stocks/news/aditya-birla-housing-finance-to-tap-group-companies-dealers-to-expand-biz/articleshow/136577211.cms",
             "source": "Economic Times",
-            "summary": "Major indexes on Wall Street saw an uptick as renewed investor enthusiasm surged for technology stocks after earlier downturns. The S&P 500's tech sector proved to be the leader in this recovery, easing fears surrounding AI growth stability. Investors monitored Nvidia's stock closely, pending the forthcoming quarterly submission and insights from CEO Jensen Huang. Conversely, Tesla shares dipped following a…",
-            "published": "2026-12-09T02:41:47+05:30"
+            "summary": "\"Many of the group's cement retailers and paint distributors have become our referral partners,\" Pankaj Gadgil, managing director and chief executive, told ET in an interview. \"UltraTech has over 6,000 Shoppees across the country, where customers come to buy cement, building materials and allied products for their homes. That creates a lending opportunity for us.\"",
+            "published": "2026-12-09T00:54:05+05:30"
+          },
+          {
+            "title": "Rate hikes augur well for banks, but ECL could limit the gains",
+            "link": "https://economictimes.indiatimes.com/markets/stocks/news/rate-hikes-augur-well-for-banks-but-ecl-could-limit-the-gains/articleshow/136577171.cms",
+            "source": "Economic Times",
+            "summary": "The higher rates will keep banks well placed for the next financial year despite pressure on operating profits from the implementation of the expected credit loss (ECL) provisioning framework and a cap on insurance commissions, which will hit revenues, according to analysts.",
+            "published": "2026-12-09T00:47:50+05:30"
           },
           {
             "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
@@ -334,35 +355,42 @@
             "published": "2026-12-08T17:47:05+00:00"
           },
           {
-            "title": "InCred raises Rs 445 crore from anchors ahead of IPO; BlackRock, ADIA among buyers",
-            "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/incred-raises-rs-445-crore-from-anchors-ahead-of-ipo-blackrock-adia-among-buyers/articleshow/136568857.cms",
-            "source": "Economic Times",
-            "summary": "InCred Holdings has successfully raised Rs 445 crore from 19 anchor investors ahead of its IPO. The IPO will open for public subscription on December 9 and is valued at Rs 1,494 crore. It comprises a fresh issue of Rs 750 crore and an offer for sale from existing shareholders. Notable investors include SBI Mutual Fund, BlackRock, and several domestic life insurance companies.",
-            "published": "2026-12-08T22:28:19+05:30"
-          },
-          {
             "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
             "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Business",
             "summary": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
             "published": "2026-12-08T15:47:05+00:00"
-          },
-          {
-            "title": "'Don't go without', says council in festive food offer",
-            "link": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
-            "published": "2026-12-08T13:56:50+00:00"
-          },
-          {
-            "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-            "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-            "published": "2026-12-08T13:37:16+00:00"
           }
         ],
         "Sports": [
+          {
+            "title": "Pat Cummins Admits Friendship With Usman Khawaja Under Strain Amid Fresh Sandpapergate Row: \"Not A Priority\"",
+            "link": "https://sports.ndtv.com/cricket/pat-cummins-admits-friendship-with-usman-khawaja-under-strain-amid-fresh-sandpapergate-row-not-a-priority-12432987#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Pat Cummins showed less enthusiasm to respond to Usman Khawaja, with their long friendship seemingly damaged.",
+            "published": "2026-12-09T06:34:38+05:30"
+          },
+          {
+            "title": "R Ashwin Fires Huge Warning To Vaibhav Sooryavanshi After Sanju Samson's India Snub",
+            "link": "https://sports.ndtv.com/cricket/r-ashwins-huge-warning-to-vaibhav-sooryavanshi-after-sanju-samsons-india-snub-the-same-can-happen-12432369#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Sanju Samson was axed from the T20I side amid a rough patch with the bat, as well as Vaibhav Sooryavanshi's emergence.",
+            "published": "2026-12-09T06:27:49+05:30"
+          },
+          {
+            "title": "'Resident Indian' Sunil Gavaskar's Cheeky \"Don't Be Serious\" Remark Goes Viral",
+            "link": "https://sports.ndtv.com/cricket/resident-indian-sunil-gavaskars-cheeky-dont-be-serious-remark-goes-viral-12436475#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "It happened after industrialist Harsh Goenka introduced the legendary batter as a \"resident Indian cricketer\".",
+            "published": "2026-12-09T06:20:10+05:30"
+          },
+          {
+            "title": "Harsha Bhogle Takes Veiled Dig At Gautam Gambhir's Explosive Remarks: \"I Can't Bat Like You\"",
+            "link": "https://sports.ndtv.com/cricket/harsha-bhogle-takes-veiled-dig-at-gautam-gambhirs-explosive-remarks-i-cant-bat-like-you-12436636#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Renowned commentator Harsha Bhogle came up with a couple of cheeky remarks following India head coach Gautam Gambhir's recent jibe at commentators after the Test series against New Zealand.",
+            "published": "2026-12-09T06:09:31+05:30"
+          },
           {
             "title": "Barcelona vs Manchester City LIVE Streaming, UEFA Champions League LIVE Telecast: When And Where To Watch",
             "link": "https://sports.ndtv.com/uefa-champions-league/barcelona-vs-manchester-city-live-streaming-uefa-champions-league-live-telecast-when-and-where-to-watch-12436799#publisher=newsstand",
@@ -418,37 +446,16 @@
             "source": "NDTV Sports",
             "summary": "East Bengal vs Al Shorta Live Score, AFC Champions League Two 2026-27 Highlights: East Bengal were defeated 0-3 by Al-Shorta in the AFC Champions League Two encounter at the Al-Zawraa Stadium in Baghdad.",
             "published": "2026-12-08T23:34:09+05:30"
-          },
-          {
-            "title": "Cedric Coward Questionable For Grizzlies' NBA Cup Semifinal Vs Spurs With Right Calf Soreness",
-            "link": "https://sports.ndtv.com/us/nba/cedric-coward-questionable-for-grizzlies-nba-cup-semifinal-vs-spurs-with-right-calf-soreness-12436474#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Grizzlies wing Cedric Coward is questionable with right calf soreness for Tuesday's NBA Cup semifinal against the Spurs, one of four Memphis players listed as questionable.",
-            "published": "2026-12-08T23:33:56+05:30"
-          },
-          {
-            "title": "Jerami Grant Injury Update: Grizzlies Forward Could Return From Grade 1 Calf Strain Against 19-5 Spurs",
-            "link": "https://sports.ndtv.com/us/nba/jerami-grant-injury-update-grizzlies-forward-could-return-from-grade-1-calf-strain-against-19-5-spurs-12436541#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Jerami Grant is questionable for the Grizzlies' NBA Cup semifinal against the Spurs after missing eight games with a grade 1 left calf strain, and has resumed some team activities.",
-            "published": "2026-12-08T23:33:28+05:30"
-          },
-          {
-            "title": "Javokhir Sindarov Crushes D Gukesh In Game 12, Moves Closer To World Championship Crown",
-            "link": "https://sports.ndtv.com/chess/javokhir-sindarov-crushes-d-gukesh-in-game-12-moves-closer-to-world-championship-crown-12436497#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Defending champion D Gukesh suffered a crushing defeat in Game 12 as Uzbek challenger Javokhir Sindarov moved within touching distance of the World Championship crown with a 7-5 lead on Tuesday.",
-            "published": "2026-12-08T23:27:39+05:30"
-          },
-          {
-            "title": "D Gukesh vs Javokhir Sindarov Highlights, World Chess Championship 2026 Game 12: Gukesh Falters In Game 12, On Verge Of Losing World Title",
-            "link": "https://sports.ndtv.com/chess/d-gukesh-vs-javokhir-sindarov-live-updates-world-chess-championship-2026-game-12-result-analysis-12435034#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "D Gukesh vs Javokhir Sindarov Highlights, World Chess Championship 2026 Game 12: D Gukesh, who had the white pieces, now needs to win both the remaining games in the 14-game contest to draw level with Javokhir Sindarov and force a tie-breaker.",
-            "published": "2026-12-08T23:18:20+05:30"
           }
         ],
         "Technology": [
+          {
+            "title": "Anthropic restricts new Claude AI models over hacking fears",
+            "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Technology",
+            "summary": "On Tuesday, Microsoft President Brad Smith said the world is on \"borrowed time\", as he called for global action to address AI's risks.",
+            "published": "2026-12-09T01:28:15+00:00"
+          },
           {
             "title": "Australian retail giant suffers second day of chaos after suspected cyber-attack",
             "link": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
@@ -525,13 +532,6 @@
             "source": "Gadgets 360",
             "summary": "Crypto.com has secured the top position in RootData's global regulatory rankings with 30 qualifications, followed by Coinbase and Kraken with 18 each. The rankings cover cryptocurrency trading, securities brokerage, derivatives clearing, and payment services. Crypto.com's regulatory credentials span several jurisdictions, including the US, Europe, Singapore, and the Middle East.",
             "published": "2026-12-08T17:37:58+05:30"
-          },
-          {
-            "title": "Philips All-in-One Trimmer 7000 Series Review: A Grooming Kit That Does a Little of Everything",
-            "link": "https://www.gadgets360.com/others/reviews/philips-all-in-one-trimmer-7000-series-review-12434599",
-            "source": "Gadgets 360",
-            "summary": "The Philips All-in-One Trimmer 7000 Series is designed to handle everyday grooming. Its 13 attachments offer plenty of flexibility, while the self-sharpening steel blades, water-resistant design, and 120-minute battery life make it convenient to use. However, it isn't a replacement for dedicated hair clippers, and some users may not need all the accessories. It is a practical all-round grooming kit for those who…",
-            "published": "2026-12-08T17:27:22+05:30"
           }
         ],
         "Entertainment": [
@@ -634,11 +634,53 @@
             "published": "2026-12-09T12:17:36+05:30"
           },
           {
+            "title": "Delhi के छतरपुर में बहुमंजिला इमारत में लगी भीषण आग, 5वीं मंजिल तक पहुंचीं लपटें, मौके पर दमकल की 6 गाड़ियां",
+            "link": "https://hindi.oneindia.com/news/delhi/delhi-chhatarpur-fire-in-multi-storey-building-flames-reached-5th-floor-6-fire-engines-reached-spot-1700661.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-09T06:57:45+05:30"
+          },
+          {
+            "title": "केरलम में दुल्हनों का संकट: एक युवती के लिए 14 दावेदार, विवाह शिविर में पुरुषों की लंबी कतार क्यों?",
+            "link": "https://www.amarujala.com/india-news/keralam-bride-shortage-14-grooms-for-every-woman-marriage-registration-2026-12-09",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-09T06:54:56+05:30"
+          },
+          {
+            "title": "आज के दिन: झारखंड दौरे पर आरएसएस प्रमुख मोहन भागवत, भारत-दक्षिण अफ्रीका की महिला क्रिकेट टीम के बीच टेस्ट मैच",
+            "link": "https://www.amarujala.com/india-news/09-december-2026-major-events-2026-12-08",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-09T06:48:44+05:30"
+          },
+          {
+            "title": "सिल्वर इकोनॉमी का तेजी से विस्तार: बुजुर्गों के खास आवास 20-50% महंगे; सिर्फ 10% लोग उठा सकते हैं खर्च",
+            "link": "https://www.amarujala.com/business/bonus/silver-economy-expands-but-senior-living-homes-remain-out-of-reach-for-90-percent-of-people-2026-12-09",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-09T06:39:06+05:30"
+          },
+          {
             "title": "घाटी में जल पर्यटन: चिनाब और रावी में दौड़ेंगे लग्जरी क्रूज, अगले साल से सेवाएं शुरू करने को लिए होगा अध्ययन",
             "link": "https://www.amarujala.com/jammu-and-kashmir/kathua/water-tourism-luxury-cruises-to-operate-on-the-chenab-and-ravi-rivers-2026-12-09",
             "source": "Amar Ujala",
             "summary": "",
             "published": "2026-12-09T06:25:09+05:30"
+          },
+          {
+            "title": "हादसा: दिल्ली के छतरपुर गांव की बहुमंजिला इमारत में लगी आग, पांचवीं मंजिल तक पहुंचीं लपटें; एक शव बरामद",
+            "link": "https://www.amarujala.com/delhi-ncr/a-massive-fire-broke-out-in-a-multi-storey-building-in-delhi-s-chhatarpur-village-area-2026-12-09",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-09T06:22:30+05:30"
+          },
+          {
+            "title": "यूपी: आगरा-लखनऊ एक्सप्रेसवे पर तीन वाहनों की भिड़ंत में सात घायल, हादसे के बाद हंगामा और चीख-पुकार",
+            "link": "https://www.amarujala.com/uttar-pradesh/kanpur/up-seven-injured-in-a-three-vehicle-collision-on-the-agra-lucknow-expressway-2026-12-09",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-09T06:12:47+05:30"
           },
           {
             "title": "'Aishwarya Rai की बिल्डिंग में सलमान खान को नहीं मिली एंट्री', सचिन तेंदुलकर की सिक्योरिटी से विवाद पर खुलासा",
@@ -667,48 +709,6 @@
             "source": "Dainik Bhaskar",
             "summary": "",
             "published": "2026-12-08T23:35:00+00:00"
-          },
-          {
-            "title": "मॉर्निंग न्यूज ब्रीफ:अयोध्या में अखिलेश का विरोध; शाह बोले- राहुल नहीं, जो आपसी बातें बताऊं; सुप्रीम कोर्ट बोला- रेप से जन्मा बच्चा मुआवजे का हकदार",
-            "link": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-ayodhya-akhilesh-yadav-protest-amit-shah-statement-supreme-court-rape-139928227.html",
-            "source": "Dainik Bhaskar",
-            "summary": "",
-            "published": "2026-12-08T23:20:01+00:00"
-          },
-          {
-            "title": "विदेशी निवेश बढ़ाने के लिए बजट में बड़ा दांव: कॉरपोरेट बॉन्ड पर टैक्स छूट की तैयारी; आरबीआई ने दिया सुझाव",
-            "link": "https://www.amarujala.com/business/bonus/budget-big-push-to-boost-foreign-investment-tax-relief-on-corporate-bonds-2026-12-09",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-09T04:49:34+05:30"
-          },
-          {
-            "title": "एक्सप्लेनर: स्पाइसजेट उड़ान भरेगी या संकट गहराएगा? भारत में आखिर क्यों बार-बार मुश्किल में फंसती हैं एयरलाइंस",
-            "link": "https://www.amarujala.com/business/bonus/explainer-spicejet-flights-crisis-deepens-why-airlines-in-india-keep-facing-trouble-2026-12-09",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-09T04:22:53+05:30"
-          },
-          {
-            "title": "बुड़ैल जेल में हुनर से बदलाव की कोशिश: मिट्टी की मूर्तियों से नया जीवन संवारने की कोशिश, नई राह पकड़ने की आस",
-            "link": "https://www.amarujala.com/chandigarh/attempts-to-transform-burail-jail-through-skill-clay-sculptures-to-create-a-new-life-2026-12-09",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-09T03:24:13+05:30"
-          },
-          {
-            "title": "अंतरिक्ष: तारों की हलचल बताएगी कहां छिपी है दूसरी धरती, देवस्थल की दूरबीन में लगेगा अत्याधुनिक स्पेक्ट्रोग्राफ",
-            "link": "https://www.amarujala.com/uttarakhand/nainital/space-stellar-movements-will-reveal-where-another-earth-is-hidden-2026-12-09",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-09T03:12:38+05:30"
-          },
-          {
-            "title": "दिल्ली: भारत-अमेरिका रक्षा सौदे के नाम पर 150 करोड़ रुपये से अधिक की ठगी, मास्टरमाइंड समेत दो आरोपी गिरफ्तार",
-            "link": "https://www.amarujala.com/delhi-ncr/fraud-of-over-150-crore-rupees-in-the-name-of-an-india-us-defence-deal-2026-12-09",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-09T02:59:10+05:30"
           }
         ],
         "Entertainment": [
@@ -1072,88 +1072,88 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "భవిష్యత్‌ తెలంగాణకు.. బంగారు బాటలు - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DR1dQZkNzenowUnZTM2RONTdPQ2oxSmtLY3JZZGVoSTk3ZWNDZEJabmFjTnZ2OXBDU3VIWXkxaHFkcnE2Ry1xSTFJTkZrZldiSFl6NmVRUWxzMF9qc1R2SVF5YWRXOUdzRkl1b2o2Qlk4NUp3dFHSAXZBVV95cUxPQ0dXUGZDc3p6MFJ2UzNkTjU3T0NqMUprS2NyWWRlaEk5N2VjQ2RCWm5hY052djlwQ1N1SFl5MWhxZHJxNkctcUkxSU5Ga2ZXYkhZejZlUVFsczBfanNUdklReWFkVzlHc0ZJdW9qNkJZODVKd3RR?oc=5",
-            "source": "Eenadu",
+            "title": "తిరుమల నారాయణగిరి రెస్ట్ హౌస్ లో రూ. 11 లక్షల బంగారు ఆభరణాలు అందజేత",
+            "link": "https://telugu.oneindia.com/news/andhra-pradesh/jewellery-worth-rs-11-lakhs-returned-safely-after-staff-discovery-tirumala-narayanagiri-rest-house-518365.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-09T00:50:37+00:00"
+            "published": "2026-12-09T06:56:19+05:30"
           },
           {
-            "title": "మే నుంచి బ్రిటన్‌లో 16 ఏళ్లలోపు వారికి ‘సోషల్‌ మీడియా’ నిషేధం - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyVVZQMU9BMFhkRDlLckk2X1ZnZVVaa19rSHVnRGgyNm9RcjJGU19XQ3U3NUtHalNMRnNXdC1Hb0pLZVhOZVZfR3lOSnhST1lvYUhXcVhrYkJGVXhUdHBGWXBjZ0Rhd3kzZF9XUlluSVfSAXBBVV95cUxQMlVWUDFPQTBYZEQ5S3JJNl9WZ2VVWmtfa0h1Z0RoMjZvUXIyRlNfV0N1NzVLR2pTTEZzV3QtR29KS2VYTmVWX0d5Tkp4Uk9Zb2FIV3FYa2JCRlV4VHRwRllwY2dEYXd5M2RfV1JZbklX?oc=5",
-            "source": "Eenadu",
+            "title": "మహాలక్ష్మి పథకానికి మూడేళ్లు.. 382 కోట్ల ఉచిత ప్రయాణాలు.. రూ.13,458 కోట్ల ఆదా",
+            "link": "https://telugu.oneindia.com/news/telangana/mahalakshmi-scheme-three-years-completed-now-382-crore-free-trips-with-savings-of-rs-13-458-crore-518363.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-09T00:49:12+00:00"
+            "published": "2026-12-08T23:45:20+05:30"
           },
           {
-            "title": "వాహ్‌.. ఒరాయన్‌ నెబ్యూలా - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TdE1xSFcxd3NNVzFUaXZPLXJiT2tPek5WWG1qWHBVeFNGaEtrMkg5bTVHbDU3b1A1eTBQSmFTV3NoVjRDUUFLTkNqd1Fsd0p5SVpEaTZYTkdQMVpIdWVHNnIzY1ZLalN0YnlyeGRUNzjSAXBBVV95cUxNU3RNcUhXMXdzTVcxVGl2Ty1yYk9rT3pOVlhtalhwVXhTRmhLazJIOW01R2w1N29QNXkwUEphU1dzaFY0Q1FBS05DandRbHdKeUlaRGk2WE5HUDFaSHVlRzZyM2NWS2pTdGJ5cnhkVDc4?oc=5",
-            "source": "Eenadu",
+            "title": "పాకిస్థాన్ ఎకానమీకి అమెరికా మేజర్ బూస్ట్.. అడుగుపెట్టిన యాపిల్ పే",
+            "link": "https://telugu.oneindia.com/news/international/pakistan-apple-pay-enters-payments-possible-without-pin-or-otp-a-major-boost-for-pakistans-economy-518361.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-09T00:48:40+00:00"
+            "published": "2026-12-08T23:17:12+05:30"
           },
           {
-            "title": "అంతరిక్షంలో భారత సంతతి వ్యోమగామి మారథాన్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GcEJwenhWeVBMbVFuLUhMMHg1dm9oTDVwS0NnQVFxQWZidkxpaWVCWXhJM0RvMENJcHQ1dGhRdjlxLTJVSnZIRnNMV05BcER0NVlKV0pFUXF4SHgyN3ZoZXFfYzhxbmQtSHdGNFBxTGnSAXBBVV95cUxORnBCcHp4VnlQTG1Rbi1ITDB4NXZvaEw1cEtDZ0FRcUFmYnZMaWllQll4STNEbzBDSXB0NXRoUXY5cS0yVUp2SEZzTFdOQXBEdDVZSldKRVFxeEh4Mjd2aGVxX2M4cW5kLUh3RjRQcUxp?oc=5",
-            "source": "Eenadu",
+            "title": "CJPలో చేరిన అనీష్ గవాండే.. డీలిమిటేషన్ పై 'ప్రాజెక్ట్ 850' ప్రకటన..",
+            "link": "https://telugu.oneindia.com/news/india/anishgawande-former-ncp-sp-spokesperson-anish-gawande-has-joined-the-cockroach-janata-party-518359.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-09T00:47:10+00:00"
+            "published": "2026-12-08T22:45:49+05:30"
           },
           {
-            "title": "రెండో ప్రపంచయుద్ధం తర్వాత తొలిసారి జర్మనీలో గవర్నర్‌ పదవికి అతివాద నేత ఎన్నిక - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9razdldjQ4SWczQ1E5RFBoa1dQcDhBMmJKVkFMcmlvSnJJcTJsbTQtUTVWalZxMEFyWkRodUdoNzNpTTAtUk5BZ3JaaWlaTFFZdGd4QjN3aWxlbG1NOVM3Vm1VTENVLVhCWXRmMVl2Y1_SAXBBVV95cUxPa2s3ZXY0OElnM0NROURQaGtXUHA4QTJiSlZBTHJpb0pySXEybG00LVE1VmpWcTBBclpEaHVHaDczaU0wLVJOQWdyWmlpWkxRWXRneEIzd2lsZWxtTTlTN1ZtVUxDVS1YQll0ZjFZdmNf?oc=5",
-            "source": "Eenadu",
+            "title": "ముంబయి దాడుల మాస్టర్‌మైండ్‌కు ఢిల్లీ కోర్టు షాక్.. పాక్ పత్రికల్లోనూ ప్రకటన!",
+            "link": "https://telugu.oneindia.com/news/india/hafiz-saeed-6-others-declared-proclaimed-offenders-delhi-court-orders-ads-in-pakistan-papers-full-518357.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-09T00:46:33+00:00"
+            "published": "2026-12-08T21:59:06+05:30"
           },
           {
-            "title": "స్వేచ్ఛా నౌకాయాన కూటమిలో భారత్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rRFVmOGFXbFowbzVJb1lXdEV2cDNhZl9SRFBTWTFkRVR2YmU3Ni1zeTZDZzZzME16Nk9YQU1kNW5BQU95dDhpN0VFZzNmeWllbVNpUTg3eksyQ1BXREFYU3ZuYVhTZFlYdXU5SmxhRnXSAXBBVV95cUxPa0RVZjhhV2xaMG81SW9ZV3RFdnAzYWZfUkRQU1kxZEVUdmJlNzYtc3k2Q2c2czBNejZPWEFNZDVuQUFPeXQ4aTdFRWczZnlpZW1TaVE4N3pLMkNQV0RBWFN2bmFYU2RZWHV1OUpsYUZ1?oc=5",
-            "source": "Eenadu",
+            "title": "న్యూ ఇయర్ వేళ మందు బాబులకు బిగ్ షాక్.. 25 శాతం పెరగనున్న ధరలు.. 75 షాపులు మూసివేత",
+            "link": "https://telugu.oneindia.com/news/india/delhi-liquor-consumers-in-alcohol-prices-are-set-to-rise-by-25-percent-and-75-shops-will-be-closed-518355.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-09T00:45:11+00:00"
+            "published": "2026-12-08T21:55:18+05:30"
           },
           {
-            "title": "మా గగనతలంలో భారత్‌ డ్రోన్లు: బంగ్లాదేశ్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VUnB2Ni1CSTlweV96MGtraGdST3VxcUpyb2hUYkt1LVY2WGxLLThVVWNKMWRjM3ZpYXdPbzdubjhMZ3lxNi1sOVJETG1xSDBrSkl1ZXhiUW5XdHdzbVVLTG84bFVSMjNoR1RsWU92RkHSAXBBVV95cUxNVVJwdjYtQkk5cHlfejBra2hnUk91cXFKcm9oVGJLdS1WNlhsSy04VVVjSjFkYzN2aWF3T283bm44TGd5cTYtbDlSRExtcUgwa0pJdWV4YlFuV3R3c21VS0xvOGxVUjIzaEdUbFlPdkZB?oc=5",
-            "source": "Eenadu",
+            "title": "హైదరాబాద్ లో న్యూ ఇయర్ ఈవెంట్స్.. పోలీసులు డెడ్ లైన్.. డిసెంబర్ 21 వరకే..!",
+            "link": "https://telugu.oneindia.com/news/telangana/cyberabad-police-new-year-events-follow-guidelines-no-permissions-will-be-granted-after-this-date-518351.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-09T00:44:04+00:00"
+            "published": "2026-12-08T21:13:32+05:30"
           },
           {
-            "title": "Telangana EAGLE: వయసు 24.. డ్రగ్స్‌ రవాణాలో కేటుగాడు - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONzRDNkFHazZnZzlza0Z4UGF3OVZ6aFlDNjNmOXRpazh3VC02MDByOHRVdlFnQUhBOHN4MnlnNE1fV2RoYzE0M2hFTmlhVlpvT1JpbGVLU2Mtcnc3THZoNHhWQnV6VmppQlpPUkpEYU9uTl92R25tbk5RZ2NSTTdncGt2eDk2SGJTRDd1NEpFSW1ZaWZPdWFiTVRPVlRmUEhEU3hSNzZaMHpXdDBGN0E40gGvAUFVX3lxTE43NEM2QUdrNmdnOXNrRnhQYXc5VnpoWUM2M2Y5dGlrOHdULTYwMHI4dFV2UWdBSEE4c3gyeWc0TV9XZGhjMTQzaEVOaWFWWm9PUmlsZUtTYy1ydzdMdmg0eFZCdXpWamlCWk9SSkRhT25OX3ZHbm1uTlFnY1JNN2dwa3Z4OTZIYlNEN3U0SkVJbVlpZk91YWJNVE9WVGZQSERTeFI3Nloweld0MEY3QTg?oc=5",
-            "source": "Eenadu",
+            "title": "మీటరు పొడవైన తేలు, 70సెం.మీ. రెక్కల తూనీగ గురించి ఎప్పుడైనా విన్నారా? డైనోసార్లకంటే ముందే జీవించిన భారీ జంతువులు, కీటకాల కథ..",
+            "link": "https://www.bbc.com/telugu/articles/c8kgkpyy7en9o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Telugu",
             "summary": "",
-            "published": "2026-12-09T00:43:24+00:00"
+            "published": "2026-12-08T15:32:30+00:00"
           },
           {
-            "title": "Jharkhand: బిల్లు కట్టలేదని.. పుట్టిన పిల్లాణ్ని అమ్మేసిన ఆసుపత్రి సిబ్బంది - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbkVYWUpkOXdPY0xLa0xON19fWjJTbVBhZUpoWjg3X0ZFVWpoaU9XWnZQbGJ1TEt6bzZLbEwzMHFLdlNJaHpzdTBnZURyOTNxUXZ5S2J6SXlKYkZvMmlYbE1IUjE3WEhiRHJjR0RTQVlVRG95Qk1ZcXotaTM0Tm1WNWpVVnFSZTN5Q1U2TmpzTGp0czFhNGZuMVRrVlA4eHhtcTU5WWdEdEEwWnJ2QUFKdVFQZ07SAbQBQVVfeXFMUG5FWFlKZDl3T2NMS2tMTjdfX1oyU21QYWVKaFo4N19GRVVqaGlPV1p2UGxidUxLem82S2xMMzBxS3ZTSWh6c3UwZ2VEcjkzcVF2eUtiekl5SmJGbzJpWGxNSFIxN1hIYkRyY0dEU0FZVURveUJNWXF6LWkzNE5tVjVqVVZxUmUzeUNVNk5qc0xqdHMxYTRmbjFUa1ZQOHh4bXE1OVlnRHRBMFpydkFBSnVRUGdO?oc=5",
-            "source": "Eenadu",
+            "title": "పెళ్లింట తీవ్ర విషాదం.. పడవ బోల్తా పడి 9 మంది దుర్మరణం!",
+            "link": "https://telugu.oneindia.com/news/india/9-dead-as-wedding-boat-capsize-in-son-river-in-bihar-rohtas-district-5-rescued-full-details-here-518347.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-09T00:42:58+00:00"
+            "published": "2026-12-08T20:20:36+05:30"
           },
           {
-            "title": "ఔషధ పరిశ్రమకు అత్యుత్తమ ప్రాంతం హైదరాబాద్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBRUUZzeXJNTnhxNFF3Yzl5SDZZei15VTBPTXYxd3ZrSmlQRTdCVTBLM1N0TUV3ZjU1RXZoTVQteDk2VVdoYmM3UjRPWmFVblU1MjNRLUwtWEhlMEJoMEVjeFhKUWs2UTNOeml6aXhFSGlpbGp4bHfSAXZBVV95cUxQUVFGc3lyTU54cTRRd2M5eUg2WXoteVUwT012MXd2a0ppUEU3QlUwSzNTdE1Fd2Y1NUV2aE1ULXg5NlVXaGJjN1I0T1phVW5VNTIzUS1MLVhIZTBCaDBFY3hYSlFrNlEzTnppeml4RUhpaWxqeGx3?oc=5",
-            "source": "Eenadu",
+            "title": "ఏపీ మున్సిపల్ ఎన్నికల్లో పోటీ చేసిన అభ్యర్ధులకు ఎస్ఈసీ డెడ్ లైన్- తేడా వస్తే నిషేధం..!",
+            "link": "https://telugu.oneindia.com/news/andhra-pradesh/ap-sec-directs-municipal-election-candidates-to-submit-expenditure-reports-within-45-days-of-results-518345.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-09T00:41:17+00:00"
+            "published": "2026-12-08T19:56:52+05:30"
           },
           {
-            "title": "బిహార్‌లో పడవ బోల్తా.. 9 మంది మృతి - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tQkVQS1I4RWROYlJQRFhCZFI2cWN1QS1kT3ZZX1hxeEpXNnZxbjhnNXdNSHdBY2gyS3IxMjVHSktLenExM3JzM2gxeU9DaWVsZ2hjOW5uMzRxV0tsYzdhQVBzemhwdV8yVlNfUVlrcXHSAXBBVV95cUxObUJFUEtSOEVkTmJSUERYQmRSNnFjdUEtZE92WV9YcXhKVzZ2cW44ZzV3TUh3QWNoMktyMTI1R0pLS3pxMTNyczNoMXlPQ2llbGdoYzlubjM0cVdLbGM3YUFQc3pocHVfMlZTX1FZa3Fx?oc=5",
-            "source": "Eenadu",
+            "title": "నాసా కొత్త స్పేస్ టెలీస్కోప్ తీసిన విశ్వం ఫోటోలు ఎలా ఉన్నాయో చూడండి..",
+            "link": "https://www.bbc.com/telugu/articles/c6lympl5mm5zo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Telugu",
             "summary": "",
-            "published": "2026-12-09T00:40:40+00:00"
+            "published": "2026-12-08T13:52:19+00:00"
           },
           {
-            "title": "Sivathanu Pillai: భవిష్యత్తు యుద్ధాల్లో డ్రోన్లే కీలకం - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNOTJ2MnBOZno3N2hhWVZ0aTVqa3gzTzhDQi1fN01XNEc5UTk3V0hzNGVEY2FXOFR5R0ZEMHdidE5sNnk5Y0RGOGxXcmNKN2YxNXliaTd3clVheGNGZVRTZjR6NExnV0pWWnZjdEhWSXBfQWt2UDN6WHVHNlJhWnN1eFBwQThiZ0xQQ3V5enI3d0RqYVBRdWE3MmxsdmZmNEg4SWswTnBPeXV0SHY3cHRSYVB3R2hxejJuLUZtV2VqSlpEajBqc1ljanJGSzVNVGdqVE9zaUNxTHVJQXdpZFJR0gHfAUFVX3lxTE05MnYycE5mejc3aGFZVnRpNWpreDNPOENCLV83TVc0RzlROTdXSHM0ZURjYVc4VHlHRkQwd2J0Tmw2eTljREY4bFdyY0o3ZjE1eWJpN3dyVWF4Y0ZlVFNmNHo0TGdXSlZadmN0SFZJcF9Ba3ZQM3pYdUc2UmFac3V4UHBBOGJnTFBDdXl6cjd3RGphUFF1YTcybGx2ZmY0SDhJazBOcE95dXRIdjdwdFJhUHdHaHF6Mm4tRm1XZWpKWkRqMGpzWWNqckZLNU1UZ2pUT3NpQ3FMdUlBd2lkUlE?oc=5",
-            "source": "Eenadu",
+            "title": "పెరుగుతున్న నిపా వైరస్ మరణాలు.. ఆరుకు చేరిన మృతుల సంఖ్య, అలెర్ట్!",
+            "link": "https://telugu.oneindia.com/news/telangana/nipah-virus-containment-in-karimnagar-and-jagtial-rapid-response-teams-deployed-toddy-halted-518335.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-09T00:40:26+00:00"
+            "published": "2026-12-08T19:13:00+05:30"
           }
         ],
         "Entertainment": [
@@ -1461,6 +1461,13 @@
             "published": "2026-12-08T15:35:20+00:00"
           },
           {
+            "title": "দেড় বছর পর আন্তর্জাতিক ক্রিকেটে ফিরেই সাফল্য, নিউ জ়িল্যান্ড সফরের অনুভূতি ভাগ করে নিলেন আকাশ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOeDFxT29QN1B4dndoY2ZRSHJremJyVUtEU1N3THJ4QUtQazdGM3dCQlRzRDhzNWZiY0lhZ0FaMUNRY2dhSExYOHdNSFUyR09tVFQ2UWkzZ1NuWDhCclRMTXZHdnhaN2labG1LUExhckdqdUxTeldRRzRJcmJSN1ZPVGZ1ajJrUjU3VDJIbEJwRmRFSDFBSDdaeVp0V3d4OXdfbUo1TTNQVGpkcU5qUFJ3bzRqdy16SG1jNjNPTF9KRHJjLUhDVWZMaXFkUnQyWGRXS09ZQUt2aG5OMF9hR0lTRUdOZFN5aUhQRXd3NVM0Z9IB7wFBVV95cUxOeDFxT29QN1B4dndoY2ZRSHJremJyVUtEU1N3THJ4QUtQazdGM3dCQlRzRDhzNWZiY0lhZ0FaMUNRY2dhSExYOHdNSFUyR09tVFQ2UWkzZ1NuWDhCclRMTXZHdnhaN2labG1LUExhckdqdUxTeldRRzRJcmJSN1ZPVGZ1ajJrUjU3VDJIbEJwRmRFSDFBSDdaeVp0V3d4OXdfbUo1TTNQVGpkcU5qUFJ3bzRqdy16SG1jNjNPTF9KRHJjLUhDVWZMaXFkUnQyWGRXS09ZQUt2aG5OMF9hR0lTRUdOZFN5aUhQRXd3NVM0Zw?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-08T15:25:00+00:00"
+          },
+          {
             "title": "থাইরয়েড গ্রন্থিকে সক্রিয় রাখতে প্রয়োজন ৯টি পুষ্টিকর উপাদান, কোনটির জন্য কী কী খাবেন - Anandabazar Patrika",
             "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVWlkemRNM1pXaktlOEplV3RVcFAtZkVma2tiSVdXNGZpVVJiOW9GcTRHUThranIwSVlfTFJpXzVmN2F4TkhkVS15TWoxMUJMSVJnZEpMWm4ta1FQblcwQjdENUJVVWFqajlBTzZaeDlIbWNGTzRtUW1nMTFYMHZvb3NvN0hSanhoY1VCVVlYRVZGS3RnTzhWQWRFRVZmb280WU5wZXlNRHlZUdIBrwFBVV95cUxPbndGczg2OXY4QU5fX01MNFNENG5yUWhCZnZ4bVF5MndZeldEb0lhZk1pUmhNUmIxQkU5QnpLN1VEOGZNUlp2M2hUa1pES1VYQVQtWVJPVmF4SjgxeVdOakJuenRVN1dHQm1SUzloRll6UG83eTZVTEZENWtlX0R2cWtMbUxfMGJnOG0xaGFISzdTb1hyUU1pa1RMR3N0bjRMZVo4dTNOME12S21ZRm9z?oc=5",
             "source": "Anandabazar Patrika",
@@ -1501,13 +1508,6 @@
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-08T12:44:54+00:00"
-          },
-          {
-            "title": "আপনার আজকের দিন- ০৯ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObXZwZHZRZUt4T2RxZ0xYR1NkaHgwemN3RTRYQi1QbVdHTXNfdERXTF9ZWWdoTzBJTVNMeHQ2ZWNsTG5pUG1NSjhmMnA4YUJKbW5IQlBlblh1OF9udGVUZ2pIM3ZwUjBJTTJ4aXZoYXFCdkh1VmxYeF9mSS1QcW1MVDRobVpUTzNDM3lQWm9tY3ZFd01iazBQSHpsUVMzdlMwdjRkYldxa0sybTNJRzlFUTNENENlbVMtWmV3TtIBwgFBVV95cUxPQVM3YWx5YU9PallSd2NMeGxfWklGQ0pIaGtlRTNXSHczV3hxSzZQY1dVQmphSWhiQ0YyWmtYbzJlZmhxN2dSdFBKSm9YeF95V2tBc1lyV3l1ZVNxaHFBYW5lQWZJODVXeWw4RDd4NVYtSmxNcm5HZGF5eWprUGpISU9HV00weXd4LXQwc3BJM01JME93akNYa3lFU1BFUjJzdzdYMy02MmR6ekVDbk5IR1FMaXZHZWdicUw1Q2NpQVRsUQ?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-08T12:35:26+00:00"
           }
         ]
       }
