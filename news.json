@@ -1,10 +1,17 @@
 {
-  "updated_at": "2026-12-11T23:01:37.072410+00:00",
+  "updated_at": "2026-12-11T23:31:11.659216+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
+          {
+            "title": "At least one killed in shooting at Milwaukee Islamic centre",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
+            "published": "2026-12-11T23:04:02+00:00"
+          },
           {
             "title": "Mumbai school transport operators threaten December 18 strike; 2,000 vehicles likely to be affected",
             "link": "https://www.thehindu.com/news/cities/mumbai/mumbai-school-transport-operators-threaten-december-18-strike-2000-vehicles-likely-to-be-affected/article71803574.ece",
@@ -95,13 +102,6 @@
             "source": "Al Jazeera",
             "summary": "As the Indian leader&#039;s supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
             "published": "2026-12-11T21:57:05+00:00"
-          },
-          {
-            "title": "2 Dead, Including Suspected Shooter, In Shooting At US' Milwaukee Mosque",
-            "link": "https://www.ndtv.com/world-news/multiple-injured-in-shooting-at-us-milwaukee-islamic-center-mayor-12452429#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The Milwaukee Police Department said there was an \"incident occurring with large police presence.\" Police described the scene as active and said more information would be available soon.",
-            "published": "2026-12-12T03:26:05+05:30"
           }
         ],
         "India": [
@@ -192,6 +192,13 @@
         ],
         "World": [
           {
+            "title": "At least one killed in shooting at Milwaukee Islamic centre",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
+            "published": "2026-12-11T23:04:02+00:00"
+          },
+          {
             "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
             "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
             "source": "BBC World",
@@ -262,18 +269,11 @@
             "published": "2026-12-11T20:36:31+00:00"
           },
           {
-            "title": "US police responding to shooting at Milwaukee Islamic centre",
+            "title": "Two dead, including gunman, in shooting at Milwaukee Islamic centre",
             "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
             "source": "Al Jazeera",
-            "summary": "The Associated Press reports two dead in attack at Islamic Dawah Center in Wisconsin.",
+            "summary": "US police call shooting &#039;targeted attack&#039; on Muslim community, say 19-year-old gunman wore swastika.",
             "published": "2026-12-11T20:32:00+00:00"
-          },
-          {
-            "title": "Can Gadi Eisenkot deliver political change in Israel?",
-            "link": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "New Israeli prime minister is leading a politically disparate coalition government.",
-            "published": "2026-12-11T20:31:19+00:00"
           }
         ],
         "Business": [
@@ -641,11 +641,32 @@
             "published": "2026-12-12T12:37:36+05:30"
           },
           {
-            "title": "पीएम मोदी का कनाडा दौरा LIVE: कनाडा पहुंचते ही पीएम मोदी ने रुकवाया काफिला, बीमार सुरक्षा अधिकारी का जाना हाल",
+            "title": "पीएम मोदी का कनाडा दौरा LIVE: कनाडा में प्रधानमंत्री ने रुकवाया अपना काफिला, बीमार सुरक्षा अधिकारी का जाना हाल",
             "link": "https://www.amarujala.com/live/world/pm-modi-canada-visit-live-india-canada-relations-pm-meeting-with-mark-carney-bilateral-relations-updates-2026-12-12",
             "source": "Amar Ujala",
             "summary": "",
-            "published": "2026-12-12T04:26:55+05:30"
+            "published": "2026-12-12T04:51:20+05:30"
+          },
+          {
+            "title": "जम्मू-कश्मीर और उत्तराखंड में भारी बर्फबारी:बद्रीनाथ में दो फीट बर्फ; बिहार और राजस्थान में घना कोहरा; यूपी के 21 शहरों में बारिश का अलर्ट",
+            "link": "https://www.bhaskar.com/national/news/weather-update-badrinath-snowfall-bihar-rajasthan-fog-up-rain-alert-139958241.html",
+            "source": "Dainik Bhaskar",
+            "summary": "",
+            "published": "2026-12-11T23:21:08+00:00"
+          },
+          {
+            "title": "खबर हटके- घोड़े से बात करके अरबों रुपए के डिसीजन:दादी का 52 साल पहले बनाया केक खाया; 55kg का लहंगा पहना, ट्रक बुलाना पड़ा",
+            "link": "https://www.bhaskar.com/national/news/khabar-hatke-horse-talks-billion-dollar-decisions-52-year-old-christmas-cake-55kg-wedding-dress-truck-viral-news-139958484.html",
+            "source": "Dainik Bhaskar",
+            "summary": "",
+            "published": "2026-12-11T23:20:39+00:00"
+          },
+          {
+            "title": "मॉर्निंग न्यूज ब्रीफ:योगी बोले- चुनाव से पहले महिलाओं को ₹10 हजार देंगे; ट्रम्प की क्यूबा के राष्ट्रपति को देश छोड़ने की धमकी; सोना-चांदी फिर सस्ता",
+            "link": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-up-yogi-adityanath-cm-kamal-yojana-gold-silver-price-news-update-139958284.html",
+            "source": "Dainik Bhaskar",
+            "summary": "",
+            "published": "2026-12-11T23:10:00+00:00"
           },
           {
             "title": "अमेरिका में फिर गोलीबारी: मिल्वॉकी के इस्लामिक दावत सेंटर में वारदात; हमलावर समेत दो लोगों की मौत, एक घायल",
@@ -688,27 +709,6 @@
             "source": "Amar Ujala",
             "summary": "",
             "published": "2026-12-12T01:38:27+05:30"
-          },
-          {
-            "title": "दिल्ली: अगली विधानसभा में होंगी 105 सीटें, 35 महिलाओं के लिए आरक्षित; आरक्षण के बहाने परिसीमन पर सियासत",
-            "link": "https://www.amarujala.com/delhi-ncr/delhi-next-legislative-assembly-to-have-105-seats-with-35-reserved-for-women-2026-12-12",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-12T01:36:55+05:30"
-          },
-          {
-            "title": "चिंता: तीन दिन राहत के बाद दिल्ली की हवा फिर खराब, एक दिन में 57 अंकों की बढ़त; सोनिया विहार का एक्यूआई 375",
-            "link": "https://www.amarujala.com/delhi-ncr/concern-after-three-days-of-relief-delhi-s-air-quality-has-worsened-again-2026-12-12",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-12T01:26:51+05:30"
-          },
-          {
-            "title": "'बड़े पदों पर बैठे लोगों का आचरण अहम': एनवीडिया विवाद पर बोले केंद्रीय मंत्री अश्विनी वैष्णव, क्या कहा?",
-            "link": "https://www.amarujala.com/india-news/nvidia-issue-raises-many-questions-conduct-is-important-vaishnaw-2026-12-12",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-12T01:21:49+05:30"
           }
         ],
         "Entertainment": [
@@ -1072,11 +1072,25 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "Prabhas: స్పిరిట్‌.. మొదటి పాట వినిపిస్తారా? - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcW9OUC1hYmVqbUJxeGNtLVdHUld3c2o0ZTl2V1FJQzg5X0NSclIzdnlqX0RMTW9fa3Fad2F1TlIzWHdqczhVckhOYWphZFdnS2xncTFILVBDeW9tZkpiT0tyS3lXb3lJdzMtcF9PQXlLUDRJNWF3SEtNeEd0cDZVczV1UFc3NVNwMkRWQV9yNHdscUxfNVhuejFnQXdQX1VrVi1pSkRWZC1oZEtvdDNZMFhlOHVud3JPcWMtU3o0NG5Ucnc2YlHSAcYBQVVfeXFMTXFvTlAtYWJlam1CcXhjbS1XR1JXd3NqNGU5dldRSUM4OV9DUnJSM3Z5al9ETE1vX2txWndhdU5SM1h3anM4VXJITmFqYWRXZ0tsZ3ExSC1QQ3lvbWZKYk9Lckt5V295SXczLXBfT0F5S1A0STVhd0hLTXhHdHA2VXM1dVBXNzVTcDJEVkFfcjR3bHFMXzVYbnoxZ0F3UF9Va1YtaUpEVmQtaGRLb3QzWTBYZTh1bndyT3FjLVN6NDRuVHJ3NmJR?oc=5",
+            "title": "Amaravati: ఫిబ్రవరి నుంచే పుష్కరాల ప్రత్యేక కార్యక్రమాలు - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaVk3Rkc5WW5ucmlIMC1jSGdUeVhNS1k4WjA2Sm1maTVsQmhuOVQtRHZfcW1OQ1RQMzJBWGk3azBjaVNYcEt5V3dHWVVqeTNOOVFnWlpTdE5sZDNJeHhYeVRnSjIzZ2VlVG04WWoyTkJDMGM1NWlYZWxEd0tNS3UyNVcwY3lQWDNqQ3M4eFhoSjhLc0dmbWZKRjlyMTMzT1UtYnEtbHZ6MlR2S2pkbU1hU0RVNmVQc2xCcTFV0gG7AUFVX3lxTFBpWTdGRzlZbm5yaUgwLWNIZ1R5WE1LWThaMDZKbWZpNWxCaG45VC1Edl9xbU5DVFAzMkFYaTdrMGNpU1hwS3lXd0dZVWp5M045UWdaWlN0TmxkM0l4eFh5VGdKMjNnZWVUbThZajJOQkMwYzU1aVhlbER3S01LdTI1VzBjeVBYM2pDczh4WGhKOEtzR2ZtZkpGOXIxMzNPVS1icS1sdnoyVHZLamRtTWFTRFU2ZVBzbEJxMVU?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-12-11T22:21:58+00:00"
+            "published": "2026-12-11T23:22:57+00:00"
+          },
+          {
+            "title": "సరైన దిశలో సాగితే మార్కులు - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sNU04eXBEUFdjY2I0MDhRclBSel9UNkFxcmZ1bWUzampuQ3BSeGpTQ1VMR2JLdUFBaXpocTZCNXE1bXNra0dZMEdQWHJkcU50YWVEOG5vOXd0VERTWGpSV0VqT1I1cU1EYVlZcUJENVNhdEFSeDR5U05n0gF6QVVfeXFMTWw1TTh5cERQV2NjYjQwOFFyUFJ6X1Q2QXFyZnVtZTNqam5DcFJ4alNDVUxHYkt1QUFpemhxNkI1cTVtc2trR1kwR1BYcmRxTnRhZUQ4bm85d3RURFNYalJXRWpPUjVxTURhWVlxQkQ1U2F0QVJ4NHlTTmc?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-11T23:11:32+00:00"
+          },
+          {
+            "title": "Venkatesh - Kalyan Ram: బ్రో లైఫ్‌... పాడారు ఇద్దరూ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNkg4RVozSlJIRE1jMHFCald5YllZUmN6UlUtVjl1d05jRWZuQXM4V0R3OUtsU2JYOTFwWUJ6QlZBeWdlbDdidVNZLWQwZXNBWkR2YUUxWldHMG1aX0dydFJoeExYWlNPVWMzMEwxdW1YZ0hjV285TnhPcnBXNUR1T0FfRTdGZHlqWnlRMHJXd3FHNy1WRFI4Q0wyc1ltTXBnWTZrTNIBpAFBVV95cUxNNkg4RVozSlJIRE1jMHFCald5YllZUmN6UlUtVjl1d05jRWZuQXM4V0R3OUtsU2JYOTFwWUJ6QlZBeWdlbDdidVNZLWQwZXNBWkR2YUUxWldHMG1aX0dydFJoeExYWlNPVWMzMEwxdW1YZ0hjV285TnhPcnBXNUR1T0FfRTdGZHlqWnlRMHJXd3FHNy1WRFI4Q0wyc1ltTXBnWTZrTA?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-11T22:21:07+00:00"
           },
           {
             "title": "‘డ్రాగన్‌’.. తొలి భాగం పూర్తి - Eenadu",
@@ -1084,6 +1098,13 @@
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-11T22:20:42+00:00"
+          },
+          {
+            "title": "Relationship: ప్రతిసారీ నేనే సారీ చెప్పాలా? - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOVlBT2RpSWVoNDdNN2U5VGU3Q2Y5YUxMSDJCVE5zb1Zkb2NvVTR1eUJlVEFEMDdLdHMweFZDQlBxbzR0YzZMWlMzcmo5eDlTNjhPeC1FcGJUNmY2R05RejBhQXdJTUp0SzgzRGctSjV6WGJneXhLd0NSd0Z2ZFA5cTh6S2l6NzczQUVv0gGLAUFVX3lxTE05WUFPZGlJZWg0N003ZTlUZTdDZjlhTExIMkJUTnNvVmRvY29VNHV5QmVUQUQwN0t0czB4VkNCUHFvNHRjNkxaUzNyajl4OVM2OE94LUVwYlQ2ZjZHTlF6MGFBd0lNSnRLODNEZy1KNXpYYmd5eEt3Q1J3RnZkUDlxOHpLaXo3NzNBRW8?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-11T19:49:59+00:00"
           },
           {
             "title": "కొంటె కొటేషన్‌ - Eenadu",
@@ -1114,6 +1135,13 @@
             "published": "2026-12-11T19:13:11+00:00"
           },
           {
+            "title": "Karnataka: రోడ్డు ప్రమాదంలో నలుగురు దంత వైద్య విద్యార్థుల దుర్మరణం - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSHdkczd4UUxJOUNjaFJPWkdVekxCTTJuSVZ3SEtZRDRBWDloT2x5THZOYjdnbE1XelVpcnFIZG82YVFoUENvQ0JTRDNuanVDZDBWTHFVQWVuT3Q0YlJGQ2ZuNkZFUXJ0U3RSN0xmazU1R29Vd3lYU3p1b0s1UTJMdmxKWWRDSUFLNnJ0LXFVOW01R0c4UG1yRjRDZlpKdUtWQzl6SnNtU3JWTHVHT2xSLTVn?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-11T19:05:24+00:00"
+          },
+          {
             "title": "Today Horoscope in Telugu: నేటి రాశి ఫలాలు.. 12 రాశుల ఫలితాలు ఇలా... (12/12/2026) - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdFBNbFZlblg1WGx1SzhXWkV4Y3FUVHlDQ2tzc0lXWGlOTFQ1aVc4V195eDBTUjB3SklnVzB2akZGSEVjVHAtaURsZ3Q2Zy1WYklBOEtFMFRZSEI5dnFhNkFWcjJwWUtQUE1pcElNeGtad2dBeEtRbGZ2VFFHVmg5bVhDUllreWEzWTJDRGRyYkVPWkswa3d0Qk1DMHJSR0R6TU93dG12WjRrQkVMbjN5SWdZQdIBswFBVV95cUxPdFBNbFZlblg1WGx1SzhXWkV4Y3FUVHlDQ2tzc0lXWGlOTFQ1aVc4V195eDBTUjB3SklnVzB2akZGSEVjVHAtaURsZ3Q2Zy1WYklBOEtFMFRZSEI5dnFhNkFWcjJwWUtQUE1pcElNeGtad2dBeEtRbGZ2VFFHVmg5bVhDUllreWEzWTJDRGRyYkVPWkswa3d0Qk1DMHJSR0R6TU93dG12WjRrQkVMbjN5SWdZQQ?oc=5",
             "source": "Eenadu",
@@ -1126,34 +1154,6 @@
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-11T18:18:40+00:00"
-          },
-          {
-            "title": "తెలంగాణలో ఖేలో ఇండియా జాతర.. యువ క్రీడాకారులకు ప్రధాని మోదీ కీలక సందేశం!",
-            "link": "https://telugu.oneindia.com/news/telangana/khelo-india-youth-games-2026-kicks-off-in-hyderabad-pm-modi-shares-inspiring-message-full-details-518819.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-11T23:44:18+05:30"
-          },
-          {
-            "title": "Lord Ram Statue: గునాలో 111 అడుగుల శ్రీరాముడి విగ్రహం - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObEtBVGVjUUJjb3NvaF9BTnhTTFZ0Q2ZWV2tvV05tcjYyR0NGdzEwTmV4SkVRa0Z2Qk03NGFhZmhENldObUtRYzFNN2EzMVJMLUNVZEZkajU4SmhIRThRTDVoWXFGaFlHcXUxbXQ4VVhxd0llbTBqY0s2ZEVZXzNjSWpWcW00c0xaMjY4M0NRaDA5TV9VWExXcUdLWVFEOFI4ckdlNjYzQjQ0aHVfREHSAa4BQVVfeXFMTmxLQVRlY1FCY29zb2hfQU54U0xWdENmVldrb1dObXI2MkdDRncxME5leEpFUWtGdkJNNzRhYWZoRDZXTm1LUWMxTTdhMzFSTC1DVWRGZGo1OEpoSEU4UUw1aFlxRmhZR3F1MW10OFVYcXdJZW0wamNLNmRFWV8zY0lqVnFtNHNMWjI2ODNDUWgwOU1fVVhMV3FHS1lRRDhSOHJHZTY2M0I0NGh1X0RB?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-11T18:07:25+00:00"
-          },
-          {
-            "title": "Russia: ఉక్రెయిన్‌లో బస్సుపై రష్యా దాడి.. 20 మంది మృతి - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUEJ6aHIyYk1oUFBhNGhRN3dES0tJUGpaTEJidS1fSk5hZ1lsb0RCSDR1amR3T0ZhSUVzb3VKOXR1MDZLSWNrOGxQdF90OXZORmNEeXdBMXZqRndRY1JITGU0WHREVEF6czc1aVJvVHJYR0Q4MmtBeXdKRkEwOW1MdEhpN01vRkk0YU1zdU9IbjdWM1dsbFNkT3o1aG9EMkhVZXJmU25GMVZvYWZQRWczNWU1NWJKWmxSWjRORmhhY9IBvwFBVV95cUxPUEJ6aHIyYk1oUFBhNGhRN3dES0tJUGpaTEJidS1fSk5hZ1lsb0RCSDR1amR3T0ZhSUVzb3VKOXR1MDZLSWNrOGxQdF90OXZORmNEeXdBMXZqRndRY1JITGU0WHREVEF6czc1aVJvVHJYR0Q4MmtBeXdKRkEwOW1MdEhpN01vRkk0YU1zdU9IbjdWM1dsbFNkT3o1aG9EMkhVZXJmU25GMVZvYWZQRWczNWU1NWJKWmxSWjRORmhhYw?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-11T17:42:43+00:00"
-          },
-          {
-            "title": "చైనా అప్పుకు పాక్ నో.. ఇదేం విడ్డూరం!",
-            "link": "https://telugu.oneindia.com/news/international/pakistan-rejects-300m-chinese-commercial-loan-over-high-interest-rates-cites-reserves-full-detail-518817.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-11T22:46:53+05:30"
           }
         ],
         "Entertainment": [
