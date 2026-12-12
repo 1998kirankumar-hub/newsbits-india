@@ -1,111 +1,160 @@
 {
-  "updated_at": "2026-12-12T19:01:43.151259+00:00",
+  "updated_at": "2026-12-12T19:31:07.539337+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
+            "title": "PM Modi four-nation tour LIVE: PM Modi describes Toronto visit as ‘outstanding’",
+            "link": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+            "source": "The Hindu",
+            "summary": "Prime Minister Narendra Modi thanked the Indian diaspora for the warm welcome and memorable community programme",
+            "published": "2026-12-13T00:58:21+05:30"
+          },
+          {
+            "title": "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
+            "link": "https://www.thehindu.com/news/cities/chennai/birudhus-presented-at-krishna-gana-sabha-margazhi-mela-inaugural/article71808600.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2026-12-13T00:57:24+05:30"
+          },
+          {
+            "title": "Lacey Turner forced to withdraw from Strictly after injury",
+            "link": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Entertainment",
+            "summary": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
+            "published": "2026-12-12T19:24:56+00:00"
+          },
+          {
+            "title": "Ferreira century drives South Africa in rain-wrecked second T20I",
+            "link": "https://www.cricinfo.com/ci/content/story/1566761.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "Dominant fifth-wicket stand lifted hosts from precarious 42 for 4 before rain arrived",
+            "published": "2026-12-12T19:22:31+00:00"
+          },
+          {
+            "title": "Trump signs spending bill, averting last-minute government shutdown",
+            "link": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "The stopgap measure will only extend government funding for three months.",
+            "published": "2026-12-12T19:21:06+00:00"
+          },
+          {
+            "title": "Journalism should leverage AI amid massive changes in news consumption patterns: Experts",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/journalism-should-leverage-ai-amid-massive-changes-in-news-consumption-patterns-experts/article71808285.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2026-12-13T00:49:49+05:30"
+          },
+          {
+            "title": "Madras HC orders CB-CID probe into registration of 180 bogus sale deeds for Tamil Nadu Housing Board properties",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-hc-orders-cb-cid-probe-into-registration-of-180-bogus-sale-deeds-for-tamil-nadu-housing-board-properties/article71807875.ece",
+            "source": "The Hindu",
+            "summary": "Justice N. Anand Venkatesh expresses shock over so many fraudulent sale deeds having been registered in the names of impostors between 2005 and 2025",
+            "published": "2026-12-13T00:47:47+05:30"
+          },
+          {
+            "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+            "link": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Prosor, 68, has held diplomatic posts in the UK, US, at the UN and most recently as Israeli ambassador to Germany.",
+            "published": "2026-12-12T19:16:45+00:00"
+          },
+          {
+            "title": "Withdraw construction ban around Pallikaranai marshland, say residents",
+            "link": "https://www.thehindu.com/news/cities/chennai/tn-government-must-intervene-say-sholinganallur-residents-demand-removal-of-construction-restrictions-around-pallikaranai-wetland/article71807519.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2026-12-13T00:45:02+05:30"
+          },
+          {
+            "title": "Bengaluru South Police launch free CCTV monitoring service for locked houses",
+            "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-south-police-launch-free-cctv-monitoring-service-for-locked-houses/article71808532.ece",
+            "source": "The Hindu",
+            "summary": "Bengaluru South Superintendent of Police (SP) Rohan Jagadeesh said residents can avail themselves of the service by submitting a request at their nearest police station, specifying the number of days they will be away.",
+            "published": "2026-12-13T00:40:51+05:30"
+          },
+          {
+            "title": "I'd rather sing Welsh anthem, says Katherine Jenkins after Fury v Joshua",
+            "link": "https://www.bbc.co.uk/news/articles/cqn4enddgg4wo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Entertainment",
+            "summary": "The mezzo-soprano made the claim after performing God Save The King at the Joshua-Fury fight.",
+            "published": "2026-12-12T19:07:21+00:00"
+          },
+          {
+            "title": "Belgium's prime minister resigns after failed budget negotiations",
+            "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+            "published": "2026-12-12T19:03:04+00:00"
+          },
+          {
+            "title": "History-sheeter held for hurling petrol bomb in Vellore",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/history-sheeter-held-for-hurling-petrol-bomb-in-vellore/article71807845.ece",
+            "source": "The Hindu",
+            "summary": "The initial inquiry revealed that previous enmity was the motive",
+            "published": "2026-12-13T00:25:45+05:30"
+          },
+          {
             "title": "Vellore Corporation demolishes encroachments to ensure public safety",
             "link": "https://www.thehindu.com/news/national/tamil-nadu/vellore-corporation-demolishes-encroachments-to-ensure-public-safety/article71807866.ece",
             "source": "The Hindu",
             "summary": "",
             "published": "2026-12-13T00:22:21+05:30"
-          },
-          {
-            "title": "Villagers block key stretch near Walajah seeking resumption of water supply",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/villagers-block-key-stretch-near-walajah-seeking-resumption-of-water-supply/article71807856.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2026-12-13T00:20:15+05:30"
-          },
-          {
-            "title": "Five decades of litigation over land compensation ends at Guntur Lok Adalat",
-            "link": "https://www.thehindu.com/news/national/andhra-pradesh/five-decades-of-litigation-over-land-compensation-ends-at-guntur-lok-adalat/article71807877.ece",
-            "source": "The Hindu",
-            "summary": "Settlement brings relief to 51 farmers of Nizampatnam whose 11.97 acres of land was acquired for a freshwater channel in 1974",
-            "published": "2026-12-13T00:11:43+05:30"
-          },
-          {
-            "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
-            "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Entertainment",
-            "summary": "Former director general Lord Hall backed proposals for a household levy to fund the corporation",
-            "published": "2026-12-12T18:40:53+00:00"
-          },
-          {
-            "title": "Iran's Mojtaba Khamenei Refuses To Assume Top Shia Authority Post",
-            "link": "https://www.ndtv.com/world-news/irans-mojtaba-khamenei-refuses-to-assume-top-shia-authority-post-12455880#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "In recent weeks, a number of clerics and supporters have called on him to assume a role that his father and predecessor as supreme leader Ayatollah Ali Khamenei also held.",
-            "published": "2026-12-13T00:09:05+05:30"
-          },
-          {
-            "title": "‘Trade deal is going fine’: Trump confirms meeting with PM Modi at Miami G20 summit",
-            "link": "https://www.hindustantimes.com/india-news/trade-deal-is-going-fine-trump-confirms-meeting-with-pm-modi-at-miami-g20-summit-101797099893453.html",
-            "source": "Hindustan Times",
-            "summary": "Trump says he will meet PM Modi at the G20 summit in Miami and that the India-US trade deal is going fine.",
-            "published": "2026-12-13T00:06:00+05:30"
-          },
-          {
-            "title": "Mandhana: Would be fascinating to have a World Test Championship for women",
-            "link": "https://www.cricinfo.com/ci/content/story/1566759.html?ex_cid=OTC-RSS",
-            "source": "ESPN Cricinfo",
-            "summary": "The India captain proposed a separate one-month period in the international calendar when women's Test cricket could be played with points on the line",
-            "published": "2026-12-12T18:35:54+00:00"
-          },
-          {
-            "title": "Senate passes funding bill to avert US government shutdown",
-            "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
-            "published": "2026-12-12T18:35:31+00:00"
-          },
-          {
-            "title": "Delhi Records Warmest December Morning In 15 Years For 2nd Day Straight",
-            "link": "https://www.ndtv.com/india-news/delhi-records-warmest-december-morning-in-15-years-for-2nd-day-straight-12454910#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Parts of Delhi received very light to light rainfall during the late hours of Friday and the intervening night of Friday and Saturday, according to data from the India Meteorological Department (IMD).",
-            "published": "2026-12-13T00:02:04+05:30"
-          },
-          {
-            "title": "\"Sikhs Will Take Revenge\" Written On Wall Amid Gujarat Gurdwara Demolition Row",
-            "link": "https://www.ndtv.com/india-news/municipal-police-officials-involved-in-visnagar-demolition-row-seek-penance-at-gandhinagar-gurdwara-bjp-congress-aap-12455323#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The threat emerged after Deputy CM Harsh Sanghavi visited Visnagar, spoke with Sikh leaders, and performed the 'bhoomi poojan' for the new Gurdwara",
-            "published": "2026-12-13T00:00:22+05:30"
-          },
-          {
-            "title": "Auto unions flag bulk EV permits, fare violations by aggregators",
-            "link": "https://www.thehindu.com/news/cities/chennai/auto-unions-flag-bulk-ev-permits-fare-violations-by-aggregators/article71807400.ece",
-            "source": "The Hindu",
-            "summary": "They plan to stage a protest at Rajarathinam Stadium on Sunday",
-            "published": "2026-12-13T00:00:05+05:30"
-          },
-          {
-            "title": "Blindfolded For Gift, Then Beheaded: Ahmedabad Couple Gets Life Term For Murdering Man",
-            "link": "https://www.ndtv.com/india-news/ahmedabad-couple-gets-life-term-for-murdering-man-blindfolded-for-gift-then-beheaded-12455853#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Police officials said the couple called Meraj to their house with Rizwana's help and blindfolded him with a dupatta on the pretext of giving him a surprise gift. Imran then fatally stabbed Meraj in the abdomen with a sword and decapitated him",
-            "published": "2026-12-12T23:58:38+05:30"
-          },
-          {
-            "title": "Over 800 People Stranded At Zoji La Pass Due To Heavy Snow, Rescue Operations Underway",
-            "link": "https://www.ndtv.com/india-news/over-800-people-stranded-at-zoji-la-pass-due-to-heavy-snow-rescue-operations-underway-srinagar-ladakh-highway-jammu-kashmir-12455839#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The latest disruption comes amid a spell of snowfall that has affected road connectivity in the higher reaches of Jammu and Kashmir.",
-            "published": "2026-12-12T23:58:14+05:30"
-          },
-          {
-            "title": "'Worried, Afraid': Zelensky Warns Of Risks If France Shifts Ukraine Aid Policy",
-            "link": "https://www.ndtv.com/world-news/worried-afraid-volodymyr-zelensky-warns-of-risks-if-france-shifts-ukraine-aid-policy-12455870#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Whereas President Emmanuel Macron has steadfastly backed Ukraine against the full-scale Russian invasion about to enter a sixth year, leading candidates to replace him are signaling sharp shifts in French policy if they win.",
-            "published": "2026-12-12T23:57:55+05:30"
           }
         ],
         "India": [
           {
+            "title": "PM Modi four-nation tour LIVE: PM Modi describes Toronto visit as ‘outstanding’",
+            "link": "https://www.thehindu.com/news/international/pm-narendra-modi-four-nation-tour-canada-toronto-rally-mark-carney-trade-deal-us-belgium-live-updates-december-12-2026/article71806755.ece",
+            "source": "The Hindu",
+            "summary": "Prime Minister Narendra Modi thanked the Indian diaspora for the warm welcome and memorable community programme",
+            "published": "2026-12-13T00:58:21+05:30"
+          },
+          {
+            "title": "Birudhus presented at Krishna Gana Sabha Margazhi Mela inaugural",
+            "link": "https://www.thehindu.com/news/cities/chennai/birudhus-presented-at-krishna-gana-sabha-margazhi-mela-inaugural/article71808600.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2026-12-13T00:57:24+05:30"
+          },
+          {
+            "title": "Journalism should leverage AI amid massive changes in news consumption patterns: Experts",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/journalism-should-leverage-ai-amid-massive-changes-in-news-consumption-patterns-experts/article71808285.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2026-12-13T00:49:49+05:30"
+          },
+          {
+            "title": "Madras HC orders CB-CID probe into registration of 180 bogus sale deeds for Tamil Nadu Housing Board properties",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-hc-orders-cb-cid-probe-into-registration-of-180-bogus-sale-deeds-for-tamil-nadu-housing-board-properties/article71807875.ece",
+            "source": "The Hindu",
+            "summary": "Justice N. Anand Venkatesh expresses shock over so many fraudulent sale deeds having been registered in the names of impostors between 2005 and 2025",
+            "published": "2026-12-13T00:47:47+05:30"
+          },
+          {
+            "title": "Withdraw construction ban around Pallikaranai marshland, say residents",
+            "link": "https://www.thehindu.com/news/cities/chennai/tn-government-must-intervene-say-sholinganallur-residents-demand-removal-of-construction-restrictions-around-pallikaranai-wetland/article71807519.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2026-12-13T00:45:02+05:30"
+          },
+          {
+            "title": "Bengaluru South Police launch free CCTV monitoring service for locked houses",
+            "link": "https://www.thehindu.com/news/national/karnataka/bengaluru-south-police-launch-free-cctv-monitoring-service-for-locked-houses/article71808532.ece",
+            "source": "The Hindu",
+            "summary": "Bengaluru South Superintendent of Police (SP) Rohan Jagadeesh said residents can avail themselves of the service by submitting a request at their nearest police station, specifying the number of days they will be away.",
+            "published": "2026-12-13T00:40:51+05:30"
+          },
+          {
+            "title": "History-sheeter held for hurling petrol bomb in Vellore",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/history-sheeter-held-for-hurling-petrol-bomb-in-vellore/article71807845.ece",
+            "source": "The Hindu",
+            "summary": "The initial inquiry revealed that previous enmity was the motive",
+            "published": "2026-12-13T00:25:45+05:30"
+          },
+          {
             "title": "Vellore Corporation demolishes encroachments to ensure public safety",
             "link": "https://www.thehindu.com/news/national/tamil-nadu/vellore-corporation-demolishes-encroachments-to-ensure-public-safety/article71807866.ece",
             "source": "The Hindu",
@@ -134,69 +183,55 @@
             "published": "2026-12-13T00:09:05+05:30"
           },
           {
-            "title": "‘Trade deal is going fine’: Trump confirms meeting with PM Modi at Miami G20 summit",
+            "title": "Trump says he'll hold bilateral meeting with PM Modi, trade deal 'going fine'",
             "link": "https://www.hindustantimes.com/india-news/trade-deal-is-going-fine-trump-confirms-meeting-with-pm-modi-at-miami-g20-summit-101797099893453.html",
             "source": "Hindustan Times",
             "summary": "Trump says he will meet PM Modi at the G20 summit in Miami and that the India-US trade deal is going fine.",
             "published": "2026-12-13T00:06:00+05:30"
-          },
-          {
-            "title": "Delhi Records Warmest December Morning In 15 Years For 2nd Day Straight",
-            "link": "https://www.ndtv.com/india-news/delhi-records-warmest-december-morning-in-15-years-for-2nd-day-straight-12454910#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Parts of Delhi received very light to light rainfall during the late hours of Friday and the intervening night of Friday and Saturday, according to data from the India Meteorological Department (IMD).",
-            "published": "2026-12-13T00:02:04+05:30"
-          },
-          {
-            "title": "\"Sikhs Will Take Revenge\" Written On Wall Amid Gujarat Gurdwara Demolition Row",
-            "link": "https://www.ndtv.com/india-news/municipal-police-officials-involved-in-visnagar-demolition-row-seek-penance-at-gandhinagar-gurdwara-bjp-congress-aap-12455323#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The threat emerged after Deputy CM Harsh Sanghavi visited Visnagar, spoke with Sikh leaders, and performed the 'bhoomi poojan' for the new Gurdwara",
-            "published": "2026-12-13T00:00:22+05:30"
-          },
-          {
-            "title": "Auto unions flag bulk EV permits, fare violations by aggregators",
-            "link": "https://www.thehindu.com/news/cities/chennai/auto-unions-flag-bulk-ev-permits-fare-violations-by-aggregators/article71807400.ece",
-            "source": "The Hindu",
-            "summary": "They plan to stage a protest at Rajarathinam Stadium on Sunday",
-            "published": "2026-12-13T00:00:05+05:30"
-          },
-          {
-            "title": "Blindfolded For Gift, Then Beheaded: Ahmedabad Couple Gets Life Term For Murdering Man",
-            "link": "https://www.ndtv.com/india-news/ahmedabad-couple-gets-life-term-for-murdering-man-blindfolded-for-gift-then-beheaded-12455853#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Police officials said the couple called Meraj to their house with Rizwana's help and blindfolded him with a dupatta on the pretext of giving him a surprise gift. Imran then fatally stabbed Meraj in the abdomen with a sword and decapitated him",
-            "published": "2026-12-12T23:58:38+05:30"
-          },
-          {
-            "title": "Over 800 People Stranded At Zoji La Pass Due To Heavy Snow, Rescue Operations Underway",
-            "link": "https://www.ndtv.com/india-news/over-800-people-stranded-at-zoji-la-pass-due-to-heavy-snow-rescue-operations-underway-srinagar-ladakh-highway-jammu-kashmir-12455839#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "The latest disruption comes amid a spell of snowfall that has affected road connectivity in the higher reaches of Jammu and Kashmir.",
-            "published": "2026-12-12T23:58:14+05:30"
-          },
-          {
-            "title": "'Worried, Afraid': Zelensky Warns Of Risks If France Shifts Ukraine Aid Policy",
-            "link": "https://www.ndtv.com/world-news/worried-afraid-volodymyr-zelensky-warns-of-risks-if-france-shifts-ukraine-aid-policy-12455870#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Whereas President Emmanuel Macron has steadfastly backed Ukraine against the full-scale Russian invasion about to enter a sixth year, leading candidates to replace him are signaling sharp shifts in French policy if they win.",
-            "published": "2026-12-12T23:57:55+05:30"
-          },
-          {
-            "title": "Mehbooba Mufti’s cinematographer brother Tassaduq returns to Kashmir, launches online campaign for dying Anchar Lake",
-            "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/mehbooba-muftis-cinematographer-brother-tassaduq-returns-to-kashmir-launches-online-campaign-for-dying-anchar-lake/article71808396.ece",
-            "source": "The Hindu",
-            "summary": "The campaign sought help of local volunteers to push for ‘stronger enforcement of wetland protection measures and interception of untreated sewage’",
-            "published": "2026-12-12T23:56:31+05:30"
           }
         ],
         "World": [
+          {
+            "title": "Trump signs spending bill, averting last-minute government shutdown",
+            "link": "https://www.aljazeera.com/news/2026/12/12/trump-signs-spending-bill-averting-last-minute-government-shutdown?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "The stopgap measure will only extend government funding for three months.",
+            "published": "2026-12-12T19:21:06+00:00"
+          },
+          {
+            "title": "Who is Ron Prosor, Eisenkot’s pick for Israeli Ambassador to the US?",
+            "link": "https://www.aljazeera.com/news/2026/12/12/who-is-ron-prosor-eisenkots-pick-for-israeli-ambassador-to-the-us?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Prosor, 68, has held diplomatic posts in the UK, US, at the UN and most recently as Israeli ambassador to Germany.",
+            "published": "2026-12-12T19:16:45+00:00"
+          },
+          {
+            "title": "Belgium's prime minister resigns after failed budget negotiations",
+            "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+            "published": "2026-12-12T19:03:04+00:00"
+          },
           {
             "title": "Senate passes funding bill to avert US government shutdown",
             "link": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
             "source": "BBC World",
             "summary": "President Trump confirms on Saturday the government would remain funded and that \"there'll be no shutdown\".",
             "published": "2026-12-12T18:35:31+00:00"
+          },
+          {
+            "title": "Israeli PM Eisenkot names diplomat Ron Prosor as next ambassador to US",
+            "link": "https://www.aljazeera.com/news/2026/12/12/israeli-pm-eisenkot-names-diplomat-ron-prosor-as-next-ambassador-to-us?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Israel&#039;s new leader Gadi Eisenkot announced the appointment as Israel looks to strengthen ties with its top ally.",
+            "published": "2026-12-12T18:28:55+00:00"
+          },
+          {
+            "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+            "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+            "published": "2026-12-12T18:15:40+00:00"
           },
           {
             "title": "UK Atomic Energy Authority hit by ‘cybersecurity incident’",
@@ -227,13 +262,6 @@
             "published": "2026-12-12T17:56:52+00:00"
           },
           {
-            "title": "Belgium's prime minister resigns after failed budget negotiations",
-            "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
-            "published": "2026-12-12T17:15:24+00:00"
-          },
-          {
             "title": "Iran shuts down schools, offices as energy shortage bites",
             "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/iran-shuts-down-schools-offices-as-energy-shortage-bites?traffic_source=rss",
             "source": "Al Jazeera",
@@ -246,34 +274,6 @@
             "source": "Al Jazeera",
             "summary": "Marc Lamont Hill speaks to actor Ben McKenzie about cryptocurrency, prediction markets and political influence.",
             "published": "2026-12-12T17:00:00+00:00"
-          },
-          {
-            "title": "Myanmar nationals returned from Malaysia despite risks of persecution",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/myanmar-nationals-returned-from-malaysia-despite-risks-of-persecution?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Malaysia has sent 1,450 Myanmar nationals back to a country where they risk persecution and forced military conscription",
-            "published": "2026-12-12T16:58:54+00:00"
-          },
-          {
-            "title": "Four killed in drone attack on coastguard HQ in Yemen’s Aden: Authorities",
-            "link": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Yemen&#039;s army says the Houthis attacked Aden&#039;s al-Tawahi district with three &#039;suicide drones&#039;.",
-            "published": "2026-12-12T16:27:37+00:00"
-          },
-          {
-            "title": "Arsenal vs Bournemouth: Premier League – teams, predictions, lineups",
-            "link": "https://www.aljazeera.com/sports/2026/12/12/arsenal-vs-bournemouth-premier-league-teams-predictions-lineups?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "EPL holders Arsenal hope to end a six-game winless streak, but Bournemouth have won their last two trips to Emirates.",
-            "published": "2026-12-12T16:19:13+00:00"
-          },
-          {
-            "title": "Fans mourn Punch, the lonely monkey who died at a Japan zoo",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-sv-punch-monkey-dies-japan-fans-mourn?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Hundreds of mourners gathered at a zoo near Tokyo to pay tribute to Punch.",
-            "published": "2026-12-12T16:10:54+00:00"
           }
         ],
         "Business": [
@@ -364,11 +364,60 @@
         ],
         "Sports": [
           {
+            "title": "Ferreira century drives South Africa in rain-wrecked second T20I",
+            "link": "https://www.cricinfo.com/ci/content/story/1566761.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "Dominant fifth-wicket stand lifted hosts from precarious 42 for 4 before rain arrived",
+            "published": "2026-12-12T19:22:31+00:00"
+          },
+          {
             "title": "Mandhana: Would be fascinating to have a World Test Championship for women",
             "link": "https://www.cricinfo.com/ci/content/story/1566759.html?ex_cid=OTC-RSS",
             "source": "ESPN Cricinfo",
             "summary": "The India captain proposed a separate one-month period in the international calendar when women's Test cricket could be played with points on the line",
             "published": "2026-12-12T18:35:54+00:00"
+          },
+          {
+            "title": "Devils Chase A Tenth Straight Win In Boston As Jack Hughes Rewrites His Season",
+            "link": "https://sports.ndtv.com/us/nhl/devils-chase-a-tenth-straight-win-in-boston-as-jack-hughes-rewrites-his-season-12455689#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "With the New Jersey Devils on a nine-game unbeaten streak, Jack Hughes looks to completely rewrite his season as they go for a tenth win against the Boston Bruins.",
+            "published": "2026-12-13T00:03:47+05:30"
+          },
+          {
+            "title": "Heart Surgery To Head Coach: Tom Brady's Super Bowl-Winning Coach Wants Back In",
+            "link": "https://sports.ndtv.com/us/nfl/heart-surgery-to-head-coach-tom-bradys-super-bowl-winning-coach-wants-back-in-12455650#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Bruce Arians, who won a Super Bowl with Tom Brady in Tampa Bay, says he's healthier than ever after heart and back surgery and wants another shot at coaching in the NFL this offseason.",
+            "published": "2026-12-13T00:03:32+05:30"
+          },
+          {
+            "title": "Bruins' Nikita Zadorov Sidelined At Least Two Months After Forearm Fracture Surgery",
+            "link": "https://sports.ndtv.com/us/nhl/bruins-nikita-zadorov-sidelined-at-least-two-months-after-forearm-fracture-surgery-12455612#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Bruins defenseman Nikita Zadorov had surgery on a fractured right forearm and will be re-evaluated in two months, the team announced Saturday.",
+            "published": "2026-12-13T00:03:27+05:30"
+          },
+          {
+            "title": "Royce Keys Helps 946 Score A Huge Win Over Punk And Rollins In Perth",
+            "link": "https://sports.ndtv.com/us/wwe/royce-keys-helps-946-score-a-huge-win-over-punk-and-rollins-in-perth-12455611#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "946 secured a massive victory at WWE Wrestlepalooza 2026 as Cruz Montana and Carmelo Hayes defeated CM Punk and Seth Rollins. Royce Keys interfered with the World Heavyweight Championship, allowing Montana to pin Rollins in Perth.",
+            "published": "2026-12-13T00:03:23+05:30"
+          },
+          {
+            "title": "Liverpool Draw With Leeds, Miss Chance To Crank Up Pressure On Arsenal",
+            "link": "https://sports.ndtv.com/football/liverpool-draw-with-leeds-miss-chance-to-crank-up-pressure-on-arsenal-12455819#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Liverpool were held to a frustrating goalless draw by Leeds on Saturday, missing the chance to pile pressure on faltering Premier League leaders Arsenal.",
+            "published": "2026-12-13T00:02:17+05:30"
+          },
+          {
+            "title": "Smriti Mandhana Bats For Women's World Test Championship, But Gives One Big Warning",
+            "link": "https://sports.ndtv.com/cricket/smriti-mandhana-bats-for-womens-world-test-championship-but-gives-one-big-warning-12455801#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "India captain Smriti Mandhana is in favour of a World Test Championship for women, describing the idea as \"fascinating\", but believes its feasibility will have to be carefully considered given the packed white-ball calendar.",
+            "published": "2026-12-13T00:00:19+05:30"
           },
           {
             "title": "O'Rourke gives New Zealand chance of victory after Blundell ton",
@@ -397,55 +446,6 @@
             "source": "NDTV Sports",
             "summary": "Parthiv Patel, former Indian wicket keeper batsman, recently launched CricQ, an app based on Artificial Intelligence to allow users to conduct self-analysis on various areas of cricket.",
             "published": "2026-12-12T23:15:46+05:30"
-          },
-          {
-            "title": "\"It's Like A Loss For Us\": Smriti Mandhana's Blunt Reaction After India Draw One-Off Women's Test vs South Africa",
-            "link": "https://sports.ndtv.com/cricket/its-like-a-loss-for-us-smriti-mandhanas-blunt-reaction-after-india-draw-one-off-womens-test-vs-south-africa-12455691#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "\"It's like a Test loss for us,\" India captain Smriti Mandhana said after her team survived a late batting collapse to salvage a thrilling draw against South Africa in the one-off women's Test on Saturday.",
-            "published": "2026-12-12T23:11:52+05:30"
-          },
-          {
-            "title": "Indian Men And Women Teams Crowned Champions At FIH Youth Hockey5s World Cup",
-            "link": "https://sports.ndtv.com/hockey/indian-men-and-women-teams-crowned-champions-at-fih-youth-hockey5s-world-cup-12455616#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "The Indian youth teams achieved a historic double at the FIH Youth Hockey5s World Cup 2026 as India were crowned champions in both men's and women's competition on Saturday.",
-            "published": "2026-12-12T22:48:08+05:30"
-          },
-          {
-            "title": "The One Thing Standing Between Jalen Hurts And His Philadelphia Eagles Future",
-            "link": "https://sports.ndtv.com/us/nfl/the-one-thing-standing-between-jalen-hurts-and-his-philadelphia-eagles-future-12455569#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Russell Wilson says Jalen Hurts' health, not his contract or a shortened 2026 season, should decide his future with the Philadelphia Eagles. Here's what the Super Bowl-winning QB told 94WIP about Hurts' path back to the field.",
-            "published": "2026-12-12T22:28:40+05:30"
-          },
-          {
-            "title": "D-Von Dudley Speaks Out On Oba Femi's Future And His Private Apology To Bronson Reed's Family",
-            "link": "https://sports.ndtv.com/us/wwe/d-von-dudley-speaks-out-on-oba-femis-future-and-his-private-apology-to-bronson-reeds-family-12455505#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "D-Von Dudley has defended Oba Femi after Bronson Reed's tragic passing, claiming the WWE star privately apologized to Reed's wife and family. The Hall of Famer also wants critics to leave Femi alone as questions surround his WWE future.",
-            "published": "2026-12-12T22:28:15+05:30"
-          },
-          {
-            "title": "New England Patriots' Injured Star Is Quietly Becoming the NFL's Next 75 Million Dollar Man",
-            "link": "https://sports.ndtv.com/us/nfl/new-england-patriots-injured-star-is-quietly-becoming-the-nfls-next-75-million-dollar-man-12455501#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Drake Maye's fractured fibula hasn't slowed his rise toward the NFL's richest quarterback deal. Here's what a new report says about the Patriots' looming contract decision and what it could cost them in 2027.",
-            "published": "2026-12-12T22:27:27+05:30"
-          },
-          {
-            "title": "NBA Cup Banner Controversy: Derrick White's 'No Chance’ Response Sets Boston Celtics Apart From Previous Winners",
-            "link": "https://sports.ndtv.com/us/nba/nba-cup-banner-controversy-derrick-whites-no-chance-response-sets-boston-celtics-apart-from-previous-winners-12455513#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Derrick White has rejected the idea of hanging an NBA Cup banner at TD Garden, insisting the Celtics only celebrate NBA championships.",
-            "published": "2026-12-12T22:26:08+05:30"
-          },
-          {
-            "title": "Kevin Owens Suffers Shoulder Scare Against Sami Zayn",
-            "link": "https://sports.ndtv.com/us/wwe/kevin-owens-suffers-shoulder-scare-against-sami-zayn-12455462#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Kevin Owens finished his WrestlePalooza 2026 match against Sami Zayn despite a left shoulder scare. WWE has not confirmed an injury, and Owens is scheduled to face NXT star Shiloh Hill at Monday's John Cena Classic. His status remains unclear.",
-            "published": "2026-12-12T22:25:49+05:30"
           }
         ],
         "Technology": [
@@ -536,6 +536,20 @@
         ],
         "Entertainment": [
           {
+            "title": "Lacey Turner forced to withdraw from Strictly after injury",
+            "link": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Entertainment",
+            "summary": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
+            "published": "2026-12-12T19:24:56+00:00"
+          },
+          {
+            "title": "I'd rather sing Welsh anthem, says Katherine Jenkins after Fury v Joshua",
+            "link": "https://www.bbc.co.uk/news/articles/cqn4enddgg4wo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Entertainment",
+            "summary": "The mezzo-soprano made the claim after performing God Save The King at the Joshua-Fury fight.",
+            "published": "2026-12-12T19:07:21+00:00"
+          },
+          {
             "title": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
             "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Entertainment",
@@ -604,20 +618,6 @@
             "source": "BBC Entertainment",
             "summary": "Rockstar Games' masterpiece wins a host of prizes at the ceremony in LA, as big reveals are made.",
             "published": "2026-12-11T09:37:02+00:00"
-          },
-          {
-            "title": "Take That to be honoured by Brits 'in the city where it all started'",
-            "link": "https://www.bbc.co.uk/news/articles/c64gnywzrgd7o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Entertainment",
-            "summary": "The group say they are excited to receive the honour in \"the city where it all started for us\".",
-            "published": "2026-12-11T08:01:12+00:00"
-          },
-          {
-            "title": "Don McLean, singer of American Pie, dies at 81",
-            "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Entertainment",
-            "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
-            "published": "2026-12-11T01:06:31+00:00"
           }
         ]
       }
@@ -632,6 +632,13 @@
             "source": "Amar Ujala",
             "summary": "",
             "published": "2026-12-13T12:23:04+05:30"
+          },
+          {
+            "title": "भास्कर अपडेट्स:सड़क जाम करने पर ममता बनर्जी के खिलाफ शिकायत दर्ज; पुलिस ने रोका तो सड़क पर घंटों बैठी रहीं थीं",
+            "link": "https://www.bhaskar.com/national/news/breaking-news-live-updates-headlines-13-december-mp-rajasthan-cg-delhi-uttar-pradesh-maharashtra-mumbai-139969931.html",
+            "source": "Dainik Bhaskar",
+            "summary": "",
+            "published": "2026-12-12T19:20:01+00:00"
           },
           {
             "title": "उदयनिधि स्टालिन का आरोप- TVK सरकार अंधविश्वास पर चल रही:झंडे में कितने हाथी-फूल, ज्योतिषी ने बताया; वंडालूर से भागे बाघ को पकड़ने भी पूजा की",
@@ -702,13 +709,6 @@
             "source": "Oneindia Hindi",
             "summary": "",
             "published": "2026-12-12T18:43:15+05:30"
-          },
-          {
-            "title": "भारत-कनाडा: रिश्तों का रीसेट या कूटनीतिक मजबूरी?- द लेंस",
-            "link": "https://www.bbc.com/hindi/watch/cqj6l3xdkx09o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Hindi",
-            "summary": "",
-            "published": "2026-12-12T12:12:00+00:00"
           }
         ],
         "Entertainment": [
@@ -1072,6 +1072,20 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "Today Horoscope in Telugu: నేటి రాశి ఫలాలు.. 12 రాశుల ఫలితాలు ఇలా... (13/12/2026) - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamhGSFhPQW83S1A4eC1kNXJ1LWpicHB4aWk2cjRFV0Rob28tekZ5NTF2bHE3cFdMSzgtOXFPX0stcnZadHZXZkF5UXZHWWZyVzJybGZBYjRfQVNLcFdvXzBXdE0tbGZiRkJaZ1d5amNtc1ZqandHRS1Eelhsa05mSW96Z04zdUN4REFtZHhzUkdVQkRkN0FRMnFKS2owOHdMS2JOTkFVU3h0UzVzanFDTdIBsAFBVV95cUxNamhGSFhPQW83S1A4eC1kNXJ1LWpicHB4aWk2cjRFV0Rob28tekZ5NTF2bHE3cFdMSzgtOXFPX0stcnZadHZXZkF5UXZHWWZyVzJybGZBYjRfQVNLcFdvXzBXdE0tbGZiRkJaZ1d5amNtc1ZqandHRS1Eelhsa05mSW96Z04zdUN4REFtZHhzUkdVQkRkN0FRMnFKS2owOHdMS2JOTkFVU3h0UzVzanFDTQ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-12T18:33:09+00:00"
+          },
+          {
+            "title": "Horoscope Weekly Telugu: ఈ వారం రాశిఫలం(డిసెంబరు 13 - డిసెంబరు 19) - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcDlreHNDbUY5azhaS3VrYlZxMjB0d0Ftbm4xWGQwZ0ozd3hTZ3lUVERQclNHVzVxYVFCV1dFdEZzY0FCeC1tam11Zk5zakJnUEJ2NEZGOWVUUGR3R1BtX1NRRUcxcjlCaUFaaDIzUjQtM1V4dUtaTVhVM1k1MEJZSnBtaFVZa2NoZElPZWk5emJGREpTZG9uM1l0c2RVeUpHWXlsNzRoQUlxb3pzWmJNdDNvRDVZUmdXc3FVcmFGQdIBvwFBVV95cUxNcDlreHNDbUY5azhaS3VrYlZxMjB0d0Ftbm4xWGQwZ0ozd3hTZ3lUVERQclNHVzVxYVFCV1dFdEZzY0FCeC1tam11Zk5zakJnUEJ2NEZGOWVUUGR3R1BtX1NRRUcxcjlCaUFaaDIzUjQtM1V4dUtaTVhVM1k1MEJZSnBtaFVZa2NoZElPZWk5emJGREpTZG9uM1l0c2RVeUpHWXlsNzRoQUlxb3pzWmJNdDNvRDVZUmdXc3FVcmFGQQ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-12T18:31:00+00:00"
+          },
+          {
             "title": "గూగుల్‌లో మర్డర్-సూసైడ్ సెర్చ్ చేసి.. ముగ్గురు కొడుకులను చంపి తండ్రి బలవన్మరణం!",
             "link": "https://telugu.oneindia.com/news/international/uk-tragedy-father-kills-three-young-sons-and-dies-by-suicide-after-murder-suicide-search-details-518971.html",
             "source": "Oneindia Telugu",
@@ -1093,13 +1107,6 @@
             "published": "2026-12-12T23:08:54+05:30"
           },
           {
-            "title": "ఆళ్లగడ్డ రోడ్డు ప్రమాదంపై వైఎస్ జగన్‌ దిగ్భ్రాంతి",
-            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/ys-jagan-expresses-shock-over-allagadda-road-accident-2985734",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-12T17:27:42+00:00"
-          },
-          {
             "title": "పేలుళ్ల బీభత్సం.. 11 మంది మృతి, 1,600 మందికి పైగా గాయాలు!",
             "link": "https://telugu.oneindia.com/news/international/serbia-explosions-massive-blasts-at-serbian-explosives-plant-kill-11-injure-over-1-600-sabotage-p-518965.html",
             "source": "Oneindia Telugu",
@@ -1114,18 +1121,18 @@
             "published": "2026-12-12T22:34:34+05:30"
           },
           {
-            "title": "సౌతాఫ్రికాతో ఏకైక టెస్ట్ మ్యాచ్.. డ్రాతో సరిపెట్టుకున్న ‍అమ్మాయిలు",
-            "link": "https://www.sakshi.com/telugu-news/movies/south-africa-and-india-only-test-match-drwan-2985732",
-            "source": "Sakshi",
+            "title": "SA W vs IND W: భారత్‌-దక్షిణాఫ్రికా ఏకైక టెస్టు డ్రా - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNHUwZ0V0VmlNeEpJdDNuWWZFMXdkTy1saUFxTm9TVWt0V1NsTXdoSUdMSmF2VzhiVU1VTGVCZnA1RHVaOGtMQkdLX0tuMzVONVI0a3diVFl1QU1MQ2I0clVJSFRRb2ZJWmlDN2ZvTWtNQUEwQnZjSWI0R0JFLVdyUHVRNXk1dmg0ZVd0bUZWWWZPaHF5eGF5c3Y2UHUzYmRRcFRQbExhT1lqdVR6d1Nuai1pSGIzaHRUUnBj0gG7AUFVX3lxTE80dTBnRXRWaU14Skl0M25ZZkUxd2RPLWxpQXFOb1NVa3RXU2xNd2hJR0xKYXZXOGJVTVVMZUJmcDVEdVo4a0xCR0tfS24zNU41UjRrd2JUWXVBTUxDYjRyVUlIVFFvZklaaUM3Zm9Na01BQTBCdmNJYjRHQkUtV3JQdVE1eTV2aDRlV3RtRlZZZk9ocXl4YXlzdjZQdTNiZFFwVFBsTGFPWWp1VHp3U25qLWlIYjNodFRScGM?oc=5",
+            "source": "Eenadu",
             "summary": "",
-            "published": "2026-12-12T16:48:16+00:00"
+            "published": "2026-12-12T16:34:17+00:00"
           },
           {
-            "title": "స్కూల్ బస్సు బోల్తా.. బస్సులో 40 మంది విద్యార్థులు",
-            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/school-bus-overturns-40-students-were-board-2985731",
-            "source": "Sakshi",
+            "title": "IND vs SL: భారత్, శ్రీలంక వన్డే మ్యాచ్‌కు ముస్తాబైన విశాఖపట్నం క్రికెట్ స్టేడియం - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcm0xaUg1bl9oRUd0RThpLUp2NGRrZVpPaVVLSHktQkNQSVc0ODNWNXBOMjc5SFh2WE15U3JMUEhpZU4yUzJIb3NPcXpNNHRBUHpFWlluc01TOWF2eUxieUxuUTZfWHVqeWkyMHdrQ0NJek0tQllHb3BJUkZUTTc4aXlDQzdTWmNzSnVrRFc0ZGh5ZkRyN2lDUmxvVW1KUVhoNkhlaHRfVXRGZ3dyQnBDbm4ycjR1UE1EcnNpS01EV25maVB1NmhUN2hn0gHKAUFVX3lxTE1ybTFpSDVuX2hFR3RFOGktSnY0ZGtlWk9pVUtIeS1CQ1BJVzQ4M1Y1cE4yNzlIWHZYTXlTckxQSGllTjJTMkhvc09xek00dEFQekVaWW5zTVM5YXZ5TGJ5TG5RNl9YdWp5aTIwd2tDQ0l6TS1CWUdvcElSRlRNNzhpeUNDN1NaY3NKdWtEVzRkaHlmRHI3aUNSbG9VbUpRWGg2SGVodF9VdEZnd3JCcENubjJyNHVQTURyc2lLTURXbmZpUHU2aFQ3aGc?oc=5",
+            "source": "Eenadu",
             "summary": "",
-            "published": "2026-12-12T16:22:28+00:00"
+            "published": "2026-12-12T16:13:08+00:00"
           },
           {
             "title": "విద్యార్థులకు గుడ్ న్యూస్.. డిసెంబర్ 14 న పాఠశాలలకు సెలవు",
@@ -1135,25 +1142,18 @@
             "published": "2026-12-12T21:41:03+05:30"
           },
           {
+            "title": "Ghazal Srinivas: బాలల ప్రపంచ తెలుగు మహాసభలు.. ముఖ్య అతిథిగా సుప్రీంకోర్టు జడ్జి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbml2T1VQV0g2TTJCSkd2STV3M3pkUWctSDNUSDlBb3h5MXRmVUg2OVRHeW9Yd2RFZVlUalo2WDZuYmNocnV5NHQ5TWNQamZpOGFMcVdIREtmcUZmRjJPM0dvYUN6bXV3cGFSZjBRNG0tZXhpUjlORllwLUkzMEdZczVRcTV5c0RfNVRZb0ZCNWN1VlZKbmRta1RJUDIwanJLaW5FTlU0MzFkNjJ3OEJ5Rzd3TVTSAbQBQVVfeXFMUG5pdk9VUFdINk0yQkpHdkk1dzN6ZFFnLUgzVEg5QW94eTF0ZlVINjlUR3lvWHdkRWVZVGpaNlg2bmJjaHJ1eTR0OU1jUGpmaThhTHFXSERLZnFGZkYyTzNHb2FDem11d3BhUmYwUTRtLWV4aVI5TkZZcC1JMzBHWXM1UXE1eXNEXzVUWW9GQjVjdVZWSm5kbWtUSVAyMGpyS2luRU5VNDMxZDYydzhCeUc3d01U?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-12T16:01:44+00:00"
+          },
+          {
             "title": "సెర్బియా: పేలుడు పదార్థాల ఫ్యాక్టరీలో భారీ పేలుడు ధాటికి ఎగిరిపడ్డ జనం, ఫ్యాక్టరీ సమీపంలోని ప్రతీ ఇల్లు ధ్వంసం, 11 మంది మృతి, 1600మందికి పైగా గాయాలు",
             "link": "https://www.bbc.com/telugu/articles/c6lymj4n99mno?at_medium=RSS&at_campaign=rss",
             "source": "BBC Telugu",
             "summary": "",
             "published": "2026-12-12T15:58:02+00:00"
-          },
-          {
-            "title": "ఆసుపత్రి నుంచి డిశ్చార్జ్‌ అయిన వెస్టిండీస్‌ దిగ్గజం",
-            "link": "https://www.sakshi.com/telugu-news/sports/andy-roberts-discharged-hospital-following-pacemaker-procedure-2985730",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-12T15:55:28+00:00"
-          },
-          {
-            "title": "జనవరి 1 నుంచి వాట్సాప్‌కు సిమ్‌ బంధం..",
-            "link": "https://www.sakshi.com/telugu-news/business/whatsapp-sim-binding-rules-2027-will-your-account-stop-working-january-2985726",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-12T15:45:00+00:00"
           }
         ],
         "Entertainment": [
@@ -1426,88 +1426,88 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "সার্বিয়ায় গোলাবারুদ কারখানায় 'ভয়াবহ' বিস্ফোরণ, ১৬০০ জনেরও বেশি আহত",
-            "link": "https://www.bbc.com/bengali/articles/cq62p90nd7xno?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মেষ রাশি- ১৩ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeDZjWHRaVXlveWhJaHFTOENWVHpSeGVnZl82YUt5ZThwWDdqeGo5OGFCeFFVcnJoS1l1YkIxd1NUNFJ5Z2hITkpvcTJYY29icEFXVVFSUm8xM0xIN21TdVFFX3BPVGF0Z2RhdG56emJ5bnJTTFJ3YXhGSlN3M2Z6b3F4MjhFNE95SUdvcjZGOHNLMlVMUnduMTc1azhnc25xQTFpTHZ4aHMwNWZB0gGyAUFVX3lxTFAtRktJOFF6NUFUQTBhX2h3YV9VdV9hcWlwVzdrS0N0MHh6dU5Tam5xYzFlWXpHYVVpZDZDcWUyUkMzOUR4R3JFVFhxM0I4VnJNMDRROU1CQWJZUG5oaklmcFZ1NVZsMXE1TTdwWW10N1Y4aWdRMksxenpnTXVOQ193NGp6a0RZc1JZSnVjYmlSMm9XLTJjRVJYOTZFdThPcldnUENMUUZpcmxqRGJ6SUplc2c?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-12T14:10:06+00:00"
+            "published": "2026-12-12T18:44:02+00:00"
           },
           {
-            "title": "বাংলাদেশের আকাশসীমায় অজ্ঞাত উড়ন্ত বস্তু শনাক্ত ও ভূপাতিত করার তথ্য জানালো আইএসপিআর",
-            "link": "https://www.bbc.com/bengali/articles/c94gn6p06yyxo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন কর্কট রাশি- ১৩ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVnhXQVpuSWhGQUdtWWE2M3BKRFl0Y19FenF3TF9hSmRvTDByUkQ3UnhycnNOMUtqaFdIS2ZfS0JtZHBWanhmcnU2aU5BckV5b3FVU0xvSThkXzA1bkFuTHB1eTl0RWdJbDMzVHdsUzdkQ19LUDk5cktkWXBuQXRkTXQxLVl1aWhoUWRtUFVuSl9kM2xMeUM0c0hWVWdTa28zc1ZlLUVSR0pSemJCQkd2R9IBtgFBVV95cUxPZ19vT0ZBUVhXa2hwSUN2MW9nSWNrRnlyMl8wT3U0d0xpd3hueDdKZ0Jxb0VZVS16SkZZUGYtSUNiVkxhbnV0d0Q3enZwOWx2QlJ6QjB2RzkxLU5GSFd0TnBTS3BBOXRqaWlSMkQ1WnFUOEhuYlhzbERialNSdjhwTWM2SWNGZ0pQaXJ3R2lueUhPQXl1MXhEVGY0dHhoRjNJVVA3Nmkxdm1ZV2pPbTVCSUpLRlNDZw?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-12T13:46:38+00:00"
+            "published": "2026-12-12T18:44:02+00:00"
           },
           {
-            "title": "কেএনএফ-এর সঙ্গে বম নেতাদের বৈঠকে জিম্মি মুক্তির বিষয়ে কী জানা গেল?",
-            "link": "https://www.bbc.com/bengali/articles/cv4gn3jyp94po?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মকর রাশি- ১৩ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQ2NTYWxVZ3R2TnNwVzhzV3V3RlJqMnJlaGVsMFo1X1BUYnNRSGJyRzBtVElnU1lkZWtfREtKNmR2ZGgtU2dNMGJaZGZRdnJwQUpCR0hFTGlUN3JjdkRlQ1E1bURLUUtLVnFIN3Q2LVVXXzhFdUowb2ZnZkcwREpHWllBYlNfVE5uMFVGcVlmSi1SbGFhQ3daQnFkejd6czFNVUp0RWVHcVdTb2lySXZpaHNya9IBuAFBVV95cUxQa2xEVTN0SWZyZXFLR0VJWG5uVHNEcHNaejIyaVdjZ2htS0pZbXBmWS1BS1FUUXA2Y1NVZlNpSE5qQ0E4bEJ4REY2d21ITkE1SHVnVWpvcDVDRHNGNFpkSG5XU3Z4aUZWN0g4U2VpYnEzaHhDUHNOMDMzNVZoNjZrTHhGVDEzQUNMaUQ3WEE3NTBfbllwN3FuMXdfamZVNXNjNXlNTkJwQktDU2dnSUltMzlZbnNFSUdW?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-12T12:15:42+00:00"
+            "published": "2026-12-12T18:44:02+00:00"
           },
           {
-            "title": "বিএনপি কি ইসলামপন্থার দিকে ঝুঁকছে?",
-            "link": "https://www.bbc.com/bengali/articles/ck62p19q31yqo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন সিংহ রাশি- ১৩ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbXRRN0N6Q2l6dlgxS1I3SmdoN1M1NFdhR2ltWllYd0NaaDdQbWU0ZW52RER3VzNhb2hvZ01BNVp2YkJ4aGlxOFZ4Vkt5WVkzUmdTSVY0TEtaLWhwY1RWcmF3c0xBdmtHRmUtLW9UdzZFRm1DeFU3VElZWlRZMi1Md2lhZXFmVFViQzd1NThWcGRFeHNaZWR0QXVkVTdOT3lJNWU1THNadU5zS3p30gGyAUFVX3lxTE03cUZUa3Nqa0NKQVY2Uk9oRDBGSjVRR3N1TkxORkZsZFRSQ2Y2ckMtSkFacjB4cjEtMEVmTTBpZV93eEF4LWRTS1pFc19XMl9FSjhZcVZHendRTllnbnFYT2ozckNSLTJiOVFQZ21IM0p5SFhVVnlITW1ZREEtT0JUeVJJaE96ZWRFQTN4ZVBKMHVVcVNIX25mVVJXX2g0R1lHNkRrNXlkNkJWQTJKcmxLV1E?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-12T06:02:08+00:00"
+            "published": "2026-12-12T18:39:15+00:00"
           },
           {
-            "title": "যুক্তরাষ্ট্রের মসজিদে বন্দুকধারীর গুলি, নিহত ১",
-            "link": "https://www.bbc.com/bengali/articles/cm868npel970o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন কন্যা রাশি- ১৩ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMkgyNFIzcF9zM09iak55bk1yVUZEb1dWY1luaWMtT0Y0a0tvcmREYjdFdmkzQk1OY2UwZ3VQTDVRcWxUQ1dtVDNEYkYzY2JvdWZtZ09LMDhCRmVOcmlVUjc4T1U4eGw5eVpURzNFREJ4c0FYVVVXeVFyenBQV09pNk4tMGVsb3NnWDdSZXdOV29iN0o5WmpXcFJzdDJGNmtxMS1FQjUtNlVlOVFIZEHSAbMBQVVfeXFMT1BvaW5RN2JabnZfRkxoTXFJRGF5ZmFKSTBqQkhFX3IxcUZVT2pPeHQtYTBjS1JoTmhSc1h2VTA4UVZDTldtSElnNFE1TkhrZ2tFLWpZLVZnUGgtMGpna0NVYlVoOXBJU3hRU1JEZUZsN1l0SVAySlV4bXpELWtGX0RLdmwwb3ctWUxPdEtYLUpTWDRHbmExd1VjbElITnFSaU5DbmV4SlFRUjluRnRJSVExdTA?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-12T03:29:04+00:00"
+            "published": "2026-12-12T18:33:45+00:00"
           },
           {
-            "title": "পত্রিকা: 'আগামী শুষ্ক মৌসুমে গঙ্গার পানি পাওয়া নিয়ে অনিশ্চয়তা'",
-            "link": "https://www.bbc.com/bengali/articles/c699e8ny3p07o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "শরদের সঙ্গে কথা শাহের, জানালেন জন্মদিনের শুভেচ্ছা! বিজেপির সঙ্গে কি জোটে এনসিপি (এসপি)? - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMEVYM28wZ2EzbmtySjA0RFpkUC1uelc5cVhpMldIdUllbDZqMWNRWm5Hd05OVXVFRFYtbE5zeVdCaFpwOFh0NzZ1UTJLV1REcjg1RWVndjJuU3Q3dUVVaDRYNGxyRkw1aTVYTndjcmpXSWpxd1dEcWJrWEpUSHhtVkZtSE9faDRxem5YcW5MT0QzSldOb1HSAZsBQVVfeXFMTmR6Wk1ucjJELWRrYmFqNWU2WmpwMjVhS29GT2x0akl5X0JiZFJsYjJCcTFHNVRTTmZndTdWTFhLMFBnRFFjeFo5alhtOTY1aDJDM0E5aWpCVWk4c2gtN1o1QzlOQTg2VXJuZ214aW9sdGxBTks4bGRzY2FicWlNSWd1VmgwUHVtYXB6TVFOSmMxYlhSdkgzdlhFVGc?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-12T03:01:21+00:00"
+            "published": "2026-12-12T17:46:02+00:00"
           },
           {
-            "title": "গঙ্গা চুক্তির ভবিষ্যৎ নিয়ে ভারত কী ভাবছে?",
-            "link": "https://www.bbc.com/bengali/articles/cm2d9yk4wnz6o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন কুম্ভ রাশি- ১৩ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ1BqYXlxZko1N21hdS1JS0NEck5ORnN3b0hwQnFfcEN4WHJmbnpRUWQ4U190VEZyTFo2Z2k2dXk1STJkZEVveVI5R1FXRHU3UWRfWFNiX0RtVmtOZUhJSEc5bW94OWJ3SDUtTEdqQXZ3UGhYMkotVWRrSi1QRml1SmhlSk5VeGVzZlhoOHVjcmZTTGNXUjhpNmRBRk9BN3ozZUxNS0U1dVlYa1cwNHdwSVBR0gG3AUFVX3lxTE8zUHRZd215Um9hZnBnYWpBekgzZHhUcTBFMWxlSUZPSlg2d3ZISnM3ZlhPdk5lSW1yRUpta2Jld293Z3pTRmY0NEF4Y3RMcUZiRTV4M3ZrUVQxazlXbE1TUV9sWXZtUGtRcmNPQUlweG5FTHROdkFvX0ZwNGx6UXE2R05HaGxXRzF6NW5iczNKQ1p3TWVsYjE1NDlYWGUtZnVEN0NteUJpakF0TERpUFF4cHRPVV9Pbw?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-12T01:49:05+00:00"
+            "published": "2026-12-12T17:26:15+00:00"
           },
           {
-            "title": "সীমান্তে আটক বাংলাদেশি নারীকে ধর্ষণের অভিযোগ ভারতের পুলিশ ও সিভিক ভলান্টিয়ারের বিরুদ্ধে",
-            "link": "https://www.bbc.com/bengali/articles/c680824yx5pmo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন বৃষ রাশি- ১৩ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUHNBM21wTUNBak1zMFBqTS1JcnIxZklOWjQxOEc2NW84ZzE1LUFyMlJ3NFRIMlR1cU05LTNacy1XWG81YV9wYlljbVU1YUxQdWxLVUR6c1FnNVIxM3JsQkQ5Mkl5ZUliTXpDVXB0cDFHQXJjQkVNc2NzNDdMTDdna0hSMlhWbzUxS1NZb19CWl9uVmlwajBUbFdaMkYwWHVWS1hGZFRjSWljNlZrcWxpSGU2U2XSAboBQVVfeXFMUGUyZHJQYjVrRzhpWGRmMVhES2FQS2dNTlRzZkw2bXpOWi1JdFNqMU5TbTVOWWRyQ2ZNdGVIR25QaDNfVlRPWjNpdWlLcE5SakRucEpEVnJkYjFfTjQ3X0paYnZyUFlBemdyYVFNX1V6NU5WSVRKRERscVpLSTdzZThDWVlBME4xNXI3ZDdQSW9zamgwM3hyRDRMM2dTeVlTVmlHZjhhZURWSlZFb0dydEw5cEYxMk14dUt3?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-11T12:50:08+00:00"
+            "published": "2026-12-12T16:18:49+00:00"
           },
           {
-            "title": "সঞ্চয়পত্রের সার্ভার বন্ধ কেন?",
-            "link": "https://www.bbc.com/bengali/articles/cry49e5e4d2no?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "নোবেল পেয়েই ফিফাকে তুলোধোনা! ‘সমর্থকদের কথা ভাবে না ওরা’, সভাপতি ইনফান্তিনোর লক্ষ লক্ষ ডলার বেতন নিয়ে প্রশ্ন নবি পিল্লাইয়ের - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNFFzbTR6R0pLeWkzSVY2T055VC1DbGlHdEFKTW1KMW5VeTA3Vzg5cU1YVEN4c09NSm9aTFlGd2lBNWEtbWY2NWJ1OEltVE10eXVJaU1DRl9VMnh0VDhxVnFReGVCSjFScUhNaXhlb1ZUTFZDTF9ONWpzZU4wVTVlWG1UWXZPeHB5akg2bkNRUnV5VWpvaG9TczNZSlN3eHdKMUVzQ1ZOVVZwR1U5OHfSAbMBQVVfeXFMTlo4emoxejcxTUdGQkRldUZRd3JDVHpQZXlOd3ZncmpxV2M3YXFzaFJEUUpZVUxmQ2NFQm1yNHF1T3lmV0N6QUhtS0lpN0xCak94QnN4NnFVbDhqTFJkMkVoallQbC1PYzNRRkFCRVhOT0dVd0tyOEp2a3pBTlZ0aUhUWlBsUHIzc0ZuMVdKRm9WejFPM094RDBzc1BsaERHdVVsYzRKZnZENVUxNExSRGphQnc?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-11T10:31:05+00:00"
+            "published": "2026-12-12T16:00:12+00:00"
           },
           {
-            "title": "গঙ্গার পানি বণ্টন চুক্তির মেয়াদ শেষ হওয়ার পর কী হবে?",
-            "link": "https://www.bbc.com/bengali/articles/c6m2l1pg08ldo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন ধনু রাশি- ১৩ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdTltd3h6SDJ2WkFKb3lIRWJVdE1qRUV3RTJzMDk5YmVkdkJfajh5aUtaVTN5OFBSRkNzMnEzRTd2M0xsU2RuRHhRa1F5RW9kOHdmUjM1Y05BeFRYVTZCcElrOHZaSGlaMmhIVFJCelVtMzlMSDl6bXJGekt6c2xaWmdDQUk2OWYwSEFxUTFmcmE2c1U1Uzl0OEVGQzZIT08wRGg0QjJxYjVGSWVHbHpNZTc3ekzSAboBQVVfeXFMTmVkUVdLYUpISGgwdDlrMjZTOW43bXg1aEpkandpQ1VnQldmMGZCTTZwQWhqNGM0cVlxb0EzcExkeGNjMG9jTVEtM3czdVlvZl9wWERJaDZiSHdmeW9yd2xuZWg3MWpwR3VPa0tFZ1h2b1pKUEs5MjVCbjF2eVB4MUZQY1MxeGlXU3hWQkM1X2pKNHZzOGxzNXlYemVCSm10eUJsNGEtNjQxRFBYbDMtRHVVMDk0VDFlVmdR?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-11T01:59:42+00:00"
+            "published": "2026-12-12T15:42:53+00:00"
           },
           {
-            "title": "চারুকলার ছাত্র থেকে কেএনএফ প্রতিষ্ঠা- কে এই নাথান বম?",
-            "link": "https://www.bbc.com/bengali/articles/c6kg7pvz2wlgo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মিথুন রাশি- ১৩ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNci1sM21RRkNKbEYzTmREZFd6NzJ3SnVDamZQQXZlVDZtX1liVXg1MnBXVkxPblBSX1QyVUFMdnlhdjczQVdiQWpuNVZrcm1sdUZsWkZ3N1huRTV2Zll2UE9KVEJDdnA2Ym9mSzNleTd2U2Z1Y3ZxdmJ5b0hTdVRXZ0syY3hhUGRSTmtJMzQ3V09iQUd2YWNUVzNmNm1zejlFd2dDQzUyRjh6WVZCMXU2WNIBtgFBVV95cUxPSWxtTUhIQ3pSLXRobHZRd3JCeTRWdFpGa2U2TTAwWXZEWFBsRDhUODZpejhkMFVxdm8yZnZZdzgwalhIejQwRVk2RnN6czBqa1dXUUFmTllTSi1uY3JuaHB5NVZVLUtkUmE1NFRUU2lhdHBHeWlaUkdxcWlXQkdJd2pHRjVrZERtSlZ5OHR3bW1XdTlEXzJJSmRQVWI5eVc2QUFoZEhJWFZYSFFzVXo3NWxuVWdlUQ?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-09T10:55:18+00:00"
+            "published": "2026-12-12T15:40:37+00:00"
           },
           {
-            "title": "বাংলাদেশ-ভারত-মিয়ানমারের ত্রিদেশীয় সীমান্তকে কেন 'ব্ল্যাক ট্রায়াঙ্গেল' বলা হচ্ছে?",
-            "link": "https://www.bbc.com/bengali/articles/cr3eg2473w98o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আপনার এই সপ্তাহ মেষ রাশি— ১৩ ডিসেম্বর, ২০২৬ থেকে ১৯ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQVBZcXI3VFQ0SzdmUjVNMy1Ua0huaEVmOUg5NUFzSG5meFNPSE5Yd3oxa2lISXp3Y0M2TkhYcFh2anpadk82M1BnT2NWZkhMdmVmanVPdEFVSzMwUDJULWtMRlZjRTg3WGtVWGkwZFZwUEJWVzRpVjd5eW0taWZteVcxYUJFWmduSWJrZ0h5QU45SG5VSVRRTVhvV1l0d2hjNkU1TNIBqgFBVV95cUxPaVNFUko3WEJVOHJnMnpvV3JVYXFJeEZBWEFHR2dWeGh6R3V1X3owWEJURXdWRDR2WnpqQjFkQmdfWUlTRVliV1I2aUx0Q1hmVzN2NUZPZEw3SG5OUW1UR0FUaXk5ZWN4dTR3bVZmMm02RFY4U25sWnhBNE41bGpLN1hpeFhrSEhsbzIzMUFES3RnV1NXdloyYlZfVzg2SHE0dTY5MnlQWG5YZw?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-09T06:06:23+00:00"
+            "published": "2026-12-12T15:40:37+00:00"
           }
         ]
       }
