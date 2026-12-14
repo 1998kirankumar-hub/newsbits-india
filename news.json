@@ -1,196 +1,217 @@
 {
-  "updated_at": "2026-12-14T08:06:02.041212+00:00",
+  "updated_at": "2026-12-14T08:31:07.320969+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
-            "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
-            "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
-            "published": "2026-12-14T07:54:31+00:00"
-          },
-          {
-            "title": "Microsoft Azure disruption LIVE: Microsoft restores services after storage outage grounds over 12% of IndiGo flights",
-            "link": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+            "title": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
+            "link": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
             "source": "The Hindu",
-            "summary": "Microsoft has officially confirmed that its Azure cloud services have been restored following a significant storage disruption that caused widespread chaos for travelers across India. The technical glitch, which impacted various automated systems, had a severe ripple effect on IndiGo Airlines, leading to the grounding or delay of over 12% of their scheduled flights. Passengers faced significant inconveniences as check-in processes, flight tracking, and operational communications were hampered by the outage. Following the resolution of the server-side issues, IndiGo released a statement confirming that their systems are back online and operations are gradually returning to normal. While the airline is working to stabilize its flight schedules, the incident highlights the deep dependency of modern aviation infrastructure on centralized cloud computing services. As Microsoft continues to monitor the stability of its platform, the event serves as a stark reminder of the vulnerability of national transit networks to localized software outages. The recovery phase is now underway, with the airline prioritizing the backlog of affected passengers to ensure they reach their destinations without further complication.",
-            "published": "2026-12-14T13:22:29+05:30"
-          },
-          {
-            "title": "Fresh turn in Kochi ragging case as female students come out against victim, defend accused",
-            "link": "https://www.thehindu.com/news/national/kerala/fresh-turn-in-kochi-ragging-case-as-female-students-come-out-against-victim-defend-accused/article71813066.ece",
-            "source": "The Hindu",
-            "summary": "A complex and unexpected development has emerged in the ongoing ragging case at the Amrita School of Medicine in Kochi. In a dramatic shift of the narrative, approximately 20 female students visited the Cheranalloor police station to formally contest the allegations made against the accused. These students have come forward to defend their peers, instead turning the focus toward the original complainant, who is a second-year MBBS student. According to the group of students, the complainant had allegedly been capturing inappropriate photos and videos of his female classmates, suggesting that the ragging complaint may be a retaliatory or diversionary tactic. The involvement of such a large group of students indicates that the campus atmosphere remains deeply divided regarding the incident. The police are now faced with the task of investigating these new, serious counter-allegations of harassment alongside the initial ragging complaint. This dual investigation is critical to determining the truth, as the involvement of multiple student testimonies complicates the timeline of events. Authorities are expected to conduct a thorough review of digital evidence and witness statements to clarify what transpired within the institution's walls.",
-            "published": "2026-12-14T13:21:30+05:30"
-          },
-          {
-            "title": "Supreme Court declines urgent hearing of Abhishek Banerjee’s plea against downgrade of security cover",
-            "link": "https://www.thehindu.com/news/national/west-bengal/sc-questions-abhishek-banerjee-for-bypassing-calcutta-hc-over-downgrade-of-security-cover/article71813082.ece",
-            "source": "The Hindu",
-            "summary": "The Supreme Court of India has officially turned down a request for an urgent hearing regarding a petition filed by Trinamool Congress (TMC) Member of Parliament Abhishek Banerjee. The plea was centered on the recent downgrade of his 'Z-plus' security cover, a move that Banerjee contends was carried out without proper authority or justification. By the state's standards, security downgrades of this nature are sensitive matters, and the petitioner sought an immediate judicial intervention to restore his previous level of protection. However, the bench presiding over the case has decided that the matter does not warrant the immediate urgency requested by the legal team. Instead, the court has indicated that it will consider scheduling the petition for a hearing sometime after December 15. This delay means that the status quo regarding Banerjee’s security arrangements will remain in place for the time being. The situation underscores the ongoing legal and political friction surrounding high-profile security allocations, which often become points of contention when protection levels are adjusted by government authorities based on their internal threat assessment protocols.",
-            "published": "2026-12-14T13:13:40+05:30"
-          },
-          {
-            "title": "Modi checks on Google data centre in Vizag during Miami meeting with Sundar Pichai",
-            "link": "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece",
-            "source": "The Hindu",
-            "summary": "Prime Minister Narendra Modi recently met with Google CEO Sundar Pichai in Miami to discuss the company’s expanding technological footprint in India. During their high-level discussion, a primary topic of interest was the development of a state-of-the-art Google data centre located in Vizag, Andhra Pradesh. The Prime Minister took the opportunity to receive a detailed progress update on the facility, highlighting the government’s continued interest in attracting global tech investment to the region. Mr. Pichai spoke highly of the project, characterizing the Vizag facility as one of the most advanced data centre projects Google is currently developing anywhere in the world. This validation underscores the strategic importance of Vizag as a burgeoning tech hub within the country. The meeting serves as an indicator of the strengthening partnership between the Indian government and major global technology giants, aimed at enhancing digital infrastructure. By prioritizing such projects, the administration hopes to bolster local capabilities in data management and cloud technology, which are essential components of India’s digital economy goals for the coming years.",
-            "published": "2026-12-14T13:11:21+05:30"
-          },
-          {
-            "title": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas",
-            "link": "https://www.hindustantimes.com/india-news/shivakumar-promises-to-constitute-panel-to-examine-private-sector-job-quotas-for-kannadigas-101797234071897.html",
-            "source": "Hindustan Times",
-            "summary": "Deputy Chief Minister D.K. Shivakumar has announced that the state government intends to form a dedicated committee to evaluate the potential implementation of private-sector job quotas for Kannadigas. This proposal follows growing demands from various groups seeking to prioritize local residents for employment opportunities within the state’s burgeoning private industrial and service sectors. Shivakumar explained that the primary purpose of this panel will be to conduct a comprehensive study of the various demands and the feasibility of such a policy. The government is treading carefully to balance the aspirations of the local workforce with the operational requirements of private businesses. By establishing a formal panel, the administration aims to review the legal, economic, and social implications of mandating local hiring before finalizing any concrete actions. The decision on how to proceed will be largely guided by the findings of this committee, which will assess how these quotas might impact the state’s overall business environment. This move reflects the broader political trend of ensuring that regional economic growth directly benefits the local population through structured government intervention.",
-            "published": "2026-12-14T13:11:11+05:30"
-          },
-          {
-            "title": "India-Canada trade deal: Mirza International, Liberty Shoes lead footwear stock rally of up to 14%",
-            "link": "https://economictimes.indiatimes.com/markets/stocks/news/india-canada-trade-deal-mirza-international-liberty-shoes-lead-footwear-stock-rally-of-up-to-14/articleshow/136719257.cms",
-            "source": "Economic Times",
-            "summary": "Footwear stocks rose sharply on Monday after India and Canada concluded negotiations on a proposed trade pact, raising hopes of lower tariffs and stronger export opportunities. Mirza International led the gains, while Liberty Shoes, Campus Activewear and Relaxo Footwears also advanced. Mirza's demerger plans added another stock-specific trigger.",
-            "published": "2026-12-14T13:09:21+05:30"
-          },
-          {
-            "title": "Gauri Khan withdraws petition challenging FDA action",
-            "link": "https://www.thehindu.com/news/national/maharashtra/gauri-khan-withdraws-petition-challenging-fda-action/article71813127.ece",
-            "source": "The Hindu",
-            "summary": "Gauri Khan has officially decided to withdraw her legal petition that challenged the actions taken by the Food and Drug Administration (FDA). This strategic decision comes at a critical juncture, as the matter was recently scheduled for a formal hearing before the court. By choosing to step back from these legal proceedings, Khan has effectively shifted the status of this dispute, though the specific underlying reasons for the withdrawal remain centered on the pending nature of the judicial review. The FDA's original action had been a point of contention for Khan, leading to the filing of the petition in an attempt to seek redress or clarification through the legal system. As the court date approached, the decision to retract the challenge suggests a change in approach or a potential resolution outside the courtroom. This development is significant as it brings a sudden conclusion to a case that was poised to attract public and legal attention regarding the scope of the FDA’s regulatory authority and its impact on the parties involved. Moving forward, the withdrawal effectively closes this chapter of legal friction between the parties involved.",
-            "published": "2026-12-14T13:09:06+05:30"
-          },
-          {
-            "title": "Backup systems, 2-hour reporting: IndiGo disruptions bring DGCA's December 10 advisory into focus",
-            "link": "https://www.hindustantimes.com/india-news/backup-systems-2-hour-reporting-indigo-disruptions-bring-dgcas-december-10-advisory-into-focus-101797233591895.html",
-            "source": "Hindustan Times",
-            "summary": "The recent series of operational disruptions faced by IndiGo has placed a sharp spotlight on the Directorate General of Civil Aviation’s (DGCA) directive issued on December 10. The Ministry of Civil Aviation has emphasized that it has repeatedly advised domestic airlines to maintain robust backup systems and comprehensive contingency plans to handle unforeseen technical failures. These instructions were explicitly designed to ensure that carriers could manage outages without causing massive inconvenience to the flying public. The government has stressed that the two-hour reporting window is a vital component of this advisory, requiring airlines to stay transparent and proactive during crises. By revisiting these guidelines, the DGCA is signaling that airlines must prioritize infrastructural resilience over expansion. The recent chaos highlights the fragility of current booking and management systems when they are not supported by immediate, reliable fail-safes. This push from the ministry is a clear effort to enforce accountability, forcing airlines to prove that they are sufficiently prepared to handle the digital and logistical complexities of modern aviation before such disruptions cascade into systemic national problems.",
-            "published": "2026-12-14T13:08:54+05:30"
-          },
-          {
-            "title": "AI-driven cyberattacks could trigger global digital outages, experts warn",
-            "link": "https://www.thehindu.com/news/national/kerala/ai-driven-cyberattacks-could-trigger-global-digital-outages-experts-warn/article71803501.ece",
-            "source": "The Hindu",
-            "summary": "Experts based in Kerala are raising serious alarms regarding the rising threat of AI-driven cyberattacks, noting that such malicious activities could potentially spark global digital outages. This warning comes in the wake of a troubling sequence of high-profile technical failures that have crippled essential services across the globe, including banking networks, Microsoft’s cloud services, and international air travel systems. These incidents have served as a stark wake-up call, demonstrating just how vulnerable our modern, technology-dependent society is to both accidental glitches and coordinated cyber aggression. The experts argue that as we integrate artificial intelligence into the core infrastructure of global finance, transport, and communications, the attack surface for bad actors expands exponentially. The reliance on centralized digital systems means that a single point of failure can trigger a domino effect, leading to widespread chaos that touches almost every aspect of daily life. The consensus is that our current defensive strategies are struggling to keep pace with the speed and sophistication of AI-powered threats, necessitating an urgent re-evaluation of digital security protocols to prevent a total collapse of critical services.",
-            "published": "2026-12-14T13:08:33+05:30"
-          },
-          {
-            "title": "'Progressively stabilising': IndiGo confirms systems restored after Microsoft outage",
-            "link": "https://timesofindia.indiatimes.com/business/india-business/progressively-stabilising-indigo-confirms-restoration-of-systems-after-global-microsoft-outage/articleshow/136719202.cms",
-            "source": "Times of India",
-            "summary": "IndiGo has officially announced that its operational systems have been restored following the widespread global Microsoft outage that caused significant flight disruptions. The airline confirmed that the situation is now 'progressively stabilising,' marking a return to normal functioning after a period of intense technical difficulty. The outage, which was linked to a global failure in Microsoft's software infrastructure, had grounded flights and forced staff to rely on manual procedures, leading to widespread passenger frustration. With systems now back online, the airline is working to clear the backlog of passengers and resume its regular flight schedule across the country. While the major technical hurdle has been cleared, the event serves as a reminder of the airline industry's heavy dependence on third-party digital providers for ticketing and operational tracking.",
-            "published": "2026-12-14T13:07:57+05:30"
-          },
-          {
-            "title": "‘Endless possibilities’, says PM Modi on partnership between Google’s technological prowess and India’s talent",
-            "link": "https://www.thehindu.com/news/national/endless-possibilities-says-pm-modi-on-partnership-between-googles-technological-prowess-and-indias-talent/article71812822.ece",
-            "source": "The Hindu",
-            "summary": "Prime Minister Narendra Modi recently engaged in a productive dialogue with Google CEO Sundar Pichai, highlighting the massive potential of a strategic partnership between Google’s advanced technological capabilities and India’s growing reservoir of skilled talent. During their conversation, the two leaders focused on the transformative power of artificial intelligence, specifically discussing how Google's AI investments can be effectively utilized within the Indian landscape. A central pillar of their discussion was the vision of expanding manufacturing operations within India and democratizing access to AI tools for the country's youth. Prime Minister Modi expressed particular enthusiasm for taking these high-tech opportunities beyond major metropolitan hubs and into smaller towns, ensuring that the benefits of the digital revolution reach the grassroots level. This collaboration is being viewed as a significant step toward positioning India as a global tech powerhouse, with the Prime Minister emphasizing that the possibilities for innovation and economic growth are truly endless. By aligning Google’s expertise with India’s demographic dividend, the partnership aims to create a robust ecosystem that fosters local talent and supports the nation’s overall digital transformation agenda.",
-            "published": "2026-12-14T13:06:17+05:30"
+            "summary": "While IndiGo operations are returning to normal after a major Microsoft Azure outage, over 250 flights were cancelled and customers complained about inadequate ground support",
+            "published": "2026-12-14T13:53:14+05:30"
           },
           {
             "title": "Asansol coal mine explosion: One dead, more than 40 workers trapped inside",
             "link": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-explosion-rescue-operations-updates/article71812627.ece",
             "source": "The Hindu",
             "summary": "Chief Minister Suvendu Adhikari called the situation alarming. Rescue teams have been mobilised at the spot from different parts of India",
-            "published": "2026-12-14T13:03:54+05:30"
+            "published": "2026-12-14T13:52:46+05:30"
           },
           {
-            "title": "Mussolini, Lazio & the legacy of fascism",
-            "link": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Game Theory explores why Mussolini’s legacy continues to surface in Italian football",
-            "published": "2026-12-14T07:33:45+00:00"
+            "title": "How India achieved 100% indigenisation of the AK-203 rifle | Explainer",
+            "link": "https://www.thehindu.com/news/national/how-india-achieved-100-indigenisation-of-the-ak-203-rifle-explainer/article71813183.ece",
+            "source": "The Hindu",
+            "summary": "The indigenous content has increased from approximately 5% at the commencement of production to 100% in three years",
+            "published": "2026-12-14T13:51:58+05:30"
+          },
+          {
+            "title": "IndiGo cancelled flights today: Check full list of 297 affected flights",
+            "link": "https://www.thehindu.com/news/national/indigo-flight-cancellations-full-list-of-affected-flights-december-14-2026/article71813105.ece",
+            "source": "The Hindu",
+            "summary": "Nearly 300 IndiGo flights cancelled across India on Monday, December 14, 2026, after a global Microsoft Azure outage disrupted the airline’s reservation and operations system. Check the full list of cancelled IndiGo flights",
+            "published": "2026-12-14T13:51:53+05:30"
+          },
+          {
+            "title": "UK says Russian spy agency behind cyberattack on energy infra, slaps tough sanctions",
+            "link": "https://timesofindia.indiatimes.com/world/europe/uk-says-russian-spy-agency-behind-cyberattack-on-energy-infra-slaps-tough-sanctions/articleshow/136719812.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-14T13:49:49+05:30"
+          },
+          {
+            "title": "Nature walk at Kokapet Goshala Forest Area draws people to birds, trees",
+            "link": "https://www.thehindu.com/news/national/telangana/nature-walk-at-kokapet-goshala-forest-area-draws-people-to-birds-trees/article71813206.ece",
+            "source": "The Hindu",
+            "summary": "Rock Walk planned for December 20, 2026. People can contact 80192 49292 for details",
+            "published": "2026-12-14T13:48:07+05:30"
+          },
+          {
+            "title": "IndiGo cancels Visakhapatnam flights to Hyderabad and Chennai after Microsoft Azure outage",
+            "link": "https://www.thehindu.com/news/national/andhra-pradesh/indigo-cancels-visakhapatnam-flights-to-hyderabad-and-chennai-after-microsoft-azure-outage/article71813080.ece",
+            "source": "The Hindu",
+            "summary": "IndiGo’s 6E 6645 to Hyderabad and 6E 644 to Chennai are among the flights called off across the country after a Microsoft Azure outage",
+            "published": "2026-12-14T13:46:55+05:30"
+          },
+          {
+            "title": "Putin's African empire shakes: How US is exploiting Russia's troubles",
+            "link": "https://timesofindia.indiatimes.com/world/europe/putins-african-empire-shakes-how-us-is-exploiting-russias-troubles/articleshow/136719555.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-14T13:44:16+05:30"
+          },
+          {
+            "title": "Burnham will call out Putin if he joins G20 via video",
+            "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+            "published": "2026-12-14T08:13:56+00:00"
+          },
+          {
+            "title": "Recover govt. lands leased out to MGR’s Sathya Studios in 1968, orders Madras High Court",
+            "link": "https://www.thehindu.com/news/cities/chennai/recover-govt-lands-leased-out-to-mgrs-sathya-studios-in-1968-orders-madras-high-court/article71812906.ece",
+            "source": "The Hindu",
+            "summary": "Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan also direct Tamil Nadu government to expedite the laying of a new link road between Greenways Road and Durgabhai Deshmukh Road through those lands",
+            "published": "2026-12-14T13:43:35+05:30"
+          },
+          {
+            "title": "The Witcher 4 Crosses 1 Million Wishlists After New Trailer Reveals Geralt, Lady Gaga at The Game Awards",
+            "link": "https://www.gadgets360.com/games/news/the-witcher-4-1-million-wishlists-new-trailer-game-awards-lady-gaga-geralt-12460976",
+            "source": "Gadgets 360",
+            "summary": "The Witcher 4 has crossed 1 million wishlists on all storefronts after it received a new trailer at The Game Awards 2026. The trailer showed new details from the game and revealed major characters like Geralt, alongside a new chacter played by pop icon Lady Gaga. CD Projekt Red said The Witcher 4 reached 1 million wishlists in less than 24 hours of the trailer.",
+            "published": "2026-12-14T13:40:42+05:30"
+          },
+          {
+            "title": "Microsoft Azure Global Outage: 38 IndiGo flights cancelled at Chennai airport",
+            "link": "https://www.thehindu.com/news/cities/chennai/microsoft-azure-global-outage-38-indigo-flights-cancelled-at-chennai-airport/article71812721.ece",
+            "source": "The Hindu",
+            "summary": "Measures are underway to stabilise the operations. It is to be noted that IndiGo handles the maximum number of domestic flights at Chennai airport",
+            "published": "2026-12-14T13:40:40+05:30"
+          },
+          {
+            "title": "Kotak Bank outage: UPI payment failed but money debited? Here's what you should do",
+            "link": "https://timesofindia.indiatimes.com/business/india-business/kotak-bank-outage-upi-payment-failed-but-money-debited-heres-what-you-should-do/articleshow/136718710.cms",
+            "source": "Times of India",
+            "summary": "Following scheduled maintenance announced for December 13, Kotak Mahindra Bank customers reported outages across UPI, ATM, net banking and mobile app services. Several transfers failed despite account debits. The bank acknowledged the disruption and said refunds for affected transactions would be processed within 48 hours. Customers whose money remained unreturned were asked to contact the bank with proof tied to…",
+            "published": "2026-12-14T13:39:06+05:30"
+          },
+          {
+            "title": "FSSAI finds India Gate basmati rice sample ‘unsafe’, orders KRBL to recall batch",
+            "link": "https://www.thehindu.com/news/national/fssai-finds-india-gate-basmati-rice-sample-unsafe-orders-krbl-to-recall-batch/article71813212.ece",
+            "source": "The Hindu",
+            "summary": "A regulatory sample failed to meet the prescribed limit for the fungicide isoprothiolane; the food regulator has also sanctioned prosecution against the company",
+            "published": "2026-12-14T13:38:40+05:30"
           }
         ],
         "India": [
           {
-            "title": "Microsoft Azure disruption LIVE: Microsoft restores services after storage outage grounds over 12% of IndiGo flights",
-            "link": "https://www.thehindu.com/news/national/microsoft-azure-outage-indigo-flights-disrupted-live-updates-december-14-2026/article71812653.ece",
+            "title": "Microsoft Azure outage affects hundreds of IndiGo flights in India | Explained",
+            "link": "https://www.thehindu.com/sci-tech/technology/microsoft-azure-outage-affects-hundreds-of-indigo-flights-in-india-explained/article71812890.ece",
             "source": "The Hindu",
-            "summary": "Microsoft has officially confirmed that its Azure cloud services have been restored following a significant storage disruption that caused widespread chaos for travelers across India. The technical glitch, which impacted various automated systems, had a severe ripple effect on IndiGo Airlines, leading to the grounding or delay of over 12% of their scheduled flights. Passengers faced significant inconveniences as check-in processes, flight tracking, and operational communications were hampered by the outage. Following the resolution of the server-side issues, IndiGo released a statement confirming that their systems are back online and operations are gradually returning to normal. While the airline is working to stabilize its flight schedules, the incident highlights the deep dependency of modern aviation infrastructure on centralized cloud computing services. As Microsoft continues to monitor the stability of its platform, the event serves as a stark reminder of the vulnerability of national transit networks to localized software outages. The recovery phase is now underway, with the airline prioritizing the backlog of affected passengers to ensure they reach their destinations without further complication.",
-            "published": "2026-12-14T13:22:29+05:30"
-          },
-          {
-            "title": "Fresh turn in Kochi ragging case as female students come out against victim, defend accused",
-            "link": "https://www.thehindu.com/news/national/kerala/fresh-turn-in-kochi-ragging-case-as-female-students-come-out-against-victim-defend-accused/article71813066.ece",
-            "source": "The Hindu",
-            "summary": "A complex and unexpected development has emerged in the ongoing ragging case at the Amrita School of Medicine in Kochi. In a dramatic shift of the narrative, approximately 20 female students visited the Cheranalloor police station to formally contest the allegations made against the accused. These students have come forward to defend their peers, instead turning the focus toward the original complainant, who is a second-year MBBS student. According to the group of students, the complainant had allegedly been capturing inappropriate photos and videos of his female classmates, suggesting that the ragging complaint may be a retaliatory or diversionary tactic. The involvement of such a large group of students indicates that the campus atmosphere remains deeply divided regarding the incident. The police are now faced with the task of investigating these new, serious counter-allegations of harassment alongside the initial ragging complaint. This dual investigation is critical to determining the truth, as the involvement of multiple student testimonies complicates the timeline of events. Authorities are expected to conduct a thorough review of digital evidence and witness statements to clarify what transpired within the institution's walls.",
-            "published": "2026-12-14T13:21:30+05:30"
-          },
-          {
-            "title": "Supreme Court declines urgent hearing of Abhishek Banerjee’s plea against downgrade of security cover",
-            "link": "https://www.thehindu.com/news/national/west-bengal/sc-questions-abhishek-banerjee-for-bypassing-calcutta-hc-over-downgrade-of-security-cover/article71813082.ece",
-            "source": "The Hindu",
-            "summary": "The Supreme Court of India has officially turned down a request for an urgent hearing regarding a petition filed by Trinamool Congress (TMC) Member of Parliament Abhishek Banerjee. The plea was centered on the recent downgrade of his 'Z-plus' security cover, a move that Banerjee contends was carried out without proper authority or justification. By the state's standards, security downgrades of this nature are sensitive matters, and the petitioner sought an immediate judicial intervention to restore his previous level of protection. However, the bench presiding over the case has decided that the matter does not warrant the immediate urgency requested by the legal team. Instead, the court has indicated that it will consider scheduling the petition for a hearing sometime after December 15. This delay means that the status quo regarding Banerjee’s security arrangements will remain in place for the time being. The situation underscores the ongoing legal and political friction surrounding high-profile security allocations, which often become points of contention when protection levels are adjusted by government authorities based on their internal threat assessment protocols.",
-            "published": "2026-12-14T13:13:40+05:30"
-          },
-          {
-            "title": "Modi checks on Google data centre in Vizag during Miami meeting with Sundar Pichai",
-            "link": "https://www.thehindu.com/news/national/andhra-pradesh/modi-checks-on-google-data-centre-in-vizag-during-miami-meeting-with-sundar-pichai/article71813055.ece",
-            "source": "The Hindu",
-            "summary": "Prime Minister Narendra Modi recently met with Google CEO Sundar Pichai in Miami to discuss the company’s expanding technological footprint in India. During their high-level discussion, a primary topic of interest was the development of a state-of-the-art Google data centre located in Vizag, Andhra Pradesh. The Prime Minister took the opportunity to receive a detailed progress update on the facility, highlighting the government’s continued interest in attracting global tech investment to the region. Mr. Pichai spoke highly of the project, characterizing the Vizag facility as one of the most advanced data centre projects Google is currently developing anywhere in the world. This validation underscores the strategic importance of Vizag as a burgeoning tech hub within the country. The meeting serves as an indicator of the strengthening partnership between the Indian government and major global technology giants, aimed at enhancing digital infrastructure. By prioritizing such projects, the administration hopes to bolster local capabilities in data management and cloud technology, which are essential components of India’s digital economy goals for the coming years.",
-            "published": "2026-12-14T13:11:21+05:30"
-          },
-          {
-            "title": "Shivakumar promises to constitute panel to examine private-sector job quotas for Kannadigas",
-            "link": "https://www.hindustantimes.com/india-news/shivakumar-promises-to-constitute-panel-to-examine-private-sector-job-quotas-for-kannadigas-101797234071897.html",
-            "source": "Hindustan Times",
-            "summary": "Deputy Chief Minister D.K. Shivakumar has announced that the state government intends to form a dedicated committee to evaluate the potential implementation of private-sector job quotas for Kannadigas. This proposal follows growing demands from various groups seeking to prioritize local residents for employment opportunities within the state’s burgeoning private industrial and service sectors. Shivakumar explained that the primary purpose of this panel will be to conduct a comprehensive study of the various demands and the feasibility of such a policy. The government is treading carefully to balance the aspirations of the local workforce with the operational requirements of private businesses. By establishing a formal panel, the administration aims to review the legal, economic, and social implications of mandating local hiring before finalizing any concrete actions. The decision on how to proceed will be largely guided by the findings of this committee, which will assess how these quotas might impact the state’s overall business environment. This move reflects the broader political trend of ensuring that regional economic growth directly benefits the local population through structured government intervention.",
-            "published": "2026-12-14T13:11:11+05:30"
-          },
-          {
-            "title": "Gauri Khan withdraws petition challenging FDA action",
-            "link": "https://www.thehindu.com/news/national/maharashtra/gauri-khan-withdraws-petition-challenging-fda-action/article71813127.ece",
-            "source": "The Hindu",
-            "summary": "Gauri Khan has officially decided to withdraw her legal petition that challenged the actions taken by the Food and Drug Administration (FDA). This strategic decision comes at a critical juncture, as the matter was recently scheduled for a formal hearing before the court. By choosing to step back from these legal proceedings, Khan has effectively shifted the status of this dispute, though the specific underlying reasons for the withdrawal remain centered on the pending nature of the judicial review. The FDA's original action had been a point of contention for Khan, leading to the filing of the petition in an attempt to seek redress or clarification through the legal system. As the court date approached, the decision to retract the challenge suggests a change in approach or a potential resolution outside the courtroom. This development is significant as it brings a sudden conclusion to a case that was poised to attract public and legal attention regarding the scope of the FDA’s regulatory authority and its impact on the parties involved. Moving forward, the withdrawal effectively closes this chapter of legal friction between the parties involved.",
-            "published": "2026-12-14T13:09:06+05:30"
-          },
-          {
-            "title": "Backup systems, 2-hour reporting: IndiGo disruptions bring DGCA's December 10 advisory into focus",
-            "link": "https://www.hindustantimes.com/india-news/backup-systems-2-hour-reporting-indigo-disruptions-bring-dgcas-december-10-advisory-into-focus-101797233591895.html",
-            "source": "Hindustan Times",
-            "summary": "The recent series of operational disruptions faced by IndiGo has placed a sharp spotlight on the Directorate General of Civil Aviation’s (DGCA) directive issued on December 10. The Ministry of Civil Aviation has emphasized that it has repeatedly advised domestic airlines to maintain robust backup systems and comprehensive contingency plans to handle unforeseen technical failures. These instructions were explicitly designed to ensure that carriers could manage outages without causing massive inconvenience to the flying public. The government has stressed that the two-hour reporting window is a vital component of this advisory, requiring airlines to stay transparent and proactive during crises. By revisiting these guidelines, the DGCA is signaling that airlines must prioritize infrastructural resilience over expansion. The recent chaos highlights the fragility of current booking and management systems when they are not supported by immediate, reliable fail-safes. This push from the ministry is a clear effort to enforce accountability, forcing airlines to prove that they are sufficiently prepared to handle the digital and logistical complexities of modern aviation before such disruptions cascade into systemic national problems.",
-            "published": "2026-12-14T13:08:54+05:30"
-          },
-          {
-            "title": "AI-driven cyberattacks could trigger global digital outages, experts warn",
-            "link": "https://www.thehindu.com/news/national/kerala/ai-driven-cyberattacks-could-trigger-global-digital-outages-experts-warn/article71803501.ece",
-            "source": "The Hindu",
-            "summary": "Experts based in Kerala are raising serious alarms regarding the rising threat of AI-driven cyberattacks, noting that such malicious activities could potentially spark global digital outages. This warning comes in the wake of a troubling sequence of high-profile technical failures that have crippled essential services across the globe, including banking networks, Microsoft’s cloud services, and international air travel systems. These incidents have served as a stark wake-up call, demonstrating just how vulnerable our modern, technology-dependent society is to both accidental glitches and coordinated cyber aggression. The experts argue that as we integrate artificial intelligence into the core infrastructure of global finance, transport, and communications, the attack surface for bad actors expands exponentially. The reliance on centralized digital systems means that a single point of failure can trigger a domino effect, leading to widespread chaos that touches almost every aspect of daily life. The consensus is that our current defensive strategies are struggling to keep pace with the speed and sophistication of AI-powered threats, necessitating an urgent re-evaluation of digital security protocols to prevent a total collapse of critical services.",
-            "published": "2026-12-14T13:08:33+05:30"
-          },
-          {
-            "title": "'Progressively stabilising': IndiGo confirms systems restored after Microsoft outage",
-            "link": "https://timesofindia.indiatimes.com/business/india-business/progressively-stabilising-indigo-confirms-restoration-of-systems-after-global-microsoft-outage/articleshow/136719202.cms",
-            "source": "Times of India",
-            "summary": "IndiGo has officially announced that its operational systems have been restored following the widespread global Microsoft outage that caused significant flight disruptions. The airline confirmed that the situation is now 'progressively stabilising,' marking a return to normal functioning after a period of intense technical difficulty. The outage, which was linked to a global failure in Microsoft's software infrastructure, had grounded flights and forced staff to rely on manual procedures, leading to widespread passenger frustration. With systems now back online, the airline is working to clear the backlog of passengers and resume its regular flight schedule across the country. While the major technical hurdle has been cleared, the event serves as a reminder of the airline industry's heavy dependence on third-party digital providers for ticketing and operational tracking.",
-            "published": "2026-12-14T13:07:57+05:30"
-          },
-          {
-            "title": "‘Endless possibilities’, says PM Modi on partnership between Google’s technological prowess and India’s talent",
-            "link": "https://www.thehindu.com/news/national/endless-possibilities-says-pm-modi-on-partnership-between-googles-technological-prowess-and-indias-talent/article71812822.ece",
-            "source": "The Hindu",
-            "summary": "Prime Minister Narendra Modi recently engaged in a productive dialogue with Google CEO Sundar Pichai, highlighting the massive potential of a strategic partnership between Google’s advanced technological capabilities and India’s growing reservoir of skilled talent. During their conversation, the two leaders focused on the transformative power of artificial intelligence, specifically discussing how Google's AI investments can be effectively utilized within the Indian landscape. A central pillar of their discussion was the vision of expanding manufacturing operations within India and democratizing access to AI tools for the country's youth. Prime Minister Modi expressed particular enthusiasm for taking these high-tech opportunities beyond major metropolitan hubs and into smaller towns, ensuring that the benefits of the digital revolution reach the grassroots level. This collaboration is being viewed as a significant step toward positioning India as a global tech powerhouse, with the Prime Minister emphasizing that the possibilities for innovation and economic growth are truly endless. By aligning Google’s expertise with India’s demographic dividend, the partnership aims to create a robust ecosystem that fosters local talent and supports the nation’s overall digital transformation agenda.",
-            "published": "2026-12-14T13:06:17+05:30"
+            "summary": "While IndiGo operations are returning to normal after a major Microsoft Azure outage, over 250 flights were cancelled and customers complained about inadequate ground support",
+            "published": "2026-12-14T13:53:14+05:30"
           },
           {
             "title": "Asansol coal mine explosion: One dead, more than 40 workers trapped inside",
             "link": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-explosion-rescue-operations-updates/article71812627.ece",
             "source": "The Hindu",
             "summary": "Chief Minister Suvendu Adhikari called the situation alarming. Rescue teams have been mobilised at the spot from different parts of India",
-            "published": "2026-12-14T13:03:54+05:30"
+            "published": "2026-12-14T13:52:46+05:30"
           },
           {
-            "title": "'Is Keralam Taliban?' BJP after Babri archaeologist KK Muhammed's speech cancelled",
-            "link": "https://timesofindia.indiatimes.com/india/is-keralam-taliban-bjp-demands-apology-after-ram-temple-archaeologist-kk-muhammeds-speech-cancelled-at-university/articleshow/136717466.cms",
+            "title": "How India achieved 100% indigenisation of the AK-203 rifle | Explainer",
+            "link": "https://www.thehindu.com/news/national/how-india-achieved-100-indigenisation-of-the-ak-203-rifle-explainer/article71813183.ece",
+            "source": "The Hindu",
+            "summary": "The indigenous content has increased from approximately 5% at the commencement of production to 100% in three years",
+            "published": "2026-12-14T13:51:58+05:30"
+          },
+          {
+            "title": "IndiGo cancelled flights today: Check full list of 297 affected flights",
+            "link": "https://www.thehindu.com/news/national/indigo-flight-cancellations-full-list-of-affected-flights-december-14-2026/article71813105.ece",
+            "source": "The Hindu",
+            "summary": "Nearly 300 IndiGo flights cancelled across India on Monday, December 14, 2026, after a global Microsoft Azure outage disrupted the airline’s reservation and operations system. Check the full list of cancelled IndiGo flights",
+            "published": "2026-12-14T13:51:53+05:30"
+          },
+          {
+            "title": "UK says Russian spy agency behind cyberattack on energy infra, slaps tough sanctions",
+            "link": "https://timesofindia.indiatimes.com/world/europe/uk-says-russian-spy-agency-behind-cyberattack-on-energy-infra-slaps-tough-sanctions/articleshow/136719812.cms",
             "source": "Times of India",
             "summary": "",
-            "published": "2026-12-14T13:03:22+05:30"
+            "published": "2026-12-14T13:49:49+05:30"
+          },
+          {
+            "title": "Nature walk at Kokapet Goshala Forest Area draws people to birds, trees",
+            "link": "https://www.thehindu.com/news/national/telangana/nature-walk-at-kokapet-goshala-forest-area-draws-people-to-birds-trees/article71813206.ece",
+            "source": "The Hindu",
+            "summary": "Rock Walk planned for December 20, 2026. People can contact 80192 49292 for details",
+            "published": "2026-12-14T13:48:07+05:30"
+          },
+          {
+            "title": "IndiGo cancels Visakhapatnam flights to Hyderabad and Chennai after Microsoft Azure outage",
+            "link": "https://www.thehindu.com/news/national/andhra-pradesh/indigo-cancels-visakhapatnam-flights-to-hyderabad-and-chennai-after-microsoft-azure-outage/article71813080.ece",
+            "source": "The Hindu",
+            "summary": "IndiGo’s 6E 6645 to Hyderabad and 6E 644 to Chennai are among the flights called off across the country after a Microsoft Azure outage",
+            "published": "2026-12-14T13:46:55+05:30"
+          },
+          {
+            "title": "Putin's African empire shakes: How US is exploiting Russia's troubles",
+            "link": "https://timesofindia.indiatimes.com/world/europe/putins-african-empire-shakes-how-us-is-exploiting-russias-troubles/articleshow/136719555.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-14T13:44:16+05:30"
+          },
+          {
+            "title": "Recover govt. lands leased out to MGR’s Sathya Studios in 1968, orders Madras High Court",
+            "link": "https://www.thehindu.com/news/cities/chennai/recover-govt-lands-leased-out-to-mgrs-sathya-studios-in-1968-orders-madras-high-court/article71812906.ece",
+            "source": "The Hindu",
+            "summary": "Chief Justice Sushrut Arvind Dharmadhikari and Justice G. Arul Murugan also direct Tamil Nadu government to expedite the laying of a new link road between Greenways Road and Durgabhai Deshmukh Road through those lands",
+            "published": "2026-12-14T13:43:35+05:30"
+          },
+          {
+            "title": "Microsoft Azure Global Outage: 38 IndiGo flights cancelled at Chennai airport",
+            "link": "https://www.thehindu.com/news/cities/chennai/microsoft-azure-global-outage-38-indigo-flights-cancelled-at-chennai-airport/article71812721.ece",
+            "source": "The Hindu",
+            "summary": "Measures are underway to stabilise the operations. It is to be noted that IndiGo handles the maximum number of domestic flights at Chennai airport",
+            "published": "2026-12-14T13:40:40+05:30"
+          },
+          {
+            "title": "Kotak Bank outage: UPI payment failed but money debited? Here's what you should do",
+            "link": "https://timesofindia.indiatimes.com/business/india-business/kotak-bank-outage-upi-payment-failed-but-money-debited-heres-what-you-should-do/articleshow/136718710.cms",
+            "source": "Times of India",
+            "summary": "Following scheduled maintenance announced for December 13, Kotak Mahindra Bank customers reported outages across UPI, ATM, net banking and mobile app services. Several transfers failed despite account debits. The bank acknowledged the disruption and said refunds for affected transactions would be processed within 48 hours. Customers whose money remained unreturned were asked to contact the bank with proof tied to…",
+            "published": "2026-12-14T13:39:06+05:30"
+          },
+          {
+            "title": "FSSAI finds India Gate basmati rice sample ‘unsafe’, orders KRBL to recall batch",
+            "link": "https://www.thehindu.com/news/national/fssai-finds-india-gate-basmati-rice-sample-unsafe-orders-krbl-to-recall-batch/article71813212.ece",
+            "source": "The Hindu",
+            "summary": "A regulatory sample failed to meet the prescribed limit for the fungicide isoprothiolane; the food regulator has also sanctioned prosecution against the company",
+            "published": "2026-12-14T13:38:40+05:30"
           }
         ],
         "World": [
+          {
+            "title": "Burnham will call out Putin if he joins G20 via video",
+            "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+            "published": "2026-12-14T08:13:56+00:00"
+          },
+          {
+            "title": "World chess champion Sindarov given a grand welcome back in Uzbekistan",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/world-chess-champion-sindarov-given-a-grand-welcome-back-in-uzbekistan?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "After winning the world chess championship, Javokhir Sindarov received a grand welcome in Tashkent.",
+            "published": "2026-12-14T07:58:46+00:00"
+          },
+          {
+            "title": "‘Killing’ of students in farm marks another grim year for Indian Muslims",
+            "link": "https://www.aljazeera.com/news/2026/12/14/killing-of-students-in-farm-marks-another-grim-year-for-indian-muslims?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Deaths of two teenagers in Bihar state come amid a rise in anti-Muslim hate crimes and speech since Modi became PM.",
+            "published": "2026-12-14T07:45:38+00:00"
+          },
           {
             "title": "Mussolini, Lazio & the legacy of fascism",
             "link": "https://www.aljazeera.com/video/game-theory/2026/12/14/mussolini-lazio-the-legacy-of-fascism?traffic_source=rss",
@@ -253,27 +274,6 @@
             "source": "Al Jazeera",
             "summary": "The violence directed against American Muslims cannot be divorced from the normalisation of anti-Muslim hate.",
             "published": "2026-12-14T05:32:24+00:00"
-          },
-          {
-            "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
-            "link": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
-            "published": "2026-12-14T05:31:51+00:00"
-          },
-          {
-            "title": "Trump to host new Israeli PM in Florida next week",
-            "link": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "It will be the first meeting with Trump the since the former military chief won enough support from Israeli MPs to form a government on Thursday.",
-            "published": "2026-12-14T05:17:58+00:00"
-          },
-          {
-            "title": "Death tolls rises after earthquake hits northwest China",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "A magnitude 5.8 earthquake struck China&#039;s northwestern Gansu province, killing more than 60 people.",
-            "published": "2026-12-14T05:17:33+00:00"
           }
         ],
         "Business": [
@@ -450,6 +450,27 @@
         ],
         "Technology": [
           {
+            "title": "The Witcher 4 Crosses 1 Million Wishlists After New Trailer Reveals Geralt, Lady Gaga at The Game Awards",
+            "link": "https://www.gadgets360.com/games/news/the-witcher-4-1-million-wishlists-new-trailer-game-awards-lady-gaga-geralt-12460976",
+            "source": "Gadgets 360",
+            "summary": "The Witcher 4 has crossed 1 million wishlists on all storefronts after it received a new trailer at The Game Awards 2026. The trailer showed new details from the game and revealed major characters like Geralt, alongside a new chacter played by pop icon Lady Gaga. CD Projekt Red said The Witcher 4 reached 1 million wishlists in less than 24 hours of the trailer.",
+            "published": "2026-12-14T13:40:42+05:30"
+          },
+          {
+            "title": "Samsung Galaxy Buds 4, Galaxy Buds 4 Pro Tipped to Get Sleep Detection Feature",
+            "link": "https://www.gadgets360.com/audio/news/samsung-galaxy-buds-4-series-may-get-sleep-detection-feature-report-12460943",
+            "source": "Gadgets 360",
+            "summary": "Samsung is reportedly developing a new feature for its upcoming Galaxy Buds 4 lineup that could automatically stop audio playback when users fall asleep. References to the functionality have reportedly surfaced in the Galaxy Buds Manager app, pointing to support for both the standard and Pro models. The feature may use a connected Samsung Galaxy smartphone to determine when a listener is asleep and could require One…",
+            "published": "2026-12-14T13:33:44+05:30"
+          },
+          {
+            "title": "Realme 17 Ultra Design, Active Cooling System and Colour Options Teased Ahead of India Launch",
+            "link": "https://www.gadgets360.com/mobiles/news/realme-17-ultra-design-teased-cooling-system-colour-option-chipset-india-launch-specifications-features-12460932",
+            "source": "Gadgets 360",
+            "summary": "Realme 17 Ultra design, colour options, and cooling system have been revealed ahead of the India launch. Apart from this, a dedicated microsite for the upcoming smartphone is now live, confirming that the phone will go on sale in the country via Flipkart. The Realme 17 Ultra will be offered in two colour options, namely Ultra Red and Ultra Silver. In terms of design, the Realme 17 Ultra is shown to feature a…",
+            "published": "2026-12-14T13:32:35+05:30"
+          },
+          {
             "title": "Bitcoin Ends Nine-Week Losing Streak as Investor Confidence Shows Signs of Improvement",
             "link": "https://www.gadgets360.com/cryptocurrency/news/bitcoin-ends-nine-week-losing-streak-investor-confidence-improvement-crypto-markets-prices-btc-ethereum-eth-altcoins-12460767",
             "source": "Gadgets 360",
@@ -511,32 +532,11 @@
             "source": "Gadgets 360",
             "summary": "The Department of Telecommunications (DoT) has announced new directions for major app-based communication service providers. Under the new policy, messaging platforms must create new user accounts only after ensuring SIM binding from January 1, 2027. For accounts that already exist as of December 31, 2026, providers must verify that the SIM is associated with the registered mobile number.",
             "published": "2026-12-14T09:22:05+05:30"
-          },
-          {
-            "title": "Should India's bank customers be worried about their money?",
-            "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Technology",
-            "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
-            "published": "2026-12-13T23:34:11+00:00"
-          },
-          {
-            "title": "How to Create a Crypto Wallet on Android or iPhone: Step-by-Step Guide",
-            "link": "https://www.gadgets360.com/cryptocurrency/news/how-to-create-a-crypto-wallet-on-android-or-iphone-step-by-step-guide-crypto-process-metamask-phantom-trustwallet-exodus-12455072",
-            "source": "Gadgets 360",
-            "summary": "Creating a cryptocurrency wallet on Android or iPhone allows users to send, receive, and manage digital assets while accessing decentralised applications. This step-by-step guide explains how to set up a self-custody wallet using Trust Wallet, receive cryptocurrencies, protect recovery phrases, and implement essential security measures. It also explores mobile cryptocurrency wallets suitable for beginners.",
-            "published": "2026-12-13T19:00:03+05:30"
-          },
-          {
-            "title": "Jio vs Airtel vs Vi vs BSNL 84-Day Recharge Plans: Price, Data and Validity Compared",
-            "link": "https://www.gadgets360.com/telecom/features/jio-vs-airtel-vs-vi-vs-bsnl-84-day-recharge-plans-price-data-and-validity-comparison-12451368",
-            "source": "Gadgets 360",
-            "summary": "Jio, Airtel and Vi offer several prepaid plans with 84-day validity, with prices starting at Rs. 899. The options vary in daily data allowances and bundled benefits, including OTT subscriptions, unlimited 5G data and additional data perks. Jio also has a 90-day recharge, while BSNL's closest alternatives have shorter validity periods that can vary by telecom circle. Here's a look at the prices, data benefits…",
-            "published": "2026-12-13T17:00:36+05:30"
           }
         ],
         "Entertainment": [
           {
-            "title": "We have no money to keep national theatre going, says Michael Sheen",
+            "title": "Michael Sheen's theatre company has 'no money' to carry on without extra help",
             "link": "https://www.bbc.co.uk/news/articles/c6kgr8148yx5o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Entertainment",
             "summary": "Actor Michael Sheen says he's put \"life on hold\" for the company, but it can't continue as it is.",
@@ -627,6 +627,27 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "ट्रंप ने मियामी को कैसे दुनिया की सियासत का केंद्र बना दिया",
+            "link": "https://www.bbc.com/hindi/articles/c3y0xzkjd7zlo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Hindi",
+            "summary": "",
+            "published": "2026-12-14T08:01:32+00:00"
+          },
+          {
+            "title": "ATOAI के 18वें वार्षिक सम्मेलन में मध्यप्रदेश टूरिज्म को मिला ‘विशेष राज्य सम्मान’",
+            "link": "https://hindi.oneindia.com/news/india/madhya-pradesh-tourism-board-wins-atoai-adventure-award-2026-012-1703871.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-14T13:31:13+05:30"
+          },
+          {
+            "title": "कच्छ में BSF ने 4 पाकिस्तानी नागरिकों को पकड़ा:नाव से भारत के समुद्री इलाके में घुसे; जंगलों में छिपने की कोशिश कर रहे थे",
+            "link": "https://www.bhaskar.com/g/national/news/bsf-nabs-pakistani-nationals-kutch-border-creek-area-139982665.html",
+            "source": "Dainik Bhaskar",
+            "summary": "",
+            "published": "2026-12-14T08:01:06+00:00"
+          },
+          {
             "title": "भिखारी पाकिस्तान ने IPL को बर्बाद करने के लिए खोली तिजोरी, मिचेल मार्श को PSL में मिलेगा 4 गुना ज्यादा पैसा",
             "link": "https://hindi.oneindia.com/news/sports/cricket/mitchell-marsh-to-earn-4-times-more-money-in-psl-than-ipl-1703847.html",
             "source": "Oneindia Hindi",
@@ -639,13 +660,6 @@
             "source": "Dainik Bhaskar",
             "summary": "तमिलनाडु में कांग्रेस और उसकी पूर्व सहयोगी पार्टी DMK के बीच राजनीतिक तकरार अब एक नए और आधुनिक स्तर पर पहुंच गई है, जिसे सोशल मीडिया पर 'AI वीडियो वॉर' के रूप में देखा जा रहा है। विवाद की शुरुआत परिसीमन कानून से जुड़े मतभेदों के साथ हुई थी, लेकिन अब यह मामला व्यक्तिगत हमलों में बदल गया है। DMK ने पहले सोशल मीडिया प्लेटफॉर्म X पर एक AI जनरेटेड वीडियो साझा किया, जिसमें राहुल गांधी को एक 'रंग बदलने वाले गिरगिट' के रूप में चित्रित किया गया, जो उनके राजनीतिक स्टैंड पर सवाल उठाता है। इस अपमानजनक कदम का जवाब देते हुए यूथ कांग्रेस ने भी जवाबी कार्रवाई की और एक AI वीडियो जारी किया, जिसमें तमिलनाडु के मुख्यमंत्री एम.के. स्टालिन और उनके बेटे उदयनिधि स्टालिन को RSS की यूनिफॉर्म पहने हुए दिखाया गया है। यह घटनाक्रम दर्शाता है कि कैसे कृत्रिम बुद्धिमत्ता का उपयोग राजनीतिक प्रतिद्वंद्विता और दुष्प्रचार के लिए किया जा रहा है। दोनों दलों के बीच का यह डिजिटल संघर्ष न केवल उनके गठबंधन के टूटने को स्पष्ट करता है, बल्कि चुनावी राजनीति में तकनीक के गिरते स्तर पर भी गंभीर सवाल खड़े करता है।",
             "published": "2026-12-14T07:08:32+00:00"
-          },
-          {
-            "title": "यूपी: केंद्रीय गृह मंत्री अमित शाह पहुंचे आगरा, विस्तारकों के संग मंथन; 8 हजार कार्यकर्ताओं से करेंगे संवाद",
-            "link": "https://www.amarujala.com/uttar-pradesh/agra/amit-shah-agra-visit-up-election-2027-bjp-strategy-feedback-2026-12-14",
-            "source": "Amar Ujala",
-            "summary": "देश के सबसे बड़े राज्य उत्तर प्रदेश में आगामी चुनावों के मद्देनजर भारतीय जनता पार्टी ने अपनी तैयारियों को तेज कर दिया है, जिसकी कमान अब केंद्रीय गृह मंत्री अमित शाह ने अपने हाथों में ले ली है। इसी क्रम में अमित शाह आज आगरा पहुंचे हैं, जहां वे पार्टी के विस्तारकों के साथ एक गहन मंथन सत्र में भाग लेंगे। इस यात्रा का मुख्य उद्देश्य जमीनी स्तर पर पार्टी की स्थिति को मजबूत करना और चुनावी रणनीति को धार देना है। जानकारी के अनुसार, गृह मंत्री आगरा में लगभग 8,000 पार्टी कार्यकर्ताओं के साथ सीधा संवाद करेंगे, ताकि उनकी समस्याओं को समझा जा सके और बूथ स्तर पर जीत का मंत्र दिया जा सके। अमित शाह की यह सक्रियता दर्शाती है कि उत्तर प्रदेश बीजेपी के लिए कितना महत्वपूर्ण है और पार्टी किसी भी तरह की ढिलाई बरतने के मूड में नहीं है। आगरा से शुरू किया गया यह अभियान पार्टी के चुनाव प्रचार का एक बड़ा हिस्सा माना जा रहा है, जिससे वे राज्य के विभिन्न हिस्सों में कार्यकर्ताओं का मनोबल बढ़ाने की कोशिश करेंगे और आगामी राजनीतिक चुनौतियों के लिए उन्हें तैयार करेंगे।",
-            "published": "2026-12-14T12:29:31+05:30"
           },
           {
             "title": "फिर ठप हुआ Meta का सिस्टम! WhatsApp, Instagram और Facebook डाउन,फोटो-वीडियो भेजना मुश्किल",
@@ -683,11 +697,11 @@
             "published": "2026-12-14T12:10:26+05:30"
           },
           {
-            "title": "रालोमो में दो फाड़ की लड़ाई तेज: आज आमने-सामने होंगे दोनों गुट; दो राष्ट्रीय अध्यक्ष क्या दावा करेंगे?",
-            "link": "https://www.amarujala.com/bihar/rlm-power-struggle-escalates-both-factions-fight-for-party-name-and-election-symbol-upendra-kushwaha-2026-12-14",
+            "title": "डब्ल्यूपीआई: थोक महंगाई दर नवंबर में घटकर 11.92 प्रतिशत हुई, जानिए क्या कह रहे सरकारी आंकड़े",
+            "link": "https://www.amarujala.com/business/business-diary/wholesale-price-index-wpi-inflation-eases-to-11-92-pc-in-november-compared-to-12-29-pc-in-october-govt-2026-12-14",
             "source": "Amar Ujala",
-            "summary": "बिहार की सियासत में 'राष्ट्रीय लोक जनता दल' (रालोमो) के भीतर मची कलह अब अपने चरम पर पहुंच गई है। पार्टी के दो गुटों के बीच नेतृत्व को लेकर शुरू हुई आपसी खींचतान अब पूरी तरह से दो फाड़ की स्थिति में आ चुकी है। दोनों पक्ष खुद को ही असली हकदार और उत्तराधिकारी साबित करने के लिए एड़ी-चोटी का जोर लगा रहे हैं। आज दोनों गुट आमने-सामने होने वाले हैं, जहां शक्ति प्रदर्शन की तैयारी की गई है। इस टकराव में सबसे रोचक स्थिति यह है कि दोनों ही गुटों के नेता खुद को राष्ट्रीय अध्यक्ष का दावा कर रहे हैं, जिससे कार्यकर्ताओं के बीच भारी कन्फ्यूजन की स्थिति पैदा हो गई है। यह विवाद न केवल पार्टी की छवि को नुकसान पहुंचा रहा है, बल्कि इससे बिहार की गठबंधन राजनीति पर भी दूरगामी प्रभाव पड़ने की आशंका है। जिस तरह से पार्टी दो टुकड़ों में बंटती नजर आ रही है, उससे साफ है कि वैचारिक मतभेद अब व्यक्तिगत अहंकार की लड़ाई में तब्दील हो चुके हैं। आने वाले समय में यह देखना दिलचस्प होगा कि चुनाव आयोग या कानूनी प्रक्रिया इस खींचतान में क्या भूमिका निभाती है और अंत में पार्टी की कमान किसके हाथ में रहती है।",
-            "published": "2026-12-14T12:00:14+05:30"
+            "summary": "",
+            "published": "2026-12-14T12:07:28+05:30"
           },
           {
             "title": "पश्चिम बंगाल: कोयला खदान में विस्फोट के बाद क़रीब 48 मज़दूर फंसे, अब तक क्या पता है",
@@ -695,20 +709,6 @@
             "source": "BBC Hindi",
             "summary": "पश्चिम बंगाल के आसनसोल में स्थित एक कोयला खदान में हुए भीषण विस्फोट ने पूरे क्षेत्र में तबाही मचा दी है। इस हादसे के बाद करीब 48 मजदूरों के मलबे और खदान के अंदर फंसे होने की खबर सामने आई है, जिसने प्रशासन के होश उड़ा दिए हैं। विस्फोट इतना जोरदार था कि खदान के आसपास के इलाकों में रहने वाले स्थानीय लोगों में दहशत का माहौल फैल गया और लोग अपने घरों से बाहर निकल आए। घटना के तुरंत बाद स्थानीय प्रशासन और राहत बचाव दल ने मोर्चा संभाल लिया है, लेकिन अंदर की स्थितियों को देखते हुए रेस्क्यू ऑपरेशन बेहद कठिन बना हुआ है। अब तक की मिली जानकारी के अनुसार, विस्फोट के कारणों की जांच शुरू कर दी गई है, लेकिन पहली प्राथमिकता मलबे में दबे हुए मजदूरों को सुरक्षित बाहर निकालना है। यह घटना औद्योगिक क्षेत्रों में सुरक्षा नियमों के अनुपालन पर एक बड़ा प्रश्न चिह्न लगाती है। खदान के अंदर फंसे लोगों के परिजनों की सांसें अटकी हुई हैं और हर कोई अपनों के सुरक्षित लौटने की प्रार्थना कर रहा है। प्रशासन ने इस मामले को लेकर अभी तक कोई भी पुख्ता बयान नहीं दिया है, जिससे अटकलों और चिंता का दौर जारी है।",
             "published": "2026-12-14T06:24:11+00:00"
-          },
-          {
-            "title": "चीन में भूकंप: शक्तिशाली झटकों और भूस्खलन से कांपी धरती, 61 लोगों की मौत और 116 घायल; राहत और बचाव कार्य जारी",
-            "link": "https://www.amarujala.com/world/china-earthquake-tremors-shake-many-people-dead-relief-and-rescue-operations-underway-2026-12-14",
-            "source": "Amar Ujala",
-            "summary": "चीन में आए एक विनाशकारी भूकंप ने तबाही मचा दी है, जिसने न केवल इमारतों को हिलाकर रख दिया बल्कि बड़े पैमाने पर भूस्खलन की घटनाओं को भी जन्म दिया है। इस प्राकृतिक आपदा में अब तक कम से कम 61 लोगों की दुखद मृत्यु हो गई है, जबकि 116 लोग गंभीर रूप से घायल बताए जा रहे हैं। भूकंप के तेज झटकों ने प्रभावित क्षेत्रों में जान-माल का भारी नुकसान किया है, जिससे वहां की स्थिति काफी चिंताजनक बनी हुई है। प्रशासन और आपदा प्रबंधन की टीमें तुरंत हरकत में आ गई हैं और युद्ध स्तर पर राहत व बचाव कार्य चलाया जा रहा है ताकि मलबे में दबे लोगों को सुरक्षित बाहर निकाला जा सके। इस घटना ने पूरे क्षेत्र में शोक की लहर पैदा कर दी है। स्थानीय अधिकारी प्रभावितों को हर संभव मदद पहुंचाने और नुकसान के आकलन में जुटे हैं। इस तरह की घटनाओं से यह स्पष्ट होता है कि चीन का यह इलाका भूकंप के लिहाज से कितना संवेदनशील है। बचाव अभियान की सफलता अभी भी मलबे को हटाने की गति और प्रभावितों तक पहुंचने वाली मेडिकल सहायता पर निर्भर करती है, जिसके लिए स्थानीय प्रशासन दिन-रात काम कर रहा है।",
-            "published": "2026-12-14T11:47:36+05:30"
-          },
-          {
-            "title": "अभिषेक बनर्जी मामले में CJI बोले- जल्द सुनवाई जरूरी नहीं:सबको Z+ सिक्योरिटी कैसे देंगे; दो दिन पहले काफिले पर ईंट-पत्थरों से हमला हुआ था",
-            "link": "https://www.bhaskar.com/g/national/news/supreme-court-abhi-banerjee-attack-case-cji-security-plea-139981869.html",
-            "source": "Dainik Bhaskar",
-            "summary": "तृणमूल कांग्रेस के वरिष्ठ नेता और सांसद अभिषेक बनर्जी ने हाल ही में अपने काफिले पर हुए ईंट-पत्थरों के हमले के बाद अपनी सुरक्षा को लेकर सुप्रीम कोर्ट का दरवाजा खटखटाया है। उन्होंने अपनी याचिका में शीर्ष अदालत से अंतरिम सुरक्षा की मांग की थी और मामले की तत्काल सुनवाई का आग्रह किया था। हालांकि, भारत के मुख्य न्यायाधीश (CJI) ने इस मामले में तुरंत हस्तक्षेप करने से इनकार कर दिया है। CJI ने तल्ख टिप्पणी करते हुए सवाल किया कि यदि हर व्यक्ति को Z+ सुरक्षा दी जाने लगी, तो व्यवस्था कैसे चलेगी और यह व्यावहारिक रूप से कैसे संभव होगा। कोर्ट ने अभिषेक बनर्जी के वकील से यह भी पूछा कि वे पहले कलकत्ता हाईकोर्ट का रुख क्यों नहीं कर रहे हैं। CJI की इस टिप्पणी ने देश में वीआईपी सुरक्षा की संस्कृति और अदालत के हस्तक्षेप की सीमाओं पर एक नई बहस छेड़ दी है। अभिषेक बनर्जी के काफिले पर हुआ हमला राजनीतिक अस्थिरता और सुरक्षा व्यवस्था पर गंभीर सवाल खड़े करता है, लेकिन फिलहाल सुप्रीम कोर्ट ने इस मामले को लेकर कोई जल्दबाजी न दिखाने का रुख अपनाया है।",
-            "published": "2026-12-14T06:01:37+00:00"
           }
         ],
         "Entertainment": [
@@ -1072,6 +1072,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "విమానాల రద్దు, రీఫండ్ పై మంత్రి రామ్మోహన్ కీలక ప్రకటన..!!",
+            "link": "https://telugu.oneindia.com/news/india/minister-ram-mohan-says-microsoft-azure-issue-affected-51000-air-passengers-here-the-details-519167.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-14T13:41:54+05:30"
+          },
+          {
             "title": "SS Rajamouli: ఇంట్లో నన్ను నంది అని పిలుస్తారు: రాజమౌళి - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbGtlYkViTUdrZVFTNXFZU1E1TXFnQU9qNTBJWXNseDBWTlZfd3B1SFR6akZURzZtNUVjS2RlX2F4V1hqcWVuSXFNR0R1aWg4OFJsZldIVTVfYVIzUUQ5TzJEMzllSUZZZVNhVHJnZHN1Nm1OTEg1d00tT2Q4RTdMWjZpbGFnaFZWV0RJRFJxblh2d3VZbGdGRjFCOHpUYjZMR1FJWUJVOWNGRDM2dkpj0gGvAUFVX3lxTE1sa2ViRWJNR2tlUVM1cVlTUTVNcWdBT2o1MElZc2x4MFZOVl93cHVIVHpqRlRHNm01RWNLZGVfYXhXWGpxZW5JcU1HRHVpaDg4UmxmV0hVNV9hUjNRRDlPMkQzOWVJRlllU2FUcmdkc3U2bU5MSDV3TS1PZDhFN0xaNmlsYWdoVlZXRElEUnFuWHZ3dVlsZ0ZGMUI4elRiNkxHUUlZQlU5Y0ZEMzZ2SmM?oc=5",
             "source": "Eenadu",
@@ -1114,6 +1121,13 @@
             "published": "2026-12-14T12:52:59+05:30"
           },
           {
+            "title": "Lalit Modi - IPL: ఐపీఎల్‌ కంటే ఎవరూ గొప్ప కాదు.. లలిత్ మోదీ కీలక సూచనలివే - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVzZHaFpOU0xsMGtfcWpCRjNVSzRFbkNEeDU3aTBmbmtTaURWSHJxTi1JQXR3M1dnbjBfWjFmWmxsRFlHZlpSVW1udmt3bl96QzhKRmJTY0wtLUdRb2JwWGo4aTJhdHBzUWVqbEZ0YlZpMU9FYU1FSUtfVnNyTXd2NG8yYWZEdmI1dm5mYUhxMnJNZ01HdUFTVFlCRHVvb2ZaTllwQkhkcWVfXzZGWlY5NDJJMNIBswFBVV95cUxPVzZHaFpOU0xsMGtfcWpCRjNVSzRFbkNEeDU3aTBmbmtTaURWSHJxTi1JQXR3M1dnbjBfWjFmWmxsRFlHZlpSVW1udmt3bl96QzhKRmJTY0wtLUdRb2JwWGo4aTJhdHBzUWVqbEZ0YlZpMU9FYU1FSUtfVnNyTXd2NG8yYWZEdmI1dm5mYUhxMnJNZ01HdUFTVFlCRHVvb2ZaTllwQkhkcWVfXzZGWlY5NDJJMA?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-14T06:39:20+00:00"
+          },
+          {
             "title": "మైక్రోసాఫ్ట్ సాంకేతిక సమస్యతో వందలాది ఇండిగో విమానాల రద్దు.. ఎయిర్‌లైన్స్ ఏం చెప్పింది?",
             "link": "https://www.bbc.com/telugu/articles/cq8j4drrdjv4o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Telugu",
@@ -1140,20 +1154,6 @@
             "source": "Oneindia Telugu",
             "summary": "తెలంగాణ ఉప ముఖ్యమంత్రి భట్టి విక్రమార్క ప్రతిపక్ష భారాస నేతలపై తీవ్రస్థాయిలో విమర్శలు గుప్పించారు. ఖమ్మంలో నిర్వహించిన వనభోజనం కార్యక్రమంలో ఆయన మాట్లాడుతూ, మాజీ ముఖ్యమంత్రి కేసీఆర్ ఫాంహౌస్‌కే పరిమితం కావడంపై సెటైర్లు వేశారు. కేసీఆర్ ఇంకా ఫాంహౌస్‌లోనే ఉండగా, భారాస నేతలు మాత్రం తిరిగి తామే అధికారంలోకి వస్తామని అనవసరపు గొప్పలు చెప్పుకుంటున్నారని ఆయన ఎద్దేవా చేశారు. ముఖ్యమంత్రి రేవంత్ రెడ్డి నాయకత్వంలో కాంగ్రెస్ ప్రభుత్వం సుస్థిరంగా ఉందని, ప్రజల సంక్షేమం కోసం అహర్నిశలు కృషి చేస్తోందని ఆయన స్పష్టం చేశారు. ఈ కార్యక్రమంలో మంత్రులు తుమ్మల నాగేశ్వరరావు, పొంగులేటి శ్రీనివాసరెడ్డి కూడా పాల్గొన్నారు. రాష్ట్రంలో అధికార మార్పిడి జరిగిన తర్వాత కాంగ్రెస్ ప్రభుత్వం చేపడుతున్న అభివృద్ధి పనులను చూసి ఓర్వలేకనే ప్రతిపక్షాలు తప్పుడు ప్రచారాలు చేస్తున్నాయని ఆయన మండిపడ్డారు. ప్రజలందరూ వాస్తవాలను గమనిస్తున్నారని, భారాస మళ్ళీ అధికారంలోకి రావడం అసాధ్యమని ఆయన జోస్యం చెప్పారు. ప్రభుత్వానికి వ్యతిరేకంగా సాగుతున్న అసత్య ప్రచారాలను తిప్పికొట్టాలని ఆయన పార్టీ శ్రేణులకు పిలుపునిచ్చారు.",
             "published": "2026-12-14T11:43:50+05:30"
-          },
-          {
-            "title": "AP News: LIVE: విజయవాడలో నంది అవార్డుల ప్రదానోత్సవం - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNFlySHJYODA1a0NDVngyU0FLMkRqYmhKYUlYam91dUV2Ykc1emNYS2trXzNRQ2VVRUZfUTMtTFBhTFhJN0pubENyUzF5dFpocloxQXBRSHF3Tm1BTDdacWd2czl0SGpxNXVhVjNTS0phbzJYSTIwamN3RXllSU5pdWxKdVRVTkZ5cVM0QUlMUUXSAZABQVVfeXFMTTRZckhyWDgwNWtDQ1Z4MlNBSzJEamJoSmFJWGpvdXVFdmJHNXpjWEtra18zUUNlVUVGX1EzLUxQYUxYSTdKbmxDclMxeXRaaHJaMUFwUUhxd05tQUw3WnFndnM5dEhqcTV1YVYzU0tKYW8yWEkyMGpjd0V5ZUlOaXVsSnVUVU5GeXFTNEFJTFFF?oc=5",
-            "source": "Eenadu",
-            "summary": "ఆంధ్రప్రదేశ్ చలనచిత్ర పరిశ్రమలో అత్యంత ప్రతిష్టాత్మకమైన నంది అవార్డుల ప్రదానోత్సవ కార్యక్రమం విజయవాడలో ఘనంగా జరుగుతోంది. తెలుగు చలనచిత్ర రంగంలో అత్యుత్తమ ప్రతిభ కనబరిచిన నటీనటులు, సాంకేతిక నిపుణులను గౌరవించేందుకు ప్రభుత్వం ఈ వేడుకను నిర్వహిస్తోంది. ఈ కార్యక్రమాన్ని ఈనాడు ప్రత్యక్ష ప్రసారం ద్వారా ప్రేక్షకులకు అందిస్తోంది. విజయవాడలోని వేదిక వద్ద సినీ ప్రముఖులు, రాజకీయ నాయకులు మరియు అభిమానులు భారీగా తరలివచ్చారు. గత కొంతకాలంగా సినీ పరిశ్రమలో ఎంతో ఆసక్తిగా ఎదురుచూస్తున్న ఈ అవార్డుల ప్రక్రియ ఇప్పుడు విజయవాడ వేదికగా సాగుతోంది. ఉత్తమ నటులు, దర్శకులు మరియు వివిధ విభాగాలలో విజేతలుగా నిలిచిన వారికి అవార్డులను అందజేస్తున్నారు. రాష్ట్ర ప్రభుత్వం సినీ రంగాన్ని ప్రోత్సహించడంలో భాగంగా ఈ వేడుకను ప్రతిష్టాత్మకంగా చేపట్టింది. సినీ ప్రేమికులు తమ అభిమాన తారలను దగ్గరగా చూసేందుకు, అవార్డులను అందుకుంటున్న క్షణాలను వీక్షించేందుకు ఈ ప్రత్యక్ష ప్రసారం ఒక గొప్ప అవకాశం కల్పిస్తోంది. మొత్తంగా విజయవాడ నగరం ఇప్పుడు సినీ తారల మెరుపులతో మరియు సందడితో కళకళలాడుతోంది.",
-            "published": "2026-12-14T06:13:22+00:00"
-          },
-          {
-            "title": "భారత్ పొరుగు దేశాల్లో భూకంపాలు: ఇప్పటికే 61 మంది మృత్యువాత",
-            "link": "https://telugu.oneindia.com/news/international/earthquake-4-0-on-the-richter-scale-jolts-afghanistan-after-5-8-magnitude-killed-61-in-chinas-gansu-519145.html",
-            "source": "Oneindia Telugu",
-            "summary": "భారతదేశ పొరుగు దేశాలైన చైనా మరియు ఆఫ్ఘనిస్థాన్‌లో సంభవించిన వరుస భూకంపాలు తీవ్ర విషాదాన్ని నింపాయి. చైనాలోని గన్సు ప్రావిన్స్‌లో సంభవించిన 5.8 తీవ్రత గల భూకంపం కారణంగా దాదాపు 61 మంది ప్రాణాలు కోల్పోయారు. ఈ ప్రకృతి వైపరీత్యం వల్ల అనేక ఇళ్లు నేలమట్టం కావడంతో పాటు మౌలిక సదుపాయాలు దెబ్బతిన్నాయి. ప్రస్తుతం మృతుల సంఖ్య మరింత పెరిగే అవకాశం ఉందని అధికారులు ఆందోళన వ్యక్తం చేస్తున్నారు. సహాయక చర్యలు ఇంకా కొనసాగుతుండటంతో శిథిలాల కింద చిక్కుకున్న వారి కోసం గాలింపు తీవ్రంగా జరుగుతోంది. అదే సమయంలో, ఆఫ్ఘనిస్థాన్‌లో కూడా రిక్టర్ స్కేలుపై 4.0 తీవ్రతతో భూకంపం సంభవించింది. వరుసగా సంభవిస్తున్న ఈ భూకంపాలు ఆయా ప్రాంతాల ప్రజలను తీవ్ర భయాందోళనలకు గురిచేస్తున్నాయి. చైనాలోని గన్సు మరియు నింగ్జియా హుయ్ స్వయంప్రతిపత్తి ప్రాంతాల్లో పరిస్థితులు ఆందోళనకరంగా ఉన్నాయి. ప్రకృతి వైపరీత్యాల సమయాల్లో వేగంగా స్పందించి, ప్రాణనష్టాన్ని తగ్గించేందుకు అంతర్జాతీయ స్థాయిలో కూడా చర్చలు జరుగుతున్నాయి. మృతుల కుటుంబాలకు సానుభూతి తెలియజేయడంతో పాటు, క్షతగాత్రులకు మెరుగైన వైద్యం అందించే ప్రయత్నాలు ముమ్మరంగా సాగుతున్నాయి.",
-            "published": "2026-12-14T11:38:26+05:30"
           }
         ],
         "Entertainment": [
@@ -1249,6 +1249,20 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "ನಿತ್ಯ ಜೀವ ಕೈಯಲ್ಲಿ ಹಿಡಿದು ವಿದ್ಯಾರ್ಥಿಗಳ ಬಸ್ ಸಂಚಾರ! ಉತ್ತರ ಕರ್ನಾಟಕದ ಸಾರಿಗೆ ಅವ್ಯವಸ್ಥೆ ವಿಡಿಯೋ ವೈರಲ್; ಆಕ್ರೋಶ",
+            "link": "https://kannada.oneindia.com/news/karnataka/students-hanging-from-nwkrtc-bus-crowded-in-gadag-viral-video-sparks-outrage-over-north-karnataka-t-477587.html",
+            "source": "Oneindia Kannada",
+            "summary": "ಉತ್ತರ ಕರ್ನಾಟಕದಲ್ಲಿ ಸಾರಿಗೆ ವ್ಯವಸ್ಥೆ ಎಷ್ಟು ಹದಗೆಟ್ಟಿದೆ ಎಂಬುದಕ್ಕೆ ಇತ್ತೀಚೆಗೆ ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ವೈರಲ್ ಆಗಿರುವ ವಿಡಿಯೋ ಸಾಕ್ಷಿಯಾಗಿದೆ. ಉತ್ತರ ಕರ್ನಾಟಕ ರಸ್ತೆ ಸಾರಿಗೆ ಸಂಸ್ಥೆಯ (NWKRTC) ಬಸ್ ಒಂದರ ಹೊರಭಾಗದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳು ಪ್ರಾಣವನ್ನು ಪಣಕ್ಕಿಟ್ಟು ನೇತಾಡಿಕೊಂಡು ಪ್ರಯಾಣಿಸುತ್ತಿರುವ ದೃಶ್ಯ ಆತಂಕಕಾರಿ ಮತ್ತು ಭಯಾನಕವಾಗಿದೆ. ವಾಹನ ಸಂಖ್ಯೆ KA 63 F0245 ಹೊಂದಿರುವ ಬಸ್ಸಿನಲ್ಲಿ ಈ ಅವ್ಯವಸ್ಥೆ ನಡೆದಿದ್ದು, ಬಸ್ ತುಂಬಿ ತುಳುಕುತ್ತಿದ್ದರೂ ಸಾರಿಗೆ ಸಿಬ್ಬಂದಿ ಅಥವಾ ಆಡಳಿತ ಮಂಡಳಿ ಸೂಕ್ತ ಕ್ರಮ ಕೈಗೊಳ್ಳದಿರುವುದು ಸಾರ್ವಜನಿಕ ಆಕ್ರೋಶಕ್ಕೆ ಕಾರಣವಾಗಿದೆ. ಪ್ರತಿದಿನ ಶಾಲೆ ಮತ್ತು ಕಾಲೇಜಿಗೆ ತೆರಳುವ ವಿದ್ಯಾರ್ಥಿಗಳು ತಮ್ಮ ಜೀವವನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದುಕೊಂಡು ಸಂಚರಿಸಬೇಕಾದ ಅನಿವಾರ್ಯತೆ ಇದೆ. ಈ ವಿಡಿಯೋ ವೈರಲ್ ಆದ ನಂತರ ಸಾರಿಗೆ ಇಲಾಖೆಯ ನಿರ್ಲಕ್ಷ್ಯದ ಬಗ್ಗೆ ವ್ಯಾಪಕ ಟೀಕೆಗಳು ವ್ಯಕ್ತವಾಗುತ್ತಿವೆ. ಬಸ್ಸುಗಳ ಕೊರತೆ ಮತ್ತು ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಬಸ್ಸುಗಳು ಬಾರದಿರುವುದು ಈ ರೀತಿಯ ದುರಂತಗಳಿಗೆ ದಾರಿ ಮಾಡಿಕೊಡುತ್ತಿದೆ. ವಿದ್ಯಾರ್ಥಿಗಳ ಜೀವದೊಂದಿಗೆ ಚೆಲ್ಲಾಟವಾಡುತ್ತಿರುವ ಸಾರಿಗೆ ಅಧಿಕಾರಿಗಳ ವಿರುದ್ಧ ಕಠಿಣ ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕೆಂದು ಸ್ಥಳೀಯರು ಮತ್ತು ಪೋಷಕರು ಒತ್ತಾಯಿಸಿದ್ದಾರೆ. ಇಂತಹ ಘಟನೆಗಳು ಮರುಕಳಿಸದಂತೆ ತಡೆಯಲು ಕೂಡಲೇ ಹೆಚ್ಚುವರಿ ಬಸ್ಸುಗಳನ್ನು ಬಿಡಬೇಕು ಮತ್ತು ಸಾರಿಗೆ ವ್ಯವಸ್ಥೆಯನ್ನು ಸುಧಾರಿಸಬೇಕು ಎಂಬುದು ಸಾರ್ವಜನಿಕರ ಆಗ್ರಹವಾಗಿದೆ.",
+            "published": "2026-12-14T13:49:51+05:30"
+          },
+          {
+            "title": "ಕರ್ನಾಟಕದಲ್ಲಿ ನೀರಿನ ಬಿಕ್ಕಟ್ಟು! 3 ಜಿಲ್ಲೆಗಳಿಗೆ ಮಹಾರಾ‍‍‍ಷ್ಟ್ರದ ನೀರು ಕೇಳಿದ ಸಿಎಂ ಡಿಕೆ ಶಿವಕುಮಾರ್ ಪತ್ರ",
+            "link": "https://kannada.oneindia.com/news/karnataka/dk-shivakumar-writes-letters-to-devendra-fadnavis-seeking-8-tmc-water-for-north-karnataka-drought-477581.html",
+            "source": "Oneindia Kannada",
+            "summary": "ಉತ್ತರ ಕರ್ನಾಟಕದ ಭಾಗದಲ್ಲಿ ತೀವ್ರ ಬರಗಾಲದ ಪರಿಸ್ಥಿತಿ ಉಂಟಾಗಿದ್ದು, ಕುಡಿಯುವ ನೀರಿನ ಸಮಸ್ಯೆ ದಿನದಿಂದ ದಿನಕ್ಕೆ ಉಲ್ಬಣಗೊಳ್ಳುತ್ತಿದೆ. ಈ ಗಂಭೀರ ಪರಿಸ್ಥಿತಿಯನ್ನು ಮನಗಂಡಿರುವ ಉಪಮುಖ್ಯಮಂತ್ರಿ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಅವರು, ನೆರೆಯ ಮಹಾರಾಷ್ಟ್ರ ಸರ್ಕಾರಕ್ಕೆ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ. ರಾಜ್ಯದ ಮೂರು ಜಿಲ್ಲೆಗಳಿಗೆ ತುರ್ತಾಗಿ ಅಗತ್ಯವಿರುವ ಕುಡಿಯುವ ನೀರನ್ನು ಬಿಡುಗಡೆ ಮಾಡಬೇಕೆಂದು ಅವರು ಮಹಾರಾಷ್ಟ್ರದ ಮುಖ್ಯಮಂತ್ರಿ ದೇವೀಂದ್ರ ಫಡ್ನವೀಸ್ ಅವರಿಗೆ ಮನವಿ ಮಾಡಿದ್ದಾರೆ. ಸುಮಾರು 8 ಟಿಎಂಸಿ ನೀರನ್ನು ಬಿಡುಗಡೆ ಮಾಡುವಂತೆ ಕೋರಲಾಗಿದ್ದು, ಇದು ಉತ್ತರದ ಜಿಲ್ಲೆಗಳ ಜನ-ಜಾನುವಾರುಗಳ ದಾಹ ತಣಿಸಲು ಅತ್ಯಗತ್ಯವಾಗಿದೆ ಎಂದು ಪತ್ರದಲ್ಲಿ ತಿಳಿಸಲಾಗಿದೆ. ರಾಜ್ಯದ ಹಲವು ಭಾಗಗಳಲ್ಲಿ ಜಲಾಶಯಗಳು ಬರಿದಾಗುತ್ತಿದ್ದು, ನೀರಿನ ಕೊರತೆಯು ಕೃಷಿ ಮತ್ತು ಕುಡಿಯುವ ನೀರಿನ ಸರಬರಾಜಿನ ಮೇಲೆ ಗಂಭೀರ ಪರಿಣಾಮ ಬೀರಿದೆ. ರಾಜ್ಯ ಗಡಿಭಾಗದಲ್ಲಿರುವ ಹಂಚಿಕೆಯ ನೀರಿನ ವಿಚಾರದಲ್ಲಿ ರಾಜಕೀಯ ಭಿನ್ನಾಭಿಪ್ರಾಯಗಳಿದ್ದರೂ, ಮಾನವೀಯ ನೆಲೆಯಲ್ಲಿ ನೀರು ಬಿಡುಗಡೆ ಮಾಡಬೇಕೆಂದು ಸರ್ಕಾರ ಒತ್ತಾಯಿಸಿದೆ. ಮಹಾರಾಷ್ಟ್ರದೊಂದಿಗೆ ಸೌಹಾರ್ದಯುತ ಮಾತುಕತೆ ನಡೆಸಿ ನೀರನ್ನು ಪಡೆಯುವ ಪ್ರಯತ್ನ ಇದಾಗಿದೆ. ಈ ನೀರಿನ ಬಿಕ್ಕಟ್ಟು ಪರಿಹಾರವಾಗದಿದ್ದರೆ ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ಕೃಷಿ ಚಟುವಟಿಕೆಗಳು ಸಂಪೂರ್ಣ ಸ್ಥಗಿತಗೊಳ್ಳುವ ಭೀತಿ ಇದೆ. ರಾಜ್ಯ ಸರ್ಕಾರದ ಈ ಮನವಿಗೆ ಮಹಾರಾಷ್ಟ್ರ ಸರ್ಕಾರ ಹೇಗೆ ಸ್ಪಂದಿಸುತ್ತದೆ ಎಂಬುದು ಸದ್ಯದ ಕುತೂಹಲವಾಗಿದೆ.",
+            "published": "2026-12-14T13:41:52+05:30"
+          },
+          {
             "title": "ಕೇಂದ್ರ ಸರ್ಕಾರದ ವಿರುದ್ಧ ಪ್ರತಿಭಟನೆ, ಕಾನೂನು ಸಮರ ಮಾಡುವ ಮುನ್ಸೂಚನೆ ಕೊಟ್ಟ ಕರ್ನಾಟಕ ಸರ್ಕಾರ, ಡಿಸಿಎಂ ಹೇಳಿದ್ದೇನು ?",
             "link": "https://kannada.oneindia.com/news/karnataka/karnataka-drought-relief-rs-2-200-crore-aid-to-47-lakh-farmers-state-mulls-legal-action-against-c-477591.html",
             "source": "Oneindia Kannada",
@@ -1256,25 +1270,11 @@
             "published": "2026-12-14T13:11:38+05:30"
           },
           {
-            "title": "ನಿತ್ಯ ಜೀವ ಕೈಯಲ್ಲಿ ಹಿಡಿದು ವಿದ್ಯಾರ್ಥಿಗಳ ಬಸ್ ಸಂಚಾರ! ಉತ್ತರ ಕರ್ನಾಟಕದ ಸಾರಿಗೆ ಅವ್ಯವಸ್ಥೆ ವಿಡಿಯೋ ವೈರಲ್; ಆಕ್ರೋಶ",
-            "link": "https://kannada.oneindia.com/news/karnataka/students-hanging-from-nwkrtc-bus-crowded-in-gadag-viral-video-sparks-outrage-over-north-karnataka-t-477587.html",
-            "source": "Oneindia Kannada",
-            "summary": "ಉತ್ತರ ಕರ್ನಾಟಕದಲ್ಲಿ ಸಾರಿಗೆ ವ್ಯವಸ್ಥೆ ಎಷ್ಟು ಹದಗೆಟ್ಟಿದೆ ಎಂಬುದಕ್ಕೆ ಇತ್ತೀಚೆಗೆ ಸಾಮಾಜಿಕ ಜಾಲತಾಣಗಳಲ್ಲಿ ವೈರಲ್ ಆಗಿರುವ ವಿಡಿಯೋ ಸಾಕ್ಷಿಯಾಗಿದೆ. ಉತ್ತರ ಕರ್ನಾಟಕ ರಸ್ತೆ ಸಾರಿಗೆ ಸಂಸ್ಥೆಯ (NWKRTC) ಬಸ್ ಒಂದರ ಹೊರಭಾಗದಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿಗಳು ಪ್ರಾಣವನ್ನು ಪಣಕ್ಕಿಟ್ಟು ನೇತಾಡಿಕೊಂಡು ಪ್ರಯಾಣಿಸುತ್ತಿರುವ ದೃಶ್ಯ ಆತಂಕಕಾರಿ ಮತ್ತು ಭಯಾನಕವಾಗಿದೆ. ವಾಹನ ಸಂಖ್ಯೆ KA 63 F0245 ಹೊಂದಿರುವ ಬಸ್ಸಿನಲ್ಲಿ ಈ ಅವ್ಯವಸ್ಥೆ ನಡೆದಿದ್ದು, ಬಸ್ ತುಂಬಿ ತುಳುಕುತ್ತಿದ್ದರೂ ಸಾರಿಗೆ ಸಿಬ್ಬಂದಿ ಅಥವಾ ಆಡಳಿತ ಮಂಡಳಿ ಸೂಕ್ತ ಕ್ರಮ ಕೈಗೊಳ್ಳದಿರುವುದು ಸಾರ್ವಜನಿಕ ಆಕ್ರೋಶಕ್ಕೆ ಕಾರಣವಾಗಿದೆ. ಪ್ರತಿದಿನ ಶಾಲೆ ಮತ್ತು ಕಾಲೇಜಿಗೆ ತೆರಳುವ ವಿದ್ಯಾರ್ಥಿಗಳು ತಮ್ಮ ಜೀವವನ್ನು ಕೈಯಲ್ಲಿ ಹಿಡಿದುಕೊಂಡು ಸಂಚರಿಸಬೇಕಾದ ಅನಿವಾರ್ಯತೆ ಇದೆ. ಈ ವಿಡಿಯೋ ವೈರಲ್ ಆದ ನಂತರ ಸಾರಿಗೆ ಇಲಾಖೆಯ ನಿರ್ಲಕ್ಷ್ಯದ ಬಗ್ಗೆ ವ್ಯಾಪಕ ಟೀಕೆಗಳು ವ್ಯಕ್ತವಾಗುತ್ತಿವೆ. ಬಸ್ಸುಗಳ ಕೊರತೆ ಮತ್ತು ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಬಸ್ಸುಗಳು ಬಾರದಿರುವುದು ಈ ರೀತಿಯ ದುರಂತಗಳಿಗೆ ದಾರಿ ಮಾಡಿಕೊಡುತ್ತಿದೆ. ವಿದ್ಯಾರ್ಥಿಗಳ ಜೀವದೊಂದಿಗೆ ಚೆಲ್ಲಾಟವಾಡುತ್ತಿರುವ ಸಾರಿಗೆ ಅಧಿಕಾರಿಗಳ ವಿರುದ್ಧ ಕಠಿಣ ಕ್ರಮ ಕೈಗೊಳ್ಳಬೇಕೆಂದು ಸ್ಥಳೀಯರು ಮತ್ತು ಪೋಷಕರು ಒತ್ತಾಯಿಸಿದ್ದಾರೆ. ಇಂತಹ ಘಟನೆಗಳು ಮರುಕಳಿಸದಂತೆ ತಡೆಯಲು ಕೂಡಲೇ ಹೆಚ್ಚುವರಿ ಬಸ್ಸುಗಳನ್ನು ಬಿಡಬೇಕು ಮತ್ತು ಸಾರಿಗೆ ವ್ಯವಸ್ಥೆಯನ್ನು ಸುಧಾರಿಸಬೇಕು ಎಂಬುದು ಸಾರ್ವಜನಿಕರ ಆಗ್ರಹವಾಗಿದೆ.",
-            "published": "2026-12-14T13:08:20+05:30"
-          },
-          {
             "title": "Karnataka Bike Taxi Policy: 15 ದಿನಗಳಲ್ಲಿ ಹೊಸ ನೀತಿ ಜಾರಿ ಸಾಧ್ಯತೆ; ವಾರ್ಷಿಕ 464 ಕೋಟಿ ರೂ. ಆದಾಯ ನಿರೀಕ್ಷೆ!",
             "link": "https://kannada.oneindia.com/news/karnataka/karnataka-bike-taxi-policy-new-rules-expected-15-days-flexi-licences-could-generate-rs-464-crore-477583.html",
             "source": "Oneindia Kannada",
             "summary": "ಕರ್ನಾಟಕ ಸರ್ಕಾರವು ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳ ನಿಯಂತ್ರಣ ಮತ್ತು ನಿರ್ವಹಣೆಗೆ ಸಂಬಂಧಿಸಿದಂತೆ ಮಹತ್ವದ ನಿರ್ಧಾರ ಕೈಗೊಂಡಿದೆ. ಮುಂದಿನ 15 ದಿನಗಳಲ್ಲಿ ಹೊಸ ಬೈಕ್ ಟ್ಯಾಕ್ಸಿ ನೀತಿಯನ್ನು ಜಾರಿಗೆ ತರಲು ಸಾರಿಗೆ ಇಲಾಖೆ ಸಜ್ಜಾಗಿದೆ. ಈ ಹೊಸ ನಿಯಮಾವಳಿಗಳ ಪ್ರಕಾರ, ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳಿಗೆ ಫ್ಲೆಕ್ಸಿ ಲೈಸೆನ್ಸ್ ನೀಡುವ ವ್ಯವಸ್ಥೆಯನ್ನು ಜಾರಿಗೆ ತರಲಾಗುವುದು. ಈ ಮೂಲಕ ರಾಜ್ಯ ಸರ್ಕಾರವು ವಾರ್ಷಿಕ ಸುಮಾರು 464 ಕೋಟಿ ರೂಪಾಯಿಗಳ ಆದಾಯವನ್ನು ನಿರೀಕ್ಷಿಸುತ್ತಿದೆ. ಇದು ರಾಜ್ಯದ ಬೊಕ್ಕಸಕ್ಕೆ ಆರ್ಥಿಕವಾಗಿ ಬಲ ತುಂಬುವುದಲ್ಲದೆ, ಬೈಕ್ ಟ್ಯಾಕ್ಸಿ ಸೇವೆಗಳನ್ನು ಕಾನೂನುಬದ್ಧಗೊಳಿಸಿ, ನಿಯಮಿತವಾಗಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಹೆಚ್ಚುತ್ತಿರುವ ಸಂಚಾರ ದಟ್ಟಣೆ ಮತ್ತು ಸಾರ್ವಜನಿಕ ಸಾರಿಗೆಯ ಕೊರತೆಯನ್ನು ನೀಗಿಸಲು ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳು ಪರಿಣಾಮಕಾರಿ ಸಾಧನವಾಗಿದ್ದು, ಈ ನೀತಿಯು ಚಾಲಕರು ಮತ್ತು ಪ್ರಯಾಣಿಕರಿಬ್ಬರಿಗೂ ಭದ್ರತೆಯನ್ನು ಒದಗಿಸುವ ಗುರಿಯನ್ನು ಹೊಂದಿದೆ. ಹೊಸ ನೀತಿಯ ಅಡಿಯಲ್ಲಿ ಲೈಸೆನ್ಸ್ ಪಡೆದ ವಾಹನಗಳು ಮಾತ್ರ ಸಂಚರಿಸಲು ಅವಕಾಶವಿರುತ್ತದೆ, ಇದರಿಂದಾಗಿ ಅನಧಿಕೃತ ಚಾಲನೆಯನ್ನು ತಡೆಯಬಹುದು. ಈ ಬೆಳವಣಿಗೆಯು ರಾಜ್ಯದಲ್ಲಿ ಉದ್ಯೋಗಾವಕಾಶಗಳನ್ನು ಸೃಷ್ಟಿಸುವುದರ ಜೊತೆಗೆ ನಗರ ಪ್ರಯಾಣಿಕರಿಗೆ ಅನುಕೂಲಕರವಾದ ಆಯ್ಕೆಯನ್ನು ನೀಡಲಿದೆ ಎಂದು ಸರ್ಕಾರ ನಂಬಿದೆ. ಒಟ್ಟಾರೆಯಾಗಿ, ಈ ಯೋಜನೆಯು ರಾಜ್ಯದ ಸಾರಿಗೆ ಕ್ಷೇತ್ರದಲ್ಲಿ ದೊಡ್ಡ ಬದಲಾವಣೆಯನ್ನು ತರುವ ಸಾಧ್ಯತೆ ಇದೆ.",
             "published": "2026-12-14T12:44:29+05:30"
-          },
-          {
-            "title": "ಕರ್ನಾಟಕದಲ್ಲಿ ನೀರಿನ ಬಿಕ್ಕಟ್ಟು! 3 ಜಿಲ್ಲೆಗಳಿಗೆ ಮಹಾರಾ‍‍‍ಷ್ಟ್ರದ ನೀರು ಕೇಳಿದ ಸಿಎಂ ಡಿಕೆ ಶಿವಕುಮಾರ್ ಪತ್ರ",
-            "link": "https://kannada.oneindia.com/news/karnataka/dk-shivakumar-writes-letters-to-devendra-fadnavis-seeking-8-tmc-water-for-north-karnataka-drought-477581.html",
-            "source": "Oneindia Kannada",
-            "summary": "ಉತ್ತರ ಕರ್ನಾಟಕದ ಭಾಗದಲ್ಲಿ ತೀವ್ರ ಬರಗಾಲದ ಪರಿಸ್ಥಿತಿ ಉಂಟಾಗಿದ್ದು, ಕುಡಿಯುವ ನೀರಿನ ಸಮಸ್ಯೆ ದಿನದಿಂದ ದಿನಕ್ಕೆ ಉಲ್ಬಣಗೊಳ್ಳುತ್ತಿದೆ. ಈ ಗಂಭೀರ ಪರಿಸ್ಥಿತಿಯನ್ನು ಮನಗಂಡಿರುವ ಉಪಮುಖ್ಯಮಂತ್ರಿ ಡಿ.ಕೆ. ಶಿವಕುಮಾರ್ ಅವರು, ನೆರೆಯ ಮಹಾರಾಷ್ಟ್ರ ಸರ್ಕಾರಕ್ಕೆ ಪತ್ರ ಬರೆದಿದ್ದಾರೆ. ರಾಜ್ಯದ ಮೂರು ಜಿಲ್ಲೆಗಳಿಗೆ ತುರ್ತಾಗಿ ಅಗತ್ಯವಿರುವ ಕುಡಿಯುವ ನೀರನ್ನು ಬಿಡುಗಡೆ ಮಾಡಬೇಕೆಂದು ಅವರು ಮಹಾರಾಷ್ಟ್ರದ ಮುಖ್ಯಮಂತ್ರಿ ದೇವೀಂದ್ರ ಫಡ್ನವೀಸ್ ಅವರಿಗೆ ಮನವಿ ಮಾಡಿದ್ದಾರೆ. ಸುಮಾರು 8 ಟಿಎಂಸಿ ನೀರನ್ನು ಬಿಡುಗಡೆ ಮಾಡುವಂತೆ ಕೋರಲಾಗಿದ್ದು, ಇದು ಉತ್ತರದ ಜಿಲ್ಲೆಗಳ ಜನ-ಜಾನುವಾರುಗಳ ದಾಹ ತಣಿಸಲು ಅತ್ಯಗತ್ಯವಾಗಿದೆ ಎಂದು ಪತ್ರದಲ್ಲಿ ತಿಳಿಸಲಾಗಿದೆ. ರಾಜ್ಯದ ಹಲವು ಭಾಗಗಳಲ್ಲಿ ಜಲಾಶಯಗಳು ಬರಿದಾಗುತ್ತಿದ್ದು, ನೀರಿನ ಕೊರತೆಯು ಕೃಷಿ ಮತ್ತು ಕುಡಿಯುವ ನೀರಿನ ಸರಬರಾಜಿನ ಮೇಲೆ ಗಂಭೀರ ಪರಿಣಾಮ ಬೀರಿದೆ. ರಾಜ್ಯ ಗಡಿಭಾಗದಲ್ಲಿರುವ ಹಂಚಿಕೆಯ ನೀರಿನ ವಿಚಾರದಲ್ಲಿ ರಾಜಕೀಯ ಭಿನ್ನಾಭಿಪ್ರಾಯಗಳಿದ್ದರೂ, ಮಾನವೀಯ ನೆಲೆಯಲ್ಲಿ ನೀರು ಬಿಡುಗಡೆ ಮಾಡಬೇಕೆಂದು ಸರ್ಕಾರ ಒತ್ತಾಯಿಸಿದೆ. ಮಹಾರಾಷ್ಟ್ರದೊಂದಿಗೆ ಸೌಹಾರ್ದಯುತ ಮಾತುಕತೆ ನಡೆಸಿ ನೀರನ್ನು ಪಡೆಯುವ ಪ್ರಯತ್ನ ಇದಾಗಿದೆ. ಈ ನೀರಿನ ಬಿಕ್ಕಟ್ಟು ಪರಿಹಾರವಾಗದಿದ್ದರೆ ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ಕೃಷಿ ಚಟುವಟಿಕೆಗಳು ಸಂಪೂರ್ಣ ಸ್ಥಗಿತಗೊಳ್ಳುವ ಭೀತಿ ಇದೆ. ರಾಜ್ಯ ಸರ್ಕಾರದ ಈ ಮನವಿಗೆ ಮಹಾರಾಷ್ಟ್ರ ಸರ್ಕಾರ ಹೇಗೆ ಸ್ಪಂದಿಸುತ್ತದೆ ಎಂಬುದು ಸದ್ಯದ ಕುತೂಹಲವಾಗಿದೆ.",
-            "published": "2026-12-14T12:36:29+05:30"
           },
           {
             "title": "ಕೆಪಿಎಸ್‌ಸಿ ಪರೀಕ್ಷಾ ಅಕ್ರಮಕ್ಕೆ ಬ್ರೇಕ್: 5 ಲೇಯರ್ ಪ್ಯಾಕಿಂಗ್, 10 ಜಿಲ್ಲೆಗಳಲ್ಲಿ ಓಎಂಆರ್ ಸ್ಕ್ಯಾನಿಂಗ್ ಸೆಂಟರ್‌",
@@ -1426,6 +1426,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "ইয়াখনি শোরবা থেকে হারিসা, দেশের কোন রাজ্যে কেমন স্যুপ বিখ্যাত, শীতের সন্ধ্যায় বানিয়ে ফেলতে পারেন - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOEdOeV8zNlpqY1hwYWd3c0JZVE5ESnI0Y0xkUHFJYjdFZWRXM0cyN3FZR0pqZ01PSENJVEhCc0s2ZUc3clJzMVBuc0ZlWW9LUWJRM0tKUDl3X3d0VVBhZHJ0QVVqMm1mQ3JiX1JtMXZDQURRdjBkb0JjNzNxeGh5UDlkZDR6RHI0aUgwNzltdUk4Zms3OTYzVFFXUy1laVJnd2JtTTU0SQ?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-14T08:05:06+00:00"
+          },
+          {
             "title": "চীনে ভূমিকম্পে অন্তত ৬১ জনের মৃত্যু, অনেক মানুষ আটকে থাকার আশঙ্কা",
             "link": "https://www.bbc.com/bengali/articles/ckdd1vr87eqdo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Bangla",
@@ -1476,9 +1483,9 @@
           },
           {
             "title": "চিহ্নিত বেআইনি নির্মাণ ভাঙার কাজ শুরু শহরে - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeVBPVDQ2bklxOVFzR1hISGEwSlhoaWpTWmxtVG9CajRmS21HZjJUVjZqUkpqQkpMX2tBTXRFQnplV0xmcDNTdDduSi1YR2gwSF9nczdnU0ZRR016eFVhY3hpR0ZEZlJuRmVtUHQ2Njl3NXdGS1pqZU5JaExGMktXMThHVnM4dkFsczJYX2NrQW13T0Q1c1J5UEZSWU1HdVE5N1lYVFBmR1ZOZGFnd3l0Y2ZsSHdJZEdyZi0yS1ZVd0F0a1hocE9ERdIByAFBVV95cUxNeVBPVDQ2bklxOVFzR1hISGEwSlhoaWpTWmxtVG9CajRmS21HZjJUVjZqUkpqQkpMX2tBTXRFQnplV0xmcDNTdDduSi1YR2gwSF9nczdnU0ZRR016eFVhY3hpR0ZEZlJuRmVtUHQ2Njl3NXdGS1pqZU5JaExGMktXMThHVnM4dkFsczJYX2NrQW13T0Q1c1J5UEZSWU1HdVE5N1lYVFBmR1ZOZGFnd3l0Y2ZsSHdJZEdyZi0yS1ZVd0F0a1hocE9ERQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQjFEMWhQb3MtWXZFQjZXbDBQbXFKR0JjSUt2VmU3RGVGY2R4M0tSNVdHZjdnVlFPTE5KeldpQ1hqYUE1TDJsdEVDbVl0Y3RTRl9LbFNsMlZGS0hUd3h4NzNtSFRPN2dQTUtDUURTdktpSl9iS3hBYnJmS0VXVFRoRThPbHlsazB1Zm53NF9DbFA0eXFIXzNMRnpKSG5feHJxM0pfQXRpLUtzUFY1dmtfY3BBU1FJM0s1TUh5Z1oxdGxGTFE?oc=5",
             "source": "Anandabazar Patrika",
-            "summary": "শহরে অবৈধ নির্মাণ রুখতে কড়া অবস্থান নিয়েছে প্রশাসন। আনন্দবাজার পত্রিকার সাম্প্রতিক প্রতিবেদন অনুযায়ী, চিহ্নিত বেআইনি নির্মাণগুলো ভাঙার কাজ পুরোদমে শুরু হয়েছে। অনেকদিন ধরেই শহরের বিভিন্ন প্রান্তে নিয়ম না মেনে বহুতল বা কাঠামো তৈরি করা হচ্ছিল, যা নিয়ে এলাকাবাসীদের মধ্যে ক্ষোভ ছিল। এই অবৈধ নির্মাণগুলি কেবল পরিবেশগত ও সুরক্ষাজনিত সমস্যাই তৈরি করছিল না, বরং শহরের পরিকল্পিত উন্নয়নের পথেও বড় বাধা হয়ে দাঁড়িয়েছিল। প্রশাসনের পক্ষ থেকে আগেই তালিকা প্রস্তুত করা হয়েছিল এবং সেই তালিকা অনুযায়ী এবার বুলডোজার নিয়ে অভিযান শুরু হয়েছে। এই উদ্যোগকে সাধারণ মানুষ স্বাগত জানিয়েছে, কারণ বেআইনি নির্মাণের ফলে জলনিকাশি বা যানজটের মতো সমস্যাগুলি বৃদ্ধি পাচ্ছিল। প্রশাসন জানিয়েছে, আইন মেনেই এই উচ্ছেদ অভিযান চালানো হচ্ছে এবং শহরের সৌন্দর্য ও শৃঙ্খলা ফিরিয়ে আনাই তাদের প্রধান লক্ষ্য। যেসব নির্মাণের অনুমোদন নেই বা যা নিয়ম ভেঙে তৈরি হয়েছে, সেগুলোর বিরুদ্ধে কোনো ছাড় দেওয়া হবে না বলেও জানানো হয়েছে। আগামী কয়েক দিন এই অভিযান আরও জোরদার করা হবে বলে প্রশাসনের পক্ষ থেকে ইঙ্গিত দেওয়া হয়েছে, যাতে অদূর ভবিষ্যতে আর কোনো বেআইনি নির্মাণের সাহস কেউ না দেখায়।",
+            "summary": "",
             "published": "2026-12-14T04:53:37+00:00"
           },
           {
@@ -1501,13 +1508,6 @@
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-14T04:39:22+00:00"
-          },
-          {
-            "title": "গেঞ্জির কারখানার আগুনে ‘মৃত্যু’ শ্রমিকের - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbHZvdE1pTEZPaHBtRWRFUjEwaXZHRDJ2Mkg0Y0JMZWJFRWd2aHJWNFplTy1menZPY2R0emQzV3hsMVhRS3o5YnI1WFJwM0stWkE5LTdHZ2JHMHdmS3lDSk1la3RqazN4eDRScDg3RjBPdTlkX0h3aTBaODlqNkthUnVlM0hZSHhWdG1LLVduRUdiSENfNms2dw?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-14T04:35:45+00:00"
           }
         ]
       }
