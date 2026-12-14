@@ -1,10 +1,24 @@
 {
-  "updated_at": "2026-12-14T20:01:21.090569+00:00",
+  "updated_at": "2026-12-14T20:31:19.396262+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
+          {
+            "title": "Colombia hit by fresh wave of violence, 19 killed as guerrillas retaliate against president",
+            "link": "https://timesofindia.indiatimes.com/world/us/colombia-hit-by-fresh-wave-of-violence-19-killed-as-guerrillas-retaliate-against-president/articleshow/136739590.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-15T01:38:53+05:30"
+          },
+          {
+            "title": "BBL previews: Stokes vs Warner to start Strikers, Thunder seasons",
+            "link": "https://www.cricinfo.com/ci/content/story/1566504.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "The former England captain has brought some star quality while another former England allrounder will coach Thunder",
+            "published": "2026-12-14T20:03:37+00:00"
+          },
           {
             "title": "Donald Trump confirms trade deal with India at G20 Summit",
             "link": "https://timesofindia.indiatimes.com/business/india-business/ahead-of-bilateral-meeting-with-pm-modi-donald-trump-says-he-will-be-signing-trade-deal-with-india-at-g20-summit/articleshow/136739745.cms",
@@ -13,7 +27,7 @@
             "published": "2026-12-15T01:24:37+05:30"
           },
           {
-            "title": "Am signing trade deal with India, Trump says during G20 Summit",
+            "title": "Trump announces trade deal with India ahead of bilateral meeting with PM Modi",
             "link": "https://www.hindustantimes.com/india-news/donald-trump-says-he-ll-sign-trade-deal-with-india-at-g20-101797277104189.html",
             "source": "Hindustan Times",
             "summary": "India and the US have been negotiating a trade agreement amid differences over tariffs, market access and other trade-related issues.",
@@ -88,23 +102,16 @@
             "source": "NDTV",
             "summary": "Putin has long suggested that Ukrainian President Volodymyr Zelenskiy lacks legitimacy because he has remained in power beyond the 2024 end of his mandate without conducting an election.",
             "published": "2026-12-15T00:50:01+05:30"
-          },
-          {
-            "title": "Why some people feel guilty spending on themselves even when they can afford it",
-            "link": "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-feel-guilty-about-spending-money-on-themselves-even-when-they-can-afford-it-may-have-grown-up-with-this-mindset/articleshow/136702038.cms",
-            "source": "Times of India",
-            "summary": "Adults who feel guilty buying things for themselves may be responding to childhood lessons about money. Parents’ spending habits, bill-related comments, and postponed purchases can shape later financial confidence and behavior. Researchers call these learned beliefs money scripts; vigilance may encourage saving while fueling anxiety. Linking self-worth to financial success can intensify conflict, so responsible…",
-            "published": "2026-12-15T00:50:00+05:30"
-          },
-          {
-            "title": "Essay competition for college students to be organised",
-            "link": "https://www.thehindu.com/news/cities/chennai/essay-competition-for-college-students-to-be-organised/article71814785.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2026-12-15T00:48:47+05:30"
           }
         ],
         "India": [
+          {
+            "title": "Colombia hit by fresh wave of violence, 19 killed as guerrillas retaliate against president",
+            "link": "https://timesofindia.indiatimes.com/world/us/colombia-hit-by-fresh-wave-of-violence-19-killed-as-guerrillas-retaliate-against-president/articleshow/136739590.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-15T01:38:53+05:30"
+          },
           {
             "title": "Donald Trump confirms trade deal with India at G20 Summit",
             "link": "https://timesofindia.indiatimes.com/business/india-business/ahead-of-bilateral-meeting-with-pm-modi-donald-trump-says-he-will-be-signing-trade-deal-with-india-at-g20-summit/articleshow/136739745.cms",
@@ -113,7 +120,7 @@
             "published": "2026-12-15T01:24:37+05:30"
           },
           {
-            "title": "Am signing trade deal with India, Trump says during G20 Summit",
+            "title": "Trump announces trade deal with India ahead of bilateral meeting with PM Modi",
             "link": "https://www.hindustantimes.com/india-news/donald-trump-says-he-ll-sign-trade-deal-with-india-at-g20-101797277104189.html",
             "source": "Hindustan Times",
             "summary": "India and the US have been negotiating a trade agreement amid differences over tariffs, market access and other trade-related issues.",
@@ -181,13 +188,6 @@
             "source": "The Hindu",
             "summary": "",
             "published": "2026-12-15T00:48:47+05:30"
-          },
-          {
-            "title": "Did you inquire Finance Minister Marie Wilson in connection with private schools fraud case? Madras High Court asks CCB",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/did-you-inquire-finance-minister-marie-wilson-in-connection-with-private-schools-fraud-case-madras-high-court-asks-ccb/article71814796.ece",
-            "source": "The Hindu",
-            "summary": "A special Division Bench of Justices Mummineni Sudheer Kumar and N. Ramesh pose the query during the hearing of a plea for ordering a CBI probe",
-            "published": "2026-12-15T00:48:27+05:30"
           }
         ],
         "World": [
@@ -364,6 +364,13 @@
         ],
         "Sports": [
           {
+            "title": "BBL previews: Stokes vs Warner to start Strikers, Thunder seasons",
+            "link": "https://www.cricinfo.com/ci/content/story/1566504.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "The former England captain has brought some star quality while another former England allrounder will coach Thunder",
+            "published": "2026-12-14T20:03:37+00:00"
+          },
+          {
             "title": "How Did The Edmonton Oilers Turn Mattias Ekholm’s 1,000th NHL Game Into A Special Celebration?",
             "link": "https://sports.ndtv.com/us/nhl/how-did-the-edmonton-oilers-turn-mattias-ekholm-s-1-000th-nhl-game-into-a-special-celebration-12464308#publisher=newsstand",
             "source": "NDTV Sports",
@@ -439,13 +446,6 @@
             "source": "NDTV Sports",
             "summary": "Bayley earned a shot at Liv Morgan's Women's World Championship on WWE Raw in Perth despite wrestling with a broken hand. Michael Cole revealed the injury, suffered at an NXT live event weeks earlier. WWE has not announced a date for the title match.",
             "published": "2026-12-14T22:57:02+05:30"
-          },
-          {
-            "title": "Harsha Bhogle's Post On Virat Kohli Century Has A Clear Message",
-            "link": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/harsha-bhogles-post-on-virat-kohli-century-has-a-clear-message-12460082#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Harsha Bhogle fired a clear message to Virat Kohli's critics after the batter scored 96-ball 136 in the first ODI against Sri Lanka.",
-            "published": "2026-12-14T22:46:31+05:30"
           }
         ],
         "Technology": [
@@ -634,7 +634,14 @@
             "published": "2026-12-15T12:19:09+05:30"
           },
           {
-            "title": "मोदी का कनाडा दौरा- थिंक टैंक ने गिनाईं 10 कमियां:इनमें खालिस्तान-निज्जर अनसुलझे मुद्दों का जिक्र; मुरली मनोहर जोशी ने इंडो-कनाडाई समुदाय की पोस्ट शेयर की",
+            "title": "जी-20 समिट LIVE: पीएम मोदी बोले - मौजूदा दशक दूसरे विश्व युद्ध के बाद मानवता के लिए सबसे चुनौतीपूर्ण समय",
+            "link": "https://www.amarujala.com/live/world/g20-leaders-summit-live-donald-trump-pm-modi-xi-jinping-mark-carney-and-other-world-leaders-in-miami-usa-2026-12-14",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-15T01:26:37+05:30"
+          },
+          {
+            "title": "मोदी का कनाडा दौरा- थिंक टैंक ने गिनाईं 10 कमियां:इनमें खालिस्तान-निज्जर जैसे मुद्दों का जिक्र; मुरली मनोहर जोशी ने इंडो-कनाडाई समुदाय की पोस्ट शेयर की",
             "link": "https://www.bhaskar.com/national/news/murali-manohar-joshi-pm-modi-canada-visit-khalistan-issues-update-139988316.html",
             "source": "Dainik Bhaskar",
             "summary": "",
@@ -702,13 +709,6 @@
             "source": "Oneindia Hindi",
             "summary": "",
             "published": "2026-12-14T21:31:07+05:30"
-          },
-          {
-            "title": "बिहारी दुल्हन ने क्यों काटी पति की जीभ? शादी के 18 दिन बाद गला घोंटने की कोशिश में गिरफ्तार",
-            "link": "https://hindi.oneindia.com/news/bihar/bihar-bride-arrested-for-cutting-husbands-tongue-attempting-to-strangle-know-reason-news-hindi-1704289.html",
-            "source": "Oneindia Hindi",
-            "summary": "",
-            "published": "2026-12-14T20:55:51+05:30"
           }
         ],
         "Entertainment": [
@@ -1072,6 +1072,76 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "ఉక్రెయిన్‌తో శాంతి ఒప్పందానికి సిద్ధం.. పుతిన్‌ సంచలన ప్రకటన",
+            "link": "https://www.sakshi.com/telugu-news/international/ready-peace-deal-ukraine-must-prove-leaderships-legitimacy-putin-2987645",
+            "source": "Sakshi",
+            "summary": "",
+            "published": "2026-12-14T20:30:00+00:00"
+          },
+          {
+            "title": "అర్జీల పరిష్కారంలో జాప్యం సరికాదు : కలెక్టర్‌",
+            "link": "https://www.sakshi.com/telugu-news/narayanpet/2988085",
+            "source": "Sakshi",
+            "summary": "",
+            "published": "2026-12-14T20:29:01+00:00"
+          },
+          {
+            "title": "పోలీసుల తీరుపై ఆవేదన.. యువకుడి ఆత్మహత్యాయత్నం?",
+            "link": "https://www.sakshi.com/telugu-news/narayanpet/2988084",
+            "source": "Sakshi",
+            "summary": "",
+            "published": "2026-12-14T20:29:01+00:00"
+          },
+          {
+            "title": "హోంగార్డుల సేవలు కీలకం : ఎస్పీ",
+            "link": "https://www.sakshi.com/telugu-news/narayanpet/2988083",
+            "source": "Sakshi",
+            "summary": "",
+            "published": "2026-12-14T20:29:01+00:00"
+          },
+          {
+            "title": "రోడ్డెక్కిన బీసీ గురుకుల విద్యార్థులు",
+            "link": "https://www.sakshi.com/telugu-news/narayanpet/2988082",
+            "source": "Sakshi",
+            "summary": "",
+            "published": "2026-12-14T20:29:01+00:00"
+          },
+          {
+            "title": "జాతీయ అనుభవం ఉన్న నందిని..",
+            "link": "https://www.sakshi.com/telugu-news/narayanpet/2988081",
+            "source": "Sakshi",
+            "summary": "",
+            "published": "2026-12-14T20:29:01+00:00"
+          },
+          {
+            "title": "ఏపీ మోడల్‌ స్కూల్‌ విద్యార్థికి బంగారు పతకం",
+            "link": "https://www.sakshi.com/telugu-news/bapatla/2988080",
+            "source": "Sakshi",
+            "summary": "",
+            "published": "2026-12-14T20:29:01+00:00"
+          },
+          {
+            "title": "రోడ్డు ప్రమాదంలో ఇద్దరికి తీవ్ర గాయాలు",
+            "link": "https://www.sakshi.com/telugu-news/bapatla/2988079",
+            "source": "Sakshi",
+            "summary": "",
+            "published": "2026-12-14T20:29:01+00:00"
+          },
+          {
+            "title": "లారీ ఢీ కొని.. వికలాంగుడి మృతి",
+            "link": "https://www.sakshi.com/telugu-news/bapatla/2988078",
+            "source": "Sakshi",
+            "summary": "",
+            "published": "2026-12-14T20:29:01+00:00"
+          },
+          {
+            "title": "అర్జీల పరిష్కారంలో నిర్లక్ష్యం వహిస్తే ఉపేక్షించబోం",
+            "link": "https://www.sakshi.com/telugu-news/bapatla/2988077",
+            "source": "Sakshi",
+            "summary": "",
+            "published": "2026-12-14T20:29:01+00:00"
+          },
+          {
             "title": "ముగ్గులకు ఆహ్వానం.. - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JRUJONDRYQllpRDNuaDVGVmc4Qnp2bkJrbEJ5cmNlMzRjdG5Ha2dyR2NFUzZsQmhTUWtCaDM2Y1RzZ2kyNTBrblFOZE5mVHFrRjl5ZzFSNGg4UmVic1MzcFd4ZUkxbkdOeDlaZ1ZwbEfSAXBBVV95cUxPSUVCTjQ0WEJZaUQzbmg1RlZnOEJ6dm5Ca2xCeXJjZTM0Y3RuR2tnckdjRVM2bEJoU1FrQmgzNmNUc2dpMjUwa25RTmROZlRxa0Y5eWcxUjRoOFJlYnNTM3BXeGVJMW5HTng5WmdWcGxH?oc=5",
             "source": "Eenadu",
@@ -1084,76 +1154,6 @@
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-14T18:59:37+00:00"
-          },
-          {
-            "title": "కరెంట్‌ అఫైర్స్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92SU5Fa05JWldENFhUVXgzNGZTU1JIemdfNWs0Q280UWpVVXB0T3Rxa3kxeHByLW9KTmsyZkp3MEZpcGd5c3FmR1pRQjhYU1E0U2RvOG9UcHBzTFZqSEtINVByR1k3bFQySXdMY2VySjd0bUw2OS1aWEt30gF6QVVfeXFMT3ZJTkVrTklaV0Q0WFRVeDM0ZlNTUkh6Z181azRDbzRRalVVcHRPdHFreTF4cHItb0pOazJmSncwRmlwZ3lzcWZHWlFCOFhTUTRTZG84b1RwcHNMVmpIS0g1UHJHWTdsVDJJd0xjZXJKN3RtTDY5LVpYS3c?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-14T18:56:09+00:00"
-          },
-          {
-            "title": "Today Horoscope in Telugu: నేటి రాశి ఫలాలు.. 12 రాశుల ఫలితాలు ఇలా... (15/12/2026) - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQllYb2twb3BKWWM1OHFYdWQ0ZmhKU0lTc1FENXJxUEl1SndYT0lhOFVhQXlvS3BTMm90Wmd2UU1TTndFZkl2MDdGYjA2MG9sMU9DOW9ncTI5UXgxOVNLWXNRSmkzYXNndmpVSVNPS0V6dFcwS3c3cTAzNFFMdWxvb0dYVVBMd19UaXpsYlJOYW9NWThSdHYtNUlKRjVOS3BRU2pBLVYwWEZVTWx1WWgwcGJn0gGyAUFVX3lxTE9CWVhva3BvcEpZYzU4cVh1ZDRmaEpTSVNzUUQ1cnFQSXVKd1hPSWE4VWFBeW9LcFMyb3RaZ3ZRTVNOd0VmSXYwN0ZiMDYwb2wxT0M5b2dxMjlReDE5U0tZc1FKaTNhc2d2alVJU09LRXp0VzBLdzdxMDM0UUx1bG9vR1hVUEx3X1RpemxiUk5hb01ZOFJ0di01SUpGNU5LcFFTakEtVjBYRlVNbHVZaDBwYmc?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-14T18:38:42+00:00"
-          },
-          {
-            "title": "ఫిర్యాదు చేస్తే చాలు.. అధికారుల పనితీరుపై ఏఐ నిఘా! ఏపీలో ‘శీఘ్ర’ ప్రారంభం",
-            "link": "https://telugu.oneindia.com/news/andhra-pradesh/ap-cm-chandrababu-naidu-launches-ai-system-sheeghra-to-track-grievance-redressal-and-officer-delay-519249.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-14T23:16:16+05:30"
-          },
-          {
-            "title": "మోదీకి స్వాగతం పలికిన ఈమె ఎవరు?.. ఆమె బ్యాక్‌గ్రౌండ్ తెలిస్తే షాకే!",
-            "link": "https://telugu.oneindia.com/news/international/who-is-monica-crowley-us-chief-of-protocol-greeting-pm-modi-at-g20-summit-in-miami-full-details-he-519247.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-14T22:41:43+05:30"
-          },
-          {
-            "title": "భూకంప బీభత్సం.. 62కు చేరిన మృతుల సంఖ్య!",
-            "link": "https://telugu.oneindia.com/news/international/china-earthquake-death-toll-hits-62-after-5-8-magnitude-quake-strikes-gansu-province-full-details-519245.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-14T21:56:09+05:30"
-          },
-          {
-            "title": "భారత్‌–అమెరికా మధ్య బిగ్ డీల్‌.. వాణిజ్య ఒప్పందానికి ముహూర్తం ఫిక్స్‌?",
-            "link": "https://telugu.oneindia.com/news/international/india-us-trade-deal-signing-likely-tuesday-with-500b-2030-target-in-focus-following-talks-since-20-519243.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-14T21:14:49+05:30"
-          },
-          {
-            "title": "Amit Shah on UP Polls: ఏదైనా తేడా జరిగితే యూపీలో జిన్నాను కీర్తించాల్సి వస్తుంది: అమిత్ షా - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ3FndDRFenNDaG5ocF9hd3g1cWVfN0JiamxacVRVQmhpc3MyU1M2RUIzc2tWZDNsTEV1TzEwbTRQZEJLWVVlMTREQ1llV1pzRXYxNUJtZUFtSjljUC1nd2VHSjZUVldwWlRJOWlFRmM1THY2QV90dXZqLW9ObEplWlJkelVjdmZLdFZ3MmVnb1NJLWN3V1AtZHIzQ19vVWdvclVZVGthYUY1MTRiUG9RaV9SY3JVTjNzTy1MSFdyQWdvSVR20gHEAUFVX3lxTFBncWd0NEV6c0NobmhwX2F3eDVxZV83QmJqbFpxVFVCaGlzczJTUzZFQjNza1ZkM2xMRXVPMTBtNFBkQktZVWUxNERDWWVXWnNFdjE1Qm1lQW1KOWNQLWd3ZUdKNlRWV3BaVEk5aUVGYzVMdjZBX3R1dmotb05sSmVaUmR6VWN2Zkt0VncyZWdvU0ktY3dXUC1kcjNDX29VZ29yVVlUa2FhRjUxNGJQb1FpX1JjclVOM3NPLUxIV3JBZ29JVHY?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-14T15:40:00+00:00"
-          },
-          {
-            "title": "గౌరీ శైవ: ప్రధాని మోదీని పొగిడినందుకు ట్రోలింగ్ ఎదుర్కొంటున్న ఈ యువతి ఎవరు?",
-            "link": "https://www.bbc.com/telugu/articles/c6d719pv871vo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Telugu",
-            "summary": "",
-            "published": "2026-12-14T15:36:23+00:00"
-          },
-          {
-            "title": "Varanasi: ఆ సినిమా కన్నా ఐదు రెట్లు భారీగా ‘వారణాసి’.. హైప్‌ పెంచేసిన మహేశ్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRDZ2Q29vLVFNdlZDWkFjZG9wLVVFYUd6SEpiaTg4U05KMC1udElNb3ktU0F4VEtodmdBc0RDS0JEQzIwbDh3MklGZDQ3aHk0MTBTbGN4REFKYlFBVktqRWpxTWhZMTJJZGJ2NGNGT0s5Q0RqLUp5bG5nZC1nS3RkTWN4ZG9nY3p5YmM5Wk5UZEhhVlk2eVZwRHk5TnhFVUdBM1HSAaIBQVVfeXFMT0Q2dkNvby1RTXZWQ1pBY2RvcC1VRWFHekhKYmk4OFNOSjAtbnRJTW95LVNBeFRLaHZnQXNEQ0tCREMyMGw4dzJJRmQ0N2h5NDEwU2xjeERBSmJRQVZLakVqcU1oWTEySWRidjRjRk9LOUNEai1KeWxuZ2QtZ0t0ZE1jeGRvZ2N6eWJjOVpOVGRIYVZZNnlWcER5OU54RVVHQTNR?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-14T15:09:58+00:00"
-          },
-          {
-            "title": "APSRTC: వచ్చే ఏడాదికి 3 వేల ఎలక్టిక్ బస్సులు- ఈ రంగుల్లో- అత్యాధునిక డిజైన్ తో..!",
-            "link": "https://telugu.oneindia.com/news/andhra-pradesh/apsrtc-announces-3-000-green-buses-by-2027-new-colours-for-metro-express-pallevelugu-express-serv-519241.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-14T20:34:05+05:30"
           }
         ],
         "Entertainment": [
@@ -1426,6 +1426,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "আজকের দিন মেষ রাশি- ১৪ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPUWlkckpuNGN5WUY3ZzYzd3p2V2M0Skg5OGRjLTBJN3RuQVpyQmhHVDQ3LW10QWpQNDJISllmemUzTW85TzJZZ1dPcTNRRnBVdEtTMEJGaVN4Tk5TWkxRRWNyN2c5cUY3NVZ4MGVxUEQwWTZyYlBjWWE5Yi1vRDFiM3ZocHllTUdlTkZZcUdHMHZzb1ZDSFRvb04wSEJqWXd6Zk9DNUFwTlJtLWcx0gGyAUFVX3lxTFBaT3hwaUVuMDI0eGo2UU5YZGxRTzcwZUVRRE1JdXVxa2prOWRMMG9CSzhaNjVORmZFNGs0d2FjdU16ZXBmVTlEanhpSkxPdjNESTQtbmtnVWVhTkdXamJxVm1WOVRtMHk0djN1OEhXM0pUWENaU0w1QWtwLXlKc1YzeUFxZGxqTndvRk56QkpnSU1DQTlKX0hFVUVyakxrTi03c1hBV2xySVlpMnRLWGtsNXc?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-14T19:30:23+00:00"
+          },
+          {
             "title": "ফরিদপুরের বোমা-সদৃশ বস্তু নিয়ে কর্তৃপক্ষের অস্বাভাবিক নীরবতা",
             "link": "https://www.bbc.com/bengali/articles/c64gnj508n8eo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Bangla",
@@ -1433,81 +1440,74 @@
             "published": "2026-12-14T12:29:56+00:00"
           },
           {
-            "title": "চীনে ভূমিকম্পে অন্তত ৬১ জনের মৃত্যু, অনেক মানুষ আটকে থাকার আশঙ্কা",
-            "link": "https://www.bbc.com/bengali/articles/ckdd1vr87eqdo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আপনার আজকের দিন- ১৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRFFWcC1RU3BJa1JrcEQ1RzE1RVV6cmNmOENNcERPTTl3TC1OSTRNdXpYMVFRVnBieTJyRm9aRzZfeDVnWkdGNHlJaW1Mb0cwVk5IaHdkR1UwbjZwYmgydnpZOWVuaHpwSU1ockZxSFY3cHFHb1hYUGhTOWEyWHRja0tWVTJLRkNodXRvTUJDb09rNnZMVEVVeUsxYTdrdFF2RWU5MUZ1VE02X3FJUHdNRTIycjBLWW4yR2ZZUdIBwgFBVV95cUxNamJVdFk5czJhTjFHVDZNMFJKSWE4Z1BuT29MSTUxb0NyWEFLUU9YZHc0bWpqRVpyQVNJTm85N3ZmYXlwdDVaZlN5Mk8tWmpNdTExUmZlbFVwWkNwejZES21ldmRmZ2xfMHFEa28tT2FoRVdfRlNFWURnYm5ZdW5IbEtjZTNfM25XcUtZSmtXN1NtVXViLWZLYldNWGtrMm0wQ1J6MkxWbEFqRHJMYWhMclhYT3pKdWZ4eElfWmY2bDcydw?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-14T07:26:09+00:00"
+            "published": "2026-12-14T12:24:14+00:00"
           },
           {
-            "title": "ফরিদপুরে ধাতব বস্তুর আঘাতে নিহত শিশুর মরদেহ হস্তান্তরে দেরি কেন",
-            "link": "https://www.bbc.com/bengali/articles/cjqlqw94ny05o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মিথুন রাশি- ১৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNODhxNVFkVHNYajZLXzduTFk1eTZ3VzFtbnpybno0Ykt6VjB2VUFmcFFDaThSNkxPLTVpMDhoazBpYzBYMUNUQmMzNFJzMm96ZkYtV1RacnMtMWNfcDl4OFQyWl9XbnpJX2xfbEljcXJ1MWJ3TVBmMkNQZDJ5MHo3M1B3WXdhVnBOc3phcmdyeThuUjk3TURIWXdvWWdnUTQ3RnFOMUppMkhSQmNlX2RxUNIBtgFBVV95cUxNZXI1MzI2b2NLRUFjX09HUXJ1WjhBakhNbzFxMlBsdENGczR6ckZUY1RzTjRkZXFhay1fc3ltUzYwZkhwLUFUMzNYMDNac3ZjWi1Ec213b3RZd3ZfQlo5VVdvcHlGbDdTNTgtckE5T3dvWWx3b2xtVXd6MGMxbjAyNE50MTBKR3k1X0c3OGNfOUo3TXhOcUVjNmtMWWhCSk1xOGJRVjNGcFhoejZDVFo4T3BkTGhuZw?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-14T06:51:56+00:00"
+            "published": "2026-12-14T12:22:43+00:00"
           },
           {
-            "title": "পশ্চিমবঙ্গে কয়লা খনিতে দুর্ঘটনায় মৃত ২, নিখোঁজ ৫৭",
-            "link": "https://www.bbc.com/bengali/articles/cmrrg4qg7lvzo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন সিংহ রাশি- ১৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdmRaa1BvVFh0NnliX3dYYUlXVFdVc1RpM29VQVpVM1o3RUdXbkU4Mi0zQ1NGRV9lTmxDaE9sYjVUU2dKN2NtOFlJYWxjMDRVdXBCUkRuNldGLW5heEpBaEM4Y09FWmVMMHN3VWZ4LXVsdEZQS1daakZhaHhvLVJLaEo2VTRWN1JvY184VlJVM3MzVEVIcG9VOWJWUjYyMFBDVlFIdU14LUh2cl960gGyAUFVX3lxTFBxbnpTRDlRNE03RDAxRU5oMFktbmZQcTMzeXJ1LWJEWVh1ZHhDdjFsemZFM3RXMFNNcmYwam1JYWlFZGVUSTUyU0ppbE90WGlVN0lPY2FoMEh1VVViNmkzUzNuTTFLZVBKbmxWdEp6eEU4S2hPUWpBVnpNV21FaU11LUFiWUVmZTZUYUljS3VabzNvdXNqMlNVZnNCQ3VJWUNySDk4TFl2dkI1QVVMXzJ2UGc?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-14T03:30:21+00:00"
+            "published": "2026-12-14T12:22:11+00:00"
           },
           {
-            "title": "গাজার মানুষের দুর্ভোগ একটি 'মানবিক বিপর্যয়', বললেন ইসরায়েলের নতুন পররাষ্ট্রমন্ত্রী",
-            "link": "https://www.bbc.com/bengali/articles/cmr4gven45r2o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মীন রাশি- ১৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOFE2ZjBYcll6T1N4NGVYaGFKYy1taDZ2SkZCTkFjMGlUTEpYOGg5NjNjZEtUaDJrd01rTXhRWDF6UnBJNW9icnQ3d0ZTWGV5WDZ2YlJLd2Y0YjFPY0RRWFYycnRtd254cGMyems4UkRyWjQ5U1dhWWZRLWh5WXpKRFZsSDdhNVc5bENaSWF2dnp4RDdXMVE4d3pMVlhodk9RdHVGTXkzWldQNTVmS1HSAbMBQVVfeXFMT1Z3QnBuZERnbVJZWWloZ3NEZkhqaV9jdy1VRzhoWUU2akFULTExVTU1bDZyTFJzNllMX2dhV0w3aGNOZ3VTcTZqaXFtQTNXSmpZTVpxaWJXdC1WdUxQazRfeXdmTFNSeXZpbjBXN3k5bHNGOHF6Rl9Ha085d3ZjY05kMTBZVHBzcmlpRUNfcWZMQkRlc3kzZmx1VDlxQ2hJNEVEcEUyMXJZMTlxcV9UMGpYcTA?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-14T03:20:05+00:00"
+            "published": "2026-12-14T12:20:37+00:00"
           },
           {
-            "title": "যুক্তরাষ্ট্রের ভেতরে থাকা ১,০০০ বছরের পুরনো আরেক জাতি",
-            "link": "https://www.bbc.com/bengali/articles/cmp3e8wl5vp7o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন কুম্ভ রাশি- ১৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWjlyZ3RvS1VsQ01RbkZpNi1LalFNVlM0TmhGY0dKV1RfWDg1SnhJSDg3MEdTdkliRlNhenE4SDNXcjhxTl9CTVBkcEI5OWlEQXVKTzN2TjNUSnVPQ3RHTVREMW1vaU4yc3ZNdDRUQmFuYVFxZ3ZqSTRTaFNFUzdmUEVnczR3SDhROS1OVzBRdWUzd2ZocjgtVkpKTmdwaFUydzNLSUNXQ1kwSWMtcEdMV0NR0gG3AUFVX3lxTE5VTFlOM1ZHZkhjRHRrRF81SGNkYWR1dmdUYURjdXIwaHdrZkc3X0o3OVkzdFZNT1ZfOHo4VHZDRUlDZ2p6NUE0MmlvRkdXd3hOcEk0UHNkaGpsSG9yN1R2N2RJcFhOemNJaV9zaFZJYVR2R2VjYkxYT0xRcHJIRHVBcFVVRTdtbl9lcDN3RGhqMm1OX1g0T2NsVnJ5cEh2TVNxMlZ6STlncm5IdHdTbG9PWWQ0S0R3Zw?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-14T01:54:44+00:00"
+            "published": "2026-12-14T12:19:39+00:00"
           },
           {
-            "title": "কেএনএফের সঙ্গে আলোচনা স্থগিত, অনিশ্চিত জিম্মিদের মুক্তি",
-            "link": "https://www.bbc.com/bengali/articles/cj3vg4krqq7wo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন তুলা রাশি- ১৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdUVEOUtIdFRUbVozcnhxZjg5SlB5ZVJUUVB3b2lCMjZpLTZqMFA5VXZMQzAyWFk2LU1zVDcxNkRFLXRoRlNBaGhGbThNSFZKVGtuejUtNGdpLTZWa3ZGTkkxVUZCZGlVQVNwTkE2RS1ybUJkeU5MQnpJMDdUNXp6dUdvVUx4RnZPeHBIMU11NXpzVjl0bENUdXRuY3NBNnNndDhSWHFRYXNkemdu0gGyAUFVX3lxTE9XVVNMWkcyZWlLQzJDbHJ1c3FXUks2TTBDejVYdzBGZkVFdmFMelAwUkxpV0NuNXhhR2g0OGFLSG1ZaHZsdWsyTjRfYTRyZzR3R3ZUWlpUaDJqYlh5a05tRF9WU1owM1dfM1JZY0Y0S0duRjE4RDYzMTREQjI3d3dGTUZiZWdoTUVNbldfZFh5cVB5UmlaVVVZVXZJcEVTbks5RjBkaFE2TXJfcng5dDROemc?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-13T14:40:25+00:00"
+            "published": "2026-12-14T12:18:06+00:00"
           },
           {
-            "title": "গঙ্গা চুক্তি নিয়ে বাংলাদেশের হাতে বিকল্প কী?",
-            "link": "https://www.bbc.com/bengali/articles/c6evrm8kg4zvo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন কন্যা রাশি- ১৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWThWZUtzZUpzNF95THR0d2hOMWJzUVotblZCZWpLSmF2elZCWXBodkJyQ3luWVJPS2dpRC1waFJicHdmR25ySERtLUlNWEtod1RuTjJOVUY3SEc1S1p5UXU3MU9UZnlLTHVBYXZFalNVeGQ4VUdQenJXdW0wa2xLbGVWMml3SjBWWEF3WWhQN29TWG0xaC1ILUp4NHNSM3JwRktpejMtVlFBRm1VdVHSAbMBQVVfeXFMT3JkMXo1SWs3YnNNTHd3RElBVUE1M0pRWWtiUVJSZGlPVC1uOHBWQ3BSeS1xamdJeDhmSnhTeTBEakJvcjVaNmJlUFdiM2pNVE9RMm1IbkZMNUdBM1FoU0NoNzE1dzV5ZS1tMzNQd28yV2ZtVTJmMkpmaHRjN1YzVTJDMzZyNmZUc05oc2VleWsyd210Snkwd0p3Vm1LN19rNjVfQ2lBTjItOHh5aDFXLTVTX3M?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-13T06:14:15+00:00"
+            "published": "2026-12-14T12:17:42+00:00"
           },
           {
-            "title": "গঙ্গা চুক্তির ভবিষ্যৎ নিয়ে ভারত কী ভাবছে?",
-            "link": "https://www.bbc.com/bengali/articles/cm2d9yk4wnz6o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মেষ রাশি- ১৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUkw0S01HamQyOV9Zc0hlTUdZcE5VeVd5SjRpQk8xYnhCa2lFUFZ4SWN0VGh3ZjZhc0hFc095RGMtUGFfTWxHeGR1WGhlbWo0aUZHcHpzNFdpZzduNy1jbm1aaG1mTVZWVXVNLWZ4c0R4YnRUaWFfNUROUWZ4VmZLbV9RYUxYcmdCMk1YNTNSN1NkaGxWVWVaV1p1VDBUU3N1Qm54T0s1QmM1UVpk0gGyAUFVX3lxTE5jLXVmMmIybGRhaVdFenU3cFlPVnpBV0xJVlZOalZsWlJGOHowemFpMjVic0hlby1xSkJyOEZqOVFqVkhfY01Ja1o0Zm5vdHdsaVR2cnVwbkU1SzBybU4wMDlQSWl2c0FKRFRseEV2dS0xNGd3V3hCOGFRS3lLMmxnYlJTWEpvVm83QTAtekVocUVLSTBPcVBHQm9OZEJMTXIzdEVZU3c3U3o5UHJUTG9SUFE?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-12T01:49:05+00:00"
+            "published": "2026-12-14T12:15:19+00:00"
           },
           {
-            "title": "চারুকলার ছাত্র থেকে কেএনএফ প্রতিষ্ঠা- কে এই নাথান বম?",
-            "link": "https://www.bbc.com/bengali/articles/c6kg7pvz2wlgo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "‘সাংসদ কেনাবেচা’: বিজেপির বৈঠক চলাকালীন স্লোগান দিতে দিতে সল্টলেকের হোটেলে ঢোকার চেষ্টা কংগ্রেসের! আটকে দিল পুলিশ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMlMtbmh1ZGFMYm05ZXZZcWF6dUtaWEdRc1pJZDYyZUhhM2M2RTZaS2NhY2VxWldENWRjNENHcDFGbk5Kc3dJV0dDeHFJY0NRSloxeVI0a1Y5OXVaejUzdWo5RllDX2dwYnIxN3czM0VtRHh4bGk5b0pYUUNnUlpiNW9NU1JmS0FDZDBfd0FhblBUTnA4SFE2UWkyU3o3elpzNDdDX0lJMVdGMmdhZy1ya3cyVmlDSkNPTFN3LWtTTGRBd9IBwgFBVV95cUxQMlMtbmh1ZGFMYm05ZXZZcWF6dUtaWEdRc1pJZDYyZUhhM2M2RTZaS2NhY2VxWldENWRjNENHcDFGbk5Kc3dJV0dDeHFJY0NRSloxeVI0a1Y5OXVaejUzdWo5RllDX2dwYnIxN3czM0VtRHh4bGk5b0pYUUNnUlpiNW9NU1JmS0FDZDBfd0FhblBUTnA4SFE2UWkyU3o3elpzNDdDX0lJMVdGMmdhZy1ya3cyVmlDSkNPTFN3LWtTTGRBdw?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-09T10:55:18+00:00"
+            "published": "2026-12-14T11:04:44+00:00"
           },
           {
-            "title": "বাংলাদেশ-ভারত-মিয়ানমারের ত্রিদেশীয় সীমান্তকে কেন 'ব্ল্যাক ট্রায়াঙ্গেল' বলা হচ্ছে?",
-            "link": "https://www.bbc.com/bengali/articles/cr3eg2473w98o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "সন্তানকে কিন্ডারগার্টেনে ভর্তি করাবেন? অভিভাবক হিসাবে আগাম কোন প্রস্তুতি নেওয়া জরুরি? - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT2ptX0d5TU9jM3JKOWRSV0Y0T0dQdUFtc0g1ZXYyNmZHWXdPVGpzN0dBTnRoUVVDZnoxeTk1b2Fmbi14czZnOXJldDh6LVNvMXhqX0NQa0tXNHU1ZUlKQVJoS1hnVW45aEFlLVdXNUZXdkRLaEc1ZXR3Z2U2OWM5U21vTHlmSGJUMzdDend4NmhFd2dDNnVTcnFuZDlCYjJhMUxONXhZdnM3X3RyVDU40gG0AUFVX3lxTFBmczBRTDd3RmM3dEhrV1M5Yk5mM0laTm9fM3dFNDZzaHZvbGJybndYUHlPcE84RFBoa2JCd0JYV2VmaElyR2tpclh0Y3lpU29Fc1VyanozUW5ZZk9BS2dTMFdMMDNvYTllVWozZ2hLZFdocTFoYllOYzlzZHlfS0tXSFVudGx4b2dGQXQ1TzdBSXpJWnFINzNTOW5ya0tSb08xRE4xRE1JdFVlemlPNm5WTDZ3Zg?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-09T06:06:23+00:00"
-          },
-          {
-            "title": "বুদ্ধিজীবী হত্যাকাণ্ডের পরিকল্পনা কারা ও কেন করেছিলেন?",
-            "link": "https://www.bbc.com/bengali/news-59647929?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2021-12-14T10:55:28+00:00"
+            "published": "2026-12-14T10:19:45+00:00"
           }
         ]
       }
