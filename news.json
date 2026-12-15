@@ -1,111 +1,181 @@
 {
-  "updated_at": "2026-12-15T18:31:15.858635+00:00",
+  "updated_at": "2026-12-15T19:01:21.488312+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
+            "title": "IPL vs PSL: Who are the players to have switched leagues?",
+            "link": "https://www.cricinfo.com/ci/content/story/1567091.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "Over the past two weeks, several players have either withdrawn from the IPL or its upcoming auction to sign PSL deals",
+            "published": "2026-12-15T18:52:29+00:00"
+          },
+          {
+            "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "US President Donald Trump has confirmed he’ll host newly elected Israeli Prime Minister Gadi Eisenkot in the coming week",
+            "published": "2026-12-15T18:51:59+00:00"
+          },
+          {
+            "title": "E.V. Velu, his son withdraw FIR quash plea in sand mining case",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/ev-velu-his-son-withdraw-fir-quash-plea-in-sand-mining-case/article71819468.ece",
+            "source": "The Hindu",
+            "summary": "Justice V. Lakshminarayanan permits them to withdraw the two petitions with liberty to file fresh petitions in future if there was any change in the circumstances",
+            "published": "2026-12-16T00:21:56+05:30"
+          },
+          {
+            "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
+            "link": "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Entertainment",
+            "summary": "Channel 4 said it was \"conscious of the potential impact\" of the film on sexual abuse victims.",
+            "published": "2026-12-15T18:51:50+00:00"
+          },
+          {
+            "title": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
+            "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-fjord-movie-review-cristian-mungius-film-is-dressed-up-as-a-balanced-take-but-clearly-takes-a-side/article71814711.ece",
+            "source": "The Hindu",
+            "summary": "One cannot miss the weight of arguments and well-thought-out portrayals the filmmaker adds in favour of the conservative side in what appears as a balanced take on the tussle between conservatism and progressive values",
+            "published": "2026-12-16T00:21:14+05:30"
+          },
+          {
+            "title": "Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights",
+            "link": "https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece",
+            "source": "The Hindu",
+            "summary": "Protesters demand reservation, land rights; State government forms panel to look into demands; Minister blames Congress for the incident; Opposition seeks Chief Minister Vishnu Deo Sai’s resignation",
+            "published": "2026-12-16T00:14:54+05:30"
+          },
+          {
+            "title": "Bengal mine explosion LIVE: NDRF team finds four bodies inside mine, says Adhikari; death toll rises to five",
+            "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+            "source": "The Hindu",
+            "summary": "Almost 57 miners are feared to be trapped and five people have died. The scale of the tragedy remains uncertain",
+            "published": "2026-12-16T00:12:07+05:30"
+          },
+          {
+            "title": "Palaniswami slams TVK regime over lack of economic growth in T.N.",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-slams-tvk-regime-over-lack-of-economic-growth-of-tn/article71819375.ece",
+            "source": "The Hindu",
+            "summary": "AIADMK leader accuses govt. of having “pushed Tamil Nadu’s economy and industry to rock bottom”",
+            "published": "2026-12-16T00:08:38+05:30"
+          },
+          {
+            "title": "Bengaluru City Chief Police Commissioner conducts surprise inspection by riding pillion to assess on the ground issues, enforcement challenges and night patrolling",
+            "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-city-police-commissioner-conducts-surprise-inspection-by-riding-pillion-to-assess-on-the-ground-issues-enforcement-challenges-and-night-patrolling/article71817691.ece",
+            "source": "The Hindu",
+            "summary": "The inspection is carried out to review of security arrangement in sensitive and isolated areas, enforcement of prescribed closing hours for shops, bars and pubs",
+            "published": "2026-12-16T00:07:32+05:30"
+          },
+          {
+            "title": "Initiative to record cause of every death in T.N. to be expanded in a phased manner",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/initiative-to-record-cause-of-every-death-in-tn-to-be-expanded-in-a-phased-manner/article71818366.ece",
+            "source": "The Hindu",
+            "summary": "Tamil Nadu has achieved 100% registration of deaths. However, in 2025, only about 40% had a medically-certified cause of death, says Health Minister",
+            "published": "2026-12-16T00:05:24+05:30"
+          },
+          {
+            "title": "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece",
+            "source": "The Hindu",
+            "summary": "CM presents M.S. Subbulakshmi Award instituted by The Hindu to veena exponent Jayanthi Kumaresh; music is an integral part of State’s identity and heritage, says Music Academy president N. Murali",
+            "published": "2026-12-16T00:02:14+05:30"
+          },
+          {
+            "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "US President Donald Trump says a long-delayed deal to sell Turkiye F-35 and F-16 fighter jets is ‘all set to go’.",
+            "published": "2026-12-15T18:28:23+00:00"
+          },
+          {
+            "title": "‘Betrayal of trust is of gravest kind’: Court denies Ram Rahim relief in rape case",
+            "link": "https://www.hindustantimes.com/india-news/betrayal-of-trust-is-of-gravest-kind-court-denies-ram-rahim-relief-in-rape-case-101797358563900.html",
+            "source": "Hindustan Times",
+            "summary": "A division bench of Justices Vinod S Bhardwaj and Harpreet Singh Brar rejected 3rd application filed by Ram Rahim, who is serving a 20-year imprisonment.",
+            "published": "2026-12-15T23:56:06+05:30"
+          },
+          {
             "title": "Ryan van Niekerk all praise for SL's 140 kph pace attack",
             "link": "https://www.cricinfo.com/ci/content/story/1567150.html?ex_cid=OTC-RSS",
             "source": "ESPN Cricinfo",
             "summary": "Sri Lanka's bowling coach feels Asitha Fernando, Dilshan Madushank and Dushmantha Chameera will play key roles going into next year's ODI World Cup",
             "published": "2026-12-15T18:25:09+00:00"
-          },
-          {
-            "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
-            "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
-            "published": "2026-12-15T18:22:58+00:00"
-          },
-          {
-            "title": "Liam Livingstone on the verge of leaving IPL contract after Karachi Kings offer",
-            "link": "https://www.cricinfo.com/ci/content/story/1567151.html?ex_cid=OTC-RSS",
-            "source": "ESPN Cricinfo",
-            "summary": "The England allrounder is set to join the PSL as a direct signing for a multi-year deal on a seven-figure salary with Karachi Kings",
-            "published": "2026-12-15T18:22:48+00:00"
-          },
-          {
-            "title": "India Justice Report flags 56,002 human rights complaints pending amid vacancies across 12 State commissions",
-            "link": "https://www.thehindu.com/news/national/india-justice-report-flags-56002-human-rights-complaints-pending-amid-vacancies-across-12-state-commissions/article71819444.ece",
-            "source": "The Hindu",
-            "summary": "The study found declining institutional oversight as visits to prisons and other institutions fell from 117 in 2023-24 to 40 in 2025-26; staff shortages have further weakened investigations, the report suggested that across 23 SHRCs, investigation wings faced nearly 50% vacancies",
-            "published": "2026-12-15T23:45:09+05:30"
-          },
-          {
-            "title": "190 MLD water treatment plant project in Kochi to be expedited, says Minister",
-            "link": "https://www.thehindu.com/news/national/kerala/190-mld-water-treatment-plant-project-in-kochi-to-be-expedited-says-minister/article71817617.ece",
-            "source": "The Hindu",
-            "summary": "The Minister’s statement comes amid allegations of favouritism in the tender conditions for the project",
-            "published": "2026-12-15T23:43:13+05:30"
-          },
-          {
-            "title": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
-            "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2026-12-15T23:40:28+05:30"
-          },
-          {
-            "title": "Firing outside Ekta Kapoor’s Balaji Telefilms office in Mumbai; no injuries reported",
-            "link": "https://www.thehindu.com/news/cities/mumbai/firing-outside-ekta-kapoors-balaji-telefilms-office-in-mumbai-no-injuries-reported/article71819753.ece",
-            "source": "The Hindu",
-            "summary": "No injuries were reported in the incident, which took place outside Balaji House in Dalia Industrial Estate",
-            "published": "2026-12-15T23:32:44+05:30"
-          },
-          {
-            "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-            "link": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Technology",
-            "summary": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
-            "published": "2026-12-15T18:02:43+00:00"
-          },
-          {
-            "title": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
-            "link": "https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Entertainment",
-            "summary": "Set in Port Talbot, the new BBC drama tells a \"gripping\" tale of family, community and their secrets.",
-            "published": "2026-12-15T18:00:45+00:00"
-          },
-          {
-            "title": "E.P. Jayarajan files defamation case against nephew",
-            "link": "https://www.thehindu.com/news/national/kerala/ep-jayarajan-files-defamation-case-against-nephew/article71817968.ece",
-            "source": "The Hindu",
-            "summary": "A separate case has also been filed against the owner and editor of the television channel that reportedly broadcast the allegations",
-            "published": "2026-12-15T23:30:42+05:30"
-          },
-          {
-            "title": "Svatantra Microfin raises Rs 631 crore from anchor investors; IFC, SBI MF among buyers",
-            "link": "https://economictimes.indiatimes.com/markets/ipos/fpos/svatantra-microfin-raises-rs-631-crore-from-anchor-investors-ifc-sbi-mf-among-buyers/articleshow/136768235.cms",
-            "source": "Economic Times",
-            "summary": "Svatantra Microfin has raised Rs 630.87 crore from anchor investors ahead of its public offering. The lender allotted 5.74 crore shares at Rs 110 each, attracting global institutions, mutual funds and three life insurance companies. Its Rs 2,115 crore IPO includes a Rs 1,365 crore fresh issue and a Rs 750 crore shareholder sale.",
-            "published": "2026-12-15T23:29:13+05:30"
-          },
-          {
-            "title": "CCTV footage shows bike-borne attackers opening fire outside Ekta Kapoor’s office",
-            "link": "https://www.hindustantimes.com/india-news/cctv-footage-shows-bike-borne-attackers-opening-fire-outside-ekta-kapoor-office-in-mumbai-101797356930799.html",
-            "source": "Hindustan Times",
-            "summary": "Police obtained CCTV footage showing two people arrive on a motorcycle and fire several rounds outside the Balaji Telefilms office.",
-            "published": "2026-12-15T23:28:46+05:30"
-          },
-          {
-            "title": "The Rock Says His Survivor Series Exit Was Not A WWE Retirement Announcement",
-            "link": "https://sports.ndtv.com/us/wwe/the-rock-says-his-survivor-series-exit-was-not-a-wwe-retirement-announcement-12469219#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "The Rock says his WWE Survivor Series appearance was not a retirement announcement. He could return, but has no date set. His movie schedule may affect WrestleMania 43 plans, where WWE reportedly has no match planned for him at this stage.",
-            "published": "2026-12-15T23:26:55+05:30"
-          },
-          {
-            "title": "Alexa Bliss Posts A Heartwarming Charlotte Flair Message Amid Her Uncertain WWE Return Timeline",
-            "link": "https://sports.ndtv.com/us/wwe/alexa-bliss-posts-a-heartwarming-charlotte-flair-message-amid-her-uncertain-wwe-return-timeline-12469268#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Alexa Bliss has shared a special message for Charlotte Flair, calling her \"My Queen\" in a video from the John Cena Classic. The WWE star remains sidelined after suffering a facial injury at Survivor Series, with no confirmed return date.",
-            "published": "2026-12-15T23:26:47+05:30"
           }
         ],
         "India": [
           {
+            "title": "E.V. Velu, his son withdraw FIR quash plea in sand mining case",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/ev-velu-his-son-withdraw-fir-quash-plea-in-sand-mining-case/article71819468.ece",
+            "source": "The Hindu",
+            "summary": "Justice V. Lakshminarayanan permits them to withdraw the two petitions with liberty to file fresh petitions in future if there was any change in the circumstances",
+            "published": "2026-12-16T00:21:56+05:30"
+          },
+          {
+            "title": "IFFK 2026 | ‘Fjord’ movie review: Cristian Mungiu’s film is dressed up as a balanced take, but clearly takes a side",
+            "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-fjord-movie-review-cristian-mungius-film-is-dressed-up-as-a-balanced-take-but-clearly-takes-a-side/article71814711.ece",
+            "source": "The Hindu",
+            "summary": "One cannot miss the weight of arguments and well-thought-out portrayals the filmmaker adds in favour of the conservative side in what appears as a balanced take on the tussle between conservatism and progressive values",
+            "published": "2026-12-16T00:21:14+05:30"
+          },
+          {
+            "title": "Protesters from tribal group lay siege to Chhattisgarh Assembly over reservation, land rights",
+            "link": "https://www.thehindu.com/news/national/chhattisgarh/tribal-protesters-storm-chhattisgarh-assembly-premises-updates/article71817923.ece",
+            "source": "The Hindu",
+            "summary": "Protesters demand reservation, land rights; State government forms panel to look into demands; Minister blames Congress for the incident; Opposition seeks Chief Minister Vishnu Deo Sai’s resignation",
+            "published": "2026-12-16T00:14:54+05:30"
+          },
+          {
+            "title": "Bengal mine explosion LIVE: NDRF team finds four bodies inside mine, says Adhikari; death toll rises to five",
+            "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-asansol-coal-mine-explosion-workers-trapped-rescue-operations-live-updates-december-15-2026/article71816419.ece",
+            "source": "The Hindu",
+            "summary": "Almost 57 miners are feared to be trapped and five people have died. The scale of the tragedy remains uncertain",
+            "published": "2026-12-16T00:12:07+05:30"
+          },
+          {
+            "title": "Palaniswami slams TVK regime over lack of economic growth in T.N.",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-slams-tvk-regime-over-lack-of-economic-growth-of-tn/article71819375.ece",
+            "source": "The Hindu",
+            "summary": "AIADMK leader accuses govt. of having “pushed Tamil Nadu’s economy and industry to rock bottom”",
+            "published": "2026-12-16T00:08:38+05:30"
+          },
+          {
+            "title": "Bengaluru City Chief Police Commissioner conducts surprise inspection by riding pillion to assess on the ground issues, enforcement challenges and night patrolling",
+            "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-city-police-commissioner-conducts-surprise-inspection-by-riding-pillion-to-assess-on-the-ground-issues-enforcement-challenges-and-night-patrolling/article71817691.ece",
+            "source": "The Hindu",
+            "summary": "The inspection is carried out to review of security arrangement in sensitive and isolated areas, enforcement of prescribed closing hours for shops, bars and pubs",
+            "published": "2026-12-16T00:07:32+05:30"
+          },
+          {
+            "title": "Initiative to record cause of every death in T.N. to be expanded in a phased manner",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/initiative-to-record-cause-of-every-death-in-tn-to-be-expanded-in-a-phased-manner/article71818366.ece",
+            "source": "The Hindu",
+            "summary": "Tamil Nadu has achieved 100% registration of deaths. However, in 2025, only about 40% had a medically-certified cause of death, says Health Minister",
+            "published": "2026-12-16T00:05:24+05:30"
+          },
+          {
+            "title": "Tamil Nadu CM Vijay inaugurates 100th music festival of Music Academy",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-cm-vijay-inaugurates-100th-music-festival-of-music-academy/article71819254.ece",
+            "source": "The Hindu",
+            "summary": "CM presents M.S. Subbulakshmi Award instituted by The Hindu to veena exponent Jayanthi Kumaresh; music is an integral part of State’s identity and heritage, says Music Academy president N. Murali",
+            "published": "2026-12-16T00:02:14+05:30"
+          },
+          {
+            "title": "‘Betrayal of trust is of gravest kind’: Court denies Ram Rahim relief in rape case",
+            "link": "https://www.hindustantimes.com/india-news/betrayal-of-trust-is-of-gravest-kind-court-denies-ram-rahim-relief-in-rape-case-101797358563900.html",
+            "source": "Hindustan Times",
+            "summary": "A division bench of Justices Vinod S Bhardwaj and Harpreet Singh Brar rejected 3rd application filed by Ram Rahim, who is serving a 20-year imprisonment.",
+            "published": "2026-12-15T23:56:06+05:30"
+          },
+          {
+            "title": "Assam Speaker cautions against branding people 'Bangladeshi' merely on suspicion",
+            "link": "https://www.thehindu.com/elections/assam-assembly/assam-speaker-cautions-against-branding-people-bangladeshi-merely-on-suspicion/article71817960.ece",
+            "source": "The Hindu",
+            "summary": "The Opposition took umbrage at Forest Minister Jayanta Malla Baruah's remark that ‘Bangladeshis would face eviction’; Baruah was branding bona fide Indian citizens as illegals they asserted",
+            "published": "2026-12-15T23:51:47+05:30"
+          },
+          {
             "title": "India Justice Report flags 56,002 human rights complaints pending amid vacancies across 12 State commissions",
             "link": "https://www.thehindu.com/news/national/india-justice-report-flags-56002-human-rights-complaints-pending-amid-vacancies-across-12-state-commissions/article71819444.ece",
             "source": "The Hindu",
@@ -118,85 +188,36 @@
             "source": "The Hindu",
             "summary": "The Minister’s statement comes amid allegations of favouritism in the tender conditions for the project",
             "published": "2026-12-15T23:43:13+05:30"
-          },
-          {
-            "title": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
-            "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2026-12-15T23:40:28+05:30"
-          },
-          {
-            "title": "Firing outside Ekta Kapoor’s Balaji Telefilms office in Mumbai; no injuries reported",
-            "link": "https://www.thehindu.com/news/cities/mumbai/firing-outside-ekta-kapoors-balaji-telefilms-office-in-mumbai-no-injuries-reported/article71819753.ece",
-            "source": "The Hindu",
-            "summary": "No injuries were reported in the incident, which took place outside Balaji House in Dalia Industrial Estate",
-            "published": "2026-12-15T23:32:44+05:30"
-          },
-          {
-            "title": "E.P. Jayarajan files defamation case against nephew",
-            "link": "https://www.thehindu.com/news/national/kerala/ep-jayarajan-files-defamation-case-against-nephew/article71817968.ece",
-            "source": "The Hindu",
-            "summary": "A separate case has also been filed against the owner and editor of the television channel that reportedly broadcast the allegations",
-            "published": "2026-12-15T23:30:42+05:30"
-          },
-          {
-            "title": "CCTV footage shows bike-borne attackers opening fire outside Ekta Kapoor’s office",
-            "link": "https://www.hindustantimes.com/india-news/cctv-footage-shows-bike-borne-attackers-opening-fire-outside-ekta-kapoor-office-in-mumbai-101797356930799.html",
-            "source": "Hindustan Times",
-            "summary": "Police obtained CCTV footage showing two people arrive on a motorcycle and fire several rounds outside the Balaji Telefilms office.",
-            "published": "2026-12-15T23:28:46+05:30"
-          },
-          {
-            "title": "Kozhikode Electrical Inspectorate issues safety guidelines for safe Christmas, New Year celebrations",
-            "link": "https://www.thehindu.com/news/national/kerala/kozhikode-electrical-inspectorate-issues-safety-guidelines-for-safe-christmas-new-year-celebrations/article71818143.ece",
-            "source": "The Hindu",
-            "summary": "If new electrical installations are required, the work must be carried out exclusively by authorised, licensed electrical contractors, says Deputy Chief Electrical Inspector, Kozhikode",
-            "published": "2026-12-15T23:26:34+05:30"
-          },
-          {
-            "title": "PM Modi, Albanese and Carney agree to deepen AI &amp; semiconductor ties at Miami summit",
-            "link": "https://timesofindia.indiatimes.com/india/a-concrete-action-plan-pm-modi-albanese-and-carney-agree-to-deepen-ai-and-semiconductor-ties-at-miami-summit/articleshow/136768104.cms",
-            "source": "Times of India",
-            "summary": "India, Australia and Canada agreed on an action plan covering AI, semiconductor design and innovation cooperation. Modi, Albanese and Carney met in Miami during the G20 summit to advance the partnership. The leaders backed trusted AI, knowledge-sharing and joint efforts on humanitarian assistance and disaster relief. They encouraged semiconductor supply-chain mapping, policy exchanges, investment and links among…",
-            "published": "2026-12-15T23:24:25+05:30"
-          },
-          {
-            "title": "IAF to induct three indigenous HTT-40 trainer aircraft on December 22",
-            "link": "https://www.thehindu.com/news/national/iaf-to-induct-three-indigenous-htt-40-trainer-aircraft-on-december-22/article71818640.ece",
-            "source": "The Hindu",
-            "summary": "Developed by Hindustan Aeronautics Limited, the Hindustan Turbo Trainer-40 is designed to meet the basic training requirements of newly inducted IAF pilots",
-            "published": "2026-12-15T23:20:59+05:30"
-          },
-          {
-            "title": "NTRUHS records 99.31% pass rate in super-speciality exams",
-            "link": "https://www.thehindu.com/news/national/andhra-pradesh/ntruhs-records-9931-pass-rate-in-super-speciality-exams/article71819261.ece",
-            "source": "The Hindu",
-            "summary": "143 of 144 candidates clear examinations, 10 colleges achieve 100% pass rate",
-            "published": "2026-12-15T23:20:31+05:30"
-          },
-          {
-            "title": "Reel stunt lands Malappuram student in trouble; driving licence suspended",
-            "link": "https://www.thehindu.com/news/national/kerala/reel-stunt-lands-malappuram-student-in-trouble-driving-licence-suspended/article71818382.ece",
-            "source": "The Hindu",
-            "summary": "The student has also been directed to attend a mandatory road safety training programme",
-            "published": "2026-12-15T23:17:01+05:30"
-          },
-          {
-            "title": "BJP using delimitation for political gains, alleges Congress MP",
-            "link": "https://www.thehindu.com/news/national/andhra-pradesh/bjp-using-delimitation-for-political-gains-alleges-congress-mp/article71819242.ece",
-            "source": "The Hindu",
-            "summary": "Jebi Mather says proposed changes could undermine federalism and parliamentary representation",
-            "published": "2026-12-15T23:14:30+05:30"
           }
         ],
         "World": [
+          {
+            "title": "Trump to host new Israeli Prime Minister Gadi Eisenkot",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-to-host-new-israeli-prime-minister-gadi-eisenkot?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "US President Donald Trump has confirmed he’ll host newly elected Israeli Prime Minister Gadi Eisenkot in the coming week",
+            "published": "2026-12-15T18:51:59+00:00"
+          },
+          {
+            "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "US President Donald Trump says a long-delayed deal to sell Turkiye F-35 and F-16 fighter jets is ‘all set to go’.",
+            "published": "2026-12-15T18:28:23+00:00"
+          },
           {
             "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
             "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
             "source": "BBC World",
             "summary": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
             "published": "2026-12-15T18:22:58+00:00"
+          },
+          {
+            "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+            "link": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days.",
+            "published": "2026-12-15T17:42:03+00:00"
           },
           {
             "title": "Russia and Ukraine begin largest prisoner exchange of the war",
@@ -241,13 +262,6 @@
             "published": "2026-12-15T17:10:22+00:00"
           },
           {
-            "title": "Trump says Turkiye’s purchase of F-35s ‘all set to go’",
-            "link": "https://www.aljazeera.com/news/2026/12/15/trump-says-turkiyes-purchase-of-f-35s-all-set-to-go?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "The fighter jets will be &#039;delivered quickly&#039;, says US President Trump.",
-            "published": "2026-12-15T17:08:03+00:00"
-          },
-          {
             "title": "AfD premier plans office to organise 'remigration' from eastern German state",
             "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
             "source": "BBC World",
@@ -260,20 +274,6 @@
             "source": "Al Jazeera",
             "summary": "Anti-gang forces, including Salvadoran troops, may be failing to respect international human rights law: UN official.",
             "published": "2026-12-15T16:54:51+00:00"
-          },
-          {
-            "title": "Belgium confirms raids on houses linked to DR Congo president",
-            "link": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Nine relatives of Félix Tshisekedi have been accused of money-laundering, which their lawyers have previously denied.",
-            "published": "2026-12-15T16:49:17+00:00"
-          },
-          {
-            "title": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
-            "link": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Canada, Mexico and Brazil also launch new cooperation framework, as regional powers seek to diversify from US.",
-            "published": "2026-12-15T16:43:49+00:00"
           }
         ],
         "Business": [
@@ -283,6 +283,13 @@
             "source": "Economic Times",
             "summary": "Svatantra Microfin has raised Rs 630.87 crore from anchor investors ahead of its public offering. The lender allotted 5.74 crore shares at Rs 110 each, attracting global institutions, mutual funds and three life insurance companies. Its Rs 2,115 crore IPO includes a Rs 1,365 crore fresh issue and a Rs 750 crore shareholder sale.",
             "published": "2026-12-15T23:29:13+05:30"
+          },
+          {
+            "title": "JP Morgan, Jefferies cut S&amp;P 500 targets as AI risks and Fed uncertainty cloud outlook",
+            "link": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/j-p-morgan-jefferies-cut-sp-500-targets-as-ai-risks-and-fed-uncertainty-cloud-outlook/articleshow/136767535.cms",
+            "source": "Economic Times",
+            "summary": "J.P. Morgan and Jefferies have lowered their 2027 year end S&P 500 targets amid growing concerns over Federal Reserve policy, AI investment risks and market valuations. While both brokerages continue to expect earnings growth, their revised forecasts signal a more cautious outlook for US equities as the market rally loses momentum.",
+            "published": "2026-12-15T23:07:25+05:30"
           },
           {
             "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
@@ -348,13 +355,6 @@
             "published": "2026-12-15T13:31:51+00:00"
           },
           {
-            "title": "Sebi proposes uniform dormancy rules for demat, trading accounts",
-            "link": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-proposes-uniform-dormancy-rules-for-demat-trading-accounts/articleshow/136760758.cms",
-            "source": "Economic Times",
-            "summary": "Sebi proposes extending demat-account dormancy from 12 to 24 months, matching trading accounts. Debit freezes could follow five years of inactivity, while credits remain allowed and investors receive prior notice. Zero-balance demat accounts without linked trading accounts may close after seven inactive years, subject to safeguards. The proposals aim to align classifications, simplify compliance and reduce fraud…",
-            "published": "2026-12-15T18:59:01+05:30"
-          },
-          {
             "title": "Sebi rationalises remuneration disclosure norms for mutual funds' executives",
             "link": "https://economictimes.indiatimes.com/mf/mf-news/sebi-rationalises-remuneration-disclosure-norms-for-mutual-funds-executives/articleshow/136760697.cms",
             "source": "Economic Times",
@@ -363,6 +363,13 @@
           }
         ],
         "Sports": [
+          {
+            "title": "IPL vs PSL: Who are the players to have switched leagues?",
+            "link": "https://www.cricinfo.com/ci/content/story/1567091.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "Over the past two weeks, several players have either withdrawn from the IPL or its upcoming auction to sign PSL deals",
+            "published": "2026-12-15T18:52:29+00:00"
+          },
           {
             "title": "Ryan van Niekerk all praise for SL's 140 kph pace attack",
             "link": "https://www.cricinfo.com/ci/content/story/1567150.html?ex_cid=OTC-RSS",
@@ -439,13 +446,6 @@
             "source": "NDTV Sports",
             "summary": "Olympic events including golf, equestrian and modern pentathlon were pushed toward a possible exit from the 2032 Brisbane Summer Games by the IOC on Tuesday.",
             "published": "2026-12-15T22:45:32+05:30"
-          },
-          {
-            "title": "Former WWE Star Recalls CM Punk’s New Nexus Preferences",
-            "link": "https://sports.ndtv.com/us/wwe/former-wwe-star-recalls-cm-punk-s-new-nexus-preferences-12468961#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Former WWE star Mason Ryan says CM Punk preferred working with Seth Rollins and Dean Ambrose over most New Nexus members. Ryan also recalls John Cena pushing for a WWE storyline with him before a hamstring injury changed his plans on the main roster.",
-            "published": "2026-12-15T22:23:04+05:30"
           }
         ],
         "Technology": [
@@ -536,6 +536,13 @@
         ],
         "Entertainment": [
           {
+            "title": "Channel 4 boss denies Huw Edwards film was dropped over 'reputational concerns'",
+            "link": "https://www.bbc.co.uk/news/articles/cmy0erk5yw1eo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Entertainment",
+            "summary": "Channel 4 said it was \"conscious of the potential impact\" of the film on sexual abuse victims.",
+            "published": "2026-12-15T18:51:50+00:00"
+          },
+          {
             "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
             "link": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
             "source": "BBC Entertainment",
@@ -611,13 +618,6 @@
             "source": "BBC Entertainment",
             "summary": "The painting, owned by Warwickshire County Council, was first thought to be a copy of the original.",
             "published": "2026-12-14T13:03:02+00:00"
-          },
-          {
-            "title": "TV star Lee Majors hailed as 'true professional' after death at 87",
-            "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Entertainment",
-            "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
-            "published": "2026-12-14T10:50:02+00:00"
           }
         ]
       }
@@ -626,6 +626,13 @@
       "label": "हिन्दी",
       "categories": {
         "Top Stories": [
+          {
+            "title": "यूपी में बढ़ रहा है सर्दी का सितम: अभी राहत नहीं, आज पूर्वी और पश्चिमी तराई के 37 जिलों में कोहरे का अलर्ट",
+            "link": "https://www.amarujala.com/lucknow/severe-cold-in-up-the-state-shivered-even-during-the-day-six-districts-remained-in-the-grip-of-a-cold-wave-2026-12-15",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-16T12:13:00+05:30"
+          },
           {
             "title": "जम्मू-कश्मीर विधानसभा में 5 सदस्य नॉमिनेट हुए:2024 से खाली थीं सभी सीटें; PDP बोली- इनमें एक भी मुस्लिम नहीं",
             "link": "https://www.bhaskar.com/national/news/jammu-kashmir-assembly-nomination-controversy-manoj-sinha-pdp-reaction-139997682.html",
@@ -702,13 +709,6 @@
             "source": "BBC Hindi",
             "summary": "",
             "published": "2026-12-15T14:20:12+00:00"
-          },
-          {
-            "title": "Delhi में घर खरीदना हुआ महंगा! सर्किल रेट 20% तक बढ़े, खेती की जमीन का सरकारी रेट ₹2 करोड़ प्रति एकड़",
-            "link": "https://hindi.oneindia.com/news/delhi/delhi-circle-rate-hike-2026-property-rates-rise-by-20-farmland-at-2-crore-per-acre-news-hindi-1704959.html",
-            "source": "Oneindia Hindi",
-            "summary": "",
-            "published": "2026-12-15T19:33:30+05:30"
           }
         ],
         "Entertainment": [
@@ -1447,6 +1447,20 @@
             "published": "2026-12-15T16:17:56+00:00"
           },
           {
+            "title": "আজকের দিন বৃষ রাশি- ১৬ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZnpuZ2VrUVRLY2hjUjUzS0xaN1M3bXk0SjY2bjZyclF2Zl9Sam9DUEpFTVJLRG1ySmR0NXNPblEzSlNtR2hZNVdRVVVYMDVnSXk1UjJyWjhsWFRNY3ZQcnlGclQzeVVtUzJHakJmb3MzSmxKVENYcEpsV25nMkFjd2JuUmtTUlJUaURmSzE2Slp4R0xWQi1jSFdxbXJsZDBFTkJiWjNITEtGV09HOG52eEU2QznSAboBQVVfeXFMTlcwZUtDM1lfWGF4elJFaml4S2J0TmI0LXpPSzY4ZkhuQnlFQVE2OGFtd1pkdUpRTGNlRUFTazlsTXF1emV5YlRmNzdFX0tZQjZ1M1B6U3pIRmZnTWZEUnZ4X1RIdXN4S1BLUmQwTEdaOXF4VkI5XzdvODNPb3FfVlR3bE1VX01SZzZycUx4MkZPd0xhbnk2R3BtdktJN09OSmZjeHBUV21sMVM2bjlGT0tEWWxLM0V2c1Jn?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-15T16:17:56+00:00"
+          },
+          {
+            "title": "আজকের দিন বৃশ্চিক রাশি- ১৬ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUk5jSnhOd0lYRVBBanJqYkQzOXY3U2NweGx2UldPSFZNbnZJY0huU19Yci1QRlRKQUZER05OcDA1NXFnVlJTRTBvUjVHc3VIRDhtTTBEMnlVS1ZsLU1Fb3pscjNJTDhwemVQVzdOVzlRX3lzblEtNDI2X0wxMDJMeHowSVpEY0Z2MUFuWDJPOWxUcVdfdXlDVUVHYlBRQ3NSS1FmVE1kek5zLW1acmc5UFBBZTM5d9IBuwFBVV95cUxNdjNlRzFhT3pDdklZdTZpbWU1dFh0MzZIOUlXdWxkeG91MUZubEU4WWVVTTA0VVhURjVYTUVXQnFQeG5aZmFNT0RDcjlLbm14UGJFbFhRcUJKLUY5elRHNkdvRzgzeFpXOTBqdnFvZkZ1T3VkVWgzWmpwNi1HV29RbGdpVnJyaG9zZXczNFNra3dudi16eWc5MGlIYVpTeW9QZkJMQ2x2amhKYUxlRXBEaU8wNHh2bmt5UWlV?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-15T16:17:56+00:00"
+          },
+          {
             "title": "আজকের দিন সিংহ রাশি- ১৬ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
             "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWGxNRV9WUXFXTUZJUnBDM21wbVRVUXpBUHpERTJQVWd5eDZJa29uN082MmFwR1ZwVkYteFd3REY4Z2FyOUZxeWlfZFdQX3dQWTJHYzhzajVyMmEybW92VzVldHlkX3F0aVdvZ0NqVzB3aHNhenJkSmZQeHBxcFQwTm1qQTNlbEFzWFU0bTA2T09BSjdqSnBBWXVsNzY5a3hHXzhlb2JLbk5Zb29o0gGyAUFVX3lxTE5ZWmExRTBvaDFTQUFxQ2J1cGJ6UVo3X2dvMGx1aFo0R1FCR2tOWjRXem9PMjlRTldodG4wY3ZheHhfM3Y3Tk1ldUhIdEU4LVY4UVl2U1VIdWRvbUR4WHptVlFDM3dtbnRwaGRPdmQxM08wNFdqZEpwOUFFdmJSbTlSYTRWeEtGSzJ5ajdnU3NZbzFwV1BSb0N4YWZJeUE5U2QwZmpfWTBwNXpWUlQwdzkxVGc?oc=5",
             "source": "Anandabazar Patrika",
@@ -1461,11 +1475,25 @@
             "published": "2026-12-15T16:17:55+00:00"
           },
           {
+            "title": "আজকের দিন মকর রাশি- ১৬ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaloyOUhsdzJxMHBob0gzRXR2ajVpZ0drMXR0cXRVOFJvZlFhTUVkWjVfd1VGSkdzbE50U0lUeDJZaDUtclBXdGJrUUxOWkpFSExuRS1sS3J4ODg5UlJkWUptdHJ1LTlWcFM5dGdCdGdDM0hzbnN6SlBsUE4yY0IyWGptUEhXa2tLNG5OeHNDOVFybXhZV0dLZU55Tjd1LWU1Nkd5TkdSRnpsM2tSZGU3OUhQNNIBuAFBVV95cUxNWUNJSVFNdlktZWMtdmVtR0hGY3NLQlFicE1sWXI4cUMtNFAxQ3ZkbldtaTlHZndqUmo5UGdVNV9mUW1JRTZXYTZIVXlIUl81Zm9qdHhmTGY1ZzZNbndXaWxqMzFUWWNZby1zX0tHTXpzblNCc2otZ21SS0JnVC1rM2dxNk9iYkdWUDV6UF9vb1ZUdm9VUWNQaVNqdV9jRjNuNjZJUmdSQkV2cGJyZnFlSFNuSjhveHRj?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-15T16:17:55+00:00"
+          },
+          {
             "title": "আজকের দিন মিথুন রাশি- ১৬ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
             "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPblJVUndrM2JjZElnYVBOdkJWdXJMY3prZGx1d0MxUmVhZ1NaOXlVdFd6dG8xd0lvUGJoLWNMT2IwTkxDTmNOLTFOWG4tRlR0Z2tNZktqaHJrNGRZUFotZlBVdURtTng2V0pYOWdpTUhDcmtoWDF5S2lrMmRTNVJXSE0wQ3dGOWNKanBEWlRPOHV2RS1YNTVLV1Z4TUQ3cnJNM0Y0Nk1Sa1dPY2tLLVo2QdIBtgFBVV95cUxPdl85UTlpeTZNeG5kOGRSVWd3ampFZFZVbDFoc0ZDT29weFEtcVNoa2ozY0tkaWVnREpLSGZhei1tb3R3b1JkNjh3WUxGdjYtcEJKWHlmanF1TElvekhGY2Rud1BRTF9MLVFlOGZ6YklRdVJ6eXFFa1dPWTdEdHh5UXVlb1dNOGdqUVkxNVAtT2pja3BpSzdyRWN1a0tFREZPaXpCN1NkRGdVVzd5dEFZTHZ6ckFKUQ?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-15T16:17:54+00:00"
+          },
+          {
+            "title": "আজকের দিন কন্যা রাশি- ১৬ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWi1GUGhBWUY5MjJPdnVZVWtVTTlDU0FKZ3E5X0FmZktWbTdUU3B3YlRMaExYUUhtNkZNVE9DMGE4N1Q5S0VCcDAzZFRPZExaaUxGank3SFRNS20zZkNzWU9aTzRBTjBZLUFlOFd5Q0lpN0N3cHFoWEVTRS1jZWpiNFh2Ti1mVFlxUEQ2dUlUbG96MkZUUnpsdUxZb1Q5VzltZXRQdjJsZVpsTkRza1HSAbMBQVVfeXFMTVl6NGNrNlpVOS1RXzBENlQwT01feTRYald1cjNKNERWY1ZocGhvTzRBWExNaXY1ZXJmSVRQWTBUTlVhaDd5ZGFHM0pwc1BNQTctaFc2X2lBQ2NvQmN6SlJYaHdpUjNKZXdhZVlNYXl0MndRbEhXT0dUbk5QTmFqenpjMUp3Q3FOS3lheUh4UGJESW82WlowcDBmLWtGRi1vQnlwQWRTV3dFbkFjZW00N1NlcTg?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-15T16:16:20+00:00"
           },
           {
             "title": "আজকের দিন বৃষ রাশি- ১৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
@@ -1480,34 +1508,6 @@
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-15T15:04:11+00:00"
-          },
-          {
-            "title": "শীতের বাজারের তাজা মূলো কি লিভারের অসুখ সারাতে উপযোগী কী ভাবে খাবেন, রোজ খাওয়া যায় কি? - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ1ZEWlBtZU5yYm5WM0UtZmY2NGhUZWpLUmVSX2Y1MW5ablBTelMzWDBRMDNkQjlEdjFhOXBBX3dKem5ITUxTdEprbUEzN2xTZGZXbVhLT1RVWlJLOUtUMzBEYmJ5c2lweXp5TTV2blNCSzZ4bmZkMUo3TE5yYXptRkkzemNhRnVweHFqSXpxbWtMd1hmbnFyMDQ1T1BBTHlSVmY1WFB4aUp6YkXSAasBQVVfeXFMT2dWRFpQbWVOcmJuVjNFLWZmNjRoVGVqS1JlUl9mNTFuWm5QU3pTM1gwUTAzZEI5RHYxYTlwQV93SnpuSE1MU3RKa21BMzdsU2RmV21YS09UVVpSSzlLVDMwRGJieXNpcHl6eU01dm5TQks2eG5mZDFKN0xOcmF6bUZJM3pjYUZ1cHhxakl6cW1rTHdYZm5xcjA0NU9QQUx5UlZmNVhQeGlKemJF?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-15T13:04:24+00:00"
-          },
-          {
-            "title": "সরকারের সঙ্গে আলোচনায় রেডক্রসকে কেন চাইছে কেএনএফ?",
-            "link": "https://www.bbc.com/bengali/articles/ckx28q4dzn1vo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2026-12-15T12:51:08+00:00"
-          },
-          {
-            "title": "‘ঘর ছেড়ে পালিয়েছিলাম’ বলছেন বাসিন্দারা, বিষ গ্যাসে আতঙ্ক বাড়ছে পার্শ্ববর্তী কলোনিতে - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOa3E3TlJkWTJPV3c3aFMxeTVaYnRqU1AyQ1NWWHJBYWlvZWUzTFdzRTZIN1NnaFM4OVRlNno4X2pLd25saENVRV96aDl1MTJGS1UtZmpJT1E4SktKYU8zU1RJaXVUYkR2WGp0ODB3dndLVzQxeVh0YUloWjhhb2VEeGlPOWdzT0R2UXQ5S3ROWDJ1R1VhODBLQVBhNWxIQzYwTUMzOG1IU29ZQnR6Ny0wMGdB?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-15T12:41:00+00:00"
-          },
-          {
-            "title": "ছত্তীসগঢ়ে বিধানসভা চত্বরে ঢুকে ভাঙচুর চালাল বিক্ষুব্ধ জনজাতি সংগঠন! ছাড় পেল না মুখ্যমন্ত্রী বিষ্ণু দেওয়ের দফতরও - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPLXlqeXo2S2l2SFlzRWp3SEY3UE9BdEQ1anFma0swREJsUTVWeV90VFV0U1J1UjJCOVp2bmZPSm5BMEdkU0hnVDFIeDlnX2xKQTVRaUxlY3RFYlU4Z3hDSmdwa0dodjNPSkZrUWVVbHdtSklIbklrTHprbHhaTUdzQjN4MUFvRXdSU0gxdmV0dl9RWHFoUUw1TlBvVHBnamtVZjlWbGlQZTBsRVlLNXpFVDFkRXh3cUU2ZGd0NmUyMG7SAcYBQVVfeXFMUHlaaXY4U0c4aHFESFVWVXhjbUJnU3lBUUNHYWJwdDJJNG9rUGt3MzVBbHE3RkVkbHdzbm9kRS1GbEJfN3JTU0dIdl8xZWZmajdvZjBoWDNsTU1CQzNkZXcxYkJONGZfMy1tTVQ0N19wRFZxT2FHYVIzNDNFajJ3TlZPSmdHWmJqQ3IzRU10eDRwODN6X2ZTMm9VU2lQVHRGVDMtUi1aQ1ZwWWs1a2JxeGVjTTVqZEFURl9ranhOek1fNlRyNHRR?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-15T11:29:10+00:00"
           }
         ]
       }
