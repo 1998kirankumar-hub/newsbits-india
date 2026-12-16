@@ -1,110 +1,173 @@
 {
-  "updated_at": "2026-12-16T10:01:16.622563+00:00",
+  "updated_at": "2026-12-16T10:31:07.786556+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
-            "title": "India’s inflation hits 6.17%: Why are prices still rising? | The Hindu Editorial",
-            "link": "https://www.thehindu.com/videos/indias-inflation-hits-617-why-are-prices-still-rising-the-hindu-editorial/article71822048.ece",
-            "source": "The Hindu",
-            "summary": "India’s retail inflation rose to 6.17% in November from 6.09% in October, remaining above the Reserve Bank of India’s 6% upper tolerance limit for the second consecutive month. Food inflation climbed to 9.04%, driven by sharp increases in onion, garlic and sugar prices. Rural households have been particularly affected, with inflation remaining higher in rural areas than in urban centres. Meanwhile, wholesale…",
-            "published": "2026-12-16T15:28:08+05:30"
+            "title": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
+            "link": "https://www.cricinfo.com/ci/content/story/1567273.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "\"Those who have breached their contracts or withdrawn at the last moment will not be allowed to participate in future IPLs,\" Devajit Saikia says",
+            "published": "2026-12-16T10:25:45+00:00"
           },
           {
-            "title": "Masinagudi residents demand lifting tourism restrictions in Mudumalai Tiger Reserve",
-            "link": "https://www.thehindu.com/news/cities/Coimbatore/masinagudi-residents-demand-lifting-tourism-restrictions-in-mudumalai-tiger-reserve/article71821814.ece",
+            "title": "PM Modi four-nation tour LIVE: PM arrives in Brussels, expected to sign trade deal with EU",
+            "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
             "source": "The Hindu",
-            "summary": "They sought that the check-posts regulating the number of vehicles being allowed through Masinagudi via Kalhatti up to Udhagamandalam be lifted.",
-            "published": "2026-12-16T15:27:36+05:30"
+            "summary": "India and the EU are also expected to sign a maritime security pact",
+            "published": "2026-12-16T15:54:35+05:30"
           },
           {
-            "title": "Former Karnataka CM Siddaramaiah demands implementation of caste census",
-            "link": "https://www.thehindu.com/news/national/karnataka/former-karnataka-cm-siddaramaiah-demands-implementation-of-caste-census/article71821860.ece",
-            "source": "The Hindu",
-            "summary": "The former Chief Minister, during whose term Mr. Naik led -Commission was tasked to undertake the survey, said it has to be implemented because it is the commitment of the party and the government.",
-            "published": "2026-12-16T15:27:19+05:30"
-          },
-          {
-            "title": "Bengal mine explosion LIVE updates: Death toll rises to 18; families allege lack of clarity on rescue operations",
-            "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
-            "source": "The Hindu",
-            "summary": "Family members demand to see bodies and seek a list of those deceased; seven recovered bodies sent to the Burdwan Medical College and Hospital, officials said",
-            "published": "2026-12-16T15:26:03+05:30"
+            "title": "Kohli, Rathnayake and Kusal progress in ODI rankings for batters",
+            "link": "https://www.cricinfo.com/ci/content/story/1567268.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "Bangladesh's Nasum Ahmed entered the top five of the T20I bowling rankings for the first time",
+            "published": "2026-12-16T10:23:26+00:00"
           },
           {
             "title": "MI bid INR 28 crore for Matheesha Pathirana, most expensive player in IPL auction history",
             "link": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
             "source": "ESPN Cricinfo",
             "summary": "Ben Stokes returns to the IPL for the first time since 2023, with KKR buying him for INR 14 crore",
-            "published": "2026-12-16T09:52:59+00:00"
+            "published": "2026-12-16T10:21:16+00:00"
+          },
+          {
+            "title": "Keralam govt announces major development package for Attappady tribal region",
+            "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-announces-major-development-package-for-attappady-tribal-region/article71822022.ece",
+            "source": "The Hindu",
+            "summary": "Chief Minister V.D. Satheesan says government will implement a coordinated drive in Attappady to tackle persistent malnutrition among pregnant women and children",
+            "published": "2026-12-16T15:51:11+05:30"
+          },
+          {
+            "title": "Bengal mine explosion LIVE updates: Death toll rises to 18; families allege lack of clarity on rescue operations",
+            "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
+            "source": "The Hindu",
+            "summary": "Family members demand to see bodies and seek a list of those deceased; seven recovered bodies sent to the Burdwan Medical College and Hospital, officials said",
+            "published": "2026-12-16T15:50:18+05:30"
+          },
+          {
+            "title": "Manipur CM inspects Myanmar border fencing work",
+            "link": "https://www.thehindu.com/news/national/manipur-cm-inspects-myanmar-border-fencing-work/article71821553.ece",
+            "source": "The Hindu",
+            "summary": "Six Kuki organisations had opposed Yumnam Khemchand Singh’s visit to Churachandpur district because of the unresolved issues affecting the community",
+            "published": "2026-12-16T15:47:27+05:30"
+          },
+          {
+            "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+            "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+            "published": "2026-12-16T10:05:00+00:00"
+          },
+          {
+            "title": "2020 Delhi riots: SC says it will hear bail pleas of Umar Khalid, Sharjeel Imam on January 11, 2027",
+            "link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-8-2027/article71821921.ece",
+            "source": "The Hindu",
+            "summary": "Senior advocates Kapil Sibal and Siddhartha Dave, appearing for Mr. Khalid and Mr. Imam respectively, argued that the two activists had been in jail for over six years, and that charges were yet to be framed",
+            "published": "2026-12-16T15:33:02+05:30"
+          },
+          {
+            "title": "Tribal protesters demanding land and jobs storm India state parliament",
+            "link": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+            "published": "2026-12-16T10:02:47+00:00"
+          },
+          {
+            "title": "How will the BBC licence fee change?",
+            "link": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Entertainment",
+            "summary": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
+            "published": "2026-12-16T10:02:38+00:00"
           },
           {
             "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
             "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
             "source": "BBC World",
             "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-            "published": "2026-12-16T09:49:23+00:00"
+            "published": "2026-12-16T10:02:36+00:00"
           },
           {
-            "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
-            "link": "https://www.aljazeera.com/news/2026/12/16/uk-accuses-russia-of-cyberattack-on-energy-are-they-on-the-rise?traffic_source=rss",
+            "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+            "link": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
             "source": "Al Jazeera",
-            "summary": "Prime Minister Andy Burnham has promised a &#039;robust&#039; response to the cyberattack, allegedly carried out by Russia.",
-            "published": "2026-12-16T09:48:44+00:00"
+            "summary": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
+            "published": "2026-12-16T10:01:50+00:00"
           },
           {
-            "title": "RJD workers, supporters feel betrayed, need explanation over delimitation bill vote: Rohini Acharya",
-            "link": "https://www.hindustantimes.com/india-news/rjd-workers-supporters-feel-betrayed-need-explanation-over-delimitation-bill-vote-rohini-acharya-101797414404916.html",
-            "source": "Hindustan Times",
-            "summary": "Rohini Acharya expressed concern over whether information was being shared with RJD chief Lalu Prasad Yadav",
-            "published": "2026-12-16T15:16:44+05:30"
-          },
-          {
-            "title": "Japan’s yen continues slide, nearing low that triggered intervention",
-            "link": "https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Currency sinks below 162 per dollar, close to 40-year low that prompted joint US-Japanese response.",
-            "published": "2026-12-16T09:44:09+00:00"
-          },
-          {
-            "title": "Firing outside Ekta Kapoor’s office triggers uproar in Maharashtra assembly",
-            "link": "https://www.hindustantimes.com/india-news/firing-outside-ekta-kapoor-s-office-triggers-uproar-in-maharashtra-assembly-101797414224388.html",
-            "source": "Hindustan Times",
-            "summary": "Two unidentified men on a motorcycle opened fire outside Ekta Kapoor’s office on Tuesday night, police said",
-            "published": "2026-12-16T15:13:43+05:30"
-          },
-          {
-            "title": "Why have sanctions failed to make Iran and Russia back down?",
-            "link": "https://www.aljazeera.com/video/counting-the-cost/2026/12/16/why-have-sanctions-failed-to-make-iran-and-russia-back-down?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Iran and Russia&#039;s adaptation to sanctions exposes the limits of US economic leverage in a changing global order.",
-            "published": "2026-12-16T09:43:27+00:00"
-          },
-          {
-            "title": "Absence of end valve led to Guruvayur gas explosion, says Home Minister Chennithala citing report",
-            "link": "https://www.thehindu.com/news/national/kerala/absence-of-end-valve-led-to-guruvayur-gas-explosion-says-home-minister-chennithala-citing-report/article71821924.ece",
-            "source": "The Hindu",
-            "summary": "Accusing Indian Oil-Adani Gas of failing to monitor pipeline work, Chennithala alleges that company repeatedly subcontracted the assignment, eventually entrusting it to people without requisite technical knowledge",
-            "published": "2026-12-16T15:12:32+05:30"
-          },
-          {
-            "title": "'Won't be picked by IPL franchises in other leagues': BCCI on late withdrawals",
-            "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/wont-be-picked-by-ipl-franchises-in-other-global-leagues-bcci-on-marco-jansen-mitchell-marsh-liam-livingstones-late-withdrawals/articleshow/136784160.cms",
+            "title": "Amazon refuses Rs 1,358 backpack refund; consumer court orders Rs 3,358 relief to customer",
+            "link": "https://timesofindia.indiatimes.com/legal/news/customer-returns-rs-1358-american-tourister-backpack-bought-on-amazon-but-gets-no-refund-mohali-consumer-court-holds-platform-liable-orders-rs-3358-plus-6-interest-for-deficiency-in-service/articleshow/136785353.cms",
             "source": "Times of India",
-            "summary": "BCCI secretary Devajit Saikia warns Marco Jansen, Mitchell Marsh and Liam Livingstone of legal consequences over their last-minute IPL withdrawals, while revealing that franchises have agreed to shun such players across other leagues worldwide.",
-            "published": "2026-12-16T15:09:31+05:30"
-          },
-          {
-            "title": "Bangladesh Marks Victory Day Amid Turmoil Over Sheikh Hasina's Anticipated Return",
-            "link": "https://www.ndtv.com/world-news/bangladesh-marks-victory-day-amid-turmoil-over-sheikh-hasinas-anticipated-return-12471784#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "For Bangladesh, the day stands for identity, independence, sovereignty and self-respect. This year it comes with a political row over the ousted former Prime Minister Sheikh Hasina.",
-            "published": "2026-12-16T15:09:22+05:30"
+            "summary": "After Amazon lost a returned backpack, a Mohali consumer commission ordered the company to reimburse buyer Jashanjeet Singh. He had paid Rs 1,358 for an American Tourister bag in March 2025 and initiated a return upon delivery, but Amazon rejected his refund after reporting the parcel missing despite tracking updates. The ruling requires repayment with interest and Rs 2,000 for compensation and litigation expenses…",
+            "published": "2026-12-16T15:30:15+05:30"
           }
         ],
         "India": [
+          {
+            "title": "PM Modi four-nation tour LIVE: PM arrives in Brussels, expected to sign trade deal with EU",
+            "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
+            "source": "The Hindu",
+            "summary": "India and the EU are also expected to sign a maritime security pact",
+            "published": "2026-12-16T15:54:35+05:30"
+          },
+          {
+            "title": "Keralam govt announces major development package for Attappady tribal region",
+            "link": "https://www.thehindu.com/news/national/kerala/keralam-govt-announces-major-development-package-for-attappady-tribal-region/article71822022.ece",
+            "source": "The Hindu",
+            "summary": "Chief Minister V.D. Satheesan says government will implement a coordinated drive in Attappady to tackle persistent malnutrition among pregnant women and children",
+            "published": "2026-12-16T15:51:11+05:30"
+          },
+          {
+            "title": "Bengal mine explosion LIVE updates: Death toll rises to 18; families allege lack of clarity on rescue operations",
+            "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
+            "source": "The Hindu",
+            "summary": "Family members demand to see bodies and seek a list of those deceased; seven recovered bodies sent to the Burdwan Medical College and Hospital, officials said",
+            "published": "2026-12-16T15:50:18+05:30"
+          },
+          {
+            "title": "Manipur CM inspects Myanmar border fencing work",
+            "link": "https://www.thehindu.com/news/national/manipur-cm-inspects-myanmar-border-fencing-work/article71821553.ece",
+            "source": "The Hindu",
+            "summary": "Six Kuki organisations had opposed Yumnam Khemchand Singh’s visit to Churachandpur district because of the unresolved issues affecting the community",
+            "published": "2026-12-16T15:47:27+05:30"
+          },
+          {
+            "title": "2020 Delhi riots: SC says it will hear bail pleas of Umar Khalid, Sharjeel Imam on January 11, 2027",
+            "link": "https://www.thehindu.com/news/national/2020-delhi-riots-sc-says-it-will-hear-bail-pleas-of-umar-khalid-sharjeel-imam-on-january-8-2027/article71821921.ece",
+            "source": "The Hindu",
+            "summary": "Senior advocates Kapil Sibal and Siddhartha Dave, appearing for Mr. Khalid and Mr. Imam respectively, argued that the two activists had been in jail for over six years, and that charges were yet to be framed",
+            "published": "2026-12-16T15:33:02+05:30"
+          },
+          {
+            "title": "Amazon refuses Rs 1,358 backpack refund; consumer court orders Rs 3,358 relief to customer",
+            "link": "https://timesofindia.indiatimes.com/legal/news/customer-returns-rs-1358-american-tourister-backpack-bought-on-amazon-but-gets-no-refund-mohali-consumer-court-holds-platform-liable-orders-rs-3358-plus-6-interest-for-deficiency-in-service/articleshow/136785353.cms",
+            "source": "Times of India",
+            "summary": "After Amazon lost a returned backpack, a Mohali consumer commission ordered the company to reimburse buyer Jashanjeet Singh. He had paid Rs 1,358 for an American Tourister bag in March 2025 and initiated a return upon delivery, but Amazon rejected his refund after reporting the parcel missing despite tracking updates. The ruling requires repayment with interest and Rs 2,000 for compensation and litigation expenses…",
+            "published": "2026-12-16T15:30:15+05:30"
+          },
+          {
+            "title": "TMC moves disqualification petitions against 20 rebels for NCPI switch, Kirti Azad for delimitation cross-voting",
+            "link": "https://www.hindustantimes.com/india-news/tmc-moves-disqualification-petitions-against-20-rebels-for-ncpi-switch-kirti-azad-for-delimitation-cross-voting-101797414787718.html",
+            "source": "Hindustan Times",
+            "summary": "TMC Rajya Sabha leader Derek O'Brien and Lok Sabha MP Mahua Moitra submitted the fresh petitions at the Speaker's office.",
+            "published": "2026-12-16T15:30:07+05:30"
+          },
+          {
+            "title": "Attempt to distort structure of J&K House, says CM Omar Abdullah on L-G nominating members",
+            "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/attempt-to-distort-structure-of-jk-house-says-cm-omar-abdullahon-l-g-nominating-members/article71821919.ece",
+            "source": "The Hindu",
+            "summary": "J&K L-G Sinha on Tuesday (December 15, 2026) nominated five persons as the members of the J&K Legislative Assembly",
+            "published": "2026-12-16T15:29:55+05:30"
+          },
+          {
+            "title": "PM Vishwakarma scheme boosting artisans’ skills, productivity and incomes: IIM Mumbai study",
+            "link": "https://www.hindustantimes.com/india-news/pm-vishwakarma-scheme-boosting-artisans-skills-productivity-and-incomes-iim-mumbai-study-101797414296781.html",
+            "source": "Hindustan Times",
+            "summary": "The study, conducted between November 2025 and March 2026 across all states and Union territories, gathered feedback from 773 stakeholders.",
+            "published": "2026-12-16T15:29:16+05:30"
+          },
           {
             "title": "India’s inflation hits 6.17%: Why are prices still rising? | The Hindu Editorial",
             "link": "https://www.thehindu.com/videos/indias-inflation-hits-617-why-are-prices-still-rising-the-hindu-editorial/article71822048.ece",
@@ -125,78 +188,29 @@
             "source": "The Hindu",
             "summary": "The former Chief Minister, during whose term Mr. Naik led -Commission was tasked to undertake the survey, said it has to be implemented because it is the commitment of the party and the government.",
             "published": "2026-12-16T15:27:19+05:30"
-          },
-          {
-            "title": "Bengal mine explosion LIVE updates: Death toll rises to 18; families allege lack of clarity on rescue operations",
-            "link": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-death-toll-live-updates-december-16-2026/article71820747.ece",
-            "source": "The Hindu",
-            "summary": "Family members demand to see bodies and seek a list of those deceased; seven recovered bodies sent to the Burdwan Medical College and Hospital, officials said",
-            "published": "2026-12-16T15:26:03+05:30"
-          },
-          {
-            "title": "RJD workers, supporters feel betrayed, need explanation over delimitation bill vote: Rohini Acharya",
-            "link": "https://www.hindustantimes.com/india-news/rjd-workers-supporters-feel-betrayed-need-explanation-over-delimitation-bill-vote-rohini-acharya-101797414404916.html",
-            "source": "Hindustan Times",
-            "summary": "Rohini Acharya expressed concern over whether information was being shared with RJD chief Lalu Prasad Yadav",
-            "published": "2026-12-16T15:16:44+05:30"
-          },
-          {
-            "title": "Firing outside Ekta Kapoor’s office triggers uproar in Maharashtra assembly",
-            "link": "https://www.hindustantimes.com/india-news/firing-outside-ekta-kapoor-s-office-triggers-uproar-in-maharashtra-assembly-101797414224388.html",
-            "source": "Hindustan Times",
-            "summary": "Two unidentified men on a motorcycle opened fire outside Ekta Kapoor’s office on Tuesday night, police said",
-            "published": "2026-12-16T15:13:43+05:30"
-          },
-          {
-            "title": "Absence of end valve led to Guruvayur gas explosion, says Home Minister Chennithala citing report",
-            "link": "https://www.thehindu.com/news/national/kerala/absence-of-end-valve-led-to-guruvayur-gas-explosion-says-home-minister-chennithala-citing-report/article71821924.ece",
-            "source": "The Hindu",
-            "summary": "Accusing Indian Oil-Adani Gas of failing to monitor pipeline work, Chennithala alleges that company repeatedly subcontracted the assignment, eventually entrusting it to people without requisite technical knowledge",
-            "published": "2026-12-16T15:12:32+05:30"
-          },
-          {
-            "title": "'Won't be picked by IPL franchises in other leagues': BCCI on late withdrawals",
-            "link": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/wont-be-picked-by-ipl-franchises-in-other-global-leagues-bcci-on-marco-jansen-mitchell-marsh-liam-livingstones-late-withdrawals/articleshow/136784160.cms",
-            "source": "Times of India",
-            "summary": "BCCI secretary Devajit Saikia warns Marco Jansen, Mitchell Marsh and Liam Livingstone of legal consequences over their last-minute IPL withdrawals, while revealing that franchises have agreed to shun such players across other leagues worldwide.",
-            "published": "2026-12-16T15:09:31+05:30"
-          },
-          {
-            "title": "Bangladesh Marks Victory Day Amid Turmoil Over Sheikh Hasina's Anticipated Return",
-            "link": "https://www.ndtv.com/world-news/bangladesh-marks-victory-day-amid-turmoil-over-sheikh-hasinas-anticipated-return-12471784#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "For Bangladesh, the day stands for identity, independence, sovereignty and self-respect. This year it comes with a political row over the ousted former Prime Minister Sheikh Hasina.",
-            "published": "2026-12-16T15:09:22+05:30"
-          },
-          {
-            "title": "Kuvempu University to host two-day conference on human-elephant conflict",
-            "link": "https://www.thehindu.com/news/national/karnataka/kuvempu-university-to-host-two-day-conference-on-human-elephant-conflict/article71821898.ece",
-            "source": "The Hindu",
-            "summary": "The conference has been convened in view of the human-elephant conflict in Hassan, Chikkamagaluru district and other parts of Karnataka",
-            "published": "2026-12-16T15:08:53+05:30"
-          },
-          {
-            "title": "Accenture drops 50-plus IIT hires; campuses scramble to find alternative jobs",
-            "link": "https://timesofindia.indiatimes.com/business/india-business/accentures-hiring-reversal-hits-50-plus-iit-students-selected-for-rs-22-23-lakh-jobs-iits-scramble-to-find-alternative-jobs-reopen-placement-drives-and-approach-companies-with-unfilled-vacancies-as-they-await-an-explanation-from-it-major/articleshow/136779810.cms",
-            "source": "Times of India",
-            "summary": "Accenture, among the largest campus recruiters this placement season, had informed some of the students it selected from IITs that it would not go ahead with their hiring. The decision has put the affected graduates in an uncertain position and led the institutes to seek an explanation from the company.",
-            "published": "2026-12-16T15:08:00+05:30"
-          },
-          {
-            "title": "Gold ring dating to 1500-1700 found in English garden; museum buys it for £15k",
-            "link": "https://timesofindia.indiatimes.com/world/uk/a-gold-ring-dating-from-between-1500-and-1700-was-discovered-in-a-garden-in-nunthorpe-england-the-heart-shaped-piece-of-jewellery-has-been-declared-treasure-and-bought-by-a-local-museum-for-15000/articleshow/136781093.cms",
-            "source": "Times of India",
-            "summary": "A gold ring found in Nunthorpe, England, dates from 1500–1700 and was declared treasure under the Treasure Act 1996. Its heart-shaped setting holds a dark blue stone experts say may be sapphire or glass. The declaration enables heritage assessment and preservation. Kirkleatham Museum acquired it for £15,000 with funding support and plans a public display. Its former owner and loss remain unknown; its design reflects…",
-            "published": "2026-12-16T15:06:00+05:30"
           }
         ],
         "World": [
+          {
+            "title": "Tribal protesters demanding land and jobs storm India state parliament",
+            "link": "https://www.aljazeera.com/news/2026/12/16/tribal-protesters-demanding-land-and-jobs-storm-india-state-parliament?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Two-hour siege sees violence break out between protesters and police, prompting rebuke from opposition groups.",
+            "published": "2026-12-16T10:02:47+00:00"
+          },
           {
             "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
             "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
             "source": "BBC World",
             "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
-            "published": "2026-12-16T09:49:23+00:00"
+            "published": "2026-12-16T10:02:36+00:00"
+          },
+          {
+            "title": "Igor Dodik becomes PM of Bosnia’s Republika Srpska after father’s ouster",
+            "link": "https://www.aljazeera.com/news/2026/12/16/igor-dodik-becomes-youngest-pm-of-bosnias-serbs-after-fathers-ouster?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Republika Srpska’s parliament voted Dodik into office, two months after he claimed victory in a general election.",
+            "published": "2026-12-16T10:01:50+00:00"
           },
           {
             "title": "UK accuses Russia of cyberattack on energy: Are they on the rise?",
@@ -260,23 +274,16 @@
             "source": "Al Jazeera",
             "summary": "Sirikit&#039;s remains will be kept in the same final resting places as her husband - the Grand Palace and two royal temples.",
             "published": "2026-12-16T07:54:11+00:00"
-          },
-          {
-            "title": "How Europe’s Palestine allies have moved to normalise ties with Israel",
-            "link": "https://www.aljazeera.com/news/2026/12/16/how-europes-palestine-allies-have-moved-to-normalise-ties-with-israel?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Israel’s diplomatic offensive could weaken European efforts to hold it accountable over Gaza.",
-            "published": "2026-12-16T07:52:47+00:00"
-          },
-          {
-            "title": "In India’s Assam, state-led demolitions leave Muslims homeless, vulnerable",
-            "link": "https://www.aljazeera.com/news/2026/12/16/in-indias-assam-state-led-demolitions-leave-muslims-homeless-vulnerable?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Thousands of Bengali-origin Muslims have been displaced amid an intensified eviction drive in the past several months.",
-            "published": "2026-12-16T07:52:08+00:00"
           }
         ],
         "Business": [
+          {
+            "title": "The Range, Wilko and Homebase warn customer data accessed in latest cyber breach",
+            "link": "https://www.bbc.co.uk/news/articles/c6gm30dg29rlo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "The parent company of the High Street retailers said an unauthorised third party accessed its systems.",
+            "published": "2026-12-16T10:05:00+00:00"
+          },
           {
             "title": "UK inflation rate remains at 3.6%",
             "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
@@ -353,22 +360,29 @@
             "source": "Economic Times",
             "summary": "Asian shares fell as US inflation revived Fed hike expectations, rattling tech investors. South Korean and Japanese stocks led losses, while chipmakers tracked overnight declines in US tech shares. The S&P 500 neared erasing gains, while Nasdaq stayed below its October peak. Treasury yields hovered near 4.82%, oil below $76, and investors awaited retail sales. Fed officials signaled hikes as banks in Europe, Britain…",
             "published": "2026-12-16T06:16:57+05:30"
-          },
-          {
-            "title": "Why are investors pouring money into gold and silver ETFs?",
-            "link": "https://economictimes.indiatimes.com/mf/analysis/gold-silver-etfs-opportunity-or-risk-after-price-correction/articleshow/136773510.cms",
-            "source": "Economic Times",
-            "summary": "Gold and silver ETFs attracted Rs 18,355 crore in November, exceeding inflows into active equity funds. They let investors access metal prices without purchasing or storing physical bullion. However, ETF prices follow metals, and falling markets, low trading activity, or NAV discounts make selling harder. Before investing, compare expense ratios, tracking errors, and trading volumes. Gains are taxed at slab rates…",
-            "published": "2026-12-16T05:35:59+05:30"
           }
         ],
         "Sports": [
+          {
+            "title": "'Doors to IPL and BCCI closed forever' - BCCI secretary on Jansen, Marsh, Livingstone",
+            "link": "https://www.cricinfo.com/ci/content/story/1567273.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "\"Those who have breached their contracts or withdrawn at the last moment will not be allowed to participate in future IPLs,\" Devajit Saikia says",
+            "published": "2026-12-16T10:25:45+00:00"
+          },
+          {
+            "title": "Kohli, Rathnayake and Kusal progress in ODI rankings for batters",
+            "link": "https://www.cricinfo.com/ci/content/story/1567268.html?ex_cid=OTC-RSS",
+            "source": "ESPN Cricinfo",
+            "summary": "Bangladesh's Nasum Ahmed entered the top five of the T20I bowling rankings for the first time",
+            "published": "2026-12-16T10:23:26+00:00"
+          },
           {
             "title": "MI bid INR 28 crore for Matheesha Pathirana, most expensive player in IPL auction history",
             "link": "https://www.cricinfo.com/ci/content/story/1567177.html?ex_cid=OTC-RSS",
             "source": "ESPN Cricinfo",
             "summary": "Ben Stokes returns to the IPL for the first time since 2023, with KKR buying him for INR 14 crore",
-            "published": "2026-12-16T09:52:59+00:00"
+            "published": "2026-12-16T10:21:16+00:00"
           },
           {
             "title": "IPL Auction 2027 LIVE: Delhi Boy Siddharth Joon Breaks Record, Becomes IPL's Costliest Uncapped Player At Rs 19.75 Crore",
@@ -432,20 +446,6 @@
             "source": "NDTV Sports",
             "summary": "IPL 2027 Auction full list of sold and unsold players: Sri Lanka pacer Matheesha Pathirana went to Mumbai Indians for Rs 28 crore, making him the most expensive player in IPL",
             "published": "2026-12-16T14:54:57+05:30"
-          },
-          {
-            "title": "Rohit Sharma Factor Behind Mumbai Indians' Rs 28 Crore Bid For Matheesha Pathirana: Report",
-            "link": "https://sports.ndtv.com/ipl-2027/rohit-sharma-factor-behind-mumbai-indians-rs-28-crore-bid-for-matheesha-pathirana-report-12471981#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "According to a PTI report, Rohit Sharma's preference for a slinger was the primary reason for Matheesha Pathirana's price shooting through the roof.",
-            "published": "2026-12-16T14:51:34+05:30"
-          },
-          {
-            "title": "SRH Full Squad Live, IPL 2027 Auction: Complete List Of Players Bought By Sunrisers Hyderabad",
-            "link": "https://sports.ndtv.com/ipl-2027/srh-full-squad-live-updates-ipl-2027-auction-complete-list-of-players-bought-by-sunrisers-hyderabad-12467243#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "SRH Full Squad Live Updates, IPL 2027 Auction: Complete List Of Players Bought By Sunrisers Hyderabad",
-            "published": "2026-12-16T14:50:22+05:30"
           }
         ],
         "Technology": [
@@ -536,6 +536,13 @@
         ],
         "Entertainment": [
           {
+            "title": "How will the BBC licence fee change?",
+            "link": "https://www.bbc.co.uk/news/articles/cz9k27yy839o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Entertainment",
+            "summary": "The annual cost will be reduced but all households will be required to pay, under an overhauled system.",
+            "published": "2026-12-16T10:02:38+00:00"
+          },
+          {
             "title": "Some clarity over licence fee but questions remain for BBC and Burnham",
             "link": "https://www.bbc.co.uk/news/articles/c699ezl09n8xo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Entertainment",
@@ -585,13 +592,6 @@
             "published": "2026-12-15T18:22:58+00:00"
           },
           {
-            "title": "House of the Dragon actor to star in new 'gripping' 1970s crime drama",
-            "link": "https://www.bbc.co.uk/news/articles/cqzr5d3zdl06o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Entertainment",
-            "summary": "Set in Port Talbot, the new BBC drama tells a \"gripping\" tale of family, community and their secrets.",
-            "published": "2026-12-15T18:00:45+00:00"
-          },
-          {
             "title": "Line of Duty's upcoming seventh series will be its last",
             "link": "https://www.bbc.co.uk/news/articles/ck3rg5w51ljjo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Entertainment",
@@ -627,14 +627,35 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "'आदमी के साथ आदमी रेप करे तो क्या होगा':सुप्रीम कोर्ट का केंद्र से सवाल; पूछा- पुरुष या छोटे बच्चों से यौन हिंसा पर BNS में क्या प्रावधान है",
+            "link": "https://www.bhaskar.com/g/national/news/supreme-court-gender-neutral-rape-law-bns-center-response-delhi-140004132.html",
+            "source": "Dainik Bhaskar",
+            "summary": "",
+            "published": "2026-12-16T10:08:52+00:00"
+          },
+          {
             "title": "कौन हैं 20 के साल सिद्धार्थ जून? बिना टी20 खेले 19.75 करोड़ में बिके, IPL इतिहास के सबसे महंगे अनकैप्ड प्लेयर",
             "link": "https://hindi.oneindia.com/news/sports/cricket/who-is-siddharth-joon-sold-for-rs-19-crore-75-lakh-most-expensive-player-ipl-history-1705529.html",
             "source": "Oneindia Hindi",
             "summary": "",
-            "published": "2026-12-16T15:28:00+05:30"
+            "published": "2026-12-16T15:31:29+05:30"
           },
           {
-            "title": "जम्मू-कश्मीर एलजी के पांच विधायकों को नॉमिनेट करने पर क्या उमर अब्दुल्लाह सरकार 'ख़तरे' में पड़ चुकी है?",
+            "title": "21 गुना ज्यादा कीमत पर बिका भारत का पूर्व अंडर 19 कप्तान, कौन हैं उदय सहारण, बने सबसे महंगे अनकैप्ड प्लेयर?",
+            "link": "https://hindi.oneindia.com/news/sports/cricket/who-is-uday-saharan-did-he-become-the-most-expensive-uncapped-player-in-ipl-2027-auction-1705465.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-16T15:30:06+05:30"
+          },
+          {
+            "title": "परीक्षा देने स्कूल नहीं जा रही थी बेटी, कोर्ट ने उम्रकैद की सज़ा पाए पिता को मनाने भेजा",
+            "link": "https://www.bbc.com/hindi/articles/c9772p8p7683o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Hindi",
+            "summary": "",
+            "published": "2026-12-16T09:58:13+00:00"
+          },
+          {
+            "title": "जम्मू-कश्मीर एलजी के इस फ़ैसले से क्या उमर अब्दुल्लाह सरकार 'ख़तरे' में पड़ चुकी है?",
             "link": "https://www.bbc.com/hindi/articles/cqy0er2znj5po?at_medium=RSS&at_campaign=rss",
             "source": "BBC Hindi",
             "summary": "",
@@ -688,27 +709,6 @@
             "source": "Oneindia Hindi",
             "summary": "",
             "published": "2026-12-16T14:26:32+05:30"
-          },
-          {
-            "title": "21 गुना ज्यादा कीमत पर बिका भारत का पूर्व अंडर 19 कप्तान, कौन हैं उदय सहारण, बने सबसे महंगे अनकैप्ड प्लेयर?",
-            "link": "https://hindi.oneindia.com/news/sports/cricket/who-is-uday-saharan-did-he-become-the-most-expensive-uncapped-player-in-ipl-2027-auction-1705465.html",
-            "source": "Oneindia Hindi",
-            "summary": "",
-            "published": "2026-12-16T14:25:32+05:30"
-          },
-          {
-            "title": "काव्या मारन की वजह से सोशल मीडिया पर भिड़े लोग, SRH की मालकिन ने क्या किया, जिससे छिड़ गई जोरदार जंग",
-            "link": "https://hindi.oneindia.com/news/sports/cricket/kavya-marans-reaction-after-buying-shimron-hetmyer-goes-viral-clash-on-social-media-1705449.html",
-            "source": "Oneindia Hindi",
-            "summary": "",
-            "published": "2026-12-16T13:45:15+05:30"
-          },
-          {
-            "title": "कोयला खदानों से निकलने वाली मीथेन गैस क्या है, और यह कितनी ख़तरनाक है? जानिए हर ज़रूरी सवाल का जवाब",
-            "link": "https://www.bbc.com/hindi/articles/cv5y1nw5r34do?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Hindi",
-            "summary": "",
-            "published": "2026-12-16T08:14:30+00:00"
           }
         ],
         "Entertainment": [
@@ -804,6 +804,34 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "રાહુલ ગાંધીની સાંજે 5 વાગ્યે પ્રેસ કોન્ફરન્સ:ભારત-અમેરિકા ટ્રેડ ડીલ પર બોલી શકે છે, ગઈકાલે 5 સવાલ પૂછ્યા હતા",
+            "link": "https://www.divyabhaskar.co.in/national/news/rahul-gandhi-press-conference-delhi-india-us-trade-deal-statement-140004313.html",
+            "source": "Divya Bhaskar",
+            "summary": "",
+            "published": "2026-12-16T10:28:48+00:00"
+          },
+          {
+            "title": "વીસનગરમાં ગુરુદ્વારા ડિમોલિશન વિવાદ મામલે 'બેઅદબી' વિરુદ્ધ પંજાબ વિધાનસભામાં પ્રસ્તાવ મંજૂર, ગુજરાતના મુખ્ય મંત્રીને બરતરફ કરવાની માગ",
+            "link": "https://www.bbc.com/gujarati/articles/c6y4j32x1nzxo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Gujarati",
+            "summary": "",
+            "published": "2026-12-16T10:23:22+00:00"
+          },
+          {
+            "title": "તાજમહેલ પાસે એરબસ A-350એ ચક્કર લગાવ્યા, VIDEO:આગ્રામાં ઉતરવાની મંજૂરી મળી નહીં, ફોટો શૂટ કર્યું",
+            "link": "https://www.divyabhaskar.co.in/national/news/air-india-airbus-a350-agra-taj-mahal-aerial-photoshoot-video-140004216.html",
+            "source": "Divya Bhaskar",
+            "summary": "",
+            "published": "2026-12-16T10:19:10+00:00"
+          },
+          {
+            "title": "સુપ્રીમ કોર્ટે કહ્યું- ઉમર-શરજીલનો મામલો લાંબો ન ખેંચવો જોઈએ:આ બંનેની સ્વતંત્રતાનો સવાલ છે, જામીન પર નિર્ણય કરીશું; વારંવાર સુનાવણી મુલતવી રાખવા માંગતા નથી",
+            "link": "https://www.divyabhaskar.co.in/national/news/supreme-court-bail-hearing-sharjeel-imam-umar-khalid-140004092.html",
+            "source": "Divya Bhaskar",
+            "summary": "",
+            "published": "2026-12-16T10:06:02+00:00"
+          },
+          {
             "title": "ED અધિકારીઓએ વેપારી પાસેથી 1 કરોડ રૂપિયાની લાંચ માંગી:કોડવર્ડ રાખ્યો- 'વિરાટ કોહલી', કેસમાં ફસાવવાની ધમકી પણ આપી; CBIએ FIR નોંધાવી",
             "link": "https://www.divyabhaskar.co.in/national/news/cbi-fir-ed-officials-bribery-case-delhi-virat-kohli-codeword-140003178.html",
             "source": "Divya Bhaskar",
@@ -858,34 +886,6 @@
             "source": "Divya Bhaskar",
             "summary": "ભારત અને અમેરિકા વચ્ચેની વેપાર સમજૂતી (ટ્રેડ ડીલ)ને લઈને રાજકીય ગરમાવો તેજ બન્યો છે, જેમાં ભાજપ અને કોંગ્રેસ સામસામે આવી ગયા છે. ભાજપના સાંસદ સંબિત પાત્રાએ રાહુલ ગાંધી પર આકરા પ્રહાર કરતા કહ્યું છે કે તેઓ જાણીજોઈને ખોટી માહિતી ફેલાવીને ભ્રમ પેદા કરી રહ્યા છે. પાત્રાએ રાહુલ ગાંધીની ટીકા કરતા કહ્યું કે તેમને દરેક રાષ્ટ્રીય મુદ્દે રડવાની જૂની આદત છે અને દેશના હિતમાં લેવાયેલો કોઈ પણ નિર્ણય તેમને ક્યારેય પસંદ પડતો નથી. બીજી તરફ, કોંગ્રેસના નેતા પવન ખેડાએ આ ટ્રેડ ડીલને 'ઐતિહાસિક ખંડણી' ગણાવીને વડાપ્રધાન મોદી પર ગંભીર આરોપ મૂક્યો છે. કોંગ્રેસનો દાવો છે કે મોદી સરકારે ભારતીય બજાર અને ખેડૂતોના હિતોનું બલિદાન આપીને અમેરિકા સમક્ષ ઘૂંટણિયે પડવાનું પસંદ કર્યું છે. આ આરોપ-પ્રત્યારોપનો દોર એ વાત તરફ નિર્દેશ કરે છે કે આંતરરાષ્ટ્રીય સ્તરની આર્થિક સમજૂતીઓ હવે સ્થાનિક રાજકારણનો મુખ્ય મુદ્દો બની ગઈ છે. બંને પક્ષો જનતા સમક્ષ પોતપોતાની રીતે આ ડીલના ફાયદા કે ગેરફાયદા ગણાવી રહ્યા છે, જેના કારણે મતદારોમાં મૂંઝવણની સ્થિતિ જોવા મળી રહી છે.",
             "published": "2026-12-16T06:07:05+00:00"
-          },
-          {
-            "title": "સુભાષ ચંદ્રાના એસ્સેલ ગ્રુપના ઠેકાણાઓ પર દરોડા:ED દ્વારા દિલ્હી-મુંબઈમાં 17 સ્થળોએ તલાશી; 1,322 કરોડ રૂપિયાની લોન છેતરપિંડી સાથે જોડાયેલો મામલો",
-            "link": "https://www.divyabhaskar.co.in/national/news/ed-raids-essel-group-subhash-chandra-delhi-mumbai-loan-fraud-140002007.html",
-            "source": "Divya Bhaskar",
-            "summary": "એન્ફોર્સમેન્ટ ડિરેક્ટોરેટ (ED) દ્વારા સુભાષ ચંદ્રાના એસ્સેલ ગ્રુપ વિરુદ્ધ મોટા પાયે કાર્યવાહી કરવામાં આવી છે, જેમાં દિલ્હી અને મુંબઈના કુલ 17 સ્થળો પર દરોડા પાડવામાં આવ્યા છે. આ તલાશી અભિયાનમાં સુભાષ ચંદ્રાના દિલ્હી ખાતેના નિવાસસ્થાનનો પણ સમાવેશ થાય છે. આ સમગ્ર કાર્યવાહી 1,322 કરોડ રૂપિયાની લોન છેતરપિંડીના કેસ સાથે જોડાયેલી છે, જે લાઇફ ઇન્શ્યોરન્સ કોર્પોરેશન હાઉસિંગ ફાઇનાન્સ લિમિટેડ (LICHFL) સાથે કરવામાં આવી હોવાનો આરોપ છે. નવેમ્બર મહિનામાં જ આ મામલે મની લોન્ડરિંગ નિવારણ અધિનિયમ (PMLA) હેઠળ કેસ નોંધીને તપાસ શરૂ કરવામાં આવી હતી. દરોડા દરમિયાન સુભાષ ચંદ્રા પોતે ઘરે હાજર હતા, જે સૂચવે છે કે આ મામલો અત્યંત ગંભીર વળાંક પર છે. એસ્સેલ ગ્રુપ જેવી મોટી કોર્પોરેટ કંપની સામે આટલી મોટી રકમની નાણાકીય અનિયમિતતાનો આરોપ લાગવો તે કોર્પોરેટ જગતમાં ચર્ચાનો વિષય બન્યો છે. તપાસ એજન્સી હવે આ દરોડા દરમિયાન મળેલા દસ્તાવેજોના આધારે આગળની કાર્યવાહી કરશે, જેનાથી લોન ફ્રોડનું આખું નેટવર્ક સામે આવી શકે તેમ છે.",
-            "published": "2026-12-16T05:55:12+00:00"
-          },
-          {
-            "title": "ઉના : ઠાકોર-કોળી વિરુદ્ધ દ્વેષ ફેલાય એવી ટીપ્પણી કરવા બદલ કથાકાર રાજુગીરી ગૌસ્વામી કસૂરવાર, શું છે મામલો?",
-            "link": "https://www.bbc.com/gujarati/articles/c9772p1kp3pmo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Gujarati",
-            "summary": "ઉનાની અદાલતે એક મહત્વપૂર્ણ ચુકાદો આપતા જાણીતા કથાકાર રાજુગીરી ગૌસ્વામીને જ્ઞાતિ આધારિત દ્વેષ ફેલાવવાના કેસમાં કસૂરવાર ઠેરવ્યા છે. આ સમગ્ર વિવાદ વર્ષ 2024માં કથાકાર દ્વારા આપવામાં આવેલા નિવેદનો સાથે જોડાયેલો છે, જેમાં તેમણે ઠાકોર અને કોળી સમાજ વિશે એવી ટિપ્પણીઓ કરી હતી જે બે સમાજો વચ્ચે કડવાશ અને અણબનાવ પેદા કરી શકે તેમ હતી. કાયદાકીય જોગવાઈઓ મુજબ સમાજમાં એકતા જાળવવી અને ધાર્મિક કે સામાજિક કથાઓ દરમિયાન જવાબદારીપૂર્વક ભાષાનો ઉપયોગ કરવો અનિવાર્ય છે. રાજુગીરી ગૌસ્વામીના નિવેદન બાદ સ્થાનિક સ્તરે વિવાદ ઊભો થયો હતો અને ત્યારબાદ કાનૂની કાર્યવાહી શરૂ કરવામાં આવી હતી. કોર્ટે પુરાવાઓ અને સાક્ષીઓને ધ્યાને રાખીને તેમને ગુનેગાર માન્યા છે. આ ચુકાદો એવા તમામ લોકોને એક સંદેશ છે કે સામાજિક સૌહાર્દ બગાડનારા કે વિવાદાસ્પદ ટિપ્પણી કરનારાઓને કાયદાનો સામનો કરવો પડે છે. કથાકાર તરીકે જેની પાસેથી સુવિચાર અને પ્રેમની અપેક્ષા હોય, તેમણે જ બે સમાજો વચ્ચે ભાગલા પડાવે તેવું નિવેદન આપવું તે બાબત કોર્ટે ગંભીરતાથી લીધી છે.",
-            "published": "2026-12-16T05:45:02+00:00"
-          },
-          {
-            "title": "સુપ્રીમ કોર્ટે ઍર ઈન્ડિયા વિમાન દુર્ઘટનાનો રિપોર્ટ માંગ્યો, અમદાવાદ પ્લેન ક્રેશનાં તારણો સીલબંધ કવરમાં રજૂ કરવાની મંજૂરી - ન્યૂઝ અપડેટ",
-            "link": "https://www.bbc.com/gujarati/articles/cqlyke3zzn3vo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Gujarati",
-            "summary": "સુપ્રીમ કોર્ટે ઍર ઈન્ડિયાની વિમાન દુર્ઘટનાના મામલામાં તપાસ રિપોર્ટ રજૂ કરવાના આદેશ આપ્યા છે. આ દુર્ઘટના સાથે જોડાયેલા અમદાવાદ પ્લેન ક્રેશના મહત્વના તારણો હવે સીલબંધ કવરમાં કોર્ટ સમક્ષ રજૂ કરવામાં આવશે. સર્વોચ્ચ અદાલતે આ અંગે મંજૂરી આપી દીધી છે, જેથી તપાસ પ્રક્રિયામાં પારદર્શિતા જળવાઈ રહે અને સત્ય બહાર આવી શકે. ઍર ઈન્ડિયા જેવી સરકારી અને મહત્વપૂર્ણ સંસ્થા સાથે જોડાયેલી દુર્ઘટનાઓ હંમેશા જનતાના મનમાં સુરક્ષાને લઈને પ્રશ્નો ઊભા કરે છે, તેથી જ કોર્ટ આ મામલે સક્રિય બની છે. અમદાવાદ પ્લેન ક્રેશના કારણો શું હતા, તેમાં કઈ પ્રકારની તકનીકી ખામીઓ કે માનવીય ભૂલો જવાબદાર હતી, તે તમામ પાસાઓ આ રિપોર્ટમાં સ્પષ્ટ થવાની શક્યતા છે. આ અપડેટ એવા લોકો માટે ખાસ મહત્વનું છે જેઓ સુરક્ષા માપદંડો અને ઉડ્ડયન ક્ષેત્રની કામગીરી પર નજર રાખે છે. કોર્ટના આ નિર્દેશથી પીડિત પરિવારોને ન્યાય મળવાની આશા બંધાઈ છે. આગામી સુનાવણીમાં જ્યારે આ રિપોર્ટ ખોલવામાં આવશે, ત્યારે દુર્ઘટના પાછળના જવાબદારોનું નામ અને કારણો જાહેર થઈ શકે છે.",
-            "published": "2026-12-16T05:18:16+00:00"
-          },
-          {
-            "title": "કાર અને ઘરોની છત પર બરફની ચાદર જામી:અટલ ટનલમાં હિમવર્ષા વચ્ચે પ્રવાસીઓની મજા, નૈનીતાલ-અલવરમાં ઝાકળ થીજી જતાં જનજીવન ઠૂંઠવાયું",
-            "link": "https://www.divyabhaskar.co.in/national/news/rajasthan-sikar-cold-wave-temperature-drop-north-india-winter-update-140001335.html",
-            "source": "Divya Bhaskar",
-            "summary": "ઉત્તર ભારતમાં હવામાનમાં આવેલા મોટા બદલાવને કારણે જનજીવન પર ગંભીર અસર પડી છે. પહાડી વિસ્તારોમાં થયેલી હિમવર્ષાને પગલે વાતાવરણમાં એકાએક ઠંડક પ્રસરી ગઈ છે. ખાસ કરીને અટલ ટનલ આસપાસના વિસ્તારોમાં બરફની સફેદ ચાદર છવાઈ જતાં ત્યાં પહોંચેલા પ્રવાસીઓએ આ કુદરતી સૌંદર્યની ભરપૂર મજા માણી હતી, પરંતુ બીજી તરફ મેદાની વિસ્તારોમાં સ્થિતિ કફોડી બની છે. ઉત્તર તરફથી ફૂંકાઈ રહેલા બર્ફીલા પવનોને કારણે મધ્યપ્રદેશ સહિતના રાજ્યોમાં તાપમાનનો પારો ગગડી ગયો છે. રાજધાની ભોપાલમાં પણ પચમઢી જેવા હિલ સ્ટેશન કરતા પણ વધુ ઠંડી અનુભવાઈ રહી છે, જે આશ્ચર્યજનક છે. ઉત્તર પ્રદેશમાં તો હાડ થીજવી દેતી ઠંડીને કારણે તાપમાન સીધું 4°C સુધી પહોંચી ગયું છે, જે આ સિઝનનું સૌથી નીચું તાપમાન છે. આ આકરા ઠંડા મોજાને ધ્યાનમાં રાખીને બરેલીમાં તો ધોરણ 8 સુધીની શાળાઓમાં તાત્કાલિક અસરથી બે દિવસની રજા જાહેર કરવાની ફરજ પડી છે. નૈનીતાલ અને અલવર જેવા વિસ્તારોમાં તો ઝાકળના ટીપાં પણ થીજી ગયા છે, જેનાથી સમગ્ર જનજીવન અસ્તવ્યસ્ત થઈ ગયું છે અને લોકોએ ઘરમાં પુરાઈ રહેવું પડ્યું છે.",
-            "published": "2026-12-16T03:56:27+00:00"
           }
         ]
       }
@@ -899,7 +899,21 @@
             "link": "https://tamil.oneindia.com/news/sports/cricket/who-is-siddharth-joon-20-year-old-delhi-wicket-keeper-batsmen-who-boght-for-rs-19-75-crores-by-lsg-853839.html",
             "source": "Oneindia Tamil",
             "summary": "",
-            "published": "2026-12-16T15:26:54+05:30"
+            "published": "2026-12-16T15:56:03+05:30"
+          },
+          {
+            "title": "ஐபிஎல் ஏலம் 2027 Live: பைலாபுடி யெஷ்வந்த்-ஐ ரூ.15.25 கோடிக்கு வாங்கிய காவ்யா மாறன்!",
+            "link": "https://tamil.oneindia.com/news/sports/cricket/ipl-auction-2027-live-ipl-2027-auction-latest-news-tamil-squads-sold-and-unsold-players-853745.html",
+            "source": "Oneindia Tamil",
+            "summary": "ஐபிஎல் 2027 ஏலத்தில் சென்னை சூப்பர் கிங்ஸ் அணி தனது வியூகங்களை மிகச் சரியாக வகுத்து வருகிறது. இதன் ஒரு பகுதியாக, அதிரடி ஆட்டக்காரரான நிதிஷ் ராணாவை வெறும் 50 லட்ச ரூபாய் என்ற மிகக்குறைந்த விலைக்கு சிஎஸ்கே நிர்வாகம் தனது வசம் கொண்டு வந்துள்ளது. தற்போது கோவாவில் நடைபெற்று வரும் இந்த மெகா ஏலத்தில், சிஎஸ்கே அணியின் கையில் 34.05 கோடி ரூபாய் கையிருப்பு உள்ளது. மீதமுள்ள இடங்களை நிரப்ப 4 இந்திய வீரர்கள் மற்றும் 3 வெளிநாட்டு வீரர்களை வாங்கும் கட்டாயத்தில் சிஎஸ்கே உள்ளது. ஏற்கனவே பலமான அணியாகத் திகழும் சென்னை, நிதிஷ் ராணாவின் வருகையால் பேட்டிங் வரிசையை மேலும் வலுப்படுத்தியுள்ளது. மிகக் குறைந்த விலையில் ஒரு அனுபவம் வாய்ந்த வீரர் கிடைத்திருப்பது சிஎஸ்கே ரசிகர்களுக்குப் பெரும் மகிழ்ச்சியை அளித்துள்ளது. இந்த ஏலத்தின் ஒவ்வொரு நகர்வையும் ரசிகர்கள் மிகுந்த ஆர்வத்துடன் கவனித்து வருகின்றனர். வரவிருக்கும் ஐபிஎல் சீசனில், இந்தத் தேர்வு எந்த அளவுக்குப் பலன் தரும் என்பதைப் பொறுத்திருந்துதான் பார்க்க வேண்டும். அணிகளின் கட்டமைப்பு மற்றும் ஏலத்தின் நேரடி நிலவரங்களை உடனுக்குடன் தெரிந்துகொள்ள விளையாட்டு ஆர்வலர்கள் ஆர்வம் காட்டி வருகின்றனர்.",
+            "published": "2026-12-16T15:35:27+05:30"
+          },
+          {
+            "title": "அவெஞ்சர்ஸ் டூம்ஸ்டே விமர்சனம்: ரசிகர்கள் விரும்பும் அனைத்தும் இருந்தும் படம் ஏமாற்றமளிக்கிறதா?",
+            "link": "https://www.bbc.com/tamil/articles/cwlyl4d41y8yo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Tamil",
+            "summary": "",
+            "published": "2026-12-16T10:02:06+00:00"
           },
           {
             "title": "தங்கத்தை வாங்கி குவித்து புதிய ரெக்கார்ட் படைத்த சீனா! இந்தியாவிற்கு சிக்கலா?",
@@ -921,13 +935,6 @@
             "source": "Oneindia Tamil",
             "summary": "",
             "published": "2026-12-16T15:11:25+05:30"
-          },
-          {
-            "title": "ஐபிஎல் ஏலம் 2027 Live: 20 வயது இளம் வீரரை ரூ.19.75 கோடிக்கு வாங்கிய லக்னோ அணி",
-            "link": "https://tamil.oneindia.com/news/sports/cricket/ipl-auction-2027-live-ipl-2027-auction-latest-news-tamil-squads-sold-and-unsold-players-853745.html",
-            "source": "Oneindia Tamil",
-            "summary": "ஐபிஎல் 2027 ஏலத்தில் சென்னை சூப்பர் கிங்ஸ் அணி தனது வியூகங்களை மிகச் சரியாக வகுத்து வருகிறது. இதன் ஒரு பகுதியாக, அதிரடி ஆட்டக்காரரான நிதிஷ் ராணாவை வெறும் 50 லட்ச ரூபாய் என்ற மிகக்குறைந்த விலைக்கு சிஎஸ்கே நிர்வாகம் தனது வசம் கொண்டு வந்துள்ளது. தற்போது கோவாவில் நடைபெற்று வரும் இந்த மெகா ஏலத்தில், சிஎஸ்கே அணியின் கையில் 34.05 கோடி ரூபாய் கையிருப்பு உள்ளது. மீதமுள்ள இடங்களை நிரப்ப 4 இந்திய வீரர்கள் மற்றும் 3 வெளிநாட்டு வீரர்களை வாங்கும் கட்டாயத்தில் சிஎஸ்கே உள்ளது. ஏற்கனவே பலமான அணியாகத் திகழும் சென்னை, நிதிஷ் ராணாவின் வருகையால் பேட்டிங் வரிசையை மேலும் வலுப்படுத்தியுள்ளது. மிகக் குறைந்த விலையில் ஒரு அனுபவம் வாய்ந்த வீரர் கிடைத்திருப்பது சிஎஸ்கே ரசிகர்களுக்குப் பெரும் மகிழ்ச்சியை அளித்துள்ளது. இந்த ஏலத்தின் ஒவ்வொரு நகர்வையும் ரசிகர்கள் மிகுந்த ஆர்வத்துடன் கவனித்து வருகின்றனர். வரவிருக்கும் ஐபிஎல் சீசனில், இந்தத் தேர்வு எந்த அளவுக்குப் பலன் தரும் என்பதைப் பொறுத்திருந்துதான் பார்க்க வேண்டும். அணிகளின் கட்டமைப்பு மற்றும் ஏலத்தின் நேரடி நிலவரங்களை உடனுக்குடன் தெரிந்துகொள்ள விளையாட்டு ஆர்வலர்கள் ஆர்வம் காட்டி வருகின்றனர்.",
-            "published": "2026-12-16T15:07:57+05:30"
           },
           {
             "title": "திருப்பரங்குன்றம்: சிஎம் விஜய்க்கு கடும் நெருக்கடி! உ.பி.யில் கல்யாண் சிங்கிற்கு நடந்தது தெரியுமா?",
@@ -970,13 +977,6 @@
             "source": "Oneindia Tamil",
             "summary": "கடந்த 20 ஆண்டுகளாக இழுபறியில் இருந்த இந்தியா - ஐரோப்பிய யூனியன் இடையிலான தடையற்ற வர்த்தக ஒப்பந்தம் இறுதியாக பெல்ஜியத்தில் கையெழுத்தாகிறது. 27 நாடுகளை உள்ளடக்கிய ஐரோப்பிய கூட்டமைப்புடன் இவ்வளவு நீண்ட காலமாக ஒப்பந்தத்தை முடிக்காமல் இந்தியா காத்திருந்ததற்குப் பின்னால் பல்வேறு பொருளாதார மற்றும் கொள்கை ரீதியான காரணங்கள் இருந்தன. குறிப்பாக, இந்தியச் சந்தையைப் பாதுகாப்பது மற்றும் உள்நாட்டு உற்பத்தியாளர்களுக்குப் பாதகம் ஏற்படாமல் இருப்பதை உறுதி செய்வதில் இந்தியா மிகுந்த எச்சரிக்கையுடன் செயல்பட்டு வந்தது. கடந்த காலங்களில் ஏற்பட்ட கருத்து வேறுபாடுகள், தரக்கட்டுப்பாடுகள் மற்றும் வரிக் கொள்கைகள் குறித்த விவாதங்கள் இந்த ஒப்பந்தத்தைத் தாமதப்படுத்தின. எனினும், தற்போதைய சூழலில் இந்தியாவின் ஏற்றுமதி இலக்குகளை அடைய இந்த ஒப்பந்தம் அவசியம் என்பதை உணர்ந்து இரு தரப்பும் ஒருமித்த கருத்துக்கு வந்துள்ளன. இந்தியாவின் பொருளாதார வளர்ச்சிக்கும், உலகளாவிய வர்த்தக உறவுகளை மேம்படுத்தவும் இந்த 20 ஆண்டு கால காத்திருப்பு ஒரு முதிர்ச்சியான முடிவைத் தந்துள்ளது. இந்த ஒப்பந்தத்தின் மூலம் இந்திய நிறுவனங்கள் ஐரோப்பிய சந்தையில் தடம் பதிக்க புதிய வாய்ப்புகள் உருவாகும் என்று எதிர்பார்க்கப்படுகிறது.",
             "published": "2026-12-16T12:43:23+05:30"
-          },
-          {
-            "title": "மின் மீட்டர் சோதனையில் 827-ல் 65-ல் பிழை.. இனி 5 ஆண்டுக்கு ஒருமுறை கட்டாய ஆய்வு: மின்சார வாரியம்!",
-            "link": "https://tamil.oneindia.com/news/tamilnadu/65-of-827-tn-electricity-meters-found-faulty-tneb-orders-mandatory-inspection-every-5-years-853779.html",
-            "source": "Oneindia Tamil",
-            "summary": "",
-            "published": "2026-12-16T12:41:26+05:30"
           }
         ],
         "Entertainment": [
@@ -1072,6 +1072,20 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "శభాష్ మంత్రి గారూ..! సీఎం చంద్రబాబు అరుదైన ప్రశంస..!",
+            "link": "https://telugu.oneindia.com/news/andhra-pradesh/chandrababu-praises-minister-durgesh-for-successful-organisation-of-nandi-awards-519467.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-16T15:46:20+05:30"
+          },
+          {
+            "title": "‘ఏఐ‌తో కొన్ని వారాల్లోనే పెను ముప్పు ఉండొచ్చు’ అని బ్రిటన్ ప్రధాని ఎందుకు హెచ్చరించారు? ఆయనకు ఆ విషయం ఎవరు చెప్పారు?",
+            "link": "https://www.bbc.com/telugu/articles/cq5y1nr8g3j1o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Telugu",
+            "summary": "",
+            "published": "2026-12-16T10:02:16+00:00"
+          },
+          {
             "title": "యాదగిరిగుట్ట భక్తులకు బిగ్ అప్డేట్ - ఇక, తిరుమల‌ తరహాలో కొత్తగా..!!",
             "link": "https://telugu.oneindia.com/news/telangana/yadagirigutta-temple-to-offer-free-insurance-for-devotees-on-tirumala-model-details-here-519463.html",
             "source": "Oneindia Telugu",
@@ -1093,46 +1107,11 @@
             "published": "2026-12-16T14:53:12+05:30"
           },
           {
-            "title": "Patirana - IPL: ఐపీఎల్‌లో చరిత్ర సృష్టించిన ఆటగాడి కోసం వేలం జరిగిందిలా.. - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ1pyX1h1bzh5UkdIN1JmTG9wSlc1ZHRJeG91c2dQOC1aUmxBdXZxNTlwb05UbXFwN0JYZm1ucFhCRFpiOUtEbkNLZE1SVzB2Y3J6Q253VTM4WjN0d0IwNWZxZ2tOVzEyTnFYMk51aDE2WVk3UkI5NXFVcEgwNmJBUVNmSVFWcmxRa29ReHRwU0lKQdIBkgFBVV95cUxOZ1pyX1h1bzh5UkdIN1JmTG9wSlc1ZHRJeG91c2dQOC1aUmxBdXZxNTlwb05UbXFwN0JYZm1ucFhCRFpiOUtEbkNLZE1SVzB2Y3J6Q253VTM4WjN0d0IwNWZxZ2tOVzEyTnFYMk51aDE2WVk3UkI5NXFVcEgwNmJBUVNmSVFWcmxRa29ReHRwU0lKQQ?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-16T09:11:38+00:00"
-          },
-          {
             "title": "గచ్చిబౌలి ఫ్లైఓవర్ కింద కొత్త బస్ హబ్!",
             "link": "https://telugu.oneindia.com/news/telangana/hyderabad-plans-new-international-bus-station-under-gachibowli-flyover-to-ease-interstate-travel-cro-519455.html",
             "source": "Oneindia Telugu",
             "summary": "",
             "published": "2026-12-16T14:38:23+05:30"
-          },
-          {
-            "title": "Kavitha - TRS: అప్పుడు నన్ను వెళ్లగొట్టారు.. ఇప్పుడు మా వదినని బద్నాం చేస్తున్నారు: కవిత - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORXRGZ3Q4RkVsYW5ONTlCbXRMRW5wMGstd3lBSWtqd3dfWGZ5N19mUjU4cHBpSTE1T0lYVjVSNDZKZUtJZXZ1TER0YkVINjJrT1h4cTExNEtULTJIdkFTY1VQUDBaZy1LdjlBTXhCNGxwY21MVkM2amc5blhWV0N6cFRDVl9USlk5RHY1UEpGNzBSVWsxTWFXV2xkSlVQd1JCSWfSAaIBQVVfeXFMTkV0Rmd0OEZFbGFuTjU5Qm10TEVucDBrLXd5QUlrand3X1hmeTdfZlI1OHBwaUkxNU9JWFY1UjQ2SmVLSWV2dUxEdGJFSDYya09YeHExMTRLVC0ySHZBU2NVUFAwWmctS3Y5QU14QjRscGNtTFZDNmpnOW5YVldDenBUQ1ZfVEpZOUR2NVBKRjcwUlVrMU1hV1dsZEpVUHdSQkln?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-16T08:51:30+00:00"
-          },
-          {
-            "title": "Mukka Sravani: విశాఖ మేయర్‌గా ముక్కా శ్రావణి ప్రమాణ స్వీకారం - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVThkaHJtV01DRmR3SEF1LVJnQ0RSTmFJS0FOUHQ5UzlSem5Mb2hIaVBTYVQ3cHF1dVJ2RjJXOFZIbFRPbmZ3YzVLSlpsT09TMkw2MG90aEwyUWNGUU9FLW1FM210bEt5emJ1alIyMEdTbUo3LVF3a1oxa05XZ1VQM0laWV9BdlQ0Z2xONjcxa1d1MFJhU1BKUGptX1JqTTJaQ3dUVFgtV3I4N1o4SGNwbG13SmFGYlY5UHdYRk83MA?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-16T08:43:26+00:00"
-          },
-          {
-            "title": "Keralam: 53 ఏళ్ల వయసులో కన్నవారిని వెతుక్కుంటూ.. అమెరికా నుంచి కేరళంకు - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbU5MVnNXZjlOcGRmRU5ROUZaRnJieU5BMzFNSGsxUTNCNXhoRkhrV01UNzlpUEtiS2xZQTV1QlU5WnlFTGxweHFTRmFCb09IaHJBeHRxc3FkMlhwV04xdmtCRy0zdTZsaTkxVVRPRUprcEZNUW9hN09PR2xCZ0c2Z1ZaYlg3VWp2WEY3bWFDcWduSlJ1aTRQTzJSTlgzODZEVVFQdkdYaENCUWxCNFlHR0ZMTnh3bkZCR3BRRXFkeGloc0pXOFVRSUFzNmZ1ZUl6TlV3Qm1fUTVjbXQySzI40gHfAUFVX3lxTE9tTkxWc1dmOU5wZGZFTlE5RlpGcmJ5TkEzMU1IazFRM0I1eGhGSGtXTVQ3OWlQS2JLbFlBNXVCVTlaeUVMbHB4cVNGYUJvT0hockF4dHFzcWQyWHBXTjF2a0JHLTN1NmxpOTFVVE9FSmtwRk1Rb2E3T09HbEJnRzZnVlpiWDdVanZYRjdtYUNxZ25KUnVpNFBPMlJOWDM4NkRVUVB2R1hoQ0JRbEI0WUdHRkxOeHduRkJHcFFFcWR4aWhzSlc4VVFJQXM2ZnVlSXpOVXdCbV9RNWNtdDJLMjg?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-16T08:16:08+00:00"
-          },
-          {
-            "title": "PepsiCo CEO Wife: దిగ్గజ కంపెనీ వ్యవహారాల్లో.. సీఈవో భార్య పెత్తనం - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZlZONFhOMGo2Z21GTXZvUG9FVldNYWRWcWZwRU9ldi1vS0xWRnVjTTVQcW1WMTdVMTVSOFd5REFDNEpqdWZLbEF3QVAxNmxvZU10bmd3YjdsVW1oQklfWEZVYnlaTGJCcjFXVGxGTTlIY01DTE5HM2pJS1BxRTFhYkVBeGFtVjd2aTdvTUZMUjB3RmxOUGZyelg4cGh2blJScVRVV2RsOE5DaGZPVlQ4bmhvMy1xZVlPZ0RWcjUwSdIBvwFBVV95cUxQZlZONFhOMGo2Z21GTXZvUG9FVldNYWRWcWZwRU9ldi1vS0xWRnVjTTVQcW1WMTdVMTVSOFd5REFDNEpqdWZLbEF3QVAxNmxvZU10bmd3YjdsVW1oQklfWEZVYnlaTGJCcjFXVGxGTTlIY01DTE5HM2pJS1BxRTFhYkVBeGFtVjd2aTdvTUZMUjB3RmxOUGZyelg4cGh2blJScVRVV2RsOE5DaGZPVlQ4bmhvMy1xZVlPZ0RWcjUwSQ?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-16T08:15:47+00:00"
           },
           {
             "title": "ఏపీ ఓటర్ల తుది జాబితా, జిల్లాల వారీ లెక్కలు- డీలిమిటేషన్ వేళ ఇక..!!",
@@ -1154,9 +1133,37 @@
             "source": "Oneindia Telugu",
             "summary": "",
             "published": "2026-12-16T13:19:24+05:30"
+          },
+          {
+            "title": "30 రోజులు జైల్లో ఉంటే ప్రధాని, సీఎంలూ ఔట్- పార్లమెంట్లో మరో బిల్లు..!",
+            "link": "https://telugu.oneindia.com/news/india/centre-likely-to-introduce-bill-to-remove-jailed-pm-chief-ministers-from-office-during-winter-sessi-519441.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-16T13:06:23+05:30"
+          },
+          {
+            "title": "టీవీకే నేత కాళ్లపై పడిన యువకుడి వీడియో వైరల్‌.. ఇద్దరి అరెస్ట్‌, అసలేం జరిగింది?",
+            "link": "https://www.bbc.com/telugu/articles/cmj6lj012l5xo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Telugu",
+            "summary": "",
+            "published": "2026-12-16T07:13:50+00:00"
+          },
+          {
+            "title": "వైకుంఠ ద్వార దర్శనాలకు ఎనిమిది దేశాల భక్తుల రిజిస్ట్రేషన్- దర్శన వేళలు, ఎవరికి ఎప్పుడంటే..!!",
+            "link": "https://telugu.oneindia.com/news/andhra-pradesh/ttd-finalises-vaikuntha-dwara-darshan-timings-as-devotees-register-from-seven-countries-details-her-519437.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-16T12:35:08+05:30"
           }
         ],
         "Entertainment": [
+          {
+            "title": "Tamannaah: చిక్కుల్లో మిల్క్ బ్యూటీ.. తమన్నా తీరుపై నెట్టింట హాట్ డిబేట్!",
+            "link": "https://telugu.oneindia.com/entertainment/tamannaah-bhatia-faces-backlash-over-love-birds-song-from-purushan-amid-objectification-row-details-519465.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-16T15:29:13+05:30"
+          },
           {
             "title": "మొత్తం 5 సినిమాలు ఆపేసిన నాగచైతన్య.. నిర్మాతల అడ్వాన్స్ వెనక్కి",
             "link": "https://telugu.oneindia.com/entertainment/naga-chaitanya-halts-a-total-of-5-films-returns-advance-payments-to-producers-519423.html",
@@ -1233,13 +1240,6 @@
             "source": "Oneindia Telugu",
             "summary": "ఆంధ్రప్రదేశ్ ప్రభుత్వం సుదీర్ఘ నిరీక్షణ తర్వాత 2012 నుంచి 2016 వరకు నంది అవార్డుల విజేతల జాబితాను అధికారికంగా ప్రకటించింది. ఈ జాబితాలో ‘ఈగ’, ‘మిర్చి’, ‘లెజెండ్’, ‘బాహుబలి’, ‘పెళ్లి చూపులు’ వంటి ఎన్నో బ్లాక్ బస్టర్ చిత్రాలు నిలిచాయి. ప్రభాస్ నుంచి జూనియర్ ఎన్టీఆర్ వరకు అగ్ర తారలు నటించిన సినిమాలు ఈ అవార్డుల జాబితాలో ఉండటం విశేషం. ఏపీ ప్రభుత్వ ఆధ్వర్యంలో జరిగిన ఈ ఎంపిక ప్రక్రియలో విమర్శనాత్మక ప్రశంసలు పొందిన చిత్రాలకు కూడా గుర్తింపు లభించింది. ఏయే చిత్రాలకు ఏ విభాగంలో అవార్డులు వచ్చాయనే పూర్తి వివరాలు ఇప్పుడు అందరికీ అందుబాటులో ఉన్నాయి. ఎన్నో ఏళ్లుగా అవార్డుల కోసం ఎదురుచూస్తున్న సినీ ప్రేమికులకు ఈ ప్రకటన ఒక తీపి కబురుగా మారింది. బాహుబలి వంటి అంతర్జాతీయ స్థాయి చిత్రాలకు అవార్డులు రావడం తెలుగు చిత్రసీమ గర్వించదగ్గ విషయం. పెళ్లి చూపులు వంటి చిన్న చిత్రాలు కూడా తమ ప్రతిభతో ఈ జాబితాలో చోటు దక్కించుకోవడం ఆసక్తికరమైన పరిణామం. ఏటా అవార్డుల వేడుకలో ఆయా చిత్రాల కష్టానికి తగిన ప్రతిఫలం దక్కిందని సినీ విశ్లేషకులు పేర్కొంటున్నారు. పూర్తి జాబితాను పరిశీలించడం ద్వారా తెలుగు సినీ ప్రయాణంలోని అద్భుత ఘట్టాలను గుర్తు చేసుకోవచ్చు.",
             "published": "2026-12-14T19:48:30+05:30"
-          },
-          {
-            "title": "చైతూకు ఊహించని అడ్డంకి.. ఏపీ ప్రభుత్వానికి క్షమాపణలు!",
-            "link": "https://telugu.oneindia.com/entertainment/naga-chaitanya-apologises-to-andhra-pradesh-govt-over-missing-nandi-awards-chinmayi-also-absent-519225.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2026-12-14T18:43:37+05:30"
           }
         ]
       }
@@ -1248,6 +1248,13 @@
       "label": "ಕನ್ನಡ",
       "categories": {
         "Top Stories": [
+          {
+            "title": "Government Employees: MSIL ವತಿಯಿಂದ ಸರ್ಕಾರಿ ನೌಕರರಿಗೆ ಸಮಗ್ರ ಮಳಿಗೆ ವ್ಯವಸ್ಥೆ, 3 ತಿಂಗಳಲ್ಲಿ ಯೋಜನೆಗೆ ಚಾಲನೆ",
+            "link": "https://kannada.oneindia.com/news/karnataka/msil-to-launch-integrated-stores-for-govt-employees-journalists-with-10-to-30-percent-discount-in-3-477833.html",
+            "source": "Oneindia Kannada",
+            "summary": "",
+            "published": "2026-12-16T15:33:06+05:30"
+          },
           {
             "title": "\"ಉದ್ಘಾಟನೆಯಾದ ಎಂಟೇ ತಿಂಗಳಲ್ಲಿ ಬೆಂಗಳೂರಿನ ಫ್ಲೈಓವರ್ ಬಿರುಕು!'",
             "link": "https://kannada.oneindia.com/news/karnataka/r-ashoka-slams-congress-government-over-ragigudda-flyover-crack-and-karnataka-s-cow-slaughter-bill-477829.html",
@@ -1324,13 +1331,6 @@
             "source": "Oneindia Kannada",
             "summary": "ಐಪಿಎಲ್ 2027ರ ಸೀಸನ್ ಬಗ್ಗೆ ಕ್ರಿಕೆಟ್ ಅಭಿಮಾನಿಗಳಲ್ಲಿ ಭಾರಿ ಕುತೂಹಲ ಮನೆಮಾಡಿದೆ. ಬಿಸಿಸಿಐ ಈಗ ಈ ಟೂರ್ನಿಯ ಮುಹೂರ್ತವನ್ನು ಅಂತಿಮಗೊಳಿಸಿದೆ ಎಂದು ವರದಿಯಾಗಿದೆ. ಈ ಬಾರಿಯ 20ನೇ ಐಪಿಎಲ್ ಆವೃತ್ತಿಯು ಮಾರ್ಚ್ 27ರಂದು ಪ್ರಾರಂಭವಾಗಿ ಮೇ 30ರಂದು ಕೊನೆಗೊಳ್ಳಲಿದೆ ಎಂದು ತಿಳಿದುಬಂದಿದೆ. ಈ ಸುದೀರ್ಘ ಅವಧಿಯ ಟೂರ್ನಿಯು ಪ್ರೇಕ್ಷಕರಿಗೆ ಭರಪೂರ ಮನರಂಜನೆ ನೀಡುವ ಭರವಸೆ ನೀಡಿದೆ. ಬಿಸಿಸಿಐ ಈ ಬಾರಿ ಹೆಚ್ಚಿನ ಸಿದ್ಧತೆಗಳನ್ನು ಮಾಡಿಕೊಳ್ಳುತ್ತಿದ್ದು, ವೇಳಾಪಟ್ಟಿಯನ್ನು ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಪ್ರಕಟಿಸುವುದರಿಂದ ಆಟಗಾರರು ಮತ್ತು ತಂಡಗಳಿಗೆ ಉತ್ತಮ ತಯಾರಿ ನಡೆಸಲು ಅನುಕೂಲವಾಗಲಿದೆ. ಕ್ರಿಕೆಟ್ ಪ್ರೇಮಿಗಳು ಈ ಸೀಸನ್ ಯಾವಾಗ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ ಎಂದು ಕಾತುರದಿಂದ ಕಾಯುತ್ತಿದ್ದರು. ಹರಾಜು ಪ್ರಕ್ರಿಯೆಗಳು ಈಗಾಗಲೇ ಮುಗಿದಿದ್ದು, ಈಗ ಕಣ್ಣುಗಳೆಲ್ಲವೂ ಟೂರ್ನಿಯ ಆರಂಭಿಕ ಪಂದ್ಯದತ್ತ ನೆಟ್ಟಿವೆ. ಐಪಿಎಲ್ ಸರಣಿಯು ಭಾರತೀಯ ಕ್ರಿಕೆಟ್‌ನ ಹಬ್ಬವಾಗಿದ್ದು, ಈ 20ನೇ ಆವೃತ್ತಿಯನ್ನು ಅದ್ಧೂರಿಯಾಗಿ ಆಚರಿಸಲು ಬಿಸಿಸಿಐ ಯೋಜನೆ ರೂಪಿಸಿದೆ. ಕ್ರೀಡಾಂಗಣದಲ್ಲಿ ಭಾರಿ ಸಂಖ್ಯೆಯ ಪ್ರೇಕ್ಷಕರು ಸೇರುವ ನಿರೀಕ್ಷೆಯಿದ್ದು, ಟೂರ್ನಿಯು ಅತ್ಯಂತ ಯಶಸ್ವಿಯಾಗಿ ನಡೆಯುವ ನಿರೀಕ್ಷೆಯನ್ನು ಕ್ರಿಕೆಟ್ ಲೋಕ ಹೊಂದಿದೆ.",
             "published": "2026-12-16T11:32:15+05:30"
-          },
-          {
-            "title": "ಖಾಸಗಿ ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳಿಗೆ ಅನುಮತಿ ಕೊಡಿ: ಕರ್ನಾಟಕ ಸೇರಿ ಎಲ್ಲ ರಾಜ್ಯಗಳಿಗೆ ಕೇಂದ್ರ ಸಚಿವ ನಿತಿನ್ ಗಡ್ಕರಿ ಮನವಿ",
-            "link": "https://kannada.oneindia.com/news/india/allow-private-bike-taxis-nitin-gadkari-urges-karnataka-and-all-states-rules-out-driverless-cars-477789.html",
-            "source": "Oneindia Kannada",
-            "summary": "ಕೇಂದ್ರ ಸಾರಿಗೆ ಸಚಿವ ನಿತಿನ್ ಗಡ್ಕರಿ ಅವರು ದೇಶದಲ್ಲಿ ಉದ್ಯೋಗ ಸೃಷ್ಟಿಯ ನಿಟ್ಟಿನಲ್ಲಿ ಪ್ರಮುಖ ಮನವಿಯೊಂದನ್ನು ಮಾಡಿದ್ದಾರೆ. ಎಂವಿಎಜಿ 2025 ಮಾರ್ಗಸೂಚಿಯ ಪ್ರಕಾರ, ಆ್ಯಪ್ ಆಧಾರಿತ ಖಾಸಗಿ ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳಿಗೆ ದೇಶದ ಎಲ್ಲ ರಾಜ್ಯಗಳಲ್ಲಿ ಅವಕಾಶ ಕಲ್ಪಿಸಿಕೊಡುವಂತೆ ಅವರು ಒತ್ತಾಯಿಸಿದ್ದಾರೆ. ಈ ನಿಟ್ಟಿನಲ್ಲಿ ಕರ್ನಾಟಕ ಸೇರಿದಂತೆ ಎಲ್ಲಾ ರಾಜ್ಯಗಳಿಗೆ ಸೂಚನೆ ನೀಡಲಾಗಿದೆ. ಈ ವ್ಯವಸ್ಥೆಯು ಜಾರಿಯಾದರೆ ದೇಶದಲ್ಲಿ ಸುಮಾರು 10 ಕೋಟಿ ಉದ್ಯೋಗಾವಕಾಶಗಳನ್ನು ಸೃಷ್ಟಿಸಲು ಸಾಧ್ಯವಿದೆ ಎಂಬುದು ಗಡ್ಕರಿಯವರ ಅಭಿಪ್ರಾಯವಾಗಿದೆ. ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳು ಸಾಮಾನ್ಯ ಜನರಿಗೆ ಕೈಗೆಟುಕುವ ಬೆಲೆಯಲ್ಲಿ ಪ್ರಯಾಣದ ಸೌಲಭ್ಯ ಒದಗಿಸುವುದಲ್ಲದೆ, ಅನೇಕರಿಗೆ ಆದಾಯದ ಮೂಲವನ್ನು ಸಹ ಕಲ್ಪಿಸಿಕೊಡುತ್ತದೆ. ಇದೇ ಸಂದರ್ಭದಲ್ಲಿ, ಭಾರತದಲ್ಲಿ ಚಾಲಕರಿಲ್ಲದ ಕಾರುಗಳಿಗೆ (Driverless cars) ಅವಕಾಶ ಇಲ್ಲ ಎಂಬುದನ್ನು ಅವರು ಸ್ಪಷ್ಟಪಡಿಸಿದ್ದಾರೆ. ಚಾಲಕರ ಜೀವನೋಪಾಯವನ್ನು ರಕ್ಷಿಸುವ ದೃಷ್ಟಿಯಿಂದ ಈ ತಂತ್ರಜ್ಞಾನವನ್ನು ದೇಶದಲ್ಲಿ ಪ್ರೋತ್ಸಾಹಿಸುವುದಿಲ್ಲ ಎಂದು ಅವರು ಖಡಕ್ಕಾಗಿ ತಿಳಿಸಿದ್ದಾರೆ. ಉದ್ಯೋಗ ಸೃಷ್ಟಿ ಮತ್ತು ನಾಗರಿಕರ ಹಿತಾಸಕ್ತಿಯನ್ನು ಗಮನದಲ್ಲಿಟ್ಟುಕೊಂಡು ಸರ್ಕಾರವು ಈ ನಿರ್ಧಾರಗಳನ್ನು ಕೈಗೊಳ್ಳುತ್ತಿದೆ. ಬೈಕ್ ಟ್ಯಾಕ್ಸಿಗಳ ಜಾರಿಯಿಂದ ನಗರ ಪ್ರದೇಶಗಳಲ್ಲಿ ಸಂಚಾರ ದಟ್ಟಣೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಮತ್ತು ಜನಸಾಮಾನ್ಯರಿಗೆ ಸುಲಭ ಸಾರಿಗೆ ಒದಗಿಸಲು ಸಹಕಾರಿಯಾಗಲಿದೆ ಎಂಬುದು ಕೇಂದ್ರ ಸರ್ಕಾರದ ಚಿಂತನೆಯಾಗಿದೆ.",
-            "published": "2026-12-16T11:29:54+05:30"
           }
         ],
         "Entertainment": [
@@ -1426,6 +1426,20 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "১৮ কোটিতে আন্দুলে হবে কনভেনশন সেন্টার - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWG95YVF4R2ZPRmg5MUxfczZmWWdPWVFyV0EtSm9KOEJGRmlNd2JXWjdVVTFZbXU0UzJMXzFBVGdaQU1fZWtBdlVtWGZFMWF6Mm1TcFJQVWEtUHZHZWt4ZHdPa2dVTHM4bWVBM3FfRkJKUkVyek9PajY4UEV2aFlXSUFRV3dTUFlBM2FpQ1BmbWNSVXlXejB5cFFqSGNMTUxnR0EtYktjUHdvNmxpaHJJNi1PYlk?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-16T10:22:09+00:00"
+          },
+          {
+            "title": "আজকের দিন মেষ রাশি- ১৬ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSEVzMGU3Sk1tUzE4WnU3TkZtM1A2SWU4SXEyWlFkNjk2dWhjc0dXbWljOFB5MEY2QnF5Q0c1endQenFGdHBBY2tQLWpNMzZnWFBORTUwWUtGY2h1cWJmNF9vekdxVFpfZnM5ckl6VmJ2czNncS12WXdzbnNrenhINi1xX2VsX2NWY0JZNkdZc004R3hFeHRnZzhXSlVlR1ZDazZ2Q3dsUVpfaW850gGyAUFVX3lxTE55d1hxdnFRRjdmdy1FcEZ1UGxaWERMdjl6SjdVZGdzM1R0M0UydWlEWmtTMEtKenZaS3BwdWE4VHYzQm41elhKUUdQVGVTT1p5NU81SHZya3dhbERpUlBSNVRJbHpvdTZjeXFobk5pY1RrdmN1ZFNYeTJoWGZKMzJOVjdKa0o2Wmp6ODJUVnFRSGZwZ0Q0c0oyc3F5d0kyLVFhNjZqWUo1ajAwV2FnYUlkYkE?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-16T09:39:37+00:00"
+          },
+          {
             "title": "পশ্চিমবঙ্গের কয়লা খনি দুর্ঘটনায় ১৮ জনের মৃতদেহ উদ্ধার, ক্ষোভ বাড়ছে স্বজনদের",
             "link": "https://www.bbc.com/bengali/articles/cre3dx5n8w7qo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Bangla",
@@ -1440,74 +1454,60 @@
             "published": "2026-12-16T05:47:13+00:00"
           },
           {
-            "title": "মিনিয়াপোলিসে অ্যালেক্স প্রেট্টি হত্যার ঘটনায় মার্কিন অভিবাসন এজেন্টের বিরুদ্ধে মামলা",
-            "link": "https://www.bbc.com/bengali/articles/c65y1n3gm72no?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "জনজাতি-ক্ষোভ, ভাঙচুর ছত্তীসগঢ় বিধানসভায় - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJMcmQtT184dUJVUVpFcDRMdFNZazhhUTVYajBZT3VBWUFaMlh4RUJybEpkZ2Ewd042NUpxWFVPemFUaXBFR3l5UTI0UE5nVi1BSGhpeWJOM0YxOVNldWFZUWxmT2VYVWRSdW1MQ0xDWFJjSk96MW1COUo1dDZwZlFRTnBtZUVtYXJnX0gxb0pQUlNxVE95cWExU05WdVQxRGZVcG5xc0t4QTFsTnRnag?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-16T03:36:01+00:00"
+            "published": "2026-12-16T05:23:06+00:00"
           },
           {
-            "title": "পত্রিকা: 'সাক্ষীদের খুঁজে না পাওয়ায় যুদ্ধাপরাধের বিচার থমকে গেছে'",
-            "link": "https://www.bbc.com/bengali/articles/c6jeq5z7z40eo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "নালা বুজে বিপর্যস্ত নিকাশি, অবৈধ দখলদারির ‘সাফাই’ দিচ্ছে পুরসভা - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTDRTLV9XSzhvOGVWZlNDQkI0azE4X0ZnaXNwOHpJTDNaR19EdkxmRG1GNGtUWkk3TVlRSVhEaDhDUnMtWE9vN1plMld4VG9nMzg0SnlnZ19EWkVmQmJCZFBMblU5bG9PR3pqcHFEbHZsSksxWlZIaHRnY0Zqd0lrM082ZE1pVEZCd05EVzNzYWF4UHg4?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-16T02:42:10+00:00"
+            "published": "2026-12-16T05:09:56+00:00"
           },
           {
-            "title": "জেনারেল ওসমানী কেন পাকিস্তানি বাহিনীর আত্মসমর্পণ অনুষ্ঠানে ছিলেন না?",
-            "link": "https://www.bbc.com/bengali/articles/c65y1n032vweo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "জলপথে পুলিশি নজরদারি আঁটসাঁট করতে এলাকা ভাগ করে দায়িত্ব বণ্টন - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaTZPTGp3bnhGMmVfd0ZrMWptSXB6UzJfaThYdnYyem5iV2dDTGxEQkY1bGFNaHB1RzJleklrNE1TaV9vSmxpOVhGMDdLVV9GaFVRLTRLZENSWElaeHNGWkR2WE5Id3dNU1ptdk5yVkFBZHc1Q3Y3c0NRTlNRXzJMYWQ2R0JZNDJWcjU4SFo5RXg5a0FrbU5VdDd3OUNfQkUwN2gxbExDSW40X3MtS0tta21yazZhZw?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-16T01:55:05+00:00"
+            "published": "2026-12-16T04:59:02+00:00"
           },
           {
-            "title": "সরকারের সঙ্গে আলোচনায় রেডক্রসকে কেন চাইছে কেএনএফ?",
-            "link": "https://www.bbc.com/bengali/articles/ckx28q4dzn1vo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "নাবালিকার মৃত্যুতে স্কুলের সামনে বিক্ষোভ, শিক্ষিকাদের গ্রেফতারের দাবি - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUE5IRF9iZElranFIdV9paWo1WTlpYmNnNmNsNHNsZlBnell1Ry1LdF9Ub1d3MHBDcklxdTY2TGxOaFNNTUdrdWllX3dUWU5qVHVVZlYzS1g0UFdIRy02aG5BQzdCZ2FFUFZCZS1fTjA5S1hFcE1XRk1jOFhOcTBFZExYUy1PelZHaDlvNmVQQ1NfQU11UHVmTGVn?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-15T12:51:08+00:00"
+            "published": "2026-12-16T04:55:48+00:00"
           },
           {
-            "title": "কম বয়সে 'ওয়েট লিফটিং' কি লম্বা হওয়া আটকে দিতে পারে?",
-            "link": "https://www.bbc.com/bengali/articles/c3vg2xw0ven5o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "নিপা: নির্দেশিকা রাজ্যের - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEZMRTZ6UWRFX3MtLWp6VDl5SVpRdUh4c3Bxbm1fenU3UkgzdmFBRm51cm1uR0UtQm9ZbF9ZWi00M1J5bUl3aDd6dGZZSUZZLWR6SVZiaWc0U1Z2LXNtM0FQOXBQTjlLNzJJbl9HZUY1Z2dubHQzT3Fsb0NuZV9CY29FZnM4bEtEOTdqQmhmM052Z25xYUhRMEEwbHJRVGd6N2U5Nlc5cVd4bTJZMmNV0gGvAUFVX3lxTE5URkxFNnpRZEVfcy0tanpUOXlJWlF1SHhzcHFubV96dTdSSDN2YUFGbnVybW5HRS1Cb1lsX1laLTQzUnltSXdoN3p0ZllJRlktZHpJVmJpZzRTVnYtc20zQVA5cFBOOUs3MkluX0dlRjVnZ25sdDNPcWxvQ25lX0Jjb0VmczhsS0Q5N2pCaGYzTnZnbnFhSFEwQTBsclFUZ3o3ZTk2VzlxV3htMlkyY1U?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-15T06:31:28+00:00"
+            "published": "2026-12-16T04:55:04+00:00"
           },
           {
-            "title": "দীর্ঘদিনের কর্মচারীদের জন্যও লাখ লাখ ডলার রেখে গেছেন ওয়ারেন বাফেট",
-            "link": "https://www.bbc.com/bengali/articles/cvkg5wgkp8j3o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আটকের ২৪ ঘণ্টায় কোর্টে পেশ, নয়তো হতে পারে জামিন - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT05ZU0dNbml2Snh1SjN1cnBmVVlBMkk5Y1dKVG5MeG9mVUItN3FEdUw2WHdHaVNWeXByejVKNUpCdHZqeTRpX2xOZjVwZS1WQV8ycFpmU1ZLeW92WTRRMDhiZjlUQ1UzQ0dmWHFTTk1hMWdZQzdsbEtES2ZzRmg1RnZlbHZNekdITkptVDVoWk9wUFNQcW1sZ0VCejQwbW5sVVJUZjRuUkVEWGE5b2JnWmRmSGtyd0pP?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-15T03:19:19+00:00"
+            "published": "2026-12-16T04:52:26+00:00"
           },
           {
-            "title": "গঙ্গা চুক্তি নিয়ে বাংলাদেশের হাতে বিকল্প কী?",
-            "link": "https://www.bbc.com/bengali/articles/c6evrm8kg4zvo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "কিছু প্রশ্ন রেখেই প্রকাশিত খসড়া ভোটার তালিকা - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaG9jVFVrYi1WNkd2RWlYcHU1VnhBazlvcmZpSmJlRUFJSFpKamJmSkpDYTVhM0J1bF9tbW8tVDI1d0xoWXFzVmtiV3hKUVpnanI5eHVCWmtjQlk2S0Y4MzBCVW8tOHRrTkRkM0FDakdnSi1qVE9RNnJaSklEUkVfRHFCZVlDMGpfWTg1ZFVTUTg3eUt2WE51WTZ5bnlyTGVIUVRLcVlvN05HWGg4N1U1eHpjeHJiamRBdzZYQW1R?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-13T06:14:15+00:00"
+            "published": "2026-12-16T04:48:18+00:00"
           },
           {
-            "title": "গঙ্গা চুক্তির ভবিষ্যৎ নিয়ে ভারত কী ভাবছে?",
-            "link": "https://www.bbc.com/bengali/articles/cm2d9yk4wnz6o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "টেট-এর ইন্টারভিউ জানুয়ারিতে, জানাল পর্ষদ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXU5d2ZibzhSazJJRUFnZWw2RWs5aDFGNWQ3Wm82UVNHTGxieU9hcUVaNHVwcDM1dVNGUTZNVjJ5Ml9uaTJnbU9zOVkyRlZoR3ZHcWlHZWV6VmItSVA5SXk3dmlUaVdKN2hqbkNFTlNfYTRZSkpyYXplbkM0RnV1VkFWQWJlVnZST2hNOW9kbVFNa2JkY2Y4Q3N3?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-12T01:49:05+00:00"
-          },
-          {
-            "title": "চারুকলার ছাত্র থেকে কেএনএফ প্রতিষ্ঠা- কে এই নাথান বম?",
-            "link": "https://www.bbc.com/bengali/articles/c6kg7pvz2wlgo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2026-12-09T10:55:18+00:00"
-          },
-          {
-            "title": "বাংলাদেশ-ভারত-মিয়ানমারের ত্রিদেশীয় সীমান্তকে কেন 'ব্ল্যাক ট্রায়াঙ্গেল' বলা হচ্ছে?",
-            "link": "https://www.bbc.com/bengali/articles/cr3eg2473w98o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
-            "summary": "",
-            "published": "2026-12-09T06:06:23+00:00"
+            "published": "2026-12-16T04:44:28+00:00"
           }
         ]
       }
