@@ -1,116 +1,179 @@
 {
-  "updated_at": "2026-12-23T19:31:20.844141+00:00",
+  "updated_at": "2026-12-23T20:01:38.032095+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
+            "title": "Dozens dead in second landslide to hit Peru in a week",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
+            "published": "2026-12-23T19:48:32+00:00"
+          },
+          {
+            "title": "US confirms death of Mahmood Habibi after more than four years missing",
+            "link": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
+            "published": "2026-12-23T19:40:49+00:00"
+          },
+          {
+            "title": "No flights? Sheikh Hasina may take land route; workers called to Petrapole by Dec 26",
+            "link": "https://timesofindia.indiatimes.com/world/south-asia/no-flights-sheikh-hasina-to-take-the-land-route-awami-league-supremo-asks-workers-to-gather-at-petrapole-border-by-december-26/articleshow/136995282.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-24T01:07:26+05:30"
+          },
+          {
+            "title": "UK widow, 89, faces rent more than doubling after tribunal sets seaside flat's rent at £3,200",
+            "link": "https://timesofindia.indiatimes.com/world/uk/an-89-year-old-uk-widow-has-rented-the-same-seaside-flat-for-25-years-her-landlord-sought-to-raise-the-rent-from-1502-to-4464-a-month-and-a-tribunal-has-now-set-it-at-3200-more-than-double-what-she-pays/articleshow/136995422.cms",
+            "source": "Times of India",
+            "summary": "A tribunal has ordered an 89-year-old tenant in Hove to pay £3,200 a month in rent from January 2027, reducing the landlord’s requested £4,464 after reviewing the flat’s condition and comparable rents. The 331-square-metre Victorian home was found to have damp, mould, broken windows and unfinished repairs. The panel rejected Deacon’s request to delay the increase and her hardship appeal, citing a lack of financial…",
+            "published": "2026-12-24T01:06:34+05:30"
+          },
+          {
+            "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+            "link": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Charge d&#039;affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
+            "published": "2026-12-23T19:34:01+00:00"
+          },
+          {
+            "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
+            "link": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
+            "published": "2026-12-23T19:33:44+00:00"
+          },
+          {
+            "title": "Development should not come at the expense of tribals’ rights: Kharge",
+            "link": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
+            "source": "The Hindu",
+            "summary": "Congress leader Rahul Gandhi claims Adivasis are facing the most “intense onslaught” from the government",
+            "published": "2026-12-24T01:02:49+05:30"
+          },
+          {
+            "title": "Tennessee man built fence to settle land dispute; ex-wife wins land 30 years on",
+            "link": "https://timesofindia.indiatimes.com/world/us/a-tennessee-man-and-his-sons-built-a-fence-in-the-1990s-to-settle-a-land-dispute-three-decades-later-his-ex-wife-has-won-ownership-of-the-disputed-strip-after-new-neighbours-removed-part-of-the-fence/articleshow/136995365.cms",
+            "source": "Times of India",
+            "summary": "A Tennessee appeals court upheld Jean Bailey’s ownership of land after her family occupied it for decades. A fence installed by her former husband in the 1990s had marked the boundary. After neighbours removed part of it, Bailey sued in 2023. Courts found she met the state’s 20-year possession requirement and awarded $2,500 in trespass damages. Appeals judges affirmed, while preserving neighbours’ deed-based right…",
+            "published": "2026-12-24T01:00:39+05:30"
+          },
+          {
+            "title": "Bengal Mine Blast: Firm Director, General Manager Among 10 Accused Arrested",
+            "link": "https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-firm-director-general-manager-among-10-accused-arrested-12506152#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee, both named as accused in the FIR, were arrested on Wednesday, the CMO said in a post on X.",
+            "published": "2026-12-24T00:59:11+05:30"
+          },
+          {
+            "title": "Sydney mum gave daughter share of A$1.325m home for A$1; judge sets deal aside",
+            "link": "https://timesofindia.indiatimes.com/world/australia/an-85-year-old-sydney-mother-transferred-her-two-thirds-share-of-a-family-home-worth-1-325-million-to-her-daughter-for-1-in-2013-13-years-later-a-judge-has-set-aside-the-deal-after-her-younger-daughter-challenged-it/articleshow/136946298.cms",
+            "source": "Times of India",
+            "summary": "In 2013, Ngoc Lam transferred two-thirds of her Burwood home to Olivia for one dollar. Lam was 85, in care and diagnosed with Lewy body dementia. The Supreme Court found Olivia aware of her mother’s condition and set aside the transfer as unconscionable. Annie, Lam’s younger daughter and executor, discovered it after her mother died in 2022. The property will be sold, with proceeds shared equally under Lam’s 2011…",
+            "published": "2026-12-24T00:59:00+05:30"
+          },
+          {
+            "title": "JFK refused to replace battered Hermès briefcase; it may fetch over $2m",
+            "link": "https://timesofindia.indiatimes.com/world/us/john-f-kennedy-refused-to-replace-this-battered-herms-briefcase-despite-its-broken-handle-and-worn-seams-the-crocodile-skin-bag-even-followed-him-to-his-final-trip-to-dallas-it-is-now-expected-to-sell-for-over-2-million/articleshow/136968769.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-24T00:57:00+05:30"
+          },
+          {
+            "title": "\"She Cheated In Front Of Me And Our Baby\": Brittney Griner’s Wife Accuses WNBA Star Amid Dating Rumors",
+            "link": "https://sports.ndtv.com/us/nba/she-cheated-in-front-of-me-and-our-baby-brittney-griner-s-wife-accuses-wnba-star-amid-dating-rumors-12506069#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Cherelle Griner accuses Brittney Griner of cheating in front of their son as latest dating rumors link the WNBA star to Olivia Nelson-Ododa.",
+            "published": "2026-12-24T00:55:36+05:30"
+          },
+          {
+            "title": "Missouri mum's disabled son assaulted by nurse; court upholds $8m award",
+            "link": "https://timesofindia.indiatimes.com/world/us/a-missouri-mother-fought-for-compensation-after-her-disabled-son-was-assaulted-by-a-nurse-in-a-state-care-facility-in-2017-appeals-judges-have-now-upheld-an-order-requiring-the-state-to-pay-8-million-plus-interest/articleshow/136995314.cms",
+            "source": "Times of India",
+            "summary": "Missouri judges ordered the state to pay Vernell Beach $8 million, plus interest and costs. Beach was injured when a nurse assaulted him at a state-run care facility in 2017. State lawyers said the nurse’s delay and guilty plea barred coverage under the state fund. Judges found the assault was tied to her duties and her plea did not violate cooperation rules. They upheld Beach’s judgment, requiring state fund…",
+            "published": "2026-12-24T00:55:27+05:30"
+          },
+          {
             "title": "‘Margazhi Matram’ begins in city",
             "link": "https://www.thehindu.com/news/cities/chennai/margazhi-matram-begins-in-city/article71850153.ece",
             "source": "The Hindu",
             "summary": "",
             "published": "2026-12-24T00:55:18+05:30"
-          },
-          {
-            "title": "IIMB, a place where start-ups can dream big and take off: SEBI chairman",
-            "link": "https://www.thehindu.com/news/national/karnataka/iimb-a-place-where-start-ups-can-dream-big-and-take-off-sebi-chairman/article71849975.ece",
-            "source": "The Hindu",
-            "summary": "Addressing young entrepreneurs and start-ups, Mr. Panday urged researchers and students to engage actively with SEBI, in terms of rigorous research, constructive criticism and informed debates, all leading to better regulations.",
-            "published": "2026-12-24T00:54:55+05:30"
-          },
-          {
-            "title": "Chennai is no stranger to water scarcity and harsh summer",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/chennai-is-no-stranger-to-water-scarcity-and-harsh-summer/article71848957.ece",
-            "source": "The Hindu",
-            "summary": "At least on five occasions in the last 20-odd years, the situation was precarious around the New Year Day. A case in point is 2005, when the city was covered under the system of supply on alternate days, as is being done",
-            "published": "2026-12-24T00:52:54+05:30"
-          },
-          {
-            "title": "Tamil Nadu’s transgender sports event to be postponed; community seeks wider consultation",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-transgender-sports-event-to-be-postponed-community-seeks-wider-consultation/article71848922.ece",
-            "source": "The Hindu",
-            "summary": "The State and Zonal level sports tournaments for transgender persons in Tamil Nadu is set to be postponed amid concerns from across communities including welfare board members on lack of consultation.",
-            "published": "2026-12-24T00:50:16+05:30"
-          },
-          {
-            "title": "Six killed in South Africa by lightning strike during football match",
-            "link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "The tragedy occurred at a sports ground in Raphahlelo village, in Limpopo province, northeast of Johannesburg.",
-            "published": "2026-12-23T19:19:48+00:00"
-          },
-          {
-            "title": "Delhi DTC bus crash probe focuses on speed as CCTV footage raises questions over preliminary report",
-            "link": "https://www.thehindu.com/news/cities/Delhi/delhi-dtc-bus-crash-probe-focuses-on-speed-as-cctv-footage-raises-questions-over-preliminary-report/article71849689.ece",
-            "source": "The Hindu",
-            "summary": "Driver Sanjay to be produced before court on Thursday after two days of police custody; pregnant woman and her newborn remain critical, while two other patients at HAHC Hospital are also battling for their lives",
-            "published": "2026-12-24T00:48:50+05:30"
-          },
-          {
-            "title": "Man’s defence of ‘unlawful’ transaction in cheque bounce case backfires as Karnataka HC orders police probe into alleged court-job offer scam",
-            "link": "https://www.thehindu.com/news/national/karnataka/mans-defence-of-unlawful-transaction-in-cheque-bounce-case-backfires-as-karnataka-hc-orders-police-probe-into-alleged-court-job-offer-scam/article71848581.ece",
-            "source": "The Hindu",
-            "summary": "A man who successfully used the defence that money he received was for an unlawful purpose to quash a cheque bounce case has found that the same defence has now exposed him to a police investigation",
-            "published": "2026-12-24T00:44:20+05:30"
-          },
-          {
-            "title": "Ruckus mars police housing cooperative society’s annual general body meeting in Kochi",
-            "link": "https://www.thehindu.com/news/national/kerala/ruckus-mars-police-housing-cooperative-societys-annual-general-body-meeting-in-kochi/article71848798.ece",
-            "source": "The Hindu",
-            "summary": "The meeting witnessed protests by a section of officers, allegedly owing allegiance to the UDF, over corruption allegations against the society and demands for a vote on the annual working report instead of the customary voice vote",
-            "published": "2026-12-24T00:41:47+05:30"
-          },
-          {
-            "title": "The ‘Arab Hunt’: Palestinians targeted amid pro-Netanyahu protests",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/the-arab-hunt-palestinians-targeted-amid-pro-netanyahu-protests?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Palestinian citizens of Israel face racist attacks, threats and intimidation by pro-Netanyahu protesters.",
-            "published": "2026-12-23T19:10:14+00:00"
-          },
-          {
-            "title": "Caste survey report creates churn in Karnataka Congress yet again",
-            "link": "https://www.thehindu.com/news/national/karnataka/caste-survey-report-creates-churn-in-karnataka-congress-yet-again/article71849682.ece",
-            "source": "The Hindu",
-            "summary": "Siddaramaiah publicly urging the State government to accept the report of the Madhusudan R. Naik-headed Commission and take steps to implement it has stirred the pot",
-            "published": "2026-12-24T00:37:52+05:30"
-          },
-          {
-            "title": "Translator used local dialects in Welsh-dubbed Star Wars",
-            "link": "https://www.bbc.co.uk/news/articles/c6800r0kv7xvo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Entertainment",
-            "summary": "Star Wars: Gobaith Newydd features the voices of Hollywood stars Matthew Rhys and Rhys Ifans.",
-            "published": "2026-12-23T19:01:26+00:00"
-          },
-          {
-            "title": "England’s Ollie Robinson named cricket’s world number one Test bowler",
-            "link": "https://www.aljazeera.com/sports/2026/12/23/englands-ollie-robinson-named-crickets-world-number-one-test-bowler?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "England seamer Ollie Robinson says his rise to top of Test bowling ranking, replacing Mitchell Starc, is &#039;surreal&#039;.",
-            "published": "2026-12-23T19:01:05+00:00"
-          },
-          {
-            "title": "T.N. to challenge HC order on Christian reservation: Minister",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tvk-govt-of-forfeiting-christians-reservation-rights-dmk-to-appeal-against-madras-hc-verdict/article71848522.ece",
-            "source": "The Hindu",
-            "summary": "“It was deeply distressing that the court had declared illegal, after so many years, the reports submitted by the Backward Classes Commissions constituted by the State, particularly those of the Ambasankar Commission and the K.M. Natarajan Commission,” he said",
-            "published": "2026-12-24T00:29:34+05:30"
-          },
-          {
-            "title": "Probe in Dwarapalaka idols gold loss case completed; draft chargesheet ready: SIT to Kerala HC",
-            "link": "https://www.hindustantimes.com/india-news/probe-in-dwarapalaka-idols-gold-loss-case-completed-draft-chargesheet-ready-sit-to-kerala-hc-101798052206906.html",
-            "source": "Hindustan Times",
-            "summary": "",
-            "published": "2026-12-24T00:26:46+05:30"
           }
         ],
         "India": [
           {
+            "title": "No flights? Sheikh Hasina may take land route; workers called to Petrapole by Dec 26",
+            "link": "https://timesofindia.indiatimes.com/world/south-asia/no-flights-sheikh-hasina-to-take-the-land-route-awami-league-supremo-asks-workers-to-gather-at-petrapole-border-by-december-26/articleshow/136995282.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-24T01:07:26+05:30"
+          },
+          {
+            "title": "UK widow, 89, faces rent more than doubling after tribunal sets seaside flat's rent at £3,200",
+            "link": "https://timesofindia.indiatimes.com/world/uk/an-89-year-old-uk-widow-has-rented-the-same-seaside-flat-for-25-years-her-landlord-sought-to-raise-the-rent-from-1502-to-4464-a-month-and-a-tribunal-has-now-set-it-at-3200-more-than-double-what-she-pays/articleshow/136995422.cms",
+            "source": "Times of India",
+            "summary": "A tribunal has ordered an 89-year-old tenant in Hove to pay £3,200 a month in rent from January 2027, reducing the landlord’s requested £4,464 after reviewing the flat’s condition and comparable rents. The 331-square-metre Victorian home was found to have damp, mould, broken windows and unfinished repairs. The panel rejected Deacon’s request to delay the increase and her hardship appeal, citing a lack of financial…",
+            "published": "2026-12-24T01:06:34+05:30"
+          },
+          {
+            "title": "Development should not come at the expense of tribals’ rights: Kharge",
+            "link": "https://www.thehindu.com/news/national/development-should-not-come-at-the-expense-of-tribals-rights-kharge/article71846582.ece",
+            "source": "The Hindu",
+            "summary": "Congress leader Rahul Gandhi claims Adivasis are facing the most “intense onslaught” from the government",
+            "published": "2026-12-24T01:02:49+05:30"
+          },
+          {
+            "title": "Tennessee man built fence to settle land dispute; ex-wife wins land 30 years on",
+            "link": "https://timesofindia.indiatimes.com/world/us/a-tennessee-man-and-his-sons-built-a-fence-in-the-1990s-to-settle-a-land-dispute-three-decades-later-his-ex-wife-has-won-ownership-of-the-disputed-strip-after-new-neighbours-removed-part-of-the-fence/articleshow/136995365.cms",
+            "source": "Times of India",
+            "summary": "A Tennessee appeals court upheld Jean Bailey’s ownership of land after her family occupied it for decades. A fence installed by her former husband in the 1990s had marked the boundary. After neighbours removed part of it, Bailey sued in 2023. Courts found she met the state’s 20-year possession requirement and awarded $2,500 in trespass damages. Appeals judges affirmed, while preserving neighbours’ deed-based right…",
+            "published": "2026-12-24T01:00:39+05:30"
+          },
+          {
+            "title": "Bengal Mine Blast: Firm Director, General Manager Among 10 Accused Arrested",
+            "link": "https://www.ndtv.com/india-news/west-bengal-chinakuri-coal-mine-blast-firm-director-general-manager-among-10-accused-arrested-12506152#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "Alok Agarwal, director of Innovative Mining Projects Private Limited, and its general manager Soumen Chatterjee, both named as accused in the FIR, were arrested on Wednesday, the CMO said in a post on X.",
+            "published": "2026-12-24T00:59:11+05:30"
+          },
+          {
+            "title": "Sydney mum gave daughter share of A$1.325m home for A$1; judge sets deal aside",
+            "link": "https://timesofindia.indiatimes.com/world/australia/an-85-year-old-sydney-mother-transferred-her-two-thirds-share-of-a-family-home-worth-1-325-million-to-her-daughter-for-1-in-2013-13-years-later-a-judge-has-set-aside-the-deal-after-her-younger-daughter-challenged-it/articleshow/136946298.cms",
+            "source": "Times of India",
+            "summary": "In 2013, Ngoc Lam transferred two-thirds of her Burwood home to Olivia for one dollar. Lam was 85, in care and diagnosed with Lewy body dementia. The Supreme Court found Olivia aware of her mother’s condition and set aside the transfer as unconscionable. Annie, Lam’s younger daughter and executor, discovered it after her mother died in 2022. The property will be sold, with proceeds shared equally under Lam’s 2011…",
+            "published": "2026-12-24T00:59:00+05:30"
+          },
+          {
+            "title": "JFK refused to replace battered Hermès briefcase; it may fetch over $2m",
+            "link": "https://timesofindia.indiatimes.com/world/us/john-f-kennedy-refused-to-replace-this-battered-herms-briefcase-despite-its-broken-handle-and-worn-seams-the-crocodile-skin-bag-even-followed-him-to-his-final-trip-to-dallas-it-is-now-expected-to-sell-for-over-2-million/articleshow/136968769.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-24T00:57:00+05:30"
+          },
+          {
+            "title": "Missouri mum's disabled son assaulted by nurse; court upholds $8m award",
+            "link": "https://timesofindia.indiatimes.com/world/us/a-missouri-mother-fought-for-compensation-after-her-disabled-son-was-assaulted-by-a-nurse-in-a-state-care-facility-in-2017-appeals-judges-have-now-upheld-an-order-requiring-the-state-to-pay-8-million-plus-interest/articleshow/136995314.cms",
+            "source": "Times of India",
+            "summary": "Missouri judges ordered the state to pay Vernell Beach $8 million, plus interest and costs. Beach was injured when a nurse assaulted him at a state-run care facility in 2017. State lawyers said the nurse’s delay and guilty plea barred coverage under the state fund. Judges found the assault was tied to her duties and her plea did not violate cooperation rules. They upheld Beach’s judgment, requiring state fund…",
+            "published": "2026-12-24T00:55:27+05:30"
+          },
+          {
             "title": "‘Margazhi Matram’ begins in city",
             "link": "https://www.thehindu.com/news/cities/chennai/margazhi-matram-begins-in-city/article71850153.ece",
             "source": "The Hindu",
             "summary": "",
             "published": "2026-12-24T00:55:18+05:30"
+          },
+          {
+            "title": "Washington man with no heirs donates 27 acres of forest with 500-year-old fir",
+            "link": "https://timesofindia.indiatimes.com/world/us/a-73-year-old-washington-man-with-no-heirs-has-donated-27-acres-of-forest-containing-a-roughly-500-year-old-fir-known-as-grandfather-he-will-continue-living-on-the-land-while-a-trust-protects-it/articleshow/136944687.cms",
+            "source": "Times of India",
+            "summary": "A 73-year-old Washington resident has donated his 27-acre woodland to the Vashon-Maury Island Land Trust to preserve it for future generations. He will remain in his home on the property, while the trust takes on long-term stewardship of its trees, wildlife and habitat. At the forest’s heart stands Grandfather, a Douglas fir estimated to be 500 years old. The gift keeps the woodland undeveloped and its ancient…",
+            "published": "2026-12-24T00:55:00+05:30"
           },
           {
             "title": "IIMB, a place where start-ups can dream big and take off: SEBI chairman",
@@ -125,72 +188,37 @@
             "source": "The Hindu",
             "summary": "At least on five occasions in the last 20-odd years, the situation was precarious around the New Year Day. A case in point is 2005, when the city was covered under the system of supply on alternate days, as is being done",
             "published": "2026-12-24T00:52:54+05:30"
-          },
-          {
-            "title": "Tamil Nadu’s transgender sports event to be postponed; community seeks wider consultation",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadus-transgender-sports-event-to-be-postponed-community-seeks-wider-consultation/article71848922.ece",
-            "source": "The Hindu",
-            "summary": "The State and Zonal level sports tournaments for transgender persons in Tamil Nadu is set to be postponed amid concerns from across communities including welfare board members on lack of consultation.",
-            "published": "2026-12-24T00:50:16+05:30"
-          },
-          {
-            "title": "Delhi DTC bus crash probe focuses on speed as CCTV footage raises questions over preliminary report",
-            "link": "https://www.thehindu.com/news/cities/Delhi/delhi-dtc-bus-crash-probe-focuses-on-speed-as-cctv-footage-raises-questions-over-preliminary-report/article71849689.ece",
-            "source": "The Hindu",
-            "summary": "Driver Sanjay to be produced before court on Thursday after two days of police custody; pregnant woman and her newborn remain critical, while two other patients at HAHC Hospital are also battling for their lives",
-            "published": "2026-12-24T00:48:50+05:30"
-          },
-          {
-            "title": "Man’s defence of ‘unlawful’ transaction in cheque bounce case backfires as Karnataka HC orders police probe into alleged court-job offer scam",
-            "link": "https://www.thehindu.com/news/national/karnataka/mans-defence-of-unlawful-transaction-in-cheque-bounce-case-backfires-as-karnataka-hc-orders-police-probe-into-alleged-court-job-offer-scam/article71848581.ece",
-            "source": "The Hindu",
-            "summary": "A man who successfully used the defence that money he received was for an unlawful purpose to quash a cheque bounce case has found that the same defence has now exposed him to a police investigation",
-            "published": "2026-12-24T00:44:20+05:30"
-          },
-          {
-            "title": "Ruckus mars police housing cooperative society’s annual general body meeting in Kochi",
-            "link": "https://www.thehindu.com/news/national/kerala/ruckus-mars-police-housing-cooperative-societys-annual-general-body-meeting-in-kochi/article71848798.ece",
-            "source": "The Hindu",
-            "summary": "The meeting witnessed protests by a section of officers, allegedly owing allegiance to the UDF, over corruption allegations against the society and demands for a vote on the annual working report instead of the customary voice vote",
-            "published": "2026-12-24T00:41:47+05:30"
-          },
-          {
-            "title": "Caste survey report creates churn in Karnataka Congress yet again",
-            "link": "https://www.thehindu.com/news/national/karnataka/caste-survey-report-creates-churn-in-karnataka-congress-yet-again/article71849682.ece",
-            "source": "The Hindu",
-            "summary": "Siddaramaiah publicly urging the State government to accept the report of the Madhusudan R. Naik-headed Commission and take steps to implement it has stirred the pot",
-            "published": "2026-12-24T00:37:52+05:30"
-          },
-          {
-            "title": "T.N. to challenge HC order on Christian reservation: Minister",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/stalin-accuses-tvk-govt-of-forfeiting-christians-reservation-rights-dmk-to-appeal-against-madras-hc-verdict/article71848522.ece",
-            "source": "The Hindu",
-            "summary": "“It was deeply distressing that the court had declared illegal, after so many years, the reports submitted by the Backward Classes Commissions constituted by the State, particularly those of the Ambasankar Commission and the K.M. Natarajan Commission,” he said",
-            "published": "2026-12-24T00:29:34+05:30"
-          },
-          {
-            "title": "Probe in Dwarapalaka idols gold loss case completed; draft chargesheet ready: SIT to Kerala HC",
-            "link": "https://www.hindustantimes.com/india-news/probe-in-dwarapalaka-idols-gold-loss-case-completed-draft-chargesheet-ready-sit-to-kerala-hc-101798052206906.html",
-            "source": "Hindustan Times",
-            "summary": "",
-            "published": "2026-12-24T00:26:46+05:30"
-          },
-          {
-            "title": "Ayush sector supports 17.6 lakh livelihoods, womem accpunt for 43 pc: Jadhav",
-            "link": "https://www.hindustantimes.com/india-news/ayush-sector-supports-17-6-lakh-livelihoods-womem-accpunt-for-43-pc-jadhav-101798051891828.html",
-            "source": "Hindustan Times",
-            "summary": "",
-            "published": "2026-12-24T00:21:31+05:30"
-          },
-          {
-            "title": "Congress old guard backs Padmaja, even as her re-entry bid faces strong headwinds within KPCC",
-            "link": "https://www.thehindu.com/news/national/kerala/congress-old-guard-backs-padmaja-even-as-her-re-entry-bid-faces-strong-headwinds-within-kpcc/article71848905.ece",
-            "source": "The Hindu",
-            "summary": "AICC general secretary (organisation) K.C. Venugopal refuses to comment on the issue. A party insider says KPCC has sought the Thrissur District Congress Committee’s opinion on re-admitting Padamaja to party",
-            "published": "2026-12-24T00:14:25+05:30"
           }
         ],
         "World": [
+          {
+            "title": "Dozens dead in second landslide to hit Peru in a week",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "At least 34 people were killed and more than 100 others were injured after a landslide struck southern Peru’s San Gaban.",
+            "published": "2026-12-23T19:48:32+00:00"
+          },
+          {
+            "title": "US confirms death of Mahmood Habibi after more than four years missing",
+            "link": "https://www.aljazeera.com/news/2026/12/23/us-confirms-death-of-mahmood-habibi-after-more-than-four-years-missing?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Washington says it is working to bring Habibi’s remains home after confirming his death earlier this week.",
+            "published": "2026-12-23T19:40:49+00:00"
+          },
+          {
+            "title": "Q&A: Cuba’s top diplomat in Washington discusses US threats",
+            "link": "https://www.aljazeera.com/news/2026/12/23/qa-cubas-top-diplomat-in-washington-discusses-us-threats?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Charge d&#039;affaires Lianys Torres Rivera says Cuba is looking for dialogue, despite blockade and military threats.",
+            "published": "2026-12-23T19:34:01+00:00"
+          },
+          {
+            "title": "Cristiano Ronaldo goal helps Al-Nassr beat Al-Ahli to win Saudi Super Cup",
+            "link": "https://www.aljazeera.com/sports/2026/12/23/cristiano-ronaldo-goal-helps-al-nassr-beat-al-ahli-to-win-saudi-super-cup?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Al-Nassr beat Al-Ahli 3-1 in Saudi Super Cup final as former Manchester United and Real Madrid star nears 1,000 goals.",
+            "published": "2026-12-23T19:33:44+00:00"
+          },
           {
             "title": "Six killed in South Africa by lightning strike during football match",
             "link": "https://www.aljazeera.com/sports/2026/12/23/six-killed-in-south-africa-by-lightening-strike-during-football-match?traffic_source=rss",
@@ -246,34 +274,6 @@
             "source": "Al Jazeera",
             "summary": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
             "published": "2026-12-23T18:27:32+00:00"
-          },
-          {
-            "title": "Argentina approves tax breaks to attract AI data centre investment",
-            "link": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Milei seeks to boost the economy ahead of next year&#039;s elections, but critics warn of risks to water and energy supplies.",
-            "published": "2026-12-23T17:36:55+00:00"
-          },
-          {
-            "title": "Is NATO still fit for purpose? Military chief on a changing threat",
-            "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "NATO&#039;s military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
-            "published": "2026-12-23T17:00:00+00:00"
-          },
-          {
-            "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-            "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-            "published": "2026-12-23T16:56:28+00:00"
-          },
-          {
-            "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-            "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-            "published": "2026-12-23T16:54:36+00:00"
           }
         ],
         "Business": [
@@ -364,6 +364,62 @@
         ],
         "Sports": [
           {
+            "title": "\"She Cheated In Front Of Me And Our Baby\": Brittney Griner’s Wife Accuses WNBA Star Amid Dating Rumors",
+            "link": "https://sports.ndtv.com/us/nba/she-cheated-in-front-of-me-and-our-baby-brittney-griner-s-wife-accuses-wnba-star-amid-dating-rumors-12506069#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Cherelle Griner accuses Brittney Griner of cheating in front of their son as latest dating rumors link the WNBA star to Olivia Nelson-Ododa.",
+            "published": "2026-12-24T00:55:36+05:30"
+          },
+          {
+            "title": "NHL Injury Update: Latest On Jason Robertson, Elias Pettersson, Ilya Sorokin And More",
+            "link": "https://sports.ndtv.com/us/nhl/nhl-injury-update-latest-on-jason-robertson-elias-pettersson-ilya-sorokin-and-more-12506075#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Jason Robertson adds to the Dallas Stars' injury concerns, Elias Pettersson is updated week-to-week, while Ilya Sorokin, Ukko-Pekka Luukkonen and Matvei Michkov are listed day-to-day.",
+            "published": "2026-12-24T00:42:50+05:30"
+          },
+          {
+            "title": "India Squad vs Zimbabwe ODIs: Shreyas Iyer Back As Captain",
+            "link": "https://sports.ndtv.com/cricket/india-squad-vs-zimbabwe-odi-series-live-updates-ind-vs-zim-team-india-squad-announcement-bcci-selection-rohit-sharma-virat-kohli-12497149#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "India Squad vs Zimbabwe ODIs: Weeks after being sacked as vice-captain, Shreyas Iyer has returned as captain of India's ODI squad for next month's three-match home series against Zimbabwe",
+            "published": "2026-12-24T00:19:05+05:30"
+          },
+          {
+            "title": "PCB Clears Ihsanullah For National T20 Championship Despite Bowler Kicking Teammate Controversy",
+            "link": "https://sports.ndtv.com/cricket/pcb-clears-ihsanullah-for-national-t20-championship-despite-bowler-kicking-teammate-controversy-12504365#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "The Pakistan Cricket Board (PCB) has allowed the country's white-ball pacer Ihsanullah to compete in the ongoing National T20 Championship despite a serious case of indiscipline during a local league match recently, in which he kicked a teammate.",
+            "published": "2026-12-24T00:00:56+05:30"
+          },
+          {
+            "title": "Sergei Bobrovsky Sets Unwanted Maple Leafs Record; Jim Hiller Praises William Nylander's Response",
+            "link": "https://sports.ndtv.com/us/nhl/sergei-bobrovsky-sets-unwanted-maple-leafs-record-as-jim-hiller-praises-william-nylander-s-response-12505969#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Sergei Bobrovsky sets a Toronto Maple Leafs franchise record with 12 consecutive losses in starts, while Jim Hiller praises William Nylander’s performance after his benching.",
+            "published": "2026-12-23T23:59:22+05:30"
+          },
+          {
+            "title": "Anti-Doping Bill Passed In Rajya Sabha; Sports Minister Says No Criminal Action Against Athletes",
+            "link": "https://sports.ndtv.com/othersports/anti-doping-bill-passed-in-rajya-sabha-sports-minister-says-no-criminal-action-against-athletes-12505667#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Sports Minister Mansukh Mandaviya made it clear that athletes would not be the target of any criminal action under the new provisions.",
+            "published": "2026-12-23T23:49:03+05:30"
+          },
+          {
+            "title": "New Rajasthan Royals Lead Owner Aditya Mittal Reflects On \"Full Circle Moment\" After Acquiring Franchise",
+            "link": "https://sports.ndtv.com/ipl-2027/new-rajasthan-royals-lead-owner-aditya-mittal-reflects-on-full-circle-moment-after-acquiring-franchise-12504328#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Rajasthan Royals (RR) lead owner Aditya Mittal reflected on the acquisition of the Pink franchise in the Indian Premier League (IPL), calling it a \"full-circle moment\" for him as a Rajasthani himself.",
+            "published": "2026-12-23T23:44:52+05:30"
+          },
+          {
+            "title": "NRAI Says Deepali Deshpande Complaint Against Coach Thomas Farnik Being Probed By Independent Panel",
+            "link": "https://sports.ndtv.com/shooting/nrai-says-deepali-deshpande-complaint-against-coach-thomas-farnik-being-probed-by-independent-panel-12505616#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "The National Rifle Association of India (NRAI) on Wednesday said the complaint lodged by national rifle coach Deepali Deshpande against foreign coach Thomas Farnik was being examined by an independent three-member committee.",
+            "published": "2026-12-23T23:38:47+05:30"
+          },
+          {
             "title": "\"She's Put Some Pressure on Him\": Travis Kelce's Family \"Pressure\" To Have Children Resurfaces As Taylor Swift Faces Pregnancy Speculation",
             "link": "https://sports.ndtv.com/us/nfl/she-s-put-some-pressure-on-him-travis-kelce-s-family-pressure-to-have-children-resurfaces-as-taylor-swift-faces-pregnancy-speculation-12505666#publisher=newsstand",
             "source": "NDTV Sports",
@@ -390,62 +446,6 @@
             "source": "NDTV Sports",
             "summary": "As Stephen Curry suffers with brutal injuries, the NBA icon has opened up about his passion for the game.",
             "published": "2026-12-23T21:54:22+05:30"
-          },
-          {
-            "title": "Dave Portnoy Wonders If Caitlin Clark No Longer Likes Him After ESPN Gets Free Nike Shoes",
-            "link": "https://sports.ndtv.com/us/nba/dave-portnoy-wonders-if-caitlin-clark-no-longer-likes-him-after-espn-gets-free-nike-shoes-12505545#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Dave Portnoy has questioned whether Caitlin Clark still likes him after ESPN personalities received free signature shoes from the Indiana Fever star.",
-            "published": "2026-12-23T21:49:32+05:30"
-          },
-          {
-            "title": "Andy Reid Under Fire as Chiefs Fans Question His Future After Another Crushing Defeat",
-            "link": "https://sports.ndtv.com/us/nfl/andy-reid-under-fire-as-chiefs-fans-question-his-future-after-another-crushing-defeat-12505557#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "As the Kansas City Chiefs reel from two back to back losses, fans have demanded Andy Reid to retire.",
-            "published": "2026-12-23T21:49:23+05:30"
-          },
-          {
-            "title": "Shubman Gill No. 1, Virat Kohli No. 2, Rohit Sharma No. 4 In ICC ODI Rankings. This Man Separating Them",
-            "link": "https://sports.ndtv.com/cricket/shubman-gill-no-1-virat-kohli-no-2-rohit-sharma-no-4-in-icc-odi-rankings-this-star-preventing-all-india-top-3-12504159#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Veteran batter Rohit Sharma on Wednesday moved up two places to fourth in the ICC ODI batting rankings after scoring back-to-back hundreds against Sri Lanka in the recent home series, which India won 2-1.",
-            "published": "2026-12-23T21:46:25+05:30"
-          },
-          {
-            "title": "Shubman Gill's Christmas Holiday Has Started With \"Nature's Ice Bath\" On Vacation. Video Viral",
-            "link": "https://sports.ndtv.com/cricket/shubman-gills-christmas-holiday-has-started-with-natures-ice-bath-on-vacation-video-viral-watch-12505531#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "India's Test and ODI captain Shubman Gill is enjoying himself on his holidays, surrounded by snow-capped mountains.",
-            "published": "2026-12-23T21:42:59+05:30"
-          },
-          {
-            "title": "Pakistan \"Government Money Coming In\": Explosive Claim Over PSL's Mega Deals Made By 71-Test Veteran",
-            "link": "https://sports.ndtv.com/cricket/pakistan-government-money-coming-in-explosive-claim-over-psls-mega-deals-made-by-71-test-veteran-12505488#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "In the world of T20 cricket franchise leagues, the Pakistan Super League (PSL) created quite a buzz by declaring astronomical contracts for foreign stars",
-            "published": "2026-12-23T21:25:36+05:30"
-          },
-          {
-            "title": "Josh Hart's 'Trades Will Happen' Warning Puts OG Anunoby And Mikal Bridges In Knicks Trade Danger",
-            "link": "https://sports.ndtv.com/us/nba/josh-harts-trades-will-happen-warning-puts-og-anunoby-and-mikal-bridges-in-knicks-trade-danger-12505425#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "The New York Knicks are reportedly open to trading OG Anunoby, Mikal Bridges and Josh Hart after a disappointing start to their title defence. Josh Hart's blunt warning about possible trades has added to the uncertainty surrounding the team's future.",
-            "published": "2026-12-23T21:17:36+05:30"
-          },
-          {
-            "title": "Shai Gilgeous-Alexander Speaks Out After Thunder's Defensive Struggles Against Pistons",
-            "link": "https://sports.ndtv.com/us/nba/shai-gilgeous-alexander-speaks-out-after-thunders-defensive-struggles-against-pistons-12505241#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Shai Gilgeous-Alexander pointed to Oklahoma City's inability to get defensive stops after the Thunder fell 127-117 to the Detroit Pistons at home.",
-            "published": "2026-12-23T21:11:36+05:30"
-          },
-          {
-            "title": "T20 Series Against South Africa Crucial For Women's Champions Trophy Preparation: Smriti Mandhana",
-            "link": "https://sports.ndtv.com/cricket/t20-series-against-south-africa-crucial-for-womens-champions-trophy-preparation-smriti-mandhana-12504644#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "India captain Smriti Mandhana on Wednesday said the upcoming T20I series against South Africa would be crucial in preparing the team for the Champions Trophy at home, after the visitors completed a 3-0 sweep of the ODI series.",
-            "published": "2026-12-23T21:01:35+05:30"
           }
         ],
         "Technology": [
@@ -1072,11 +1072,18 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "Gold and Silver Prices Today: తెలుగు రాష్ట్రాల్లోని ప్రధాన నగరాల్లో బంగారం, వెండి ధరలు ఇలా..(23-12-2026) - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObm5lc0hTTGNZMnBSS2JFZ3poXzdkR0dveXhqWnp2OGo3M1JBRTgwdEFoczJsSklYeG0xaXpSODlmaTQ3bWo4cnhjWmJZamxvV011RTRRNFRseW13dzVxT0ItNTlFYVo2eGtlQy1yUlQtMFZzV1V2VXR2RU83ZnpRY3RQQ2JEX3hxSEV6MjdJeVlTTnMyeVRGODlJYUMtWGZma3daLXJvMk1kdmNERnRBcldTNlRSNW40VGlRNDdkVGlGM3BsVVpQaHJhb0JYN09VbHloZm1BcDRhMkcwb2hn0gHfAUFVX3lxTE5ubmVzSFNMY1kycFJLYkVnemhfN2RHR295eGpaenY4ajczUkFFODB0QWhzMmxKSVh4bTFpelI4OWZpNDdtajhyeGNaYllqbG9XTXVFNFE0VGx5bXd3NXFPQi01OUVhWjZ4a2VDLXJSVC0wVnNXVXZVdHZFTzdmelFjdFBDYkRfeHFIRXoyN0l5WVNOczJ5VEY4OUlhQy1YZmZrd1otcm8yTWR2Y0RGdEFyV1M2VFI1bjRUaVE0N2RUaUYzcGxVWlBocmFvQlg3T1VseWhmbUFwNGEyRzBvaGc?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-23T19:22:26+00:00"
+          },
+          {
             "title": "Today Horoscope in Telugu: నేటి రాశి ఫలాలు.. 12 రాశుల ఫలితాలు ఇలా... (24/12/2026) - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOekNLOXdUeUhMTXFWVnRUTXhBaHJCWFNUbkp6X1I0YWg1NXM3SW80YWVxYVBoaVBwNGVSR0Uzd3plNVZtem04M0ltVjVhanM1aUJYOWRkS2s1VDMzMWQ0UG1VWXEyd1FrWmc2QVVLOUdHUTkzTy1Xdzc5S0FpelJjQ3ZGT0h5VlF3ei1ITERtMWtpWnZNTmxMZHljc1RJNlhjVTAzR1NrZ0RxTS1tQ29janh1QdIBswFBVV95cUxOekNLOXdUeUhMTXFWVnRUTXhBaHJCWFNUbkp6X1I0YWg1NXM3SW80YWVxYVBoaVBwNGVSR0Uzd3plNVZtem04M0ltVjVhanM1aUJYOWRkS2s1VDMzMWQ0UG1VWXEyd1FrWmc2QVVLOUdHUTkzTy1Xdzc5S0FpelJjQ3ZGT0h5VlF3ei1ITERtMWtpWnZNTmxMZHljc1RJNlhjVTAzR1NrZ0RxTS1tQ29janh1QQ?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-12-23T18:33:49+00:00"
+            "published": "2026-12-23T18:57:00+00:00"
           },
           {
             "title": "ఛీ.. ఛీ.. మీరు ఇంకా మారరా..? పాకిస్థాన్ పై భారత్ ఫుల్ సీరియస్.. ఏమైందంటే..?",
@@ -1107,13 +1114,6 @@
             "published": "2026-12-23T16:48:12+00:00"
           },
           {
-            "title": "Buffaloes in Bus: ప్యాసింజర్‌ బస్సులో 33 గేదెలు - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUjhsTjVzMF9LVERqZnJGY2ZpU2ctc21JRWpVRlktOFVfR1FublQybEIwLTRpVEFWeTR0QUYzZXhuMDFmVi1LT3BQTnBXSEJfOGNSMWlSTW1MRFM1LUs5QXd4aWRmVDdSNl95X093aHVXQ3BINE53WTAxay1lTGk5YTNUZzZ4allBd2lGMFlsNHV3aFA2aVNuV2U5NkJLWnV6LVQ3NERPUjZ6azF1RFZv0gGvAUFVX3lxTE5SOGxONXMwX0tURGpmckZjZmlTZy1zbUlFalVGWS04VV9HUW5uVDJsQjAtNGlUQVZ5NHRBRjNleG4wMWZWLUtPcFBOcFdIQl84Y1IxaVJNbUxEUzUtSzlBd3hpZGZUN1I2X3lfT3dodVdDcEg0TndZMDFrLWVMaTlhM1RnNnhqWUF3aUYwWWw0dXdoUDZpU25XZTk2QktadXotVDc0RE9SNnprMXVEVm8?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-23T16:44:55+00:00"
-          },
-          {
             "title": "అమెరికా–ఇరాన్ మధ్య రహస్య దౌత్యం.. తెరపైకి భారతీయుడు! ఎవరీ గౌరవ్?",
             "link": "https://telugu.oneindia.com/news/international/gaurav-srivastava-emerges-in-us-iran-backchannel-talks-amid-43m-fraud-allegations-full-details-her-520531.html",
             "source": "Oneindia Telugu",
@@ -1135,6 +1135,13 @@
             "published": "2026-12-23T15:19:57+00:00"
           },
           {
+            "title": "వీటితో ఇంటికి అందం.. మనసుకు ఆహ్లాదం - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdG5udXU3clpqUnJkZWdmSi0zT19VZ3BUR2hMXzkzVmNRTUpVWUEyX3BHaHBVOWZqOEFnWGtCOXVRU0I5MjNibmNIdnZKM0xpenFFVmRLcU5zV1BILTc0Ni1uODdEUzFhU2dHUzNYQnFHOWUzQndmVDYxSkxUSGIxMzVBc3Z2MW9IVUtmN3EyVWMwQjdrNEoyWXVFd0MzNmVteEJrYXBRWmRWTzdGWEZoNi1WNHBic3ZMOExYYtIBvAFBVV95cUxOdG5udXU3clpqUnJkZWdmSi0zT19VZ3BUR2hMXzkzVmNRTUpVWUEyX3BHaHBVOWZqOEFnWGtCOXVRU0I5MjNibmNIdnZKM0xpenFFVmRLcU5zV1BILTc0Ni1uODdEUzFhU2dHUzNYQnFHOWUzQndmVDYxSkxUSGIxMzVBc3Z2MW9IVUtmN3EyVWMwQjdrNEoyWXVFd0MzNmVteEJrYXBRWmRWTzdGWEZoNi1WNHBic3ZMOExYYg?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-23T15:12:07+00:00"
+          },
+          {
             "title": "రూ.2.22 లక్షలకే 7 సీటర్ ఎలక్ట్రిక్ ఆటో.. ఒక్కసారి ఛార్జింగ్‌తో ఇన్ని కిలోమీటర్లు వెళ్లొచ్చా?",
             "link": "https://telugu.oneindia.com/news/business/youdha-tejx-l5-electric-auto-launched-at-rs-2-22-lakh-with-170km-claimed-range-and-twin-battery-opti-520527.html",
             "source": "Oneindia Telugu",
@@ -1147,13 +1154,6 @@
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-23T14:54:53+00:00"
-          },
-          {
-            "title": "Pocket Rockkets trailer: ఆ నమ్మకంతోనే సంక్రాంతి బరిలోకి ‘పాకెట్ రాకెట్స్’.. - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVWljMC1zaHBtODk1Vk96bTdOS2pHZ2NjMkN0aDgzaVpRWTB4cDI2VHplZVpJS2IzM1hWaWEwZnJlOUpmZ1duVmtLYkp5elVCYjh3djVlNjRLRXZCRWk1bGIzMjFXVXJDSFFFTlg1YWtsallQNVcyXzRaSmhDMEpUTTREWUpFaVh5MlhLcUFuVkVUcGd0SkZZSGdaUVVPUDlwRFIxSGNfTEJEMmlNRktuSGJib01uQm0yLUxraElR0gG-AUFVX3lxTE5VaWMwLXNocG04OTVWT3ptN05LakdnY2MyQ3RoODNpWlFZMHhwMjZUemVlWklLYjMzWFZpYTBmcmU5SmZnV25Wa0tiSnl6VUJiOHd2NWU2NEtFdkJFaTVsYjMyMVdVckNIUUVOWDVha2xqWVA1VzJfNFpKaEMwSlRNNERZSkVpWHkyWEtxQW5WRVRwZ3RKRllIZ1pRVU9QOXBEUjFIY19MQkQyaU1GS25IYmJvTW5CbTItTGtoSVE?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-23T14:47:20+00:00"
           }
         ],
         "Entertainment": [
@@ -1426,62 +1426,6 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "টুলু মণ্ডল গ্রেফতার! বীরভূমের ‘পাথরসম্রাট’কে দিল্লিতে আত্মীয়ের বাড়ি থেকে পাকড়াও করল পুলিশ, উদ্ধার সোনাদানাও! - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd3JfUlZqeGR1emJkNy0wUUJheVNXdXEzUjRxcWczMmtUX1l4cTlEYzFoTG55MXlIbm5aa1NSS1A2MGR1bUtaS3h4UjhYXy1zV29TS09XdzBuVmk3amdqWHZaUWtuNExTTWFQWGVMLTNYZDZZM3dMYnVlcllqempubXlHMGVfQzJRQW12bkpTaldXbFZGRFNsbFJSNHJUX0NaeHlYd0N6MkxDRzRkRjVwbzZZN01SbkNkc0NKTDM4SHRFYjNNVURoS9IBzgFBVV95cUxQRldxZmZDcjczeU5LOHN4Q0NMcDNSd1pyOGRfaV92ckhMUGwwd1Z6WGo5ZG9fSVl2UTRPYl9xVzJiZnFiR0VLdGdKRndNS2F3RjhwTTc1MXlUb2t6ZjVNNk5kZ1VOdUJEYlVkQ3dWeDZoSW1jNTBaRVZ6bnBSbnJHR2MyZ2YtSllFRWI4dng0ZHFJaTBPYVk0VkNmMG1uUm5mMjlkaHBLb0pBX2tmdE5XTnNBdXRkbEVnVENvbzR6NVpYLVdteEpUdk13SzBDdw?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-23T16:33:24+00:00"
-          },
-          {
-            "title": "ক্রিকেট সংস্থার প্রধান এক মহিলা! ভারতের ক্রিকেটে দৃষ্টান্ত তৈরি করল এক রাজ্য, মুখ্যকর্তা হিসাবে দায়িত্ব নিলেন মিনু - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbHluc054SnFSU1Vqcml5ckFqZVVKQ0FkczFBcktmdlpRQVNYZTBoOXlUUlRkdThHbGhUaEVTZnNvYjVtSG5ZR0d2ODNfdXNHMVRkRm05ZGJaNFZzR0tGRXQyeXlBTWVOajBBT092SWlySy1HVVF1UURLYWVHa256ZUY1TW5ETnVuWFgzMGZvZVBjQWxyMEFjajBmN2RMcW9jX0l3bENvMWJnelF1MXp1WVhB0gG3AUFVX3lxTE10MjNfRzBQQW1ULXIzOXoxTHZ0MUlyU2RkN0gzT1hQeFJibkNBSExLUmJHYnNTcTdwYklSSnEzRlVVM3V6amVLQ0psNkpySUpPMmlUYUUwVVFSUElrbUdNQ08yUjB3OU8wZWNmS3AyNW9oMS1VRGVfYTNCMHhGaDRlZGlhdGw3VHZHVW5Ydnp3RXN4ai1xSGF3SFRpcDA4OTZTWlpCODVFQ3RoVy1FY3QtNU1sOWVXaw?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-23T16:21:29+00:00"
-          },
-          {
-            "title": "‘ভিজে যাচ্ছে বিছানার চাদর’! চমকে যান মিশেল ওবামা! শোনালেন রজোনিবৃত্তির ‘অদ্ভুত’ অভিজ্ঞতার কথা - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQXzVpdFpzd1JEdmpCcXpjWHpkZmZGN0FFMUF0TkJ5bVBla1YyQTY3WlQtOE95T0x6LWIxZ2JuejljMWIwdGk4YlBrRUlZZ3JTbmpsOGdGaGVKR3dSZF93TXRIUERUSjBET0xMN1A0U0haUk9ueW9OQnludVVERXEzSEtSVllYeDlwdzktSnFIUUY2ZmdJbWd4SzM1eUhEYlZaaWlXT0RTbDRLYjRfa29sWnJ4SFVlNk5VUnfSAb8BQVVfeXFMTUYtR0FFaUtjbnRVLVdGZWNMaFdKa256bnBXb3dpQ1BCQzdSQ0tjTE1nYTRiQUVJU0dRR3dxR0JqQ1c3c3VtY0pZSno5RnI0QXQtSTBCT1hPZk8tYUFSc3hudWxJQW9jRWJhZFVUWDJYbEczSFhXYmNrcVNQVEZTbmpWYkg0WmZaSHVHelZCOHNzWDVGc3BkSG1Hd205SVhXUEhiYkh1RWRHWEk5YjU5bHI1dmRiZjk1bTNJSHpHRTA?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-23T15:18:36+00:00"
-          },
-          {
-            "title": "আইপিএলে বৈভবেরা এ বার খেলবে অন্য মালিকের অধীনে! বিক্রি হয়ে গেল রাজস্থান রয়্যালস - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbTU5R2xzSXlGU0lXRXB0RWg0bWtEZzFONjNzTkdlUGM5TG5yX0dCMkhiS0ljdnB5WGc2b3JiSENOa3IxdG56M0JyWlpqX0VDd1g0TDB1d184MkY4R2tDNHZ3M0tjQm5hMTR2OW82SmF1T3ZVb2hNVmJUbkFMZnpkWVZ6RmpiclpkYTZGaEFvUlhBRmpEd0NXQ3B3LVRCZjdaQjM1bzNub1dwa3VHekFDc9IBsAFBVV95cUxQbTU5R2xzSXlGU0lXRXB0RWg0bWtEZzFONjNzTkdlUGM5TG5yX0dCMkhiS0ljdnB5WGc2b3JiSENOa3IxdG56M0JyWlpqX0VDd1g0TDB1d184MkY4R2tDNHZ3M0tjQm5hMTR2OW82SmF1T3ZVb2hNVmJUbkFMZnpkWVZ6RmpiclpkYTZGaEFvUlhBRmpEd0NXQ3B3LVRCZjdaQjM1bzNub1dwa3VHekFDcw?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-23T14:25:23+00:00"
-          },
-          {
-            "title": "এক রত্ন সারা জীবন পরে থাকা উচিত নয়! গ্রহরত্ন কখন খুলে রাখতে হবে? অন্যথায় কি অমঙ্গলের আশঙ্কা বৃদ্ধি পায়? - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaTFadVRmam9STExFR0hpX0ViREE5djdoazR0eTJnbWZ6dXJPUDNTNnA5OWl4aTlXcG5JYS05Wmt0TzNtY3U0djFGTUtabHF6VzI1SThEM3pEd0lVMzg4cHBBUVdYNmtheURKUHE5a1BCb2p5T01CVDJOd3lHV284REZCZUZxa0d5TjFORWRSb21MV2hhVWxYV290OWNJaU1venfSAacBQVVfeXFMTjZfSHNZQkxNR2VhTzRtbVlOa0tmQjhyQU9GWGVkUmMtN0RMM0U0RUFFMjlubnVvc0hfOUNjX0ZMNzRFeVdMYU5nZ1U2b3BWZEVCaDFtN0VxNUQ0cG1iYW1pNFd4MGxiOHhCSTR3WklMNzFPUDZXQUNvLXdKOFkyLXhkYkZKQlc4TG5IeHFjUkE5YkM0SHlEd2dmQjc4S1MzSjRoZUVEY1E?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-23T13:07:02+00:00"
-          },
-          {
-            "title": "‘ওয়ার্ক ফ্রম হসপিটাল’! হইচই ফেলল বেঙ্গালুরুর হাসপাতালের বিশেষ সুবিধা, ভিডিয়ো দেখে দ্বিধাবিভক্ত নেটপাড়া - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMjhDenZVT0NVYkZGZ0NsOXY5Y2l2ZHdBMVNqTVdaRzZqNFFCMzBOcE1jdm9jNUNEUVpObDFOUFRMeHZlV2F5cFpzR05fbzhXMnRaZjVvb3A3c28wbHhqY3hLTzBTSmtVcEtXWHVfRW01S20yZGp5bjlMUU5NX3JJLXNCWV9wQUxFS29zcDktaWcxNHU1alVyZVJJR25DRm9hWlJkVTBn0gGrAUFVX3lxTE5SSC1qdjgybmUxU3NDMmtPZXktZzRaQ2o1Q3puNmpEQllmd0kyLVlPZk1WOGQxWGV5NG96enY5ZXFDbkVUc0NPMjVJMzVMdWg5WWUzdGU3bU1CM0dEY2wxdnJlTXgzcTkxUGx6dDVtRU5mZDRVMUJsS2JGd1R2U3RPajJpOEhBUFVDaWpaazRCWnVHVkZKQ29qeFJEbTRuZnBvM2YwMmk3LW5KZw?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-23T12:54:11+00:00"
-          },
-          {
-            "title": "ঈশানের বদলে ছাঁটাই হওয়া শ্রেয়সকেই কেন আবার অধিনায়ক করা হল, নেপথ্যে বোর্ডের একজনের মস্তিষ্ক - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcGtYLWU0ODVMekkyei1RRUdLVWphbm1xdHQzdnl0SXVVeHhxNE11bTNuZWc5LTUyUkNpV3ZveHduV0ZHa1NKZm1HMjlJd09nbTY0QVhib29XQlBmTjlpWE5VSWVSVTg3c2Nwem9HM0pEODVqZzZXLVp0aUFTd2RiNHdST2hPdUNDTUVOUlJsN3NtcFE5LU9QTzVfYVVfTzR0Q3NfLW5KdFprWTdrMU5r0gG0AUFVX3lxTE5md2lXN3VaMXJULWVzR0VTdFBVUVJDcWJtR25RM0pfekt0LWhIM3N4b0lIaVNoTHBkUzRYVkI0TnhmWkd3N0dYXzV5eVdrSWhZUEQwVGVLRXcyNmVGUEZFN0lMNGJPN2FOcVEwdllPZnBYYjRLV2hITFNqMmxKV2taT0hydDNzYTJLWW9DZEhPdklJMThBNWJUQ1l4UUVMY05fWUU5NHh5U3hoVmNMZ0lqWnJldA?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-23T12:50:51+00:00"
-          },
-          {
-            "title": "আজকের দিন কর্কট রাশি- ২৪ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcjhIWUZuNDByOGM1Yk1ock0xWGRQdkhsNTVKRU9EYXY2MmJMeGhQTFptQ1V6dzFjY0xhQ055dnVKUzY5YlVNZERTOGlPLUE0cFBObS1nZzRuSHQyWUxJUmRBNVZzQ1dTbV84Vk5yeHdabDNsQ09uNDlBZVE4YjBReUhyXzhSUVZlaUEyaTRvYW1icDFvSkVuLXAwbnA5VDhHNDdVR19LVGZ2aWpCU0tfbdIBtgFBVV95cUxNbklCelZ0bjNjUGJLQm54TlBPUzJuOFpwTlZSbEdLRV9URDBBNnhjNGRWN0lHU1hkYnQxSTdEbnZ2RkI4SFd4bGtHMHEtYjZ3d2JaWlVVS2Q5MWtpVER6OFN2cFo5djlCaFdQb3FWcXhROHhwWUx5WkdHOVVKZ0NZTFhTZHN3ZkplMUVXaVNTT2FpUG90MV80RmlpMy1TZ1ExbHA3R2o5eXJuZG02U1R1NjBVM0F0dw?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-23T12:31:05+00:00"
-          },
-          {
             "title": "শেখ হাসিনার ফেরার ইঙ্গিতে ভারত-বাংলাদেশের মধ্যে উত্তেজনা বাড়ছে",
             "link": "https://www.bbc.com/bengali/articles/cmkggv81qx5do?at_medium=RSS&at_campaign=rss",
             "source": "BBC Bangla",
@@ -1489,25 +1433,81 @@
             "published": "2026-12-23T12:24:11+00:00"
           },
           {
-            "title": "মাত্র ২৬ বছরে আইপিএল থেকে কেন অবসর, অবশেষে মুখ খুললেন সাউথ আফ্রিকার জানসেন, তবু আশা ছাড়েনি পাকিস্তানের দল - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRERqUzdHcTJMbjF0Y0ctdjFMRFNPNllMZWl2LVNaTERGM1B6bVdINUVreURhT0E1UWM5QjFNaVVHeUFOeGFudkp1SjlOWWRwWW1hdXV2dklnU0lTT0p5YXYxNEVIWDZjNVdzNy1qMHFHRVQ0eFBaUGpRRThGMmxsenNsbzlzUUZhaUdWNHhnNmNRclBXQm5jM2E4NDFZX0ViNzhibThrMTdPOFkzTWRlX9IBtgFBVV95cUxQRkh1S2RIWk5UTUlfcHhxR3Y2X2dKOTFseEdGSFh2VDZnaXN0VVNvS0ZUZzc5M0szZzR5WUVmQ0NvTHgwN2UxSy03d0dtTTlMeVJrNWtTTi03bjFyYy1KZ2hWblJRZVNaMUJseUhWWEdpNlNWV3NHT0hQYTdvbEFKRUk4TVR1QjhhaUN5UTZlcUQwSGZVU0M5VjVMaEdpRUJBYnpUQk5jZmhOT1NON0lXa0tHcUxIUQ?oc=5",
-            "source": "Anandabazar Patrika",
+            "title": "শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?",
+            "link": "https://www.bbc.com/bengali/articles/cmwyyex0zr24o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
             "summary": "",
-            "published": "2026-12-23T12:08:04+00:00"
+            "published": "2026-12-23T05:32:02+00:00"
           },
           {
-            "title": "বড়দিনে চেনা মেজাজেই পার্ক স্ট্রিট, উৎসবের আলোতেই স্মরণ চিনাকুড়িতে মৃত খনি শ্রমিকদের - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcVNZTThqYkRZdmwtZEN6a1JRQ0tibFRfSXQyZElqcE0teTBlRWJlUlRQd3hjbi1wSUhoTV82OUFGaks1MlcwdF9RajZQbFo5N0tqX3VmbmlscXlGOUJ0WjZ3TkRvbGdDbW92WDB5UXlCRlBEWTd5bElFZ3JYZjJjSllhaFduaG5QQXIzZFo1dXBweFZENFRoZ0NpOEVmUG5WeE55ZDI2a0MySGxlUzRNcw?oc=5",
-            "source": "Anandabazar Patrika",
+            "title": "ক্লিন্ট ইস্টউড, লাইফগার্ডের চাকরি থেকে যেভাবে হলিউডের কিংবদন্তি",
+            "link": "https://www.bbc.com/bengali/articles/c6399l3nv9jzo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
             "summary": "",
-            "published": "2026-12-23T11:37:00+00:00"
+            "published": "2026-12-23T03:41:12+00:00"
           },
           {
-            "title": "Daily Bengali Horoscopes, Ajker Rashifal, Free Today’s Bangla Rashifal, দৈনিক রাশিফল - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB1OWJpLWg1THc1Qmg2OWFBTjF1M1JrUGRZeV9tYUdjYnFsY1BNalllM19pWldwUFBlYzE2cGl3QjF5VlRvOTdKd0IwY0ZqUEY5VU11VzFSNFRWdw?oc=5",
-            "source": "Anandabazar Patrika",
+            "title": "হলিউডের 'বন্দুকবাজ' অভিনেতা-অস্কারজয়ী পরিচালক ক্লিন্ট ইস্টউড মারা গেছেন",
+            "link": "https://www.bbc.com/bengali/articles/cvlyyzew4klyo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
             "summary": "",
-            "published": "2026-12-23T09:01:10+00:00"
+            "published": "2026-12-23T02:54:27+00:00"
+          },
+          {
+            "title": "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন?",
+            "link": "https://www.bbc.com/bengali/articles/c3kggv524egno?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
+            "summary": "",
+            "published": "2026-12-23T01:52:16+00:00"
+          },
+          {
+            "title": "মুর্শিদাবাদ আর ইসলামপুরের নাম বদলের প্রস্তাব কেন আনছে পশ্চিমবঙ্গের বিজেপি সরকার?",
+            "link": "https://www.bbc.com/bengali/articles/cm5yyjd874yqo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
+            "summary": "",
+            "published": "2026-12-22T13:08:15+00:00"
+          },
+          {
+            "title": "ব্যাংকের ডিজিটাল লেনদেন স্বাভাবিক হবে কবে?",
+            "link": "https://www.bbc.com/bengali/articles/c6e99j84j7lno?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
+            "summary": "",
+            "published": "2026-12-22T11:08:57+00:00"
+          },
+          {
+            "title": "এবারের শীতে বাংলাদেশে তাপমাত্রা কতটা নামতে পারে?",
+            "link": "https://www.bbc.com/bengali/articles/cwdd11e24nd3o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
+            "summary": "",
+            "published": "2026-12-17T10:38:39+00:00"
+          },
+          {
+            "title": "গঙ্গা চুক্তি নিয়ে বাংলাদেশের হাতে বিকল্প কী?",
+            "link": "https://www.bbc.com/bengali/articles/c6evrm8kg4zvo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
+            "summary": "",
+            "published": "2026-12-13T06:14:15+00:00"
+          },
+          {
+            "title": "গঙ্গা চুক্তির ভবিষ্যৎ নিয়ে ভারত কী ভাবছে?",
+            "link": "https://www.bbc.com/bengali/articles/cm2d9yk4wnz6o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
+            "summary": "",
+            "published": "2026-12-12T01:49:05+00:00"
+          },
+          {
+            "title": "চারুকলার ছাত্র থেকে কেএনএফ প্রতিষ্ঠা- কে এই নাথান বম?",
+            "link": "https://www.bbc.com/bengali/articles/c6kg7pvz2wlgo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
+            "summary": "",
+            "published": "2026-12-09T10:55:18+00:00"
+          },
+          {
+            "title": "দর্শনা দিয়ে পণ্যবাহী ট্রেন বন্ধ রাখতে ভারতকে চিঠি",
+            "link": "https://www.bbc.co.uk/bengali/live/cmq55e6j9zw6t?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Bangla",
+            "summary": "",
+            "published": null
           }
         ]
       }
