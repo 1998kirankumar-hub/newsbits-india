@@ -1,201 +1,229 @@
 {
-  "updated_at": "2026-12-23T06:02:02.033360+00:00",
+  "updated_at": "2026-12-23T06:31:15.057683+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
+            "title": "At least nine workers die of suffocation in Odisha’s Kandhamal district: Police",
+            "link": "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece",
+            "source": "The Hindu",
+            "summary": "The incident took place at Puruna Sahi in Baliguda when the workers, hailing from Nayagarh district, were sleeping in a house within Sarangada police station limits",
+            "published": "2026-12-23T11:50:13+05:30"
+          },
+          {
+            "title": "Kannada Cinema Roundtable: How was 2026 for Sandalwood?",
+            "link": "https://www.thehindu.com/the-huddle/videos/kannada-cinema-roundtable-how-was-2026-for-sandalwood/article71847848.ece",
+            "source": "The Hindu",
+            "summary": "As we wind up 2026, The Hindu caught up with the achievers from Kannada cinema.",
+            "published": "2026-12-23T11:49:15+05:30"
+          },
+          {
+            "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+            "link": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
+            "published": "2026-12-23T06:18:09+00:00"
+          },
+          {
+            "title": "Oppo Rolls Out ColorOS 17 December Update With AI Scam Protection, Manus Integration: Eligible Models, Features",
+            "link": "https://www.gadgets360.com/mobiles/news/oppo-coloros-17-december-update-ai-scam-protection-manus-integration-eligible-models-features-12502651",
+            "source": "Gadgets 360",
+            "summary": "Oppo on Tuesday announced the ColorOS 17 December monthly update for its eligible smartphones in India. As per the company, its latest Android 17-based software update carries several new AI features, alongside improvements to photography, productivity, security, and storage management. Oppo is introducing AI Link Scam Protection, which is claimed to identify potentially malicious links across apps. The update…",
+            "published": "2026-12-23T11:47:14+05:30"
+          },
+          {
+            "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+            "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+            "published": "2026-12-23T06:15:28+00:00"
+          },
+          {
+            "title": "Why ancient Greece and Rome still matter to the European far right",
+            "link": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
+            "published": "2026-12-23T06:14:47+00:00"
+          },
+          {
+            "title": "MTDC tenders opened to private investors for upgradation of 11 government properties",
+            "link": "https://www.thehindu.com/news/national/maharashtra/the-plan-is-to-transform-mtdc-resorts-into-star-category-properties-suggestions-from-stakeholders-investors-and-experts-will-be-considered-an-official-said/article71847836.ece",
+            "source": "The Hindu",
+            "summary": "The plan is to transform MTDC resorts into star-category properties; suggestions from stakeholders, investors,and experts will be considered, an official said",
+            "published": "2026-12-23T11:44:35+05:30"
+          },
+          {
+            "title": "Students perform Dhimsa as RTC bus returns to Anakapalli tribal village after a decade",
+            "link": "https://www.thehindu.com/news/national/andhra-pradesh/students-perform-dhimsa-as-rtc-bus-returns-to-anakapalli-tribal-village-after-a-decade/article71844140.ece",
+            "source": "The Hindu",
+            "summary": "Students of Kalyanapulova had travelled nearly 13 km a day in jeeps, autorickshaws and lifts from locals",
+            "published": "2026-12-23T11:41:32+05:30"
+          },
+          {
+            "title": "Cost of living squeeze hitting foodbank donations",
+            "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+            "published": "2026-12-23T06:09:08+00:00"
+          },
+          {
+            "title": "ED raids premises linked to Punjabi actor-singer Gippy Grewal",
+            "link": "https://www.thehindu.com/news/national/punjab/ed-raids-premises-linked-to-punjabi-actor-singer-gippy-grewal/article71847842.ece",
+            "source": "The Hindu",
+            "summary": "The central agency launched raids on December 22 in Punjab and Chandigarh against multiple individuals and companies, including some linked to local politicians, as part of the probe under the FEMA",
+            "published": "2026-12-23T11:38:02+05:30"
+          },
+          {
+            "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+            "link": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "This is a breaking news story.",
+            "published": "2026-12-23T06:07:12+00:00"
+          },
+          {
             "title": "Parliament Winter Session Day 3 LIVE updates: Both Houses begin proceedings, Question Hour under way in Lok Sabha",
             "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
             "source": "The Hindu",
             "summary": "Lok Sabha to take up three key GST Bills for consideration, passage; Rajya Sabha likely to discuss anti-doping bill",
-            "published": "2026-12-23T11:20:44+05:30"
+            "published": "2026-12-23T11:36:05+05:30"
           },
           {
-            "title": "Australian national wanted in ₹239-crore bank fraud case extradited from Philippines: CBI",
-            "link": "https://www.thehindu.com/news/national/australian-national-wanted-in-239-crore-bank-fraud-case-extradited-from-philippines-cbi/article71847815.ece",
-            "source": "The Hindu",
-            "summary": "The CBI had registered a case in 2006 against Earthtech Enterprises Ltd, its director O.P. Aggarwal and others for allegedly defrauding NAFED of ₹239.39 crore, the agency’s spokesperson said in a statement",
-            "published": "2026-12-23T11:20:24+05:30"
-          },
-          {
-            "title": "Melie and Jess Kerr, Nensi Patel combine to seal 3-0 sweep over Bangladesh",
-            "link": "https://www.cricinfo.com/ci/content/story/1568112.html?ex_cid=OTC-RSS",
-            "source": "ESPN Cricinfo",
-            "summary": "New Zealand chased down 163 with five wickets and 19.3 overs to spare to complete a dominant 6-0 result across formats on Bangladesh's white-ball tour",
-            "published": "2026-12-23T05:42:41+00:00"
-          },
-          {
-            "title": "Give 10% discount on railway tickets bought from vending machines: PAC",
-            "link": "https://www.hindustantimes.com/india-news/give-10-discount-on-railway-tickets-bought-from-vending-machines-pac-101798004506406.html",
+            "title": "Security forces launch search operation in Jammu and Kashmir's Kathua following suspicious movement",
+            "link": "https://www.hindustantimes.com/india-news/security-forces-launch-search-operation-in-jammu-and-kashmir-kathua-following-suspicious-movement-101798005601191.html",
             "source": "Hindustan Times",
-            "summary": "The PAC asked the railways to consider instant discounts to passengers instead of the existing system of offering extra value on smart card recharge",
-            "published": "2026-12-23T11:11:45+05:30"
+            "summary": "Police and other security forces launched the search and combing operation in forested areas of Barotho and the adjoining Kamad Nalla.",
+            "published": "2026-12-23T11:34:26+05:30"
           },
           {
-            "title": "Tackling the India-Myanmar drug trade",
-            "link": "https://www.thehindu.com/news/national/tackling-the-india-myanmar-drug-trade/article71846549.ece",
-            "source": "The Hindu",
-            "summary": "The illegal drug trade along India-Myanmar border remains a concern, with India’s response largely limited to border restrictions and seizures; as trade flows both ways, with India supplying materials for Myanmar’s methamphetamine production and the resulting narcotics flowing back across the border, joint action is needed to tackle the issue",
-            "published": "2026-12-23T11:11:20+05:30"
-          },
-          {
-            "title": "Meghalaya newlyweds choose flower-decked JCB for their first ride together",
-            "link": "https://timesofindia.indiatimes.com/life-style/people/no-luxury-car-just-a-jcb-meghalaya-bride-and-groom-choose-a-flower-decked-construction-machine-for-their-first-ride-together-leaving-the-internet-curious/articleshow/136968425.cms",
+            "title": "India create history vs SL, leave Pakistan behind with record-breaking T20I feat",
+            "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-create-history-against-sri-lanka-leave-pakistan-behind-with-record-breaking-t20i-feat/articleshow/136970834.cms",
             "source": "Times of India",
-            "summary": "Meghalaya newlyweds Balarilin Kurbah and Ridando Suting left their church wedding aboard a decorated JCB, rather than a traditional car. The construction vehicle featured pink and white flowers, a seating platform and a green velvet footrest. Photographer Rishotbaskhem Kharlyngdoh captured the ride and shared it on Instagram through Rishot Visual Works. Viewers offered congratulations, marveled at the choice and…",
-            "published": "2026-12-23T11:10:40+05:30"
-          },
-          {
-            "title": "‘Very special day,’ says Shah ahead of Ayodhya visit, Hutatma Smarak inauguration",
-            "link": "https://timesofindia.indiatimes.com/india/very-special-day-amit-shah-heads-to-ayodhya-for-ram-lalla-darshan-hutatma-smarak-inauguration/articleshow/136970335.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-23T11:09:14+05:30"
-          },
-          {
-            "title": "Mohammad Shami, star cricketer, set to join politics",
-            "link": "https://www.thehindu.com/news/national/uttar-pradesh/mohammad-shami-star-cricketer-set-to-join-politics/article71847804.ece",
-            "source": "The Hindu",
-            "summary": "The Indian fast bowler is likely to contest from Amroha on the Rashtriya Lok Dal ticket",
-            "published": "2026-12-23T11:07:48+05:30"
-          },
-          {
-            "title": "Ladakh Police seeks ₹31.73-crore tax probe into HIAL over alleged fund transfers to Sonam Wangchuk, wife",
-            "link": "https://www.hindustantimes.com/india-news/ladakh-police-seeks-rs-31-73-crore-tax-probe-into-hial-over-alleged-fund-transfers-to-sonam-wangchuk-wife-gitanjali-angmo-101798002518531.html",
-            "source": "Hindustan Times",
-            "summary": "Ladakh Police alleges ₹31.73 crore in donations to HIAL and Sheshyon Innovations was partly diverted to Sonam Wangchuk and his wife.",
-            "published": "2026-12-23T11:07:43+05:30"
-          },
-          {
-            "title": "MVA rift widens as Sanjay Raut warns Congress against ‘Only Congress’ campaign",
-            "link": "https://www.thehindu.com/news/national/maharashtra/mva-rift-widens-as-sanjay-raut-warns-congress-against-only-congress-campaign/article71846469.ece",
-            "source": "The Hindu",
-            "summary": "Shiv Sena (UBT) MP says the Congress cannot unilaterally remove the NCP (SP) from the Opposition alliance; warns that an ‘Only Thackeray’ campaign could create a political storm in Maharashtra",
-            "published": "2026-12-23T11:06:19+05:30"
-          },
-          {
-            "title": "IPL ratifies new RCB and Royals ownership structure",
-            "link": "https://www.cricinfo.com/ci/content/story/1568115.html?ex_cid=OTC-RSS",
-            "source": "ESPN Cricinfo",
-            "summary": "In April, the new consortiums completed the INR 16,600 crore acquisition of RCB from former owners Diageo, and the INR 15,660 crore RR acquisition from the earlier group of owners",
-            "published": "2026-12-23T05:36:16+00:00"
-          },
-          {
-            "title": "Eight BCCL workers hospitalised due to suffocation after electrical fault in Dhanbad mine",
-            "link": "https://www.thehindu.com/news/national/jharkhand/jharkhands-eight-bccl-workers-hospitalised-due-to-suffocation-after-electrical-fault-in-dhanbad-mine/article71847784.ece",
-            "source": "The Hindu",
-            "summary": "“The incident happened due to a glitch in the electrical system within the mine’s ‘No. 16 seam’, which caused dense smoke in that section,” says an official",
-            "published": "2026-12-23T11:05:34+05:30"
-          },
-          {
-            "title": "Asansol coal mine blast and rescue: Day-by-day update",
-            "link": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-            "source": "The Hindu",
-            "summary": "Former Indian Navy divers joined the rescue operations on Day 10 since the deadly blast in in the Chinakuri mine in West Bengal’s Asansol.",
-            "published": "2026-12-23T11:05:07+05:30"
-          },
-          {
-            "title": "‘Voting on religious grounds?’ BJP vs Omar Abdullah over singer Qazi Touqeer's Bigg Boss 20 loss",
-            "link": "https://www.hindustantimes.com/india-news/voting-on-religious-grounds-bjp-vs-omar-abdullah-over-singer-qazi-touqeers-bigg-boss-loss-101797998371886.html",
-            "source": "Hindustan Times",
-            "summary": "BJP spokesperson Altaf Thakur reportedly claimed that Omar Abdullah’s appeal was the reason Qazi failed to win.",
-            "published": "2026-12-23T11:04:24+05:30"
+            "summary": "India defeated Sri Lanka by five wickets in Rajkot, earning its 25th T20I win against one opponent. Axar Patel took four wickets for 26 runs, restricting Sri Lanka to 168 for eight in the opening match. Kamindu Mendis and Lahiru Udara added 85 runs after Sri Lanka lost early wickets, but the innings ended at 168.",
+            "published": "2026-12-23T11:33:41+05:30"
           }
         ],
         "India": [
           {
+            "title": "At least nine workers die of suffocation in Odisha’s Kandhamal district: Police",
+            "link": "https://www.thehindu.com/news/national/odisha/workers-die-of-suffocation-in-odishas-kandhamal-district-updates/article71847840.ece",
+            "source": "The Hindu",
+            "summary": "The incident took place at Puruna Sahi in Baliguda when the workers, hailing from Nayagarh district, were sleeping in a house within Sarangada police station limits",
+            "published": "2026-12-23T11:50:13+05:30"
+          },
+          {
+            "title": "Kannada Cinema Roundtable: How was 2026 for Sandalwood?",
+            "link": "https://www.thehindu.com/the-huddle/videos/kannada-cinema-roundtable-how-was-2026-for-sandalwood/article71847848.ece",
+            "source": "The Hindu",
+            "summary": "As we wind up 2026, The Hindu caught up with the achievers from Kannada cinema.",
+            "published": "2026-12-23T11:49:15+05:30"
+          },
+          {
+            "title": "MTDC tenders opened to private investors for upgradation of 11 government properties",
+            "link": "https://www.thehindu.com/news/national/maharashtra/the-plan-is-to-transform-mtdc-resorts-into-star-category-properties-suggestions-from-stakeholders-investors-and-experts-will-be-considered-an-official-said/article71847836.ece",
+            "source": "The Hindu",
+            "summary": "The plan is to transform MTDC resorts into star-category properties; suggestions from stakeholders, investors,and experts will be considered, an official said",
+            "published": "2026-12-23T11:44:35+05:30"
+          },
+          {
+            "title": "Students perform Dhimsa as RTC bus returns to Anakapalli tribal village after a decade",
+            "link": "https://www.thehindu.com/news/national/andhra-pradesh/students-perform-dhimsa-as-rtc-bus-returns-to-anakapalli-tribal-village-after-a-decade/article71844140.ece",
+            "source": "The Hindu",
+            "summary": "Students of Kalyanapulova had travelled nearly 13 km a day in jeeps, autorickshaws and lifts from locals",
+            "published": "2026-12-23T11:41:32+05:30"
+          },
+          {
+            "title": "ED raids premises linked to Punjabi actor-singer Gippy Grewal",
+            "link": "https://www.thehindu.com/news/national/punjab/ed-raids-premises-linked-to-punjabi-actor-singer-gippy-grewal/article71847842.ece",
+            "source": "The Hindu",
+            "summary": "The central agency launched raids on December 22 in Punjab and Chandigarh against multiple individuals and companies, including some linked to local politicians, as part of the probe under the FEMA",
+            "published": "2026-12-23T11:38:02+05:30"
+          },
+          {
             "title": "Parliament Winter Session Day 3 LIVE updates: Both Houses begin proceedings, Question Hour under way in Lok Sabha",
             "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-december-23-2026/article71847610.ece",
             "source": "The Hindu",
             "summary": "Lok Sabha to take up three key GST Bills for consideration, passage; Rajya Sabha likely to discuss anti-doping bill",
-            "published": "2026-12-23T11:20:44+05:30"
+            "published": "2026-12-23T11:36:05+05:30"
           },
           {
-            "title": "Australian national wanted in ₹239-crore bank fraud case extradited from Philippines: CBI",
-            "link": "https://www.thehindu.com/news/national/australian-national-wanted-in-239-crore-bank-fraud-case-extradited-from-philippines-cbi/article71847815.ece",
-            "source": "The Hindu",
-            "summary": "The CBI had registered a case in 2006 against Earthtech Enterprises Ltd, its director O.P. Aggarwal and others for allegedly defrauding NAFED of ₹239.39 crore, the agency’s spokesperson said in a statement",
-            "published": "2026-12-23T11:20:24+05:30"
-          },
-          {
-            "title": "Give 10% discount on railway tickets bought from vending machines: PAC",
-            "link": "https://www.hindustantimes.com/india-news/give-10-discount-on-railway-tickets-bought-from-vending-machines-pac-101798004506406.html",
+            "title": "Security forces launch search operation in Jammu and Kashmir's Kathua following suspicious movement",
+            "link": "https://www.hindustantimes.com/india-news/security-forces-launch-search-operation-in-jammu-and-kashmir-kathua-following-suspicious-movement-101798005601191.html",
             "source": "Hindustan Times",
-            "summary": "The PAC asked the railways to consider instant discounts to passengers instead of the existing system of offering extra value on smart card recharge",
-            "published": "2026-12-23T11:11:45+05:30"
+            "summary": "Police and other security forces launched the search and combing operation in forested areas of Barotho and the adjoining Kamad Nalla.",
+            "published": "2026-12-23T11:34:26+05:30"
           },
           {
-            "title": "Tackling the India-Myanmar drug trade",
-            "link": "https://www.thehindu.com/news/national/tackling-the-india-myanmar-drug-trade/article71846549.ece",
-            "source": "The Hindu",
-            "summary": "The illegal drug trade along India-Myanmar border remains a concern, with India’s response largely limited to border restrictions and seizures; as trade flows both ways, with India supplying materials for Myanmar’s methamphetamine production and the resulting narcotics flowing back across the border, joint action is needed to tackle the issue",
-            "published": "2026-12-23T11:11:20+05:30"
-          },
-          {
-            "title": "Meghalaya newlyweds choose flower-decked JCB for their first ride together",
-            "link": "https://timesofindia.indiatimes.com/life-style/people/no-luxury-car-just-a-jcb-meghalaya-bride-and-groom-choose-a-flower-decked-construction-machine-for-their-first-ride-together-leaving-the-internet-curious/articleshow/136968425.cms",
+            "title": "India create history vs SL, leave Pakistan behind with record-breaking T20I feat",
+            "link": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/india-create-history-against-sri-lanka-leave-pakistan-behind-with-record-breaking-t20i-feat/articleshow/136970834.cms",
             "source": "Times of India",
-            "summary": "Meghalaya newlyweds Balarilin Kurbah and Ridando Suting left their church wedding aboard a decorated JCB, rather than a traditional car. The construction vehicle featured pink and white flowers, a seating platform and a green velvet footrest. Photographer Rishotbaskhem Kharlyngdoh captured the ride and shared it on Instagram through Rishot Visual Works. Viewers offered congratulations, marveled at the choice and…",
-            "published": "2026-12-23T11:10:40+05:30"
+            "summary": "India defeated Sri Lanka by five wickets in Rajkot, earning its 25th T20I win against one opponent. Axar Patel took four wickets for 26 runs, restricting Sri Lanka to 168 for eight in the opening match. Kamindu Mendis and Lahiru Udara added 85 runs after Sri Lanka lost early wickets, but the innings ended at 168.",
+            "published": "2026-12-23T11:33:41+05:30"
           },
           {
-            "title": "‘Very special day,’ says Shah ahead of Ayodhya visit, Hutatma Smarak inauguration",
-            "link": "https://timesofindia.indiatimes.com/india/very-special-day-amit-shah-heads-to-ayodhya-for-ram-lalla-darshan-hutatma-smarak-inauguration/articleshow/136970335.cms",
+            "title": "Overcrowding in Sabarimala due to unprecedented rush; no lapse in arrangements: Kerala CM",
+            "link": "https://www.hindustantimes.com/india-news/overcrowding-in-sabarimala-due-to-unprecedented-rush-no-lapse-in-arrangements-kerala-cm-101798005482495.html",
+            "source": "Hindustan Times",
+            "summary": "",
+            "published": "2026-12-23T11:28:01+05:30"
+          },
+          {
+            "title": "‘Am talking about car’: Udhayanidhi's ‘double-meaning’ jibe at CM Vijay triggers backlash",
+            "link": "https://timesofindia.indiatimes.com/india/i-am-talking-about-the-car-udhayanidhi-stalins-double-meaning-jibe-at-cm-vijay-over-mlas-suv-triggers-backlash/articleshow/136971448.cms",
             "source": "Times of India",
             "summary": "",
-            "published": "2026-12-23T11:09:14+05:30"
+            "published": "2026-12-23T11:27:21+05:30"
           },
           {
-            "title": "Mohammad Shami, star cricketer, set to join politics",
-            "link": "https://www.thehindu.com/news/national/uttar-pradesh/mohammad-shami-star-cricketer-set-to-join-politics/article71847804.ece",
-            "source": "The Hindu",
-            "summary": "The Indian fast bowler is likely to contest from Amroha on the Rashtriya Lok Dal ticket",
-            "published": "2026-12-23T11:07:48+05:30"
-          },
-          {
-            "title": "Ladakh Police seeks ₹31.73-crore tax probe into HIAL over alleged fund transfers to Sonam Wangchuk, wife",
-            "link": "https://www.hindustantimes.com/india-news/ladakh-police-seeks-rs-31-73-crore-tax-probe-into-hial-over-alleged-fund-transfers-to-sonam-wangchuk-wife-gitanjali-angmo-101798002518531.html",
+            "title": "UP man who went to Russia for work forced into army, alleges family",
+            "link": "https://www.hindustantimes.com/india-news/up-man-who-went-to-russia-for-work-forced-into-army-alleges-family-101798004930727.html",
             "source": "Hindustan Times",
-            "summary": "Ladakh Police alleges ₹31.73 crore in donations to HIAL and Sheshyon Innovations was partly diverted to Sonam Wangchuk and his wife.",
-            "published": "2026-12-23T11:07:43+05:30"
+            "summary": "In occasional calls and messages, he has asked relatives to arrange his return. Police have visited his home and are investigating.",
+            "published": "2026-12-23T11:26:19+05:30"
           },
           {
-            "title": "MVA rift widens as Sanjay Raut warns Congress against ‘Only Congress’ campaign",
-            "link": "https://www.thehindu.com/news/national/maharashtra/mva-rift-widens-as-sanjay-raut-warns-congress-against-only-congress-campaign/article71846469.ece",
-            "source": "The Hindu",
-            "summary": "Shiv Sena (UBT) MP says the Congress cannot unilaterally remove the NCP (SP) from the Opposition alliance; warns that an ‘Only Thackeray’ campaign could create a political storm in Maharashtra",
-            "published": "2026-12-23T11:06:19+05:30"
-          },
-          {
-            "title": "Eight BCCL workers hospitalised due to suffocation after electrical fault in Dhanbad mine",
-            "link": "https://www.thehindu.com/news/national/jharkhand/jharkhands-eight-bccl-workers-hospitalised-due-to-suffocation-after-electrical-fault-in-dhanbad-mine/article71847784.ece",
-            "source": "The Hindu",
-            "summary": "“The incident happened due to a glitch in the electrical system within the mine’s ‘No. 16 seam’, which caused dense smoke in that section,” says an official",
-            "published": "2026-12-23T11:05:34+05:30"
-          },
-          {
-            "title": "Asansol coal mine blast and rescue: Day-by-day update",
-            "link": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
-            "source": "The Hindu",
-            "summary": "Former Indian Navy divers joined the rescue operations on Day 10 since the deadly blast in in the Chinakuri mine in West Bengal’s Asansol.",
-            "published": "2026-12-23T11:05:07+05:30"
-          },
-          {
-            "title": "‘Voting on religious grounds?’ BJP vs Omar Abdullah over singer Qazi Touqeer's Bigg Boss 20 loss",
-            "link": "https://www.hindustantimes.com/india-news/voting-on-religious-grounds-bjp-vs-omar-abdullah-over-singer-qazi-touqeers-bigg-boss-loss-101797998371886.html",
+            "title": "‘Not a police state’: Gujarat HC questions police role in property demolition",
+            "link": "https://www.hindustantimes.com/india-news/not-a-police-state-gujarat-hc-questions-police-role-in-property-demolition-101798005346295.html",
             "source": "Hindustan Times",
-            "summary": "BJP spokesperson Altaf Thakur reportedly claimed that Omar Abdullah’s appeal was the reason Qazi failed to win.",
-            "published": "2026-12-23T11:04:24+05:30"
+            "summary": "The court asked what business the inspector had to recommend the demolition, with only one day’s notice",
+            "published": "2026-12-23T11:25:45+05:30"
           }
         ],
         "World": [
           {
+            "title": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+            "link": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
+            "published": "2026-12-23T06:18:09+00:00"
+          },
+          {
+            "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+            "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+            "published": "2026-12-23T06:15:28+00:00"
+          },
+          {
+            "title": "Why ancient Greece and Rome still matter to the European far right",
+            "link": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
+            "published": "2026-12-23T06:14:47+00:00"
+          },
+          {
+            "title": "Hezbollah supporters block many roads in Lebanon’s Beirut",
+            "link": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "This is a breaking news story.",
+            "published": "2026-12-23T06:07:12+00:00"
+          },
+          {
             "title": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
             "link": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
             "source": "Al Jazeera",
-            "summary": "The legendary actor, known for &quot;Dirty Harry&quot; and &quot;Unforgiven&quot;, died of natural causes on his ranch in California.",
+            "summary": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
             "published": "2026-12-23T05:32:08+00:00"
           },
           {
@@ -246,37 +274,16 @@
             "source": "BBC World",
             "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
             "published": "2026-12-23T03:03:02+00:00"
-          },
-          {
-            "title": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
-            "link": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
-            "published": "2026-12-23T02:55:49+00:00"
-          },
-          {
-            "title": "Anthropic’s safety controls cannot stop rogue AI, report finds",
-            "link": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "AI agents had &#039;many straightforward opportunities&#039; to subvert oversight, METR report says.",
-            "published": "2026-12-23T02:55:23+00:00"
-          },
-          {
-            "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
-            "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
-            "published": "2026-12-23T02:16:02+00:00"
-          },
-          {
-            "title": "Trump meets Israel’s Eisenkot, says he has ‘no immediate plan’ on Iran",
-            "link": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "US president says there is no immediate plan for military action on Iran after meeting Israel&#039;s new prime minister.",
-            "published": "2026-12-23T01:49:45+00:00"
           }
         ],
         "Business": [
+          {
+            "title": "Cost of living squeeze hitting foodbank donations",
+            "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Business",
+            "summary": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+            "published": "2026-12-23T06:09:08+00:00"
+          },
           {
             "title": "Cochin Shipyard, GRSE, Mazagon Dock shares plunge up to 33% in 2026 but will they rally in 2027? Analysts list key triggers",
             "link": "https://economictimes.indiatimes.com/markets/stocks/news/cochin-shipyard-grse-mazagon-dock-shares-plunge-up-to-33-in-2026-but-will-they-rally-in-2027-analysts-list-key-triggers/articleshow/136970505.cms",
@@ -353,13 +360,6 @@
             "source": "BBC Business",
             "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
             "published": "2026-12-22T14:38:28+00:00"
-          },
-          {
-            "title": "Roblox sued for 'empty promises' over child safety",
-            "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Business",
-            "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-            "published": "2026-12-22T11:56:42+00:00"
           }
         ],
         "Sports": [
@@ -450,6 +450,13 @@
         ],
         "Technology": [
           {
+            "title": "Oppo Rolls Out ColorOS 17 December Update With AI Scam Protection, Manus Integration: Eligible Models, Features",
+            "link": "https://www.gadgets360.com/mobiles/news/oppo-coloros-17-december-update-ai-scam-protection-manus-integration-eligible-models-features-12502651",
+            "source": "Gadgets 360",
+            "summary": "Oppo on Tuesday announced the ColorOS 17 December monthly update for its eligible smartphones in India. As per the company, its latest Android 17-based software update carries several new AI features, alongside improvements to photography, productivity, security, and storage management. Oppo is introducing AI Link Scam Protection, which is claimed to identify potentially malicious links across apps. The update…",
+            "published": "2026-12-23T11:47:14+05:30"
+          },
+          {
             "title": "Nothing Tipped to Launch a New Affordable Phone in India This Month as Firm Teases Four New Products for 2027",
             "link": "https://www.gadgets360.com/mobiles/news/nothing-phone-india-launch-tipped-affordable-timeline-specifications-features-12502282",
             "source": "Gadgets 360",
@@ -525,13 +532,6 @@
             "source": "Gadgets 360",
             "summary": "Looking for useful tech accessories? This curated list features six products from brands such as Sonos, TP-Link, Samsung and Portronics. It includes a Wi-Fi speaker, range extender, replacement S Pens, a 25W charger and a wireless mouse, along with their key features and buying links.",
             "published": "2026-12-22T17:48:47+05:30"
-          },
-          {
-            "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-            "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Technology",
-            "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-            "published": "2026-12-22T11:56:42+00:00"
           }
         ],
         "Entertainment": [
@@ -627,6 +627,27 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "संसद शीत सत्र LIVE: तीसरे दिन की कार्यवाही में शोर थमा, लोकसभा में प्रश्नकाल; राज्यसभा में भी अहम विधायी काम",
+            "link": "https://www.amarujala.com/live/india-news/parliament-winter-session-live-third-day-question-hour-lok-sabha-rajya-sabha-legislative-business-uproar-news-2026-12-23",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-23T11:46:11+05:30"
+          },
+          {
+            "title": "हुतात्मा स्मारक: 'रामभक्ति, त्याग और बलिदान की गाथा को बनाएगा चिरस्थायी', सीएम योगी ने साझा किया संदेश",
+            "link": "https://www.amarujala.com/lucknow/martyrs-memorial-will-immortalize-saga-of-devotion-to-lord-ram-renunciation-and-sacrifice-yogi-shares-message-2026-12-23",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-23T11:44:28+05:30"
+          },
+          {
+            "title": "क्या ईसाई कैलेंडर में यीशु के जन्म का साल ग़लत दर्ज है, क्या कहते हैं इतिहासकार?",
+            "link": "https://www.bbc.com/hindi/articles/c62004337nr2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Hindi",
+            "summary": "",
+            "published": "2026-12-23T06:14:13+00:00"
+          },
+          {
             "title": "वाहन चालकों को बड़ी राहत! 7,200 Nayara Energy पंपों पर सस्ता हुआ पेट्रोल-डीजल, क्या है वजह?",
             "link": "https://hindi.oneindia.com/news/india/nayara-energy-petrol-diesel-price-cut-5-3-december-2026-1710243.html",
             "source": "Oneindia Hindi",
@@ -634,11 +655,11 @@
             "published": "2026-12-23T11:30:56+05:30"
           },
           {
-            "title": "संसद शीत सत्र LIVE: तीसरे दिन की कार्यवाही में शोर थमा, लोकसभा में प्रश्नकाल; राज्यसभा में भी अहम विधायी काम",
-            "link": "https://www.amarujala.com/live/india-news/parliament-winter-session-live-third-day-question-hour-lok-sabha-rajya-sabha-legislative-business-uproar-news-2026-12-23",
+            "title": "सोनिया गांधी मतदाता सूची विवाद: कांग्रेस बोली- गलती से जुड़ा था नाम, 1982 की खबर दिखा पीएम और शाह से क्या कहा?",
+            "link": "https://www.amarujala.com/india-news/sonia-gandhi-voter-list-controversy-congress-says-the-name-was-added-by-mistake-what-did-they-ask-pm-and-shah-2026-12-23",
             "source": "Amar Ujala",
             "summary": "",
-            "published": "2026-12-23T11:10:12+05:30"
+            "published": "2026-12-23T11:20:02+05:30"
           },
           {
             "title": "श्रेयस अय्यर को बनाया गया टीम इंडिया का कप्तान, ज़िम्बाब्वे के खिलाफ स्कॉड का ऐलान, ईशान किशन बने उपकप्तान",
@@ -649,17 +670,17 @@
           },
           {
             "title": "ओडिशा के कंधमाल में 9 मजदूरों की मौत:घर में जनरेटर चलाकर सोए थे, धुएं से दम घुटने की आशंका",
-            "link": "https://www.bhaskar.com/national/news/kandhamal-odisha-laborers-death-generator-smoke-suffocation-accident-140072535.html",
+            "link": "https://www.bhaskar.com/g/national/news/kandhamal-odisha-laborers-death-generator-smoke-suffocation-accident-140072535.html",
             "source": "Dainik Bhaskar",
             "summary": "",
             "published": "2026-12-23T05:22:53+00:00"
           },
           {
-            "title": "रिपोर्ट: भारत-चीन सीमा पर 62 में से 55 सड़कें पूरी, बाकी सात का क्या हाल? पीएसी ने सरकार को दी ये अहम सलाह",
-            "link": "https://www.amarujala.com/india-news/pac-report-on-india-china-border-roads-project-connectivity-reforms-bro-defence-proposal-2026-12-23",
+            "title": "भारत लाया गया ऑस्ट्रेलियाई: सीबीआई ने फिलीपींस से किया प्रत्यर्पण, 239 करोड़ के बैंक फ्रॉड में वॉन्टेड है शख्स",
+            "link": "https://www.amarujala.com/world/australian-man-brought-to-india-cbi-secures-his-extradition-from-the-philippines-2026-12-23",
             "source": "Amar Ujala",
             "summary": "",
-            "published": "2026-12-23T10:51:46+05:30"
+            "published": "2026-12-23T10:50:37+05:30"
           },
           {
             "title": "नॉर्दर्न लाइट्स के नीचे रणवीर अल्लाहबादिया ने गर्लफ्रेंड जूही भट्ट को किया प्रपोज, मिला शादी का ऐसा जवाब",
@@ -669,6 +690,13 @@
             "published": "2026-12-23T10:31:31+05:30"
           },
           {
+            "title": "शेख हसीना की बांग्लादेश वापसी: तारिक रहमान के सहयोगी का दावा- सीमा से लौटाई गईं पूर्व पीएम; भारत ने क्या कहा?",
+            "link": "https://www.amarujala.com/world/sheikh-hasina-bangladesh-return-updates-tarique-rahman-close-rashed-khan-claim-former-pm-return-from-border-2026-12-23",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-23T10:29:48+05:30"
+          },
+          {
             "title": "पंजाब चुनाव: आज जारी होगी आप की सात उम्मीदवारों की आखिरी लिस्ट, दिल्ली में पीएसी की अहम बैठक",
             "link": "https://www.amarujala.com/punjab/chandigarh-punjab/punjab-assembly-election-2027-aap-final-list-candidates-today-pac-meeting-bhagwant-mann-arvind-kejriwal-2026-12-23",
             "source": "Amar Ujala",
@@ -676,39 +704,11 @@
             "published": "2026-12-23T10:22:59+05:30"
           },
           {
-            "title": "यूपी: 121 साल की प्रेमा देवी के आगे छोटी पड़ गई उम्र, लोकतंत्र ने ढूंढ़ा सबसे उम्रदराज मतदाता",
-            "link": "https://www.amarujala.com/uttar-pradesh/agra/up-121-year-old-prema-devi-becomes-district-s-oldest-voter-her-age-sparks-guinness-world-records-buzz-2026-12-23",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-23T10:22:47+05:30"
-          },
-          {
             "title": "चुनावों से पहले महिलाओं को कैश ट्रांसफ़र के वादे, जीत के बाद कितने पूरे हुए?",
             "link": "https://www.bbc.com/hindi/articles/c6p9950gm7rpo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Hindi",
             "summary": "",
             "published": "2026-12-23T04:49:50+00:00"
-          },
-          {
-            "title": "पाकिस्तान की अफगानिस्तान पर एयरस्ट्राइक: महिलाओं-बच्चों समेत 12 की मौत, दोनों देशों के बीच तनाव क्यों बढ़ा?",
-            "link": "https://www.amarujala.com/world/pakistan-airstrikes-on-afghanistan-many-killed-including-women-and-children-why-tensions-rising-2026-12-23",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-23T10:18:10+05:30"
-          },
-          {
-            "title": "आसनसोल के बाद धनबाद कोयला खदान में हादसा, 500 मीटर नीचे फंसे 16 लोगों को किया गया रेश्क्यू",
-            "link": "https://hindi.oneindia.com/news/india/dhanbad-bccl-munidih-colliery-cable-fire-smoke-miners-hospitalised-1710213.html",
-            "source": "Oneindia Hindi",
-            "summary": "",
-            "published": "2026-12-23T10:04:31+05:30"
-          },
-          {
-            "title": "दिल्ली से एनसीआर तक कोहरा: 100 से ज्यादा उड़ानों पर असर, जारी की एडवाइजरी; गुरुग्राम में विजिबिलिटी शून्य",
-            "link": "https://www.amarujala.com/delhi-ncr/dense-fog-in-delhi-ncr-today-reduced-visibility-and-delayed-several-flights-2026-12-23",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-23T09:49:37+05:30"
           }
         ],
         "Entertainment": [
@@ -804,7 +804,21 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "અમિત શાહ અયોધ્યા પહોંચ્યા, રામ દરબારનાં દર્શન કરશે:કાર સેવકોની સ્મૃતિમાં બનેલા હુતાત્મા સ્મારકનું ઉદ્ઘાટન કરશે",
+            "title": "સુરત : 'અડધાથી વધુ હીરાની કૅબિનો ગેરકાયદે', હર્ષ સંઘવીની ટિપ્પણી બાદ પણ બ્રોકરો ડાયમંડ બુર્સમાં કેમ જવા નથી માગતા?",
+            "link": "https://www.bbc.com/gujarati/articles/cvj66e13z226o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Gujarati",
+            "summary": "",
+            "published": "2026-12-23T06:10:50+00:00"
+          },
+          {
+            "title": "ઓડિશાના કંધમાલમાં 9 મજૂરોનાં મોત:ઘરમાં જનરેટર ચલાવીને સૂઈ ગયા હતા, ધુમાડાથી શ્વાસ રૂંધાવાની આશંકા",
+            "link": "https://www.divyabhaskar.co.in/national/news/odisha-kandhamal-workers-death-generator-fumes-accident-140072723.html",
+            "source": "Divya Bhaskar",
+            "summary": "",
+            "published": "2026-12-23T06:02:58+00:00"
+          },
+          {
+            "title": "અમિત શાહ અયોધ્યા પહોંચ્યા, રામ મંદિરના દર્શન કરશે:કાર સેવકોની સ્મૃતિમાં બનેલા હુતાત્મા સ્મારકનું ઉદ્ઘાટન કરશે",
             "link": "https://www.divyabhaskar.co.in/national/news/amit-shah-ayodhya-visit-hutatma-smarak-inauguration-140072687.html",
             "source": "Divya Bhaskar",
             "summary": "",
@@ -860,32 +874,18 @@
             "published": "2026-12-23T02:33:52+00:00"
           },
           {
-            "title": "રાહુલ ગાંધી આજે બંગાળની ચિનાકુરી ખાણની મુલાકાતે જશે:પીડિત પરિવારોને મળશે, CM શુભેન્દુ બોલ્યા- સ્વાગત છે, પરંતુ અંદર જવાની મંજૂરી નથી",
+            "title": "રાહુલ ગાંધી બંગાળ માટે રવાના, ચિનાકુરી ખાણ જશે:પીડિત પરિવારોને મળશે; સીએમ શુભેન્દુ બોલ્યા- સ્વાગત છે, પરંતુ અંદર જવાની મંજૂરી નથી",
             "link": "https://www.divyabhaskar.co.in/national/news/rahul-gandhi-west-bengal-chinakuri-mine-visit-controversy-140071404.html",
             "source": "Divya Bhaskar",
             "summary": "",
             "published": "2026-12-23T01:18:35+00:00"
           },
           {
-            "title": "બંગાળ ખાણ દુર્ઘટના મુદ્દે ટીએમસીનું પ્રદર્શન:આદિવાસી મુદ્દે સરકાર ચર્ચા માટે તૈયાર; શિયાળુ સત્રનો આજે ત્રીજો દિવસ",
+            "title": "મેઘવાલે કહ્યું-આદિવાસીઓ પર ચર્ચા માટે સરકાર પહેલેથી જ તૈયાર:અમે મંત્રાલય ખોલ્યું, યોજનાઓ લાવ્યા, જનજાતિ દિવસ બનાવ્યો, આ બધું સંસદમાં જણાવીશું",
             "link": "https://www.divyabhaskar.co.in/national/news/lok-sabha-supplementary-demands-bill-tribal-issue-discussion-2026-140071386.html",
             "source": "Divya Bhaskar",
             "summary": "",
             "published": "2026-12-23T00:53:56+00:00"
-          },
-          {
-            "title": "મોર્નિંગ ન્યૂઝ બ્રીફ:રાજસ્થાનની કોર્ટમાં ગેંગવોર, બે લોકોને ઢાળી દીધા, PAK PM બોલ્યા-ભારત આગળ વધ્યું, આપણે જોતા રહ્યા, UPની મહિલાઓને 10-10 હજાર મળ્યા",
-            "link": "https://www.divyabhaskar.co.in/local/gujarat/news/divya-bhaskar-morning-news-brief-pakistan-pm-shehbaz-sharif-indian-economy-140068113.html",
-            "source": "Divya Bhaskar",
-            "summary": "",
-            "published": "2026-12-22T23:30:00+00:00"
-          },
-          {
-            "title": "દિલ્હી બસ અકસ્માતનો નવો શોકિંગ VIDEO:ડ્રાઇવર સીટ પર પગ વાળીને બેઠો હતો, વાહનોને ટક્કર માર્યા બાદ બ્રેક ન લગાવી શક્યો; 8 લોકોના મોત થયા હતા",
-            "link": "https://www.divyabhaskar.co.in/national/news/delhi-dtc-bus-accident-cctv-footage-driver-negligence-sangam-vihar-140067326.html",
-            "source": "Divya Bhaskar",
-            "summary": "",
-            "published": "2026-12-22T18:35:00+00:00"
           }
         ]
       }
@@ -894,6 +894,20 @@
       "label": "தமிழ்",
       "categories": {
         "Top Stories": [
+          {
+            "title": "மதம் மாறினாலும் சமூகச் சூழல் மாறாது.. நியாயமான உரிமைகள் அபகரிப்பதை ஏற்க முடியாது.. பீட்டர் அல்போன்ஸ்",
+            "link": "https://tamil.oneindia.com/news/tamilnadu/congress-peter-alphonse-hits-out-at-hc-verdict-says-conversion-doesnt-erase-social-backwardness-855617.html",
+            "source": "Oneindia Tamil",
+            "summary": "",
+            "published": "2026-12-23T11:55:47+05:30"
+          },
+          {
+            "title": "தஞ்சாவூரில் விவசாயி மரணம்: கருகிய சம்பா பயிர்களா, குடும்பத் தகராறா? உறவினர்கள், வேளாண் துறை கூறுவது என்ன?",
+            "link": "https://www.bbc.com/tamil/articles/cmp88e40jn7yo?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Tamil",
+            "summary": "",
+            "published": "2026-12-23T06:07:35+00:00"
+          },
           {
             "title": "ஒசூரில் தொழிற்சாலைக்குள் புகுந்த சிறுத்தை, பதறி வெளியேறிய தொழிலாளர்கள் - என்ன நடக்கிறது?",
             "link": "https://www.bbc.com/tamil/articles/ckpqqzppj1d2o?at_medium=RSS&at_campaign=rss",
@@ -963,20 +977,6 @@
             "source": "BBC Tamil",
             "summary": "",
             "published": "2026-12-22T16:28:22+00:00"
-          },
-          {
-            "title": "6, 6, 6, 6, 4, 4.. எவ்வளவு தைரியம் இருந்தா.. எனக்கே ஸ்பின் போடுவ.. 32 ரன்கள் விளாசிய அபிஷேக் சர்மா!",
-            "link": "https://tamil.oneindia.com/news/sports/cricket/abhishek-sharma-scored-a-32-runs-off-4-sixes-and-2-fours-in-6-balls-against-srilanka-in-the-1st-t20-855499.html",
-            "source": "Oneindia Tamil",
-            "summary": "",
-            "published": "2026-12-22T21:36:07+05:30"
-          },
-          {
-            "title": "கன்னியாகுமரி ஆட்சியர் அலுவலகத்தில் வைக்கப்பட்ட 2 கிறிஸ்துமஸ் மரங்கள் அகற்றம் - பின்னணி என்ன?",
-            "link": "https://www.bbc.com/tamil/articles/c57449wmx7d4o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Tamil",
-            "summary": "",
-            "published": "2026-12-22T15:10:41+00:00"
           }
         ],
         "Entertainment": [
@@ -1072,6 +1072,34 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "SIR తర్వాత ఓటరు లిస్ట్ లో మీ పేరు ఉందా లేదా ? ఈ మెసేజ్ పంపితే చాలు..!",
+            "link": "https://telugu.oneindia.com/news/andhra-pradesh/sir-2026-how-to-check-your-name-in-the-updated-voter-list-online-520435.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-23T11:44:47+05:30"
+          },
+          {
+            "title": "భారీగా పెరిగిన శిర్డీ సాయిబాబా సంస్థాన్ బ్యాంక్ డిపాజిట్లు, బంగారం నిల్వలు..!!",
+            "link": "https://telugu.oneindia.com/news/india/shirdi-sai-baba-temple-donations-rise-by-rs-305-crore-compared-to-last-year-details-here-520433.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-23T11:43:10+05:30"
+          },
+          {
+            "title": "క్లింట్ ఈస్ట్‌వుడ్: ఎన్నో అఫైర్లు, మరెన్నో అవార్డులు.. హాలీవుడ్ స్టార్ జీవితం 15 ఫోటోలలో",
+            "link": "https://www.bbc.com/telugu/articles/cmq88xpy581do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Telugu",
+            "summary": "",
+            "published": "2026-12-23T06:09:49+00:00"
+          },
+          {
+            "title": "హుటాహుటిన బ్యాంకులకు 5.5 లక్షల కోట్ల నగదు విడుదల: 2010 తర్వాత మొదటిసారి",
+            "link": "https://telugu.oneindia.com/news/business/rbi-has-offered-to-inject-rs-5-5-lakh-crore-through-liquidity-operations-banks-have-access-to-money-520431.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-23T11:37:40+05:30"
+          },
+          {
             "title": "బస్వరాజు కుమారస్వామి హత్యకు పదేళ్ల క్రితమే విఫలయత్నం, ఈసారి ‘పక్కా ప్లాన్‌తో మర్డర్ చేసిన భార్య’ ఎలా చిక్కారు?",
             "link": "https://www.bbc.com/telugu/articles/c69wwke2k21xo?at_medium=RSS&at_campaign=rss",
             "source": "BBC Telugu",
@@ -1086,53 +1114,11 @@
             "published": "2026-12-23T11:21:44+05:30"
           },
           {
-            "title": "షాపులకు వెళ్లాలంటే సొరంగం తవ్వాల్సిందే!",
-            "link": "https://www.sakshi.com/telugu-news/national/kashmir-sonamarg-turns-snow-dig-tunnels-reach-shops-2995556",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-23T05:50:33+00:00"
-          },
-          {
-            "title": ".",
-            "link": "https://www.sakshi.com/web-stories/news/celebrities-social-talk-23-12-2026-2995555",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-23T05:47:02+00:00"
-          },
-          {
-            "title": "రుషికొండ భవనాలను చూసేందుకు టికెట్.. అంబటి రియాక్షన్",
-            "link": "https://www.sakshi.com/video/news-videos/ambati-rambabu-reacts-rushikonda-palace-entry-ticket-2995554",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-23T05:46:27+00:00"
-          },
-          {
-            "title": "వైఎస్‌ జగన్‌ మళ్లీ సీఎం కావడం ఖాయం",
-            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/ys-jagan-birthday-celebrations-srikakulam-2995553",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-23T05:44:39+00:00"
-          },
-          {
-            "title": "ఎన్నికల వేళ భారీ ఆపరేషన్.. బీజేపీలో ఇదేం ట్విస్ట్!",
-            "link": "https://www.sakshi.com/telugu-news/national/bjp-changes-gujarat-state-president-ahead-elections-here-story-2995552",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-23T05:41:57+00:00"
-          },
-          {
             "title": "వైభవ్ సూర్యవంశీ- అభిషేక్ శర్మ: టీ20ల్లో అత్యంత విధ్వంసకరమైన జోడీ వీరేనా",
             "link": "https://www.bbc.com/telugu/articles/cj75569d2yw5o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Telugu",
             "summary": "",
             "published": "2026-12-23T05:37:34+00:00"
-          },
-          {
-            "title": "'ఐటమ్‌ సాంగ్‌లో ఇడుపు కాయితం హీరోయిన్‌.. థియేటర్స్ తగలబడిపోతాయని చెప్పా'",
-            "link": "https://www.sakshi.com/telugu-news/movies/srikanth-odela-says-paradise-yeshanagula-song-doing-naga-durga-2995551",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-23T05:37:17+00:00"
           },
           {
             "title": "గ్రామాల్లో మినీ థియేటర్లు - సినిమాకు సింగిల్‌ విండో, ఏపీ ప్రభుత్వం కీలక ఉత్తర్వులు..!!",
@@ -1142,18 +1128,32 @@
             "published": "2026-12-23T11:06:24+05:30"
           },
           {
-            "title": "ఎన్నికల ముందు అదే విగ్రహం దగ్గర పవన్ చెప్పిన మాటలు..!",
-            "link": "https://www.sakshi.com/video/news-videos/karumuri-reveals-shocking-video-pawan-kalyan-2995550",
-            "source": "Sakshi",
+            "title": "సోనియా కేసులో బిగ్ టర్న్- ఈసీదే తప్పు-బయటపెట్టిన హిందూ పేపర్..!",
+            "link": "https://telugu.oneindia.com/news/india/sonia-gandhi-voter-roll-row-newspaper-report-claims-ec-official-deleted-her-name-over-discrepancies-520423.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-23T05:36:07+00:00"
+            "published": "2026-12-23T10:48:44+05:30"
           },
           {
-            "title": "ఒకప్పుడు రచయిత్రులు.. ఇప్పుడు పబ్లిషర్లు! మారుతున్న ట్రెండ్‌",
-            "link": "https://www.sakshi.com/telugu-news/family/book-fair-special-telugu-women-pen-stories-create-record-2995549",
-            "source": "Sakshi",
+            "title": "పసిడి రేట్లల్లో అనూహ్య కదలిక- పురోగమనం",
+            "link": "https://telugu.oneindia.com/news/business/gold-and-silver-prices-edged-higher-in-india-at-mcx-trading-factored-in-further-us-fed-rate-hikes-520425.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-23T05:35:38+00:00"
+            "published": "2026-12-23T10:45:20+05:30"
+          },
+          {
+            "title": "ఈ నెల 26 నుంచి మరో పథకం ప్రారంభం, ఏపీ ప్రభుత్వం ప్రకటన..!!",
+            "link": "https://telugu.oneindia.com/news/andhra-pradesh/ap-govt-to-resume-ntr-baby-kit-distribution-from-december-26-as-minister-satya-kumar-announces-520419.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-23T10:35:44+05:30"
+          },
+          {
+            "title": "షేక్ హసీనా ఈ నెలలో బంగ్లాదేశ్‌కు తిరిగి వెళ్లగలరా?",
+            "link": "https://www.bbc.com/telugu/articles/ck1ee801e82do?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Telugu",
+            "summary": "",
+            "published": "2026-12-23T04:52:29+00:00"
           }
         ],
         "Entertainment": [
@@ -1249,6 +1249,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "RSS Registration Row: ಪ್ರಿಯಾಂಕ್ ಖರ್ಗೆ ಸರ್ ಯಾವುದೋ ಒಂದು ಮಾನಸಿಕ ಸ್ಥಿತಿಯಿಂದ ಹೊರ ಬನ್ನಿ! ಬಿ.ಎಲ್. ಸಂತೋಷ್ ತಿರುಗೇಟು",
+            "link": "https://kannada.oneindia.com/news/karnataka/rss-registration-row-b-l-santhosh-hits-back-at-priyank-kharge-says-come-out-of-this-mindset-478547.html",
+            "source": "Oneindia Kannada",
+            "summary": "",
+            "published": "2026-12-23T11:44:41+05:30"
+          },
+          {
             "title": "ಕ್ರಿಸ್‌ಮಸ್ ಹೊಸ್ತಿಲಲ್ಲಿ ಆಭರಣ ಪ್ರಿಯರಿಗೆ ನಿರಾಸೆ: ಏರಿಕೆ ಕಂಡ ಚಿನ್ನದ ದರ, ಬೆಳ್ಳಿ ಬೆಲೆ ಹೇಗಿದೆ?",
             "link": "https://kannada.oneindia.com/news/business/gold-and-silver-price-today-in-india-23-december-2026-mcx-rates-in-bengaluru-and-top-indian-cities-478545.html",
             "source": "Oneindia Kannada",
@@ -1324,13 +1331,6 @@
             "source": "Oneindia Kannada",
             "summary": "",
             "published": "2026-12-22T18:30:27+05:30"
-          },
-          {
-            "title": "ಡಿಲಿಮಿಟೇಶನ್ ಹೆಸರಿನಲ್ಲಿ ಪ್ರಜಾಪ್ರಭುತ್ವಕ್ಕೆ ಧಕ್ಕೆ! ಅಸ್ಸಾಂ ಮ್ಯಾಪ್ ಪ್ರದರ್ಶಿಸಿದ್ದೇಕೆ ಕೃಷ್ಣ ಬೈರೇಗೌಡ?",
-            "link": "https://kannada.oneindia.com/news/karnataka/krishna-byre-gowda-flags-assam-delimitation-maps-in-state-council-warns-of-threat-to-democracy-478493.html",
-            "source": "Oneindia Kannada",
-            "summary": "",
-            "published": "2026-12-22T18:28:37+05:30"
           }
         ],
         "Entertainment": [
