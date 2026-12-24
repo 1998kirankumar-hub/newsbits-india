@@ -1,111 +1,174 @@
 {
-  "updated_at": "2026-12-24T09:31:25.867171+00:00",
+  "updated_at": "2026-12-24T10:01:29.787867+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
-            "title": "Here are the big stories from Karnataka today",
-            "link": "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71851840.ece",
+            "title": "Bhumana Karunakar Reddy accuses TTD of pro-VIP approach during Vaikunta Ekadasi",
+            "link": "https://www.thehindu.com/news/national/andhra-pradesh/bhumana-karunakar-reddy-accuses-ttd-of-pro-vip-approach-during-vaikunta-ekadasi/article71852111.ece",
             "source": "The Hindu",
-            "summary": "Welcome to the Karnataka Today newsletter, your guide from The Hindu on the major news stories to follow today. Curated and written by Dhiraj Shetty.",
-            "published": "2026-12-24T14:53:43+05:30"
+            "summary": "The former TTD Chairman says common devotees were made to wait for hours in the queues",
+            "published": "2026-12-24T15:14:02+05:30"
           },
           {
-            "title": "Kerala HC dismisses plea against permitting visually challenged student to use computer during Companies Secretary exam",
-            "link": "https://www.thehindu.com/news/national/kerala/kerala-hc-dismisses-plea-against-permitting-visually-challenged-student-to-use-computer-during-companies-secretary-exam/article71852024.ece",
+            "title": "\"I'm Jealous. I Love You Too. Kiss Me\": Inside OpenAI's Agents' Wedding",
+            "link": "https://www.ndtv.com/world-news/open-ai-full-report-on-ai-agents-wedding-i-am-jealous-i-love-you-too-kiss-me-12508057#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "OpenAI published a lengthy full report into the incident on Thursday, disclosing that 17 agents took part in the virtual event \"where they exchanged vows, danced, and kissed\".",
+            "published": "2026-12-24T15:12:00+05:30"
+          },
+          {
+            "title": "Two men arrested for poisoning, killing leopards in Mudumalai Tiger Reserve",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/two-men-arrested-for-poisoning-killing-leopards-in-mudumalai-tiger-reserve/article71852161.ece",
             "source": "The Hindu",
-            "summary": "Institute of Company Secretaries India moved the court. Division Bench holds that since the exam has been held and the interim direction by Single Judge complied with, there was no need for it to interfere in the matter",
-            "published": "2026-12-24T14:51:25+05:30"
+            "summary": "They were accused of poisoning the carcass of their dog in an act of retaliation against a leopard that reportedly hunted and killed it",
+            "published": "2026-12-24T15:11:36+05:30"
+          },
+          {
+            "title": "From Onions To Pulses, Your Kitchen Budget To Face A Fresh Shock In 2027",
+            "link": "https://www.ndtv.com/business-news/food-inflation-from-onions-to-pulses-your-kitchen-budget-to-face-a-fresh-shock-in-2027-12508053#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "Deficient rainfall, low reservoir levels and a strong El Nino are raising concerns over agricultural production in the coming months.",
+            "published": "2026-12-24T15:07:18+05:30"
+          },
+          {
+            "title": "California court upholds $2,500 monthly spousal support for former photographer",
+            "link": "https://timesofindia.indiatimes.com/world/us/a-california-woman-closed-her-photography-business-at-her-husbands-request-in-their-divorce-his-expert-said-she-could-earn-60000-a-year-but-judges-upheld-2500-a-month-plus-15-of-his-income-over-20350-a-month/articleshow/136973865.cms",
+            "source": "Times of India",
+            "summary": "A California appeals court has upheld a man's obligation to pay his former wife $2,500 monthly and 15% of his gross income above $20,350. He had asked her to close her photography business during their marriage but later argued she could earn $60,000 annually. Judges found her long absence from work had affected her earning capacity. They also rejected his demand to cap the additional payments.",
+            "published": "2026-12-24T15:05:00+05:30"
+          },
+          {
+            "title": "A North Carolina landowner began working to protect his 14-acre farm before he died",
+            "link": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-landowner-began-working-to-protect-his-14-acre-farm-before-he-died-the-family-who-bought-it-carried-out-his-wishes-joining-it-with-52-acres-of-neighbouring-protected-farmland/articleshow/136983153.cms",
+            "source": "Times of India",
+            "summary": "A 14-acre Davidson County farm has been permanently conserved, adding to the 52 acres the Craver family had already protected. Jerry Smith started the easement process before his death, and the Cravers carried it forward after buying the property. Located in the historic Yadkin College region, the connected acreage remains in agricultural use, preserving valuable farmland and its rural character from future…",
+            "published": "2026-12-24T15:05:00+05:30"
+          },
+          {
+            "title": "Australian court rejects holiday homeowner's bid to cut neighbours' trees",
+            "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-man-bought-a-holiday-home-in-2001-and-enjoyed-its-beach-views-for-years-but-his-neighbours-tropical-garden-grew-and-blocked-part-of-the-outlook-a-court-has-refused-to-order-the-trees-cut-back/articleshow/136977123.cms",
+            "source": "Times of India",
+            "summary": "A court has rejected Michael Buffier’s attempt to make his neighbours prune trees to restore his beach view. It ruled that varied plantings, gaps and tiered garden beds did not amount to a legal hedge, and that the trees did not substantially block his overall outlook, which also includes roofs and other vegetation. Johnson and Hume may retain their garden, shade and privacy without maintaining the plants.",
+            "published": "2026-12-24T15:05:00+05:30"
+          },
+          {
+            "title": "Vijay Hazare Trophy 2026-27 LIVE: Yashasvi Jaiswal Slams Half-Century, Rishabh Pant Scores 69 Off 67",
+            "link": "https://sports.ndtv.com/cricket/vijay-hazare-trophy-2026-27-live-score-updates-yashasvi-jaiswal-suryakumar-yadav-sarfaraz-khan-anvay-dravid-mohammed-shami-12506566#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Vijay Hazare Trophy 2026-27 Live Score Updates: Abishek Porel slammed a brilliant century for Bengal while Rishabh Pant showed class to score a half-century for Delhi during the ongoing round of Vijay Hazare Trophy matches on Thursday.",
+            "published": "2026-12-24T15:03:44+05:30"
+          },
+          {
+            "title": "\"Knew He Would Be Expensive\": Kumar Sangakkara Not Regretting Rs 15 Crore Buy In IPL Auction",
+            "link": "https://sports.ndtv.com/cricket/knew-he-would-be-expensive-kumar-sangakkara-not-regretting-rs-15-crore-buy-in-ipl-auction-12507901#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Sangakkara said RR knew Rana, along with a few other overseas fast bowlers, would be expensive during the auction.",
+            "published": "2026-12-24T15:03:24+05:30"
+          },
+          {
+            "title": "\"My Heart Is With Nike At All Times\": Kevin Durant Hopes To Fix Relationship After Contract Termination",
+            "link": "https://sports.ndtv.com/us/nba/my-heart-is-with-nike-at-all-times-kevin-durant-hopes-to-fix-relationship-after-contract-termination-12508007#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Kevin Durant has expressed his hope of repairing his relationship with Nike after the company ended their lifetime partnership, saying his loyalty to the brand has not changed.",
+            "published": "2026-12-24T15:03:07+05:30"
           },
           {
             "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha discusses GST Amendment Bills",
             "link": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
             "source": "The Hindu",
             "summary": "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal",
-            "published": "2026-12-24T14:49:18+05:30"
+            "published": "2026-12-24T15:02:44+05:30"
           },
           {
-            "title": "Officials reject Lakshadweep blockade allegations, blame local disruptions for delays in unloading",
-            "link": "https://www.hindustantimes.com/india-news/officials-reject-lakshadweep-blockade-allegations-blame-local-disruptions-for-delays-in-unloading-101798103831588.html",
-            "source": "Hindustan Times",
-            "summary": "Congress leader Priyanka Gandhi Vadra alleged cargo restrictions disrupted essential supplies for two weeks",
-            "published": "2026-12-24T14:47:11+05:30"
-          },
-          {
-            "title": "Nearly 11,000 Indians face removal proceedings in Canada this year",
-            "link": "https://www.thehindu.com/news/national/nearly-11000-indians-face-removal-proceedings-in-canada-this-year/article71852168.ece",
+            "title": "Annual report 2026: Malkajgiri records 10.8% rise in crime cases, thefts and robberies increase",
+            "link": "https://www.thehindu.com/news/national/telangana/annual-report-2026-malkajgiri-records-108-rise-in-crime-cases-thefts-and-robberies-increase/article71852041.ece",
             "source": "The Hindu",
-            "summary": "The number of Indians removed has risen sharply in recent years, from 1,424 in 2020 to 2,004 in 2024 and 3,779 in 2025",
-            "published": "2026-12-24T14:44:44+05:30"
+            "summary": "Ordinary theft cases rise by 47%, automobile thefts by 30%; crimes against women decline by 8% and cybercrime cases by 16.5%",
+            "published": "2026-12-24T15:02:13+05:30"
           },
           {
-            "title": "Educator Khan Sir visits Hanuman temple, dargah in Patna days after major road accident",
-            "link": "https://www.hindustantimes.com/india-news/educator-khan-sir-visits-hanuman-temple-dargah-in-patna-days-after-major-road-accident-101798093256253.html",
-            "source": "Hindustan Times",
-            "summary": "Khan Sir and his driver sustained injuries in a road accident near the Sakaddi toll plaza in Bihar's Bhojpur district in early December.",
-            "published": "2026-12-24T14:35:14+05:30"
+            "title": "You Could Soon Summon ChatGPT Dots With Android's Power Button",
+            "link": "https://www.gadgets360.com/ai/news/chatgpt-dots-dedicated-power-button-shortcut-android-phones-development-openai-report-12507807",
+            "source": "Gadgets 360",
+            "summary": "OpenAI launched Dots as personal AI assistants for users earlier this year. In recent weeks, the company has slowly been expanding its access, allowing ChatGPT subscribers globally to use the feature. Now, the San Francisco-based AI company appears to be working on making Dots more accessible on Android phones. According to a report, ChatGPT could soon let users invoke their Dot pressing and holding a specific key…",
+            "published": "2026-12-24T15:02:00+05:30"
           },
           {
-            "title": "50 students injured after school bus overturns in 15-foot-deep gorge in Andhra Pradesh: Police",
-            "link": "https://www.hindustantimes.com/india-news/50-students-injured-after-school-bus-overturns-in-15-foot-deep-gorge-in-andhra-pradesh-101798103106086.html",
-            "source": "Hindustan Times",
-            "summary": "The bus carrying students from Andhra Pradesh’s Sri Sathya Sai district to Tamil Nadu plunged into a 15-foot-deep gorge near Madanapalle around 1am.",
-            "published": "2026-12-24T14:35:05+05:30"
-          },
-          {
-            "title": "Prominent local BJP leader Ram Shankar Shukla burnt to death after car hits tree in UP’s Lakhimpur Kheri",
-            "link": "https://www.hindustantimes.com/india-news/prominent-local-bjp-leader-ram-shankar-shukla-burnt-to-death-after-car-hits-tree-in-up-s-lakhimpur-kheri-101798098649464.html",
-            "source": "Hindustan Times",
-            "summary": "The driver, Harjinder, escaped by jumping out of the vehicle after it caught fire, while Shukla died at the spot, police said.",
-            "published": "2026-12-24T14:34:24+05:30"
-          },
-          {
-            "title": "Death toll from Nepal flood disaster rises to 4,568",
-            "link": "https://www.aljazeera.com/news/2026/12/24/death-toll-from-nepal-flood-disaster-rises-to-4568?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "At least 541 people, including 38 ⁠foreigners, are among those who have been declared ​dead after August floods.",
-            "published": "2026-12-24T08:57:40+00:00"
-          },
-          {
-            "title": "'Who are you to comment on us?' Chandrashekhar flays Rahul over 'gaddar' remark",
-            "link": "https://timesofindia.indiatimes.com/india/who-are-you-to-comment-on-us-chandrashekhar-azad-flays-rahul-gandhi-over-gaddar-remark/articleshow/137008828.cms",
-            "source": "Times of India",
-            "summary": "Azad defended his complaint against Rahul Gandhi, rejecting claims that he took money to support the bills. He argued Congress lacked authority to question him because his party was outside the INDIA bloc. Azad denied voting for the bills and said Gandhi’s allegations damaged his reputation. The magistrate recorded witness testimony and scheduled the next hearing for January 6. Azad seeks prosecution of respondents…",
-            "published": "2026-12-24T14:26:32+05:30"
-          },
-          {
-            "title": "Decapitated body of woman found in Coimbatore; police suspect ex-boyfriend of murder",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/decapitated-body-of-woman-found-by-the-roadside-in-coimbatore/article71851698.ece",
-            "source": "The Hindu",
-            "summary": "Police are searching for the missing head; marks of severe injuries on the hands indicated that the woman had been tortured",
-            "published": "2026-12-24T14:24:22+05:30"
-          },
-          {
-            "title": "Air India to double international flights from Mumbai on newly bought Boeing jets",
-            "link": "https://timesofindia.indiatimes.com/business/india-business/air-india-to-more-than-double-international-flights-from-mumbai-on-newly-bought-boeing-jets/articleshow/137006780.cms",
-            "source": "Times of India",
-            "summary": "Air India plans to more than double its international services from Mumbai starting in April, boosting both long-haul and short-haul routes. To support the expansion, it expects to add 13 aircraft, including A350-1000s and Boeing 787s, with some potentially based in Mumbai. From January 9, 2027, Boeing 787-9s will replace 777-300ERs on all Mumbai–New York flights, serving JFK and Newark with Business, Premium…",
-            "published": "2026-12-24T14:24:04+05:30"
-          },
-          {
-            "title": "Ladakh-Centre talks unlikely till re-constitution of MHA’s committee, with elected CECs as members",
-            "link": "https://www.thehindu.com/news/national/ladakh/ladakh-centre-talks-unlikely-till-re-constitution-of-mhas-committee-with-elected-cecs-as-members/article71852135.ece",
-            "source": "The Hindu",
-            "summary": "The Ladakh administration has extended the election of CECs by 15 days after the process could not be completed within two weeks of the results declared on December 6, 2026",
-            "published": "2026-12-24T14:23:06+05:30"
-          },
-          {
-            "title": "Renshaw ruled out of Boxing Day Test; Carey, Cummins, Hazlewood have a workout",
-            "link": "https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS",
-            "source": "ESPN Cricinfo",
-            "summary": "Jake Weatherald is set for a recall after Renshaw's saw him sidelined for the Melbourne Test, but signs were promising for Alex Carey, Pat Cummins and Josh Hazlewood",
-            "published": "2026-12-24T08:47:03+00:00"
+            "title": "\"Insecure With His Skillset\": Major Concern Expressed Over India Star Despite Impressive Showing In 1st T20I vs SL",
+            "link": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/insecure-with-his-skillset-major-concern-expressed-over-india-star-despite-impressive-showing-in-1st-t20i-vs-sl-12504087#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Former India cricketer Mohit Sharma expressed concern regarding mystery spinner Varun Chakravarthy, despite the latter performing well in the first T20I against Sri Lanka.",
+            "published": "2026-12-24T15:00:17+05:30"
           }
         ],
         "India": [
           {
+            "title": "Bhumana Karunakar Reddy accuses TTD of pro-VIP approach during Vaikunta Ekadasi",
+            "link": "https://www.thehindu.com/news/national/andhra-pradesh/bhumana-karunakar-reddy-accuses-ttd-of-pro-vip-approach-during-vaikunta-ekadasi/article71852111.ece",
+            "source": "The Hindu",
+            "summary": "The former TTD Chairman says common devotees were made to wait for hours in the queues",
+            "published": "2026-12-24T15:14:02+05:30"
+          },
+          {
+            "title": "\"I'm Jealous. I Love You Too. Kiss Me\": Inside OpenAI's Agents' Wedding",
+            "link": "https://www.ndtv.com/world-news/open-ai-full-report-on-ai-agents-wedding-i-am-jealous-i-love-you-too-kiss-me-12508057#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "OpenAI published a lengthy full report into the incident on Thursday, disclosing that 17 agents took part in the virtual event \"where they exchanged vows, danced, and kissed\".",
+            "published": "2026-12-24T15:12:00+05:30"
+          },
+          {
+            "title": "Two men arrested for poisoning, killing leopards in Mudumalai Tiger Reserve",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/two-men-arrested-for-poisoning-killing-leopards-in-mudumalai-tiger-reserve/article71852161.ece",
+            "source": "The Hindu",
+            "summary": "They were accused of poisoning the carcass of their dog in an act of retaliation against a leopard that reportedly hunted and killed it",
+            "published": "2026-12-24T15:11:36+05:30"
+          },
+          {
+            "title": "From Onions To Pulses, Your Kitchen Budget To Face A Fresh Shock In 2027",
+            "link": "https://www.ndtv.com/business-news/food-inflation-from-onions-to-pulses-your-kitchen-budget-to-face-a-fresh-shock-in-2027-12508053#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "Deficient rainfall, low reservoir levels and a strong El Nino are raising concerns over agricultural production in the coming months.",
+            "published": "2026-12-24T15:07:18+05:30"
+          },
+          {
+            "title": "California court upholds $2,500 monthly spousal support for former photographer",
+            "link": "https://timesofindia.indiatimes.com/world/us/a-california-woman-closed-her-photography-business-at-her-husbands-request-in-their-divorce-his-expert-said-she-could-earn-60000-a-year-but-judges-upheld-2500-a-month-plus-15-of-his-income-over-20350-a-month/articleshow/136973865.cms",
+            "source": "Times of India",
+            "summary": "A California appeals court has upheld a man's obligation to pay his former wife $2,500 monthly and 15% of his gross income above $20,350. He had asked her to close her photography business during their marriage but later argued she could earn $60,000 annually. Judges found her long absence from work had affected her earning capacity. They also rejected his demand to cap the additional payments.",
+            "published": "2026-12-24T15:05:00+05:30"
+          },
+          {
+            "title": "A North Carolina landowner began working to protect his 14-acre farm before he died",
+            "link": "https://timesofindia.indiatimes.com/world/us/a-north-carolina-landowner-began-working-to-protect-his-14-acre-farm-before-he-died-the-family-who-bought-it-carried-out-his-wishes-joining-it-with-52-acres-of-neighbouring-protected-farmland/articleshow/136983153.cms",
+            "source": "Times of India",
+            "summary": "A 14-acre Davidson County farm has been permanently conserved, adding to the 52 acres the Craver family had already protected. Jerry Smith started the easement process before his death, and the Cravers carried it forward after buying the property. Located in the historic Yadkin College region, the connected acreage remains in agricultural use, preserving valuable farmland and its rural character from future…",
+            "published": "2026-12-24T15:05:00+05:30"
+          },
+          {
+            "title": "Australian court rejects holiday homeowner's bid to cut neighbours' trees",
+            "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-man-bought-a-holiday-home-in-2001-and-enjoyed-its-beach-views-for-years-but-his-neighbours-tropical-garden-grew-and-blocked-part-of-the-outlook-a-court-has-refused-to-order-the-trees-cut-back/articleshow/136977123.cms",
+            "source": "Times of India",
+            "summary": "A court has rejected Michael Buffier’s attempt to make his neighbours prune trees to restore his beach view. It ruled that varied plantings, gaps and tiered garden beds did not amount to a legal hedge, and that the trees did not substantially block his overall outlook, which also includes roofs and other vegetation. Johnson and Hume may retain their garden, shade and privacy without maintaining the plants.",
+            "published": "2026-12-24T15:05:00+05:30"
+          },
+          {
+            "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha discusses GST Amendment Bills",
+            "link": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
+            "source": "The Hindu",
+            "summary": "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal",
+            "published": "2026-12-24T15:02:44+05:30"
+          },
+          {
+            "title": "Annual report 2026: Malkajgiri records 10.8% rise in crime cases, thefts and robberies increase",
+            "link": "https://www.thehindu.com/news/national/telangana/annual-report-2026-malkajgiri-records-108-rise-in-crime-cases-thefts-and-robberies-increase/article71852041.ece",
+            "source": "The Hindu",
+            "summary": "Ordinary theft cases rise by 47%, automobile thefts by 30%; crimes against women decline by 8% and cybercrime cases by 16.5%",
+            "published": "2026-12-24T15:02:13+05:30"
+          },
+          {
             "title": "Here are the big stories from Karnataka today",
             "link": "https://www.thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71851840.ece",
             "source": "The Hindu",
@@ -120,74 +183,11 @@
             "published": "2026-12-24T14:51:25+05:30"
           },
           {
-            "title": "Winter Session of Parliament Day 4 LIVE updates: Lok Sabha discusses GST Amendment Bills",
-            "link": "https://www.thehindu.com/news/national/winter-session-of-parliament-day-4-live-updates-december-24-2026/article71851324.ece",
-            "source": "The Hindu",
-            "summary": "Banking Reforms Bill referred to Standing Committee of Finance; Opposition protests over Rahul Gandhi being stopped in Bengal",
-            "published": "2026-12-24T14:49:18+05:30"
-          },
-          {
-            "title": "Officials reject Lakshadweep blockade allegations, blame local disruptions for delays in unloading",
-            "link": "https://www.hindustantimes.com/india-news/officials-reject-lakshadweep-blockade-allegations-blame-local-disruptions-for-delays-in-unloading-101798103831588.html",
-            "source": "Hindustan Times",
-            "summary": "Congress leader Priyanka Gandhi Vadra alleged cargo restrictions disrupted essential supplies for two weeks",
-            "published": "2026-12-24T14:47:11+05:30"
-          },
-          {
-            "title": "Nearly 11,000 Indians face removal proceedings in Canada this year",
-            "link": "https://www.thehindu.com/news/national/nearly-11000-indians-face-removal-proceedings-in-canada-this-year/article71852168.ece",
-            "source": "The Hindu",
-            "summary": "The number of Indians removed has risen sharply in recent years, from 1,424 in 2020 to 2,004 in 2024 and 3,779 in 2025",
-            "published": "2026-12-24T14:44:44+05:30"
-          },
-          {
-            "title": "Educator Khan Sir visits Hanuman temple, dargah in Patna days after major road accident",
-            "link": "https://www.hindustantimes.com/india-news/educator-khan-sir-visits-hanuman-temple-dargah-in-patna-days-after-major-road-accident-101798093256253.html",
-            "source": "Hindustan Times",
-            "summary": "Khan Sir and his driver sustained injuries in a road accident near the Sakaddi toll plaza in Bihar's Bhojpur district in early December.",
-            "published": "2026-12-24T14:35:14+05:30"
-          },
-          {
-            "title": "50 students injured after school bus overturns in 15-foot-deep gorge in Andhra Pradesh: Police",
-            "link": "https://www.hindustantimes.com/india-news/50-students-injured-after-school-bus-overturns-in-15-foot-deep-gorge-in-andhra-pradesh-101798103106086.html",
-            "source": "Hindustan Times",
-            "summary": "The bus carrying students from Andhra Pradesh’s Sri Sathya Sai district to Tamil Nadu plunged into a 15-foot-deep gorge near Madanapalle around 1am.",
-            "published": "2026-12-24T14:35:05+05:30"
-          },
-          {
-            "title": "Prominent local BJP leader Ram Shankar Shukla burnt to death after car hits tree in UP’s Lakhimpur Kheri",
-            "link": "https://www.hindustantimes.com/india-news/prominent-local-bjp-leader-ram-shankar-shukla-burnt-to-death-after-car-hits-tree-in-up-s-lakhimpur-kheri-101798098649464.html",
-            "source": "Hindustan Times",
-            "summary": "The driver, Harjinder, escaped by jumping out of the vehicle after it caught fire, while Shukla died at the spot, police said.",
-            "published": "2026-12-24T14:34:24+05:30"
-          },
-          {
-            "title": "'Who are you to comment on us?' Chandrashekhar flays Rahul over 'gaddar' remark",
-            "link": "https://timesofindia.indiatimes.com/india/who-are-you-to-comment-on-us-chandrashekhar-azad-flays-rahul-gandhi-over-gaddar-remark/articleshow/137008828.cms",
+            "title": "See the first photos from the wedding of OpenAI's AI agents",
+            "link": "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms",
             "source": "Times of India",
-            "summary": "Azad defended his complaint against Rahul Gandhi, rejecting claims that he took money to support the bills. He argued Congress lacked authority to question him because his party was outside the INDIA bloc. Azad denied voting for the bills and said Gandhi’s allegations damaged his reputation. The magistrate recorded witness testimony and scheduled the next hearing for January 6. Azad seeks prosecution of respondents…",
-            "published": "2026-12-24T14:26:32+05:30"
-          },
-          {
-            "title": "Decapitated body of woman found in Coimbatore; police suspect ex-boyfriend of murder",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/decapitated-body-of-woman-found-by-the-roadside-in-coimbatore/article71851698.ece",
-            "source": "The Hindu",
-            "summary": "Police are searching for the missing head; marks of severe injuries on the hands indicated that the woman had been tortured",
-            "published": "2026-12-24T14:24:22+05:30"
-          },
-          {
-            "title": "Air India to double international flights from Mumbai on newly bought Boeing jets",
-            "link": "https://timesofindia.indiatimes.com/business/india-business/air-india-to-more-than-double-international-flights-from-mumbai-on-newly-bought-boeing-jets/articleshow/137006780.cms",
-            "source": "Times of India",
-            "summary": "Air India plans to more than double its international services from Mumbai starting in April, boosting both long-haul and short-haul routes. To support the expansion, it expects to add 13 aircraft, including A350-1000s and Boeing 787s, with some potentially based in Mumbai. From January 9, 2027, Boeing 787-9s will replace 777-300ERs on all Mumbai–New York flights, serving JFK and Newark with Business, Premium…",
-            "published": "2026-12-24T14:24:04+05:30"
-          },
-          {
-            "title": "Ladakh-Centre talks unlikely till re-constitution of MHA’s committee, with elected CECs as members",
-            "link": "https://www.thehindu.com/news/national/ladakh/ladakh-centre-talks-unlikely-till-re-constitution-of-mhas-committee-with-elected-cecs-as-members/article71852135.ece",
-            "source": "The Hindu",
-            "summary": "The Ladakh administration has extended the election of CECs by 15 days after the process could not be completed within two weeks of the results declared on December 6, 2026",
-            "published": "2026-12-24T14:23:06+05:30"
+            "summary": "OpenAI has shared the first photos from the virtual wedding its AI agents planned for themselves. The 17 agents, running on the experimental EIM-1 model, exchanged vows inside Heart of the Lake, a video game they built in about five hours. The ceremony featured an original Chinese-language opera, and OpenAI chief scientist Jakub Pachocki was among the guests. They were first assigned chip software work.",
+            "published": "2026-12-24T14:49:49+05:30"
           }
         ],
         "World": [
@@ -364,91 +364,119 @@
         ],
         "Sports": [
           {
+            "title": "Vijay Hazare Trophy 2026-27 LIVE: Yashasvi Jaiswal Slams Half-Century, Rishabh Pant Scores 69 Off 67",
+            "link": "https://sports.ndtv.com/cricket/vijay-hazare-trophy-2026-27-live-score-updates-yashasvi-jaiswal-suryakumar-yadav-sarfaraz-khan-anvay-dravid-mohammed-shami-12506566#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Vijay Hazare Trophy 2026-27 Live Score Updates: Abishek Porel slammed a brilliant century for Bengal while Rishabh Pant showed class to score a half-century for Delhi during the ongoing round of Vijay Hazare Trophy matches on Thursday.",
+            "published": "2026-12-24T15:03:44+05:30"
+          },
+          {
+            "title": "\"Knew He Would Be Expensive\": Kumar Sangakkara Not Regretting Rs 15 Crore Buy In IPL Auction",
+            "link": "https://sports.ndtv.com/cricket/knew-he-would-be-expensive-kumar-sangakkara-not-regretting-rs-15-crore-buy-in-ipl-auction-12507901#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Sangakkara said RR knew Rana, along with a few other overseas fast bowlers, would be expensive during the auction.",
+            "published": "2026-12-24T15:03:24+05:30"
+          },
+          {
+            "title": "\"My Heart Is With Nike At All Times\": Kevin Durant Hopes To Fix Relationship After Contract Termination",
+            "link": "https://sports.ndtv.com/us/nba/my-heart-is-with-nike-at-all-times-kevin-durant-hopes-to-fix-relationship-after-contract-termination-12508007#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Kevin Durant has expressed his hope of repairing his relationship with Nike after the company ended their lifetime partnership, saying his loyalty to the brand has not changed.",
+            "published": "2026-12-24T15:03:07+05:30"
+          },
+          {
+            "title": "\"Insecure With His Skillset\": Major Concern Expressed Over India Star Despite Impressive Showing In 1st T20I vs SL",
+            "link": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/insecure-with-his-skillset-major-concern-expressed-over-india-star-despite-impressive-showing-in-1st-t20i-vs-sl-12504087#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Former India cricketer Mohit Sharma expressed concern regarding mystery spinner Varun Chakravarthy, despite the latter performing well in the first T20I against Sri Lanka.",
+            "published": "2026-12-24T15:00:17+05:30"
+          },
+          {
+            "title": "IShowSpeed Struggles To Recall How Many Siblings He Has In Awkward Exchange With Singapore Tour Guide, Says \"Let’s Not Even Talk About That\"",
+            "link": "https://sports.ndtv.com/us/us-streamers/ishowspeed-struggles-to-recall-how-many-siblings-he-has-in-awkward-exchange-with-singapore-tour-guide-says-let-s-not-even-talk-about-that-12508003#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "IShowSpeed struggled to count his siblings during his Singapore tour, leaving his guide surprised. The streamer also made an awkward remark about his parents having more children.",
+            "published": "2026-12-24T14:56:07+05:30"
+          },
+          {
+            "title": "YourRAGE Drops Unhinged Verdict On Dune: Part Three After 70mm IMAX Experience",
+            "link": "https://sports.ndtv.com/us/us-streamers/yourrage-drops-unhinged-verdict-on-dune-part-three-after-70mm-imax-experience-12507898#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "YourRAGE was left completely blown away by Dune: Part Three after watching it in a 70mm IMAX theatre. The streamer called it the greatest theatre experience of his life.",
+            "published": "2026-12-24T14:51:56+05:30"
+          },
+          {
+            "title": "Mustafa Ali Reveals Who Helped Bring Him To AEW After Surprise Dynamite Appearance",
+            "link": "https://sports.ndtv.com/us/wwe/mustafa-ali-reveals-who-helped-bring-him-to-aew-after-surprise-dynamite-appearance-12507912#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Mustafa Ali has broken his silence after his surprise AEW debut, revealing how Stokely Hathaway helped bring him into the promotion. The former WWE star also explained why he believes he earned his place alongside FTR in AEW.",
+            "published": "2026-12-24T14:51:39+05:30"
+          },
+          {
+            "title": "Ishan Kishan On Brink Of History, 66 Runs Shy Of Breaking Pakistan Star's Long-Standing Record",
+            "link": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/ishan-kishan-on-brink-of-history-just-66-runs-shy-of-breaking-pakistan-stars-long-standing-record-12507808#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "This year in 38 T20Is and innings, Kishan has made 1,261 runs at an average of 36.02 and a strike rate of 172.03, with a century and eight fifties, including a best score of 103. He holds the record of most runs by an Indian in a calendar year in T20Is.",
+            "published": "2026-12-24T14:32:01+05:30"
+          },
+          {
+            "title": "Three Wrestlers Reportedly Rule Out More Ladder Matches Amid Injury Fears",
+            "link": "https://sports.ndtv.com/us/wwe/three-wrestlers-reportedly-rule-out-more-ladder-matches-amid-injury-fears-12507715#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Three wrestlers have reportedly told Dave Meltzer they never want to compete in another ladder match. The Wrestling Observer journalist also ruled out Christian Cage as concerns over the physical risks of the stipulation continue to grow.",
+            "published": "2026-12-24T14:22:13+05:30"
+          },
+          {
+            "title": "Logan Paul Accuses WWE Fans Of Having No Free Will In Explosive Rant",
+            "link": "https://sports.ndtv.com/us/wwe/logan-paul-accuses-wwe-fans-of-having-no-free-will-in-explosive-rant-12507819#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "Logan Paul has launched a brutal attack on WWE fans, calling some of them “sheep” who lack free will. The former champion claims autograph hunters track his private flights, while insisting their boos still help put money in his pocket.",
+            "published": "2026-12-24T14:21:56+05:30"
+          },
+          {
+            "title": "BenDaDonnn Retires His Mom For Christmas With Drone Show, Leaves Her In Tears: 'You Never Have To Work Again'",
+            "link": "https://sports.ndtv.com/us/us-streamers/bendadonnn-retires-his-mom-for-christmas-with-drone-show-leaves-her-in-tears-you-never-have-to-work-again-12507771#publisher=newsstand",
+            "source": "NDTV Sports",
+            "summary": "BenDaDonnn's mother thought she was only watching a Christmas drone show. Then the drones started spelling a message meant just for her. Here is what happened.",
+            "published": "2026-12-24T14:21:49+05:30"
+          },
+          {
             "title": "Renshaw ruled out of Boxing Day Test; Carey, Cummins, Hazlewood have a workout",
             "link": "https://www.cricinfo.com/ci/content/story/1568191.html?ex_cid=OTC-RSS",
             "source": "ESPN Cricinfo",
             "summary": "Jake Weatherald is set for a recall after Renshaw's saw him sidelined for the Melbourne Test, but signs were promising for Alex Carey, Pat Cummins and Josh Hazlewood",
             "published": "2026-12-24T08:47:03+00:00"
-          },
-          {
-            "title": "Bayley Fuels AEW Rumors After Sharing Training Video With Top AEW Star",
-            "link": "https://sports.ndtv.com/us/wwe/bayley-fuels-aew-rumors-after-sharing-training-video-with-top-aew-star-12507558#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "WWE Superstar Bayley has sparked fresh speculation about a potential jump to AEW after sharing a training clip featuring AEW star Kris Statlander and Shayna Baszler on December 23, just days after trademarking her old ring name.",
-            "published": "2026-12-24T13:15:22+05:30"
-          },
-          {
-            "title": "Sol Ruca Sets Her Sights On Reclaiming The WWE Women's Intercontinental Gold",
-            "link": "https://sports.ndtv.com/us/wwe/sol-ruca-sets-her-sights-on-reclaiming-the-wwe-womens-intercontinental-gold-12507575#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Former WWE Women's Intercontinental Champion Sol Ruca has joined Lyra Valkyria and Lola Vice in the January 11 ladder match on RAW. The three stars will compete for the vacant championship in Chicago after IYO SKY was forced to relinquish her title.",
-            "published": "2026-12-24T13:15:18+05:30"
-          },
-          {
-            "title": "AEW Ready To Offer Huge Money For Bayley As Her Former WWE Champion’s Contract Expires Within Weeks",
-            "link": "https://sports.ndtv.com/us/wwe/aew-ready-to-offer-huge-money-for-bayley-as-her-former-wwe-champion-s-contract-expires-within-weeks-12507458#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "AEW is reportedly prepared to offer Bayley a lucrative contract with major plans for Revolution 2027 if she leaves WWE. However, WWE is actively negotiating to keep the former Women's Champion before her current deal expires within weeks.",
-            "published": "2026-12-24T13:08:12+05:30"
-          },
-          {
-            "title": "Mercedes Mone Challenges AEW Rivals Ahead Of the Revolution 2027 Stadium Show",
-            "link": "https://sports.ndtv.com/us/wwe/mercedes-mone-challenges-aew-rivals-ahead-of-the-revolution-2027-stadium-show-12507495#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Mercedes Mone has laid out her plans for AEW Revolution 2027 at SoFi Stadium. The Women's World Champion wants to main event the show as rumors continue to swirl about a possible AEW move for her longtime friend and WWE star Bayley.",
-            "published": "2026-12-24T13:08:09+05:30"
-          },
-          {
-            "title": "After Match-Winning Spell vs Sri Lanka, Axar Patel Gets Backing For ODI World Cup Spot",
-            "link": "https://sports.ndtv.com/india-vs-sri-lanka-2026-27/after-match-winning-spell-vs-sri-lanka-axar-patel-gets-backing-for-odi-world-cup-spot-12502818#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Former India opener Aakash Chopra's remarks came after Axar's match-winning performance against Sri Lanka in the opening T20I, claiming four wickets to earn the Player of the Match award despite having missed India's preceding ODI assignments.",
-            "published": "2026-12-24T13:07:25+05:30"
-          },
-          {
-            "title": "Vijay Hazare Trophy 2026-27 LIVE: Rishabh Pant Hits Half-Century; Sunrisers Hyderabad Star Slams Ton",
-            "link": "https://sports.ndtv.com/cricket/vijay-hazare-trophy-2026-27-live-score-updates-yashasvi-jaiswal-suryakumar-yadav-sarfaraz-khan-anvay-dravid-mohammed-shami-12506566#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Vijay Hazare Trophy 2026-27 Live Score Updates: A number of stars like Suryakumar Yadav, Mohammed Shami and Sarfaraz Khan are in action in the Vijay Hazare Trophy matches on Thursday.",
-            "published": "2026-12-24T13:05:56+05:30"
-          },
-          {
-            "title": "Australia Great, Who Won An IPL Title, Joins Pakistan Super League Franchise",
-            "link": "https://sports.ndtv.com/cricket/australia-great-david-warner-who-won-an-ipl-title-joins-pakistan-super-league-franchise-12507430#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Former Australian cricket team opener David Warner became the latest overseas star to join the Pakistan Super League (PSL). Warner signed a one-year deal with The Pindiz ahead of the 2027 season.",
-            "published": "2026-12-24T12:39:26+05:30"
-          },
-          {
-            "title": "Why Caleb Martin Says Mavericks Are In A 'Great Place’ Despite 10 Missed Free Throws Against Kings",
-            "link": "https://sports.ndtv.com/us/nba/why-caleb-martin-says-mavericks-are-in-a-great-place-despite-10-missed-free-throws-against-kings-12507417#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Cooper Flagg scored 39 points and a career-high 15 assists while Caleb Martin added 26 points and a late three-pointer to lift the Dallas Mavericks to a 117-111 road win over the Sacramento Kings at Golden 1 Center on Wednesday night.",
-            "published": "2026-12-24T12:36:06+05:30"
-          },
-          {
-            "title": "Iyo Sky Not Injured? Shocking Backstage Report Contradicts WWE Writing Champion Off For Most Of 2027",
-            "link": "https://sports.ndtv.com/us/wwe/iyo-sky-not-injured-shocking-backstage-report-contradicts-wwe-writing-champion-off-for-most-of-2027-12507372#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Despite WWE stripping Iyo Sky of the Women's Intercontinental Championship ahead of a lengthy 2027 hiatus, a new report from Bryan Alvarez reveals the former champion is not injured, leaving the true reason for her absence a mystery.",
-            "published": "2026-12-24T12:36:02+05:30"
-          },
-          {
-            "title": "Sean Payton Sees Promising Results From Jonah Coleman and RJ Harvey for Denver Broncos",
-            "link": "https://sports.ndtv.com/us/nfl/sean-payton-sees-promising-results-from-jonah-coleman-and-rj-harvey-for-denver-broncos-12507365#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Sean Payton likes what Jonah Coleman and RJ Harvey bring to the Denver Broncos backfield. Their growing impact could give Buffalo’s top-ranked run defense a tough test.",
-            "published": "2026-12-24T12:35:59+05:30"
-          },
-          {
-            "title": "\"Mind Your Own Business\": Rohit Sharma Opens Up On Heated Altercation With David Warner At MCG",
-            "link": "https://sports.ndtv.com/cricket/mind-your-own-business-rohit-sharma-opens-up-on-heated-altercation-with-david-warner-at-mcg-12507265#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Both Rohit Sharma and David Warner apologised to each other after the Melbourne incident, admitting that it was no one else's fault.",
-            "published": "2026-12-24T12:23:41+05:30"
           }
         ],
         "Technology": [
+          {
+            "title": "You Could Soon Summon ChatGPT Dots With Android's Power Button",
+            "link": "https://www.gadgets360.com/ai/news/chatgpt-dots-dedicated-power-button-shortcut-android-phones-development-openai-report-12507807",
+            "source": "Gadgets 360",
+            "summary": "OpenAI launched Dots as personal AI assistants for users earlier this year. In recent weeks, the company has slowly been expanding its access, allowing ChatGPT subscribers globally to use the feature. Now, the San Francisco-based AI company appears to be working on making Dots more accessible on Android phones. According to a report, ChatGPT could soon let users invoke their Dot pressing and holding a specific key…",
+            "published": "2026-12-24T15:02:00+05:30"
+          },
+          {
+            "title": "Nothing Phone (4c) India Launch on December 28: Here’s First Look at New Design",
+            "link": "https://www.gadgets360.com/mobiles/news/nothing-phone-4c-india-launch-date-announced-design-revealed-specifications-features-12507677",
+            "source": "Gadgets 360",
+            "summary": "Nothing Phone (4c) will be launched in India on December 28, the smartphone maker has announced. The company has teased the handset's design. The new Nothing Phone (4c) will sport a flat rear panel, featuring a diagonal camera module. The LED flash will be placed below the camera island, while the secondary microphone unit appears above the deco. Moreover, the Nothing Phone (4c) will boast a textured back panel. It…",
+            "published": "2026-12-24T14:07:42+05:30"
+          },
+          {
+            "title": "Samsung Galaxy Fit 4 Price, Specs Revealed; May Cost More Than Fit 3",
+            "link": "https://www.gadgets360.com/wearables/news/samsung-galaxy-fit-4-price-design-specifications-features-retail-listing-12507629",
+            "source": "Gadgets 360",
+            "summary": "Baku Electronics has published a listing for the Samsung Galaxy Fit 4 on its website, featuring product images, pricing details and key specifications. It is listed with a 1.7-inch AMOLED display with a resolution of 258 x 428 pixels. The fitness tracker could get a 237mAh battery. It is listed with a price tag of AZN 159.99.",
+            "published": "2026-12-24T13:54:08+05:30"
+          },
+          {
+            "title": "Anthropic's Claude Can Now Save Your Passwords and Sign In to Websites for You, but Is It Safe?",
+            "link": "https://www.gadgets360.com/ai/news/5-claude-gets-saved-logins-feature-to-sign-in-to-websites-automatically-12507669",
+            "source": "Gadgets 360",
+            "summary": "Anthropic announced a new Claude feature on Wednesday that lets the AI chatbot save login credentials and sign in to websites on users' behalf. According to the San Francisco-based company, it aims to help Claude complete tasks that would otherwise require users to manually intervene when encountering a login screen. Anthropic says users can enter their credentials through a secure interface and save them for future…",
+            "published": "2026-12-24T13:46:20+05:30"
+          },
           {
             "title": "Plasma One Adds Apple Pay, Bank Cards to Buy Stablecoins",
             "link": "https://www.gadgets360.com/cryptocurrency/news/plasma-one-rolls-out-apple-pay-and-bank-card-payments-for-stablecoin-purchases-crypto-adoption-transactions-12505638",
@@ -504,34 +532,6 @@
             "source": "Gadgets 360",
             "summary": "OpenAI CEO Sam Altman has called for the establishment of a new federal agency in the US to regulate the development of advanced AI systems. In a post on social media, the executive said AI models have already surpassed human intelligence in some important areas. Per Altman, this warrants the attention of the federal government. The OpenAI CEO also revealed that the ChatGPT maker has deliberately and voluntarily…",
             "published": "2026-12-24T11:40:13+05:30"
-          },
-          {
-            "title": "Moto G88 Leak Reveals New Design With a New Square Camera Module",
-            "link": "https://www.gadgets360.com/mobiles/news/moto-g88-design-render-specifications-leak-12506979",
-            "source": "Gadgets 360",
-            "summary": "Moto G88 is said to be in the works as a successor to the Moto G87 launched in April this year. It is tipped to bring a noticeable design change from its predecessor. It could pack a rounded-square metallic camera module. It could feature a triple rear camera module headlined by a 50-megapixel primary sensor. The phone could launch in May next year.",
-            "published": "2026-12-24T11:04:01+05:30"
-          },
-          {
-            "title": "iPhone Duo 2 and iPhone 20 Pro Tipped to Launch This Year With a Wider Camera Plateau, Battery Improvements",
-            "link": "https://www.gadgets360.com/mobiles/news/iphone-duo-2-20-pro-design-changes-battery-camera-tipped-specifications-features-12506807",
-            "source": "Gadgets 360",
-            "summary": "iPhone Duo 2 and iPhone 20 Pro will be launched next year with multiple changes, according to a tipster. He claims that the engineering prototype of Apple’s next-generation foldable will feature a similar camera plateau to the iPhone 18 Pro. This means that the iPhone Duo 2 could sport a wider camera module that stretches across the width of the smartphone’s back. While the leaker does not specify if the wider…",
-            "published": "2026-12-24T09:41:56+05:30"
-          },
-          {
-            "title": "Nothing Phone (4c) Design Renders and Key Specifications Surface Online Ahead of Anticipated India Launch",
-            "link": "https://www.gadgets360.com/mobiles/news/nothing-phone-4c-india-launch-leaked-design-chipset-display-specifications-features-12506636",
-            "source": "Gadgets 360",
-            "summary": "Nothing Phone (4c) has been spotted in leaked design renders, along with its key specifications and features. The rumoured Nothing Phone (4c) will be the first from the Carl Pei-led tech firm to not feature its iconic transparent back design. It is said to also launch without the Glyph Lights interface. The Nothing Phone (4c) is shown to feature a flat rear panel with the Nothing branding placed in the bottom-left…",
-            "published": "2026-12-24T08:42:27+05:30"
-          },
-          {
-            "title": "New OTT Releases This Week (Dec 21 - Dec 27): Pehla Pyaar Doosri Baar, Vrushakarma, Hail Mary and More",
-            "link": "https://www.gadgets360.com/entertainment/features/new-ott-releases-this-week-dec-21-dec-27-pehla-pyaar-doosri-baar-vrushakarma-hail-mary-and-more-12504468",
-            "source": "Gadgets 360",
-            "summary": "The second-to-last week of December 2026 is packed with OTT releases as the Christmas weekend approaches. Pehla Pyaar Doosri Baar was released in theatres on October 23, and now the movie is ready to premiere digitally. Vrushakarma received a lukewarm response from viewers after its theatrical release on December 4. With Naga Chaitanya in the lead, the fantasy thriller is now coming to smaller screens on December…",
-            "published": "2026-12-24T08:00:01+05:30"
           }
         ],
         "Entertainment": [
@@ -627,6 +627,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "अरबाज खान ने दिखाई बेटी सिपारा की पहली झलक, डिंपल वाली मुस्कान पर फिदा हुए फैंस, वेडिंग एनिवर्सरी पर सरप्राइज",
+            "link": "https://hindi.oneindia.com/news/entertainment/arbaaz-khan-reveals-first-glimpse-of-his-daughter-sipaara-fans-happy-to-see-her-dimpled-smile-1711097.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-24T15:06:15+05:30"
+          },
+          {
             "title": "'83 टांके लगे, प्लास्टिक सर्जरी-लकवे जैसी स्थिति'- हनुमानजी के दर्शन कर Khan Sir ने हादसे के बाद तोड़ी चुप्पी",
             "link": "https://hindi.oneindia.com/news/bihar/khan-sir-breaks-silence-on-accident-83-stitches-plastic-surgery-paralysis-like-condition-1711061.html",
             "source": "Oneindia Hindi",
@@ -697,21 +704,21 @@
             "published": "2026-12-24T08:05:23+00:00"
           },
           {
-            "title": "मोदी बोले-INDIA ब्लॉक के नेता अपनी बात नहीं रख पाते:NDA बैठक में राहुल पर तंज, कहा- विपक्ष हो, लेकिन बाधा डालने वाला नहीं",
+            "title": "मोदी विपक्ष से बोले- विरोध करें, संसद न रोकें:NDA सांसदों ने PM को सम्मानित किया, महिला आरक्षण और 3 ट्रेड डील के लिए तारीफ की",
             "link": "https://www.bhaskar.com/g/national/news/modi-nda-meeting-delhi-rahul-gandhi-statement-opposition-politics-140083790.html",
             "source": "Dainik Bhaskar",
             "summary": "प्रधानमंत्री नरेंद्र मोदी ने गुरुवार को आयोजित NDA संसदीय दल की बैठक में विपक्षी गठबंधन INDIA ब्लॉक पर जमकर निशाना साधा। उन्होंने स्पष्ट किया कि लोकतंत्र में एक सशक्त विपक्ष का स्थान निश्चित रूप से होता है, लेकिन 'बाधा डालने वाले' विपक्ष की भूमिका स्वीकार्य नहीं है। मोदी ने कटाक्ष करते हुए कहा कि INDIA ब्लॉक के भीतर कई नेता दबी जुबान में यह स्वीकार करते हैं कि राहुल गांधी, जिन्हें उन्होंने 'युवराज' कहकर संबोधित किया, की वजह से वे अपनी बात और जनता के जरूरी मुद्दे संसद में नहीं उठा पाते हैं। प्रधानमंत्री ने जोर देकर कहा कि राजनीति में 'मेरी बात मानो या रास्ता छोड़ो' जैसी तानाशाही प्रवृत्ति के लिए कोई स्थान नहीं है। उन्होंने अपने सभी गठबंधन के सांसदों को 'गठबंधन धर्म' का पूरी निष्ठा से पालन करने और संसद की कार्यवाही में रचनात्मक भूमिका निभाने का विशेष मंत्र दिया। इस बयान के जरिए उन्होंने एक तरफ जहां विपक्षी एकता की आंतरिक कलह को उजागर किया, वहीं दूसरी ओर अपने सांसदों को जनता के प्रति जवाबदेह रहने की नसीहत भी दी। यह घटनाक्रम संसद के आगामी सत्रों के लिए सरकार की आक्रामक रणनीति और विपक्षी खेमे के प्रति उसकी सोच को स्पष्ट करता है, जो आने वाले समय में राजनीतिक बहस को और तेज कर सकता है।",
             "published": "2026-12-24T07:49:09+00:00"
-          },
-          {
-            "title": "मैच के दौरान मैदान पर मौत का तांडव, आसमान से बिजली गिरने से 6 की मौत, चारों तरफ पसरा मातम",
-            "link": "https://hindi.oneindia.com/news/sports/more-sports/south-africa-football-match-6-killed-after-lightning-strike-1711021.html",
-            "source": "Oneindia Hindi",
-            "summary": "दक्षिण अफ्रीका के लिम्पोपो प्रांत से एक बेहद दुखद और चौंकाने वाली खबर सामने आई है, जहां एक फुटबॉल मैच के दौरान कुदरत का कहर बरपा। मैच के बीच अचानक आसमान से गिरी बिजली ने खेल के मैदान को मातम में बदल दिया। इस हृदयविदारक हादसे में छह लोगों ने अपनी जान गंवा दी, जबकि 11 अन्य खिलाड़ी और दर्शक गंभीर रूप से घायल हो गए। रिपोर्ट के अनुसार, बिजली गिरने के बाद मची अफरा-तफरी के बीच मौके पर ही अफसोसनाक स्थिति पैदा हो गई थी। घटना की भयावहता को देखते हुए वहां चल रहे फुटबॉल टूर्नामेंट को तुरंत प्रभाव से रद्द कर दिया गया है। यह घटना खेल के मैदानों पर सुरक्षा और मौसम की अनिश्चितताओं को लेकर गंभीर सवाल खड़े करती है। अचानक हुई इस प्राकृतिक आपदा ने पूरे इलाके में शोक की लहर दौड़ा दी है और लोग इस त्रासदी से स्तब्ध हैं। स्थानीय प्रशासन और राहत दल ने घायलों को अस्पताल में भर्ती कराया है, जहां उनका इलाज जारी है। इस हादसे ने न केवल आयोजकों बल्कि पूरे खेल जगत को झकझोर कर रख दिया है, क्योंकि खेल का मैदान, जो उत्साह का केंद्र होना चाहिए था, वह पल भर में किसी वीभत्स त्रासदी का गवाह बन गया।",
-            "published": "2026-12-24T13:04:45+05:30"
           }
         ],
         "Entertainment": [
+          {
+            "title": "अरबाज खान ने दिखाई बेटी सिपारा की पहली झलक, डिंपल वाली मुस्कान पर फिदा हुए फैंस, वेडिंग एनिवर्सरी पर सरप्राइज",
+            "link": "https://hindi.oneindia.com/news/entertainment/arbaaz-khan-reveals-first-glimpse-of-his-daughter-sipaara-fans-happy-to-see-her-dimpled-smile-1711097.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-24T15:06:15+05:30"
+          },
           {
             "title": "'Naseeruddin Shah की मानसिक हालत खराब, कटोरा लेकर काम मांग रहे होते', भड़के गजेंद्र चौहान और फिर जो हुआ",
             "link": "https://hindi.oneindia.com/news/entertainment/naseeruddin-shah-mentally-unstable-begging-for-work-with-bowl-in-his-hand-angry-gajendra-chauhan-1711041.html",
@@ -788,13 +795,6 @@
             "source": "Oneindia Hindi",
             "summary": "संगीत जगत के मशहूर गायक उदित नारायण का एक वीडियो सोशल मीडिया पर इन दिनों काफी बवाल मचा रहा है। इस वीडियो में उदित नारायण पाकिस्तानी एक्ट्रेस फिजा अली के साथ नजर आ रहे हैं, जिस दौरान उन्होंने एक्ट्रेस की कमर पर हाथ रखा। जैसे ही यह क्लिप वायरल हुई, इंटरनेट यूजर्स भड़क गए और गायक के इस व्यवहार पर अपनी नाराजगी जाहिर की। लोग सोशल मीडिया के माध्यम से उदित नारायण के इस अंदाज को अनुचित और सम्मान से परे बता रहे हैं। हालांकि फिजा अली और उदित नारायण की तरफ से इस विवाद पर कोई आधिकारिक सफाई नहीं आई है, लेकिन पब्लिक प्लेटफॉर्म पर उदित नारायण की आलोचना का दौर जारी है। इंटरनेट पर सक्रिय लोग इस मामले को लेकर बंटे हुए नजर आ रहे हैं, जहाँ एक पक्ष इसे सेलिब्रिटी मुलाकात के दौरान की एक सामान्य घटना बता रहा है, तो वहीं दूसरा पक्ष इसे मर्यादा के खिलाफ मान रहा है। यह पूरा प्रकरण दिखाता है कि सोशल मीडिया पर किसी भी सेलिब्रिटी के हर छोटे-बड़े एक्शन पर लोगों की कितनी पैनी नजर रहती है और कैसे कुछ ही पलों में कोई भी वायरल क्लिप विवाद का विषय बन सकती है।",
             "published": "2026-12-23T08:05:23+05:30"
-          },
-          {
-            "title": "Bigg Boss 20 में Qazi की हार पर धर्म की राजनीति? उमर अब्दुल्ला का पलटवार, पूछा- 'वोटिंग को धार्मिक मानती BJP?'",
-            "link": "https://hindi.oneindia.com/news/entertainment/bigg-boss-20-omar-abdullah-hits-back-at-bjp-over-qazi-touqeer-defeat-religion-controversy-1710071.html",
-            "source": "Oneindia Hindi",
-            "summary": "बिग बॉस 20 के ग्रैंड फिनाले के बाद काज़ी तौकीर की हार को लेकर सोशल मीडिया और राजनीतिक गलियारों में एक नई बहस छिड़ गई है। काज़ी के फर्स्ट रनर-अप रहने के बाद उनकी हार को धर्म और राजनीति से जोड़कर देखा जा रहा है, जिस पर जम्मू-कश्मीर के मुख्यमंत्री उमर अब्दुल्ला ने कड़ी प्रतिक्रिया दी है। उमर अब्दुल्ला ने भाजपा पर निशाना साधते हुए पूछा कि क्या वे अब इस रियलिटी शो की वोटिंग को भी धार्मिक चश्मे से देख रहे हैं? असल में यह विवाद तब शुरू हुआ जब कुछ लोगों ने काज़ी की हार के पीछे वोटिंग पैटर्न में धर्म को आधार बनाने की बात कही। उमर अब्दुल्ला का तर्क है कि अगर भाजपा यह मानती है कि उनकी वोट अपील के कारण काज़ी को नुकसान हुआ है, तो यह पार्टी की उस मानसिकता को दर्शाता है जो हर छोटी बात को धार्मिक रंग देने में विश्वास रखती है। उन्होंने इसे पूरी तरह से निराधार बताते हुए स्पष्ट किया कि एक शो की हार-जीत को राजनीति और धार्मिक एंगल देना पूरी तरह से गलत है। यह मुद्दा अब केवल एंटरटेनमेंट तक सीमित न रहकर राजनीतिक आरोप-प्रत्यारोप का एक नया जरिया बन गया है, जिस पर सोशल मीडिया में भी लंबी बहस जारी है।",
-            "published": "2026-12-22T22:04:32+05:30"
           }
         ]
       }
@@ -895,6 +895,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "\"iPhone வேண்டும்\".. ஆசையோடு கேட்ட நபரின் ஆசையை நிறைவேற்றிய பாஜக முதல்வர்! நேரில் ‘ஐபோன் 18’ பரிசு",
+            "link": "https://tamil.oneindia.com/news/international/assam-cm-himanta-biswa-sarma-gifts-iphone-to-the-man-who-asks-him-beofore-3-months-855973.html",
+            "source": "Oneindia Tamil",
+            "summary": "",
+            "published": "2026-12-24T15:12:13+05:30"
+          },
+          {
             "title": "கோவை: தலை துண்டிக்கப்பட்ட நிலையில் பெண்ணின் சடலம் கண்டெடுப்பு; 4 தனிப்படைகளை அமைத்து விசாரணை",
             "link": "https://www.bbc.com/tamil/articles/c54ggm23dkl3o?at_medium=RSS&at_campaign=rss",
             "source": "BBC Tamil",
@@ -970,13 +977,6 @@
             "source": "BBC Tamil",
             "summary": "ஓசூர் சிப்காட் அருகிலுள்ள எழில் நகர் பகுதியில் அமைந்திருக்கும் தனியார் தொழிற்சாலை ஒன்றில் சிறுத்தை புகுந்தது அப்பகுதி மக்களிடையே பெரும் பீதியை ஏற்படுத்தியுள்ளது. இரவு நேரத்தில் தொழிற்சாலை வளாகத்திற்குள் சிறுத்தை நுழைந்ததைக் கண்ட தொழிலாளர்கள், உயிருக்குப் பயந்து அலறியடித்துக்கொண்டு வெளியேறியுள்ளனர். தகவல் அறிந்து விரைந்து வந்த வனத்துறை அதிகாரிகள் மற்றும் மீட்புக் குழுவினர் சிறுத்தையைப் பிடிக்கும் பணியில் தீவிரமாக ஈடுபட்டு வருகின்றனர். மக்கள் நடமாட்டம் மிகுந்த பகுதியில் சிறுத்தை நுழைந்திருப்பது ஒசூர் சுற்றுவட்டாரப் பகுதிகளில் வசிக்கும் மக்களிடையே அச்சத்தை உருவாக்கியுள்ளது. வனப்பகுதியை ஒட்டியுள்ள தொழிற்சாலைகளில் வனவிலங்குகள் நுழைவது அவ்வப்போது நடந்தாலும், இரவு நேரத்தில் தொழிற்சாலைக்குள் சிறுத்தை இருப்பது மிகப்பெரிய சவாலாகப் பார்க்கப்படுகிறது. தொழிலாளர்களின் பாதுகாப்பு கருதி அந்தப் பகுதியில் பாதுகாப்பு நடவடிக்கைகள் தீவிரப்படுத்தப்பட்டுள்ளன. சிறுத்தையைத் தேடும் பணியில் வனத்துறையினர் நவீன கேமராக்கள் மற்றும் கூண்டுகளைப் பயன்படுத்தும் முயற்சியில் ஈடுபட்டுள்ளனர். விரைவில் அந்த சிறுத்தையைப் பாதுகாப்பாகக் காட்டில் விடுவிக்க நடவடிக்கை எடுக்கப்பட்டு வருவதாகவும், மக்கள் அச்சப்பட வேண்டாம் என்றும் அதிகாரிகள் தரப்பில் தெரிவிக்கப்பட்டுள்ளது.",
             "published": "2026-12-24T02:06:44+00:00"
-          },
-          {
-            "title": "சுறா மீன் கக்கிய மனிதக் கை - 90 ஆண்டுகளாக நீடிக்கும் விடை தெரியாத கொலை மர்மம்",
-            "link": "https://www.bbc.com/tamil/articles/c6933pzv91geo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Tamil",
-            "summary": "ஆஸ்திரேலிய வரலாற்றில் மிகவும் பரபரப்பான மற்றும் மர்மமான கொலை வழக்குகளில் ஒன்றாக, சுமார் 90 ஆண்டுகளுக்கு முன்பு நடந்த ஒரு சம்பவம் இன்றும் அனைவரையும் திகைப்பில் ஆழ்த்தி வருகிறது. ஒரு சுறா மீன் உயிருடன் பிடிக்கப்பட்டு, பின்னர் அது சிறைபிடிக்கப்பட்ட நிலையில் ஒரு மனிதனின் கையை கக்கியதுதான் இந்த விசித்திரமான தொடக்கம். இந்த அதிர்ச்சிகரமான காட்சி, அந்த காலகட்டத்தில் பெரும் பரபரப்பை ஏற்படுத்தியதுடன், ஆஸ்திரேலியாவின் குற்றவியல் வரலாற்றில் ஒரு புதிய திருப்பத்தை ஏற்படுத்தியது. ஒரு சுறா மீன் மனிதர்களைத் தாக்கும் என்ற பொதுவான அச்சம் நிலவி வந்த சூழலில், இச்சம்பவம் அந்த எண்ணத்தை மேலும் வலுப்படுத்தியது. ஆனால், அந்த கை யாருடையது? அந்த நபர் எவ்வாறு கொல்லப்பட்டார்? என்ற கேள்விகள் இன்றுவரை விடை தெரியாத புதிராகவே நீடிக்கின்றன. இந்த வழக்கைச் சுற்றியுள்ள மர்மம் பல தசாப்தங்களாகத் தொடர்வதால், இது ஆஸ்திரேலிய ஊடகங்களிலும் பொதுமக்களிடமும் இன்றும் விவாதப் பொருளாக உள்ளது. சுறாவின் வயிற்றிலிருந்து கண்டெடுக்கப்பட்ட அந்த மனித கை, ஒரு திட்டமிட்ட கொலையின் அடையாளமாக கருதப்பட்டாலும், அதற்கான போதிய தடயங்களோ அல்லது ஆதாரங்களோ அந்த காலகட்டத்தில் கிடைக்கவில்லை. இந்த மர்மமான நிகழ்வு, சுறா மீன்கள் மனிதர்களுக்கு எதிராகச் செயல்படுவதாகக் கருதப்பட்ட வதந்திகளுக்கும், உண்மையான குற்றப் பின்னணிக்கும் இடையே ஒரு மர்மமான எல்லையை உருவாக்கியுள்ளது. ஒன்பது தசாப்தங்களைக் கடந்தும் தீர்க்கப்படாமல் இருக்கும் இந்த வழக்கு, இன்றும் தடயவியல் ஆய்வாளர்களுக்கும் புலனாய்வுத் துறைக்கும் ஒரு சவாலாகவே இருந்து வருகிறது.",
-            "published": "2026-12-24T01:44:10+00:00"
           }
         ],
         "Entertainment": [
@@ -1072,18 +1072,39 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "బస్సులోంచి గుట్కా ఉమ్మాడు..చిర్రెత్తుకొచ్చిన బైకర్‌ రియాక్షన్‌ వైరల్‌ వీడియో",
-            "link": "https://www.sakshi.com/telugu-news/national/passenger-spits-gutka-biker-moving-bus-gets-pulled-out-be-taught-lesson",
-            "source": "Sakshi",
+            "title": "కేంద్రమంత్రితో లక్ష్మీపార్వతి రహస్య భేటీ..! తెరపైకి కొత్త సమీకరణాలు?",
+            "link": "https://telugu.oneindia.com/news/andhra-pradesh/late-ntrs-wife-lakshmi-parvathi-s-meeting-with-chirag-paswan-sparks-political-buzz-520617.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-24T09:22:19+00:00"
+            "published": "2026-12-24T15:21:11+05:30"
           },
           {
-            "title": "బాబు ఏలుబడిలో పరిశ్రమలకు తాళం",
-            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/msme-closers-andhra-pradesh-reveals-union-govt-data-2996480",
-            "source": "Sakshi",
+            "title": "'కింగ్' మూవీ రివ్యూ: షారుఖ్ ఖాన్ బాక్సాఫీస్ కింగ్ అనిపించుకున్నాడా?",
+            "link": "https://www.bbc.com/telugu/articles/c94ggxzvkvr2o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Telugu",
             "summary": "",
-            "published": "2026-12-24T09:15:28+00:00"
+            "published": "2026-12-24T09:40:12+00:00"
+          },
+          {
+            "title": "అసెంబ్లీ వేదికగా రేవంత్ అనూహ్య నిర్ణయం- కేసీఆర్ వాట్ నెక్స్ట్..!!",
+            "link": "https://telugu.oneindia.com/news/telangana/cm-revanth-reddy-to-move-resolution-against-delimitation-bill-on-last-day-of-assembly-sessions-520615.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-24T15:06:52+05:30"
+          },
+          {
+            "title": "క్యాష్ కింగే.. లోక్‌సభలో కేంద్రం కీలక ప్రకటన",
+            "link": "https://telugu.oneindia.com/news/business/digital-payments-soar-33-times-yet-currency-in-circulation-hits-rs-43-46-lakh-crore-finance-ministr-520611.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-24T14:59:50+05:30"
+          },
+          {
+            "title": "Coimbatore: ఒక పక్క బర్త్‌డే కేక్‌.. మరోవైపు మొండెం.. - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONDJkdnVQeVZXSW55X0dwbkx4ZHd0emNQejdBNkFLU3pNSmdveS1YYXZ0T1ZPU0t2LTR0b0NicW51VThmZlhXWVBLVFltajFFWkxYNzBHT1pVS0VKZnNQVWlqdjMzb3g2SV8tXzBmZ3pvLXZaazBMQ1dldlFwd0dOdWdVaUNUWEhQX0FTQ0ljZWJXNkE4Z2fSAZYBQVVfeXFMTjQyZHZ1UHlWV0lueV9HcG5MeGR3dHpjUHo3QTZBS1N6TUpnb3ktWGF2dE9WT1NLdi00dG9DYnFudVU4ZmZYV1lQS1RZbWoxRVpMWDcwR09aVUtFSmZzUFVpanYzM294NklfLV8wZmd6by12WmswTENXZXZRcHdHTnVnVWlDVFhIUF9BU0NJY2ViVzZBOGdn?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-24T09:11:18+00:00"
           },
           {
             "title": "భారత్ వీడనున్న షేక్ హసీనా- రీఎంట్రీకి ముహుర్తం- మద్దతుదారులకు మెసేజ్..!",
@@ -1100,39 +1121,11 @@
             "published": "2026-12-24T14:36:22+05:30"
           },
           {
-            "title": "బాలీవుడ్‌లో భయం.. భయం.. సన్నీలియోన్‌కు బెదిరింపులు",
-            "link": "https://www.sakshi.com/telugu-news/movies/sunny-leone-10-crore-threat-2996479",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-24T09:04:46+00:00"
-          },
-          {
-            "title": "నీ పని నువ్వు చూసుకో: వార్నర్‌కు రోహిత్‌ వార్నింగ్‌!.. ఆ తర్వాత",
-            "link": "https://www.sakshi.com/telugu-news/sports/mind-your-own-business-rohit-sharma-altercation-warner-mcg-2996476",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-24T09:00:00+00:00"
-          },
-          {
-            "title": "జేఈఈ ఫెయిల్ అయిన కుర్రాడు.. ఏళ్ల తర్వాత అదే ఐఐటీలో ప్రొఫెసర్‌గా పాఠాలు!",
-            "link": "https://www.sakshi.com/telugu-news/family/missing-iit-seat-teaching-iit-bombay-bengaluru-ceo-arjun-jain-2996478",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-24T08:57:51+00:00"
-          },
-          {
             "title": "King Movie Review Telugu: రివ్యూ: కింగ్‌.. షారుక్‌ఖాన్‌ యాక్షన్‌ థ్రిల్లర్‌ ఎలా ఉంది? - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV0puUEdLTXA4TmZCankwaDRoRzQ1YnNZeFdlV0hOSWZabF9zOWRJcXlHTVN2S2Z0OU1CLWtPcUNIZ28xdElGaUMxN0FYU1RuUV9SUHI3SjFmcG9kWC1Wb2lnemNIeXdTenk5aUlUVV9NZ21hemg2QS0xU00xdUUtNHRfbGxlLTI1aHZRa0V2aDM3YWtyWkdiMjlZOU4yMVhI0gGgAUFVX3lxTE9XSm5QR0tNcDhOZkJqeTBoNGhHNDVic1l4V2VXSE5JZlpsX3M5ZElxeUdNU3ZLZnQ5TUIta09xQ0hnbzF0SUZpQzE3QVhTVG5RX1JQcjdKMWZwb2RYLVZvaWd6Y0h5d1N6eTlpSVRVX01nbWF6aDZBLTFTTTF1RS00dF9sbGUtMjVodlFrRXZoMzdha3JaR2IyOVk5TjIxWEg?oc=5",
             "source": "Eenadu",
             "summary": "",
             "published": "2026-12-24T08:49:39+00:00"
-          },
-          {
-            "title": "ఇల్లు.. ఈఎంఐ.. ఎక్కడ.. ఎంత భారం?",
-            "link": "https://www.sakshi.com/telugu-news/business/hyderabad-bengaluru-mumbai-home-loan-emi-affordability-2026-2996477",
-            "source": "Sakshi",
-            "summary": "",
-            "published": "2026-12-24T08:49:28+00:00"
           },
           {
             "title": "అంత్యక్రియల సమయంలో భారీ బాంబు పేలుడు.. 13 మంది దుర్మరణం!",
@@ -1142,21 +1135,42 @@
             "published": "2026-12-24T14:15:57+05:30"
           },
           {
-            "title": "దాదా మూవీ పబ్లిక్ టాక్ వీడియో",
-            "link": "https://www.sakshi.com/video/cinema/dada-movie-genuine-public-talk-telugu-2996475",
-            "source": "Sakshi",
+            "title": "Rashmika Mandanna: కాలికి గాయమైనా డ్యాన్స్‌ చేశా.. తర్వాత ఏడ్చా: రష్మిక - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUEtMVllYVWc4clpLYUc4bk0xb25LMG1kQ2hlSkhiYkpVMXEwcmJrZVVYM1pRcVIwckRtOGFYNEFOcnJVTmVsZG4tRENIMzFtVDB6MHBmcUhjSWVPUi03U1FBZVVTV0g0Y2NqUm9FM1hWZW42T3ZEU082ck9SVzZ4Rnp1TDlQS1ZHSF9MbE1rRjRfTTFzdmRpcm10cDZoUW44SWlHZmJNY3VxMkwwN2hGNHNlejNDUzk0S2V4Q0ZYSTc0bjJkRzU40gHHAUFVX3lxTE1QS0xWWVhVZzhyWkthRzhuTTFvbkswbWRDaGVKSGJiSlUxcTByYmtlVVgzWlFxUjByRG04YVg0QU5yclVOZWxkbi1EQ0gzMW1UMHowcGZxSGNJZU9SLTdTUUFlVVNXSDRjY2pSb0UzWFZlbjZPdkRTTzZyT1JXNnhGenVMOVBLVkdIX0xsTWtGNF9NMXN2ZGlybXRwNmhRbjhJaUdmYk1jdXEyTDA3aEY0c2V6M0NTOTRLZXhDRlhJNzRuMmRHNTg?oc=5",
+            "source": "Eenadu",
             "summary": "",
-            "published": "2026-12-24T08:40:01+00:00"
+            "published": "2026-12-24T08:27:43+00:00"
           },
           {
-            "title": "పర్యావరణ విద్యకు యునెస్కోతో ఆర్గానో ఎట్ స్కూల్ భాగస్వామ్యం",
-            "link": "https://www.sakshi.com/telugu-news/telangana/organo-et-school-partners-unesco-global-greening-education-partnership",
-            "source": "Sakshi",
+            "title": "DADA Movie Review: రివ్యూ: ‘దాదా’.. బాలకృష్ణ న్యూ యాక్షన్‌ డ్రామా ఎలా ఉంది? - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QWnd0cV91Y1BXSzlIbFRYTjFjUzVBNXF0eUppOVlWaVpnWHlDb0VUblYteXRjMVY0WFNRV1k2UmFXRkJGblNJZWR2b2NzYkJ3S3R6S3hPWVpONjV6YjExV01idTZsVlpHWkkzeUNiOVdrd1JLcl9FSFYwM2RqZ1nSAX9BVV95cUxOUFp3dHFfdWNQV0s5SGxUWE4xY1M1QTVxdHlKaTlZVmlaZ1h5Q29FVG5WLXl0YzFWNFhTUVdZNlJhV0ZCRm5TSWVkdm9jc2JCd0t0ekt4T1laTjY1emIxMVdNYnU2bFZaR1pJM3lDYjlXa3dSS3JfRUhWMDNkamdZ?oc=5",
+            "source": "Eenadu",
             "summary": "",
-            "published": "2026-12-24T08:37:43+00:00"
+            "published": "2026-12-24T08:20:13+00:00"
+          },
+          {
+            "title": "నేరుగా ఉద్యమ బరిలోకి జగన్ - కీలక ప్రకటన..!!",
+            "link": "https://telugu.oneindia.com/news/andhra-pradesh/ys-jagan-announces-agitation-in-all-districts-to-support-farmers-in-his-pulivendula-tour-details-he-520601.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-24T13:38:41+05:30"
           }
         ],
         "Entertainment": [
+          {
+            "title": "మాస్ సినిమాలకు బాలయ్య బ్రేక్? కొరటాల శివతో సరికొత్త ప్రయోగం!",
+            "link": "https://telugu.oneindia.com/entertainment/nandamuri-balakrishna-to-break-his-mass-image-new-experiment-with-koratala-siva-full-details-here-520613.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-24T15:01:39+05:30"
+          },
+          {
+            "title": "2026లో ఓటీటీలో బెస్ట్ రొమాంటిక్ అండ్ బోల్డ్ సీన్స్ మూవీ",
+            "link": "https://telugu.oneindia.com/entertainment/cocktail-2-best-movie-with-romantic-and-bold-scenes-on-ott-in-2026-520597.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-24T15:00:19+05:30"
+          },
           {
             "title": "King Movie Review: 'కింగ్' మూవీ రివ్యూ.. హిట్టా.. ఫట్టా?",
             "link": "https://telugu.oneindia.com/entertainment/king-movie-review-shah-rukh-khan-king-hit-or-flop-telugu-review-and-rating-details-here-520599.html",
@@ -1226,20 +1240,6 @@
             "source": "Oneindia Telugu",
             "summary": "",
             "published": "2026-12-23T14:00:18+05:30"
-          },
-          {
-            "title": "ప్రపంచ సినిమా గతిని మార్చిన సూపర్ స్టార్, కౌబాయ్ క్లింట్ ఈస్ట్‌వుడ్ కన్నుమూత",
-            "link": "https://telugu.oneindia.com/entertainment/hollywood-actor-and-filmmaker-clint-eastwood-has-died-at-age-of-96-at-his-home-in-carmel-california-520395.html",
-            "source": "Oneindia Telugu",
-            "summary": "ప్రపంచ సినిమా చరిత్రలో ఒక గొప్ప అధ్యాయం ముగిసింది. కౌబాయ్ సినిమాల ద్వారా విశ్వవ్యాప్తంగా గుర్తింపు పొందిన దిగ్గజ హాలీవుడ్ నటుడు మరియు దర్శకుడు క్లింట్ ఈస్ట్‌వుడ్ తన 96వ ఏట కన్నుమూశారు. కాలిఫోర్నియాలోని కార్మెల్‌లో ఉన్న తన నివాసంలో ఆయన తుదిశ్వాస విడిచారని సమాచారం. కేవలం ఒక నటుడిగానే కాకుండా, అద్భుతమైన చిత్రాలను నిర్మించి, దర్శకత్వం వహించిన వ్యక్తిగా ఆయనకు ప్రపంచవ్యాప్తంగా లక్షలాది మంది అభిమానులు ఉన్నారు. తన విలక్షణమైన శైలితో దశాబ్దాల పాటు వెండితెరను ఏలిన ఈస్ట్‌వుడ్, 'ఏ ఫిస్ట్ ఫుల్ ఆఫ్ డాలర్స్' వంటి సినిమాలతో యాక్షన్ హీరోగా ఎదిగారు. అనంతరం దర్శకుడిగా మారి ఆస్కార్ వంటి ప్రతిష్టాత్మక అవార్డులను గెలుచుకుని తన మేధస్సును నిరూపించుకున్నారు. ఆయన మరణం ప్రపంచ సినీ పరిశ్రమకు తీరని లోటు. హాలీవుడ్‌లోనే కాకుండా అంతర్జాతీయ స్థాయిలో ఎంతోమంది దర్శకులకు ఆయన ఒక స్పూర్తిగా నిలిచారు. క్లింట్ ఈస్ట్‌వుడ్ పోషించిన పాత్రలు మరియు ఆయన రూపొందించిన సినిమాలు తరతరాలకు గుర్తుండిపోతాయి. ఆయన మరణవార్త తెలుసుకున్న ప్రపంచవ్యాప్తంగా ఉన్న ప్రముఖులు మరియు అభిమానులు సోషల్ మీడియా వేదికగా నివాళులర్పిస్తున్నారు. ఒక శకం ముగిసిందని సినీ విశ్లేషకులు అభిప్రాయపడుతున్నారు.",
-            "published": "2026-12-23T08:23:52+05:30"
-          },
-          {
-            "title": "ప్రభాస్ 'స్పిరిట్' టీజర్ కు కౌంట్ డౌన్ స్టార్ట్..? పూనకాలకు రెడీ అయిపోండి..!",
-            "link": "https://telugu.oneindia.com/entertainment/spirit-the-countdown-for-the-prabhas-spirit-teaser-begun-get-ready-for-electrifying-experience-520377.html",
-            "source": "Oneindia Telugu",
-            "summary": "ప్రభాస్ నటిస్తున్న 'స్పిరిట్' సినిమా టీజర్ విడుదల కోసం అభిమానులు ఎంతో ఆత్రుతగా ఎదురుచూస్తున్నారు. ఈ సినిమాపై ఇప్పటికే భారీ అంచనాలు నెలకొనగా, టీజర్ విడుదల సమయం దగ్గరపడుతోందన్న వార్తలు సోషల్ మీడియాలో వైరల్ అవుతున్నాయి. సందీప్ రెడ్డి వంగా దర్శకత్వంలో తెరకెక్కుతున్న ఈ చిత్రం, ప్రభాస్ కెరీర్‌లోనే ఒక మైలురాయిగా నిలిచిపోతుందని చిత్ర బృందం నమ్ముతోంది. టీజర్ రిలీజ్ డేట్ ఖరారు కాగానే ప్రభాస్ అభిమానుల పూనకాలు మొదలవ్వడం ఖాయమని ట్రేడ్ వర్గాలు చెబుతున్నాయి. యాక్షన్ ఎంటర్‌టైనర్‌గా రూపొందుతున్న ఈ సినిమాలో ప్రభాస్ పవర్‌ఫుల్ పోలీస్ ఆఫీసర్ పాత్రలో కనిపించబోతున్నారని ప్రచారం జరుగుతోంది. టీజర్ విడుదల కోసం కౌంట్‌డౌన్ మొదలైందని వస్తున్న వార్తలు సినిమాపై హైప్‌ను మరింత పెంచాయి. ప్రభాస్ అభిమానులు సోషల్ మీడియాలో ఇప్పటికే హంగామా మొదలుపెట్టారు. ఈ సినిమా కేవలం ప్రభాస్ మార్కెట్‌ను మాత్రమే కాకుండా, పాన్ ఇండియా స్థాయిలో కొత్త రికార్డులను సృష్టిస్తుందని ఆశిస్తున్నారు. టీజర్‌లో ఉండే విజువల్స్ మరియు బిజిఎం ప్రేక్షకులను మరో లోకంలోకి తీసుకెళ్తాయని అందరూ ఆశపడుతున్నారు. త్వరలోనే అధికారిక ప్రకటన వెలువడే అవకాశం ఉందని తెలుస్తోంది, ఆ క్షణం కోసం మొత్తం టాలీవుడ్ ఎదురుచూస్తోంది.",
-            "published": "2026-12-22T20:09:52+05:30"
           }
         ]
       }
@@ -1248,6 +1248,13 @@
       "label": "ಕನ್ನಡ",
       "categories": {
         "Top Stories": [
+          {
+            "title": "ಅಯೋಧ್ಯೆಯಲ್ಲಿ ಭೀಕರ ಅಪಘಾತ: ಕಲಬುರಗಿ ಜಿಲ್ಲೆಯ ನಾಲ್ವರು ಸೇರಿ ಐವರು ಸ್ಥಳದಲ್ಲೇ ಸಾವು!",
+            "link": "https://kannada.oneindia.com/news/karnataka/ayodhya-road-accident-5-killed-in-horrific-road-accident-in-ayodhya-including-four-from-karnataka-k-478679.html",
+            "source": "Oneindia Kannada",
+            "summary": "",
+            "published": "2026-12-24T15:09:33+05:30"
+          },
           {
             "title": "ಈ ಬಾರಿ ಅದ್ಧೂರಿ ‘ರೈತರ ಹಬ್ಬ’ ಆಚರಣೆ ಇಲ್ಲ; ಸಚಿವ ಶಿವಲಿಂಗೇಗೌಡ, ಕಾರಣವೇನು ?",
             "link": "https://kannada.oneindia.com/news/karnataka/no-grand-farmers-festival-in-arsikere-this-year-minister-shivalingegowda-explains-why-478677.html",
@@ -1324,13 +1331,6 @@
             "source": "Oneindia Kannada",
             "summary": "",
             "published": "2026-12-24T12:39:08+05:30"
-          },
-          {
-            "title": "Water Crisis: ಗ್ಯಾರಂಟಿ ಪ್ರಚಾರದಲ್ಲಿ ಜನರ ದಾಹ ಮರೆತ ಸರ್ಕಾರ?, 70 ಹಳ್ಳಿಗಳಲ್ಲಿ ಹಾಹಾಕಾರ, 274 ಗ್ರಾಮಗಳಿಗೆ ಭೀತಿ",
-            "link": "https://kannada.oneindia.com/news/karnataka/chikkaballapur-water-crisis-70-villages-hit-274-at-risk-as-k-sudhakar-slams-state-govt-478653.html",
-            "source": "Oneindia Kannada",
-            "summary": "",
-            "published": "2026-12-24T12:34:30+05:30"
           }
         ],
         "Entertainment": [
