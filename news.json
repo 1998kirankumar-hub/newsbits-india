@@ -1,10 +1,24 @@
 {
-  "updated_at": "2026-12-25T18:01:27.335199+00:00",
+  "updated_at": "2026-12-25T18:31:19.125335+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
+          {
+            "title": "Stampede at Nigeria Christmas charity event kills 19",
+            "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+            "published": "2026-12-25T17:57:12+00:00"
+          },
+          {
+            "title": "Air attack kills two at Yemen fuel port",
+            "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+            "published": "2026-12-25T17:51:58+00:00"
+          },
           {
             "title": "Vijay invites southern States’ Chief Ministers to Vettri Tamil Nadu Thiruvizha; Shivakumar confirms participation",
             "link": "https://www.thehindu.com/news/national/tamil-nadu/vijay-invites-southern-states-chief-ministers-to-vettri-tamil-nadu-thiruvizha-shivakumar-confirms-attendance/article71856613.ece",
@@ -88,20 +102,6 @@
             "source": "BBC World",
             "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
             "published": "2026-12-25T17:30:13+00:00"
-          },
-          {
-            "title": "Add three new votes daily in poll-bound States, PM Modi tells BJP workers",
-            "link": "https://www.thehindu.com/news/national/pm-modi-bjp-seva-doot-abhiyan-december-25-2026/article71856980.ece",
-            "source": "The Hindu",
-            "summary": "The Prime Minister also advised the BJP workers to practice “positive politics” to deepen engagement with the people",
-            "published": "2026-12-25T22:57:44+05:30"
-          },
-          {
-            "title": "Kashmir Hit By Heavy Snowfall, Highways Shut, Flights Suspended",
-            "link": "https://www.ndtv.com/india-news/jammu-and-kashmir-hit-by-heavy-snowfall-highways-shut-flights-suspended-nh-1-national-12513098#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Air traffic was also suspended on Friday, and no flights could land or take off from the Srinagar airport.",
-            "published": "2026-12-25T22:56:21+05:30"
           }
         ],
         "India": [
@@ -192,6 +192,20 @@
         ],
         "World": [
           {
+            "title": "Stampede at Nigeria Christmas charity event kills 19",
+            "link": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+            "published": "2026-12-25T17:57:12+00:00"
+          },
+          {
+            "title": "Air attack kills two at Yemen fuel port",
+            "link": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+            "published": "2026-12-25T17:51:58+00:00"
+          },
+          {
             "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
             "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
             "source": "BBC World",
@@ -260,20 +274,6 @@
             "source": "Al Jazeera",
             "summary": "",
             "published": "2026-12-25T14:28:11+00:00"
-          },
-          {
-            "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
-            "published": "2026-12-25T14:15:09+00:00"
-          },
-          {
-            "title": "China warns of global economic chaos over US chip law",
-            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-            "published": "2026-12-25T14:01:20+00:00"
           }
         ],
         "Business": [
@@ -1086,6 +1086,13 @@
             "published": "2026-12-25T22:11:43+05:30"
           },
           {
+            "title": "Gautam Gambhir: క్రిస్మస్ వేడుకలకు దూరంగా గంభీర్.. కుటుంబాన్ని మిస్ అవుతున్నా అంటూ భావోద్వేగ పోస్ట్ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeUhUVlVUcnZzQTE2SkVnZXlIdlk5MUJDcXJSR3VhamdSSUt5M3lGVzN4RG0ybU9wUDlFLWk5dVFCLVBYUk0zX2RfaUxXWnFCR0d6NTBXUnE5U093VlNvc1BmSDBfTW1ZRHA0Qjl1QmJLOXJscDVhRnU0TkVzTzhUaXFoWXZjZFVMV0Fpd3lBa3hUWVMxOFRBZHNnUm54TEVOZy1BYmxpV1FWZlZKV25DTTJua2ZaaFIzY2d1bGMtRFpRRVB2d2hsRUNqS1YzUdIBzgFBVV95cUxPeUhUVlVUcnZzQTE2SkVnZXlIdlk5MUJDcXJSR3VhamdSSUt5M3lGVzN4RG0ybU9wUDlFLWk5dVFCLVBYUk0zX2RfaUxXWnFCR0d6NTBXUnE5U093VlNvc1BmSDBfTW1ZRHA0Qjl1QmJLOXJscDVhRnU0TkVzTzhUaXFoWXZjZFVMV0Fpd3lBa3hUWVMxOFRBZHNnUm54TEVOZy1BYmxpV1FWZlZKV25DTTJua2ZaaFIzY2d1bGMtRFpRRVB2d2hsRUNqS1YzUQ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-25T16:16:50+00:00"
+          },
+          {
             "title": "Bhopal: టీ మీద పోశాడని.. కారుకు వేలాడదీసి.. 4 కి.మీలు ఈడ్చుకెళ్లి - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX3lCcEpHZmZPeW5ZUmNOdmhFRlZUeWpRbFJXZTMtTEhsQzBrQllWVEdfMHVvbjhFRW9LVEd4VlNHY0Y3ZktqUlFwR00wWF9GWnViYWFxZk8wS3RLSFlTRlk4Z2tNc2d2V3AzbHdzM1ZPZWVNbkZzdDZ0X1RQVlF6WVdHN3cxemEtM25BUUdibE5PYmdNSllRSUVad1JOWVpCZ2w3NjhmSlM3N0NZV0VBbl83Sm1DQdIBtgFBVV95cUxOX3lCcEpHZmZPeW5ZUmNOdmhFRlZUeWpRbFJXZTMtTEhsQzBrQllWVEdfMHVvbjhFRW9LVEd4VlNHY0Y3ZktqUlFwR00wWF9GWnViYWFxZk8wS3RLSFlTRlk4Z2tNc2d2V3AzbHdzM1ZPZWVNbkZzdDZ0X1RQVlF6WVdHN3cxemEtM25BUUdibE5PYmdNSllRSUVad1JOWVpCZ2w3NjhmSlM3N0NZV0VBbl83Sm1DQQ?oc=5",
             "source": "Eenadu",
@@ -1098,13 +1105,6 @@
             "source": "Oneindia Telugu",
             "summary": "",
             "published": "2026-12-25T21:00:28+05:30"
-          },
-          {
-            "title": "KCR: ‘కల్వకుంట్లకు కవితల హారం’ పుస్తకాన్ని ఆవిష్కరించిన కేసీఆర్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3MzZkMycjBWNjQyNUtMa25BY0JHcVQ2bVI0SC1WaV9LLVJDSGpuTFE0R0NCZkc3WEhYNUZXQmNieWRPNFUyeUlaSUR4ckRrRlFRd3NqVnNaMFpmV05KRHhQNTRhd3BHQTFzak9SWWdCSThKY09KQlh6TU92MjNxbWpSbmdrSXlIbkFPeU9hbUlfcHlkSlhKR3U3anFCSEVkWnZES3lta3d2ZDNLMWRGRdIBsAFBVV95cUxPb3MzZkMycjBWNjQyNUtMa25BY0JHcVQ2bVI0SC1WaV9LLVJDSGpuTFE0R0NCZkc3WEhYNUZXQmNieWRPNFUyeUlaSUR4ckRrRlFRd3NqVnNaMFpmV05KRHhQNTRhd3BHQTFzak9SWWdCSThKY09KQlh6TU92MjNxbWpSbmdrSXlIbkFPeU9hbUlfcHlkSlhKR3U3anFCSEVkWnZES3lta3d2ZDNLMWRGRQ?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-25T15:26:37+00:00"
           },
           {
             "title": "ఐఎస్ఎస్‌లో కనెక్టర్ సమస్య: 4 గంటలు స్పేస్ వాక్ చేసి కూడా రిపేర్ చేయలేకపోయిన వ్యోమగాములు, ఇదేమైనా ప్రమాదకరమా?",
@@ -1426,6 +1426,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "চলন্ত ট্রেনের শৌচালয়ে টেনে নিয়ে গিয়ে তরুণীকে যৌন হেনস্থা! সাফাইকর্মীকে গ্রেফতার করল জিআরপি - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdjV3R2hXZmFDS0RGR1lndlFuR1dIM1l3VFZ3MVA3LV90MGdGYllYRWNIWUY1VENTcTdmak9JN0RVS1FIRTJhUk9LMUgwaHRSN3lJd3FGajk5Q3hLY3lldVZJOFl1dlFiLXNVSVRjY2lFd08wMFl4S3FSOTlzSjc4bG9DTVZUTlhmUTNvQUhaLXI5ZW0waWpDejhJRFlQR3NacnAzQ1ZWbGFvUdIBrwFBVV95cUxQSlVNVzd1Z3d0ZDByeExLUFl4VlJLVG5qRVdSUkRXMHBUUUxkdlE4X3ZsaVhwdnVZdkZLTXA4U19WeVJSOU9QSDA0VEs1YWNxaThZT2w1ZjV1YTJ2YlExWWFRTVFadFF3b24tWm9IbTN2MzU3aURPejRPWkJZRGdmU0lFNzlGM19tWm8tVnBpenFtWXNlVU1ubVFvTlhYUTllRDBIQ0tIbUUwY005djQ4?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-25T17:34:16+00:00"
+          },
+          {
             "title": "আজকের দিন মেষ রাশি- ২৫ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
             "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTXI5eHBmRkJWLUk4OVdwR0RERWF5S0E0WjBUcEZnRHBfVU1NNVZwMUh1UVZVVzVGbEt3SmxENndPOC1TQk9HY2E3NXNQenlDWUo0ODJpMldLM0dTMkVMMm14NWR6TVlVczk0Vlg3aUJJTlRUaHJaTEpjWUlhb0E5UXBrNU9qVDBmOWxEUGhGSXpVaG9iaGNieF9hNVVLTWhBSkx0UW9xS3FPaHZt0gGyAUFVX3lxTE5vQ1BaTHNBS3pqS0c5ZlRzNFd1ek9tLUxlNFlqRW1CZ25qQklTUWJSQlpwc3MyMzJWM29CVnNJZWctejhpYzJTX2RPRlhpM2l4d1o2OWtiNDVxTTdMQmxuNERCZ0dRT1BRWEJJQW93Z2hOM0xRbk9LaDMzT09WN2MwZDlyY1U1UXF5bjhrbjc2TTR0ZTluY1VaQ1duVURjY1AzZk82U2FOV01sc0RKRnpjdEE?oc=5",
             "source": "Anandabazar Patrika",
@@ -1490,7 +1497,7 @@
           },
           {
             "title": "মাথা ঘোরানো টাকার প্রস্তাব নয়, আইপিএল ছাড়ার নেপথ্যে রয়েছে অন্য কারণ, জানালেন গোয়েন্‌কার দলের প্রাক্তনী মার্শ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWXZDOW9RbnY5RkdQQ2JrSzlEMUlIR2N4WVY5YXFGRHpwM3BxaEJ4N2tCN1ZFWVRTck9GQ1hjel96RlZSRFNZdkd3eHV1YjdUcUNRTkpBeVpDa0VQdzE3VlJVc1FvR0FuRF9HNXlLY29rR0Q1NDJwVzE5QTFfME9NMzFwd1dNcU5CRzhLdUl0THktWmhMRHQtcHljaUVMQ0pFRklUWmpDQ3Aza25Ic0xaMNIBtgFBVV95cUxOSHRCRmlNbEZQb09LRHFNZG1Yb0lQNFhQVFVrUnNrSkNWdHoyVktXeDJEZFFTeW9aeHJQRDZ1OTJPakNmM29IRXJHbk5sbDhCakF6cVdoODZXZVp3ajZfS3F0R3RRcmFTT0ZhZElUVVBPb0FRdGt6TVRpaTA5MzJxXzJLODM4bHpaek1uRkp2el83YzYtSlRrLVFjYV80cGxEZEtEaC1hQ1ZOUEpJQk9uWXFKUVJfdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSHRCRmlNbEZQb09LRHFNZG1Yb0lQNFhQVFVrUnNrSkNWdHoyVktXeDJEZFFTeW9aeHJQRDZ1OTJPakNmM29IRXJHbk5sbDhCakF6cVdoODZXZVp3ajZfS3F0R3RRcmFTT0ZhZElUVVBPb0FRdGt6TVRpaTA5MzJxXzJLODM4bHpaek1uRkp2el83YzYtSlRrLVFjYV80cGxEZEtEaC1hQ1ZOUEpJQk9uWXFKUVJfd9IBtgFBVV95cUxOSHRCRmlNbEZQb09LRHFNZG1Yb0lQNFhQVFVrUnNrSkNWdHoyVktXeDJEZFFTeW9aeHJQRDZ1OTJPakNmM29IRXJHbk5sbDhCakF6cVdoODZXZVp3ajZfS3F0R3RRcmFTT0ZhZElUVVBPb0FRdGt6TVRpaTA5MzJxXzJLODM4bHpaek1uRkp2el83YzYtSlRrLVFjYV80cGxEZEtEaC1hQ1ZOUEpJQk9uWXFKUVJfdw?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-25T12:46:12+00:00"
@@ -1501,13 +1508,6 @@
             "source": "Anandabazar Patrika",
             "summary": "",
             "published": "2026-12-25T12:03:55+00:00"
-          },
-          {
-            "title": "ভারতের ফুটবলারকে জোড়া লাথি, প্যালেস্টাইনের ফুটবলারকে নির্বাসিত করল ফিফা, দিতে হবে জরিমানাও - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPalU2TDMydjdSQ0NxSl9mX3FxcXRRZGJfVnBSazZYQXBMUGpiaFVhUjQ4MG9COUd3MHBpa2ZLVzlXcXJJT1ctN2d1N3ZkZ2lITVl1V0RRUDlCdTZEX1dSaEtGM2FJODVmSDQ5VE1YQkx6YTExMnVta0FLbVQ3VEc3YlhLUWticWI5NW9pcldYUkpPUGpuZTJDNGI4aXljVGs4c1AwQ1MyVExuTjJzUDhLNUVNVlh3aTREdGhfa0Q1NDh4VXdsb2lSWtIByAFBVV95cUxPalU2TDMydjdSQ0NxSl9mX3FxcXRRZGJfVnBSazZYQXBMUGpiaFVhUjQ4MG9COUd3MHBpa2ZLVzlXcXJJT1ctN2d1N3ZkZ2lITVl1V0RRUDlCdTZEX1dSaEtGM2FJODVmSDQ5VE1YQkx6YTExMnVta0FLbVQ3VEc3YlhLUWticWI5NW9pcldYUkpPUGpuZTJDNGI4aXljVGs4c1AwQ1MyVExuTjJzUDhLNUVNVlh3aTREdGhfa0Q1NDh4VXdsb2lSWg?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-25T11:52:36+00:00"
           }
         ]
       }
