@@ -1,196 +1,203 @@
 {
-  "updated_at": "2026-12-29T04:01:28.041803+00:00",
+  "updated_at": "2026-12-29T04:31:16.553626+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
+            "title": "Cyberattacks keep banks on edge; Bandhan Bank reports fresh incident",
+            "link": "https://timesofindia.indiatimes.com/business/india-business/bandhan-bank-reports-cybersecurity-incident-says-operations-and-banking-services-remain-unaffected/articleshow/137127319.cms",
+            "source": "Times of India",
+            "summary": "Bandhan Bank's December 28 disclosure of a cybersecurity incident came with reassurance that checks found no operational disruption. Its banking and payment services continued as it reviewed the incident and considered responses. The news followed an incident at Axis Bank, while State Bank of India faced related concerns. Reports said nine banks and one life insurer disclosed incidents over the fortnight, as…",
+            "published": "2026-12-29T09:53:14+05:30"
+          },
+          {
+            "title": "Bengal mine blast: 20 workers still feared trapped as rescue ops enter Day 16",
+            "link": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-20-workers-still-feared-trapped-as-rescue-ops-enter-day-16/articleshow/137127447.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-29T09:52:28+05:30"
+          },
+          {
+            "title": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
+            "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
+            "source": "The Hindu",
+            "summary": "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
+            "published": "2026-12-29T09:52:01+05:30"
+          },
+          {
+            "title": "Bengal mine blast: Rescue operation enters 16th day, 20 still feared trapped",
+            "link": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-rescue-operation-enters-16th-day-20-still-feared-trapped/article71867406.ece",
+            "source": "The Hindu",
+            "summary": "According to the latest Eastern Coalfields Limited (ECL) bulletin, nearly 300 mine rescue team deployments have been undertaken since the December 13 explosion",
+            "published": "2026-12-29T09:51:02+05:30"
+          },
+          {
+            "title": "Meera Velayudhan, historian and women’s rights activist, passes away at 78",
+            "link": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece",
+            "source": "The Hindu",
+            "summary": "She was the daughter of Dakshayani Velayudhan, the only Dalit woman in the Constituent Assembly and one of its 15 women members",
+            "published": "2026-12-29T09:49:28+05:30"
+          },
+          {
+            "title": "Opinion: Opinion| Tarique Rahman Is Helping Hasina Recover What She Lost: Political Relevance",
+            "link": "https://www.ndtv.com/opinion/tarique-rahman-is-helping-sheikh-hasina-recover-what-she-lost-political-relevance-12524411#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "By turning Sheikh Hasina's attempted homecoming into a battle of political exclusion, Tarique Rahman risks reviving the very political force he wants to eliminate, while creating greater space for radical Islamist elements.",
+            "published": "2026-12-29T09:41:34+05:30"
+          },
+          {
+            "title": "Bill to bolster rail safety passed in Rajya Sabha amid protests by Opposition",
+            "link": "https://www.hindustantimes.com/india-news/bill-to-bolster-rail-safety-passed-in-rajya-sabha-amid-protests-by-opposition-101798516750713.html",
+            "source": "Hindustan Times",
+            "summary": "Proposed changes include a points-based system for traffic offences, digitised trademark proceedings and revised rules for geographical indication rights.",
+            "published": "2026-12-29T09:41:31+05:30"
+          },
+          {
+            "title": "Hospital declares newborn dead, tries to sell baby in Telangana’s Medak",
+            "link": "https://www.thehindu.com/news/national/telangana/hospital-declares-newborn-dead-tries-to-sell-baby-in-medak/article71865679.ece",
+            "source": "The Hindu",
+            "summary": "Four arrested, including nursing home managing director and his brother, while doctor named in the case remains absconding",
+            "published": "2026-12-29T09:40:43+05:30"
+          },
+          {
+            "title": "956 candidates clear first-ever National Eligibility-cum-Entrance Test Pre-Ayurveda",
+            "link": "https://www.hindustantimes.com/india-news/956-candidates-clear-first-ever-national-eligibility-cum-entrance-test-preayurveda-101798517444494.html",
+            "source": "Hindustan Times",
+            "summary": "The Central Sanskrit University held the first edition of the nationwide examination on October 18 and November 5",
+            "published": "2026-12-29T09:40:43+05:30"
+          },
+          {
+            "title": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+            "link": "https://www.thehindu.com/data/nearly-half-of-indias-road-deaths-involve-two-wheelers-but-helmet-use-remains-low/article71866264.ece",
+            "source": "The Hindu",
+            "summary": "The share of those not wearing helmets continue to account for more than half the deaths even as fatalities of two-wheeler users in road accidents go up",
+            "published": "2026-12-29T09:38:35+05:30"
+          },
+          {
+            "title": "TB wards to be set up in five government hospitals in Tamil Nadu",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/tb-wards-to-be-set-up-in-five-government-hospitals-in-tamil-nadu/article71865367.ece",
+            "source": "The Hindu",
+            "summary": "The wards will be set up at government medical college hospitals at Erode, Kanniyakumari, Tiruvarur, Dharmapuri, and Government Hospital, Capper Hill at Cuddalore, at a cost of ₹5.30 crore",
+            "published": "2026-12-29T09:37:01+05:30"
+          },
+          {
+            "title": "45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks",
+            "link": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
+            "source": "The Hindu",
+            "summary": "Data compiled by Keralam Health authorities indicate there have been 45 deaths at Sabarimala in 2025-2026 season, of which 44 were due to cardiac events, in addition to cardiac-related deaths along the forest route and at referral centres",
+            "published": "2026-12-29T09:36:34+05:30"
+          },
+          {
+            "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+            "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+            "published": "2026-12-29T03:57:13+00:00"
+          },
+          {
             "title": "Urvil Patel: 'I don't start doubting myself or thinking about failure'",
             "link": "https://www.cricinfo.com/ci/content/story/1568707.html?ex_cid=OTC-RSS",
             "source": "ESPN Cricinfo",
             "summary": "\"An India cap is the dream, everything else is preparation for that moment,\" Gujarat wicketkeeper-batter Urvil Patel says as he continues to score heavily in domestic cricket",
             "published": "2026-12-29T03:53:30+00:00"
-          },
-          {
-            "title": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
-            "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
-            "source": "The Hindu",
-            "summary": "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
-            "published": "2026-12-29T09:21:20+05:30"
-          },
-          {
-            "title": "Daily Quiz: On founding day of Indian National Congress",
-            "link": "https://www.thehindu.com/news/national/daily-quiz-on-founding-day-of-indian-national-congress/article71863622.ece",
-            "source": "The Hindu",
-            "summary": "A quiz on the 141st founding day of the Indian National Congress (INC)",
-            "published": "2026-12-29T09:18:37+05:30"
-          },
-          {
-            "title": "Karnataka Chief Minister rules out release of water for irrigation",
-            "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
-            "source": "The Hindu",
-            "summary": "He said the government was also concerned about conserving groundwater and would not permit the drilling of new borewells except for drinking water purposes",
-            "published": "2026-12-29T09:16:56+05:30"
-          },
-          {
-            "title": "Sheikh Hasina's dramatic U-turn after hours of drama at Petrapole border | Timeline",
-            "link": "https://www.hindustantimes.com/india-news/sheikh-hasins-dramatic-u-turn-after-hours-of-drama-at-petrapole-border-timeline-101798509735849.html",
-            "source": "Hindustan Times",
-            "summary": "Here's how the day unfolded, from Hasina's departure from Kolkata to her dramatic U-turn at the Bangladesh border.",
-            "published": "2026-12-29T09:15:38+05:30"
-          },
-          {
-            "title": "'Of course it's a surprise': Carlsen reacts after Pranav V wins World Rapid title",
-            "link": "https://timesofindia.indiatimes.com/sports/chess/of-course-its-a-surprise-world-no-1-magnus-carlsen-reacts-after-pranav-v-wins-2026-world-rapid-championship/articleshow/137126650.cms",
-            "source": "Times of India",
-            "summary": "India’s 20-year-old Grandmaster Pranav V created history by winning the 2026 World Rapid Chess Championship, defeating R Praggnanandhaa in the final round to finish unbeaten with 10 points. He became the second Indian after Viswanathan Anand to win the Open title. World No. 1 Magnus Carlsen, who settled for silver, admitted Pranav’s unexpected triumph was a surprise.",
-            "published": "2026-12-29T09:04:30+05:30"
-          },
-          {
-            "title": "Delhi HC rejects tenant's plea to stall eviction after landlord's death",
-            "link": "https://timesofindia.indiatimes.com/business/india-business/landlord-dies-during-eviction-case-tenant-says-proceedings-cannot-continue-without-widow-being-included-in-case-he-also-questions-why-a-family-of-17-needs-more-space-when-a-fourth-floor-exists-but-delhi-high-court-rejects-his-challenge/articleshow/137107312.cms",
-            "source": "Times of India",
-            "summary": "The matter originated from an eviction petition filed by a landlord against his tenant. The landlord died while the eviction proceedings were underway. His sons, who were already parties to the case, continued to pursue it. The tenant challenged this, arguing that the proceedings had abated because the landlord’s wife, who was also among his legal heirs, had not been separately impleaded.",
-            "published": "2026-12-29T09:01:00+05:30"
-          },
-          {
-            "title": "UK homeowner wins carport door appeal, but must reserve space for one car",
-            "link": "https://timesofindia.indiatimes.com/world/uk/an-english-homeowner-fitted-a-roller-door-to-an-open-carport-and-the-council-refused-permission-fearing-more-cars-on-the-street-an-inspector-has-let-the-door-stay-but-the-space-must-be-kept-free-for-one-family-car/articleshow/137104013.cms",
-            "source": "Times of India",
-            "summary": "Oxford homeowner Komkrit Osatis has secured permission to keep a roller-shutter door on his carport after an inspector allowed his appeal. The inspector found the alteration unlikely to affect traffic safety or congestion on Frideswide Road, citing its width, straight route and lack of restrictions. Permission is conditional on the carport always remaining available to park one family car, with security benefits…",
-            "published": "2026-12-29T09:01:00+05:30"
-          },
-          {
-            "title": "Computer science graduate makes emotional plea after years of failed job search",
-            "link": "https://timesofindia.indiatimes.com/life-style/people/have-hit-rock-bottom-2023-computer-science-graduate-makes-emotional-plea-for-help-after-years-of-job-struggles-family-responsibilities-and-failed-attempts-to-enter-the-tech-industry/articleshow/137109294.cms",
-            "source": "Times of India",
-            "summary": "A 2023 computer science graduate is seeking her first technology role after career setbacks and family caregiving responsibilities. She worked in a non-technical department for a year, but its closure ended that opportunity. She later pursued entrance and government exams, though caregiving for a parent with cancer and bereavement affected preparation. She is open to learning skills, relocating and pursuing software…",
-            "published": "2026-12-29T09:01:00+05:30"
-          },
-          {
-            "title": "Australian mother gives kidney to stranger so her 3-year-old son can get one",
-            "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
-            "source": "Times of India",
-            "summary": "When Ewenn Chrisostomo-Coelho needed a kidney, his mother could not donate directly. Through a same-day paired exchange across hospitals, she donated to a stranger while three other donors enabled Ewenn’s transplant. Living with TRIM-8 syndrome, he had spent about one-third of his life on dialysis. After surgery, his energy, speech and movement improved, and his parents no longer connected him to dialysis every…",
-            "published": "2026-12-29T09:01:00+05:30"
-          },
-          {
-            "title": "Gwalior businessman sells bank account for ₹10,000 to scammers for cyber fraud; arrested: Police",
-            "link": "https://www.hindustantimes.com/india-news/gwalior-businessman-sells-bank-account-for-rs-10-000-to-scammers-for-cyber-fraud-arrested-police-101798514029846.html",
-            "source": "Hindustan Times",
-            "summary": "Police said a complainant alleged that an unidentified person had hacked his friend's Facebook account and used it to send messages seeking money.&nbsp;",
-            "published": "2026-12-29T08:58:03+05:30"
-          },
-          {
-            "title": "'Imprisoned solely for political beliefs': Awami League condemns Mortaza's arrest",
-            "link": "https://timesofindia.indiatimes.com/world/south-asia/ex-bangladesh-cricket-captain-mashrafe-mortaza-arrested-awami-league-condemns-action/articleshow/137126499.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-29T08:51:22+05:30"
-          },
-          {
-            "title": "Dense fog disrupts train services in Delhi, several trains delayed by over 2 hours",
-            "link": "https://www.hindustantimes.com/india-news/dense-fog-disrupts-train-services-in-delhi-several-trains-delayed-by-over-2-hours-101798513956678.html",
-            "source": "Hindustan Times",
-            "summary": "The IMD has forecast very dense fog at isolated places in the northern plains during the night and early morning hours on Tuesday.",
-            "published": "2026-12-29T08:51:03+05:30"
-          },
-          {
-            "title": "At least two dead, several missing in western Germany building collapse",
-            "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
-            "published": "2026-12-29T03:20:50+00:00"
           }
         ],
         "India": [
           {
+            "title": "Cyberattacks keep banks on edge; Bandhan Bank reports fresh incident",
+            "link": "https://timesofindia.indiatimes.com/business/india-business/bandhan-bank-reports-cybersecurity-incident-says-operations-and-banking-services-remain-unaffected/articleshow/137127319.cms",
+            "source": "Times of India",
+            "summary": "Bandhan Bank's December 28 disclosure of a cybersecurity incident came with reassurance that checks found no operational disruption. Its banking and payment services continued as it reviewed the incident and considered responses. The news followed an incident at Axis Bank, while State Bank of India faced related concerns. Reports said nine banks and one life insurer disclosed incidents over the fortnight, as…",
+            "published": "2026-12-29T09:53:14+05:30"
+          },
+          {
+            "title": "Bengal mine blast: 20 workers still feared trapped as rescue ops enter Day 16",
+            "link": "https://timesofindia.indiatimes.com/india/bengal-mine-blast-20-workers-still-feared-trapped-as-rescue-ops-enter-day-16/articleshow/137127447.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2026-12-29T09:52:28+05:30"
+          },
+          {
             "title": "Winter Session of Parliament Day 6 LIVE updates: Anti-doping, Railways Bills among three up for debate in Lok Sabha",
             "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece",
             "source": "The Hindu",
             "summary": "The National Anti-Doping (Amendment) Bill and the Railways (Amendment) Bill have already been cleared by the Rajya Sabha",
-            "published": "2026-12-29T09:21:20+05:30"
+            "published": "2026-12-29T09:52:01+05:30"
           },
           {
-            "title": "Daily Quiz: On founding day of Indian National Congress",
-            "link": "https://www.thehindu.com/news/national/daily-quiz-on-founding-day-of-indian-national-congress/article71863622.ece",
+            "title": "Bengal mine blast: Rescue operation enters 16th day, 20 still feared trapped",
+            "link": "https://www.thehindu.com/news/national/west-bengal/bengal-mine-blast-rescue-operation-enters-16th-day-20-still-feared-trapped/article71867406.ece",
             "source": "The Hindu",
-            "summary": "A quiz on the 141st founding day of the Indian National Congress (INC)",
-            "published": "2026-12-29T09:18:37+05:30"
+            "summary": "According to the latest Eastern Coalfields Limited (ECL) bulletin, nearly 300 mine rescue team deployments have been undertaken since the December 13 explosion",
+            "published": "2026-12-29T09:51:02+05:30"
           },
           {
-            "title": "Karnataka Chief Minister rules out release of water for irrigation",
-            "link": "https://www.thehindu.com/news/national/karnataka/karnataka-chief-minister-rules-out-release-of-water-for-irrigation/article71864838.ece",
+            "title": "Meera Velayudhan, historian and women’s rights activist, passes away at 78",
+            "link": "https://www.thehindu.com/news/national/kerala/meera-velayudhan-historian-and-womens-rights-activist-passes-away-at-78/article71867340.ece",
             "source": "The Hindu",
-            "summary": "He said the government was also concerned about conserving groundwater and would not permit the drilling of new borewells except for drinking water purposes",
-            "published": "2026-12-29T09:16:56+05:30"
+            "summary": "She was the daughter of Dakshayani Velayudhan, the only Dalit woman in the Constituent Assembly and one of its 15 women members",
+            "published": "2026-12-29T09:49:28+05:30"
           },
           {
-            "title": "Sheikh Hasina's dramatic U-turn after hours of drama at Petrapole border | Timeline",
-            "link": "https://www.hindustantimes.com/india-news/sheikh-hasins-dramatic-u-turn-after-hours-of-drama-at-petrapole-border-timeline-101798509735849.html",
+            "title": "Opinion: Opinion| Tarique Rahman Is Helping Hasina Recover What She Lost: Political Relevance",
+            "link": "https://www.ndtv.com/opinion/tarique-rahman-is-helping-sheikh-hasina-recover-what-she-lost-political-relevance-12524411#publisher=newsstand",
+            "source": "NDTV",
+            "summary": "By turning Sheikh Hasina's attempted homecoming into a battle of political exclusion, Tarique Rahman risks reviving the very political force he wants to eliminate, while creating greater space for radical Islamist elements.",
+            "published": "2026-12-29T09:41:34+05:30"
+          },
+          {
+            "title": "Bill to bolster rail safety passed in Rajya Sabha amid protests by Opposition",
+            "link": "https://www.hindustantimes.com/india-news/bill-to-bolster-rail-safety-passed-in-rajya-sabha-amid-protests-by-opposition-101798516750713.html",
             "source": "Hindustan Times",
-            "summary": "Here's how the day unfolded, from Hasina's departure from Kolkata to her dramatic U-turn at the Bangladesh border.",
-            "published": "2026-12-29T09:15:38+05:30"
+            "summary": "Proposed changes include a points-based system for traffic offences, digitised trademark proceedings and revised rules for geographical indication rights.",
+            "published": "2026-12-29T09:41:31+05:30"
           },
           {
-            "title": "'Of course it's a surprise': Carlsen reacts after Pranav V wins World Rapid title",
-            "link": "https://timesofindia.indiatimes.com/sports/chess/of-course-its-a-surprise-world-no-1-magnus-carlsen-reacts-after-pranav-v-wins-2026-world-rapid-championship/articleshow/137126650.cms",
-            "source": "Times of India",
-            "summary": "India’s 20-year-old Grandmaster Pranav V created history by winning the 2026 World Rapid Chess Championship, defeating R Praggnanandhaa in the final round to finish unbeaten with 10 points. He became the second Indian after Viswanathan Anand to win the Open title. World No. 1 Magnus Carlsen, who settled for silver, admitted Pranav’s unexpected triumph was a surprise.",
-            "published": "2026-12-29T09:04:30+05:30"
+            "title": "Hospital declares newborn dead, tries to sell baby in Telangana’s Medak",
+            "link": "https://www.thehindu.com/news/national/telangana/hospital-declares-newborn-dead-tries-to-sell-baby-in-medak/article71865679.ece",
+            "source": "The Hindu",
+            "summary": "Four arrested, including nursing home managing director and his brother, while doctor named in the case remains absconding",
+            "published": "2026-12-29T09:40:43+05:30"
           },
           {
-            "title": "Delhi HC rejects tenant's plea to stall eviction after landlord's death",
-            "link": "https://timesofindia.indiatimes.com/business/india-business/landlord-dies-during-eviction-case-tenant-says-proceedings-cannot-continue-without-widow-being-included-in-case-he-also-questions-why-a-family-of-17-needs-more-space-when-a-fourth-floor-exists-but-delhi-high-court-rejects-his-challenge/articleshow/137107312.cms",
-            "source": "Times of India",
-            "summary": "The matter originated from an eviction petition filed by a landlord against his tenant. The landlord died while the eviction proceedings were underway. His sons, who were already parties to the case, continued to pursue it. The tenant challenged this, arguing that the proceedings had abated because the landlord’s wife, who was also among his legal heirs, had not been separately impleaded.",
-            "published": "2026-12-29T09:01:00+05:30"
-          },
-          {
-            "title": "UK homeowner wins carport door appeal, but must reserve space for one car",
-            "link": "https://timesofindia.indiatimes.com/world/uk/an-english-homeowner-fitted-a-roller-door-to-an-open-carport-and-the-council-refused-permission-fearing-more-cars-on-the-street-an-inspector-has-let-the-door-stay-but-the-space-must-be-kept-free-for-one-family-car/articleshow/137104013.cms",
-            "source": "Times of India",
-            "summary": "Oxford homeowner Komkrit Osatis has secured permission to keep a roller-shutter door on his carport after an inspector allowed his appeal. The inspector found the alteration unlikely to affect traffic safety or congestion on Frideswide Road, citing its width, straight route and lack of restrictions. Permission is conditional on the carport always remaining available to park one family car, with security benefits…",
-            "published": "2026-12-29T09:01:00+05:30"
-          },
-          {
-            "title": "Computer science graduate makes emotional plea after years of failed job search",
-            "link": "https://timesofindia.indiatimes.com/life-style/people/have-hit-rock-bottom-2023-computer-science-graduate-makes-emotional-plea-for-help-after-years-of-job-struggles-family-responsibilities-and-failed-attempts-to-enter-the-tech-industry/articleshow/137109294.cms",
-            "source": "Times of India",
-            "summary": "A 2023 computer science graduate is seeking her first technology role after career setbacks and family caregiving responsibilities. She worked in a non-technical department for a year, but its closure ended that opportunity. She later pursued entrance and government exams, though caregiving for a parent with cancer and bereavement affected preparation. She is open to learning skills, relocating and pursuing software…",
-            "published": "2026-12-29T09:01:00+05:30"
-          },
-          {
-            "title": "Australian mother gives kidney to stranger so her 3-year-old son can get one",
-            "link": "https://timesofindia.indiatimes.com/world/australia/an-australian-mother-could-not-donate-a-kidney-directly-to-her-three-year-old-son-so-she-gave-hers-to-a-stranger-four-donors-took-part-in-a-swap-on-the-same-day-and-her-son-received-a-kidney-from-another-donor/articleshow/137021189.cms",
-            "source": "Times of India",
-            "summary": "When Ewenn Chrisostomo-Coelho needed a kidney, his mother could not donate directly. Through a same-day paired exchange across hospitals, she donated to a stranger while three other donors enabled Ewenn’s transplant. Living with TRIM-8 syndrome, he had spent about one-third of his life on dialysis. After surgery, his energy, speech and movement improved, and his parents no longer connected him to dialysis every…",
-            "published": "2026-12-29T09:01:00+05:30"
-          },
-          {
-            "title": "Gwalior businessman sells bank account for ₹10,000 to scammers for cyber fraud; arrested: Police",
-            "link": "https://www.hindustantimes.com/india-news/gwalior-businessman-sells-bank-account-for-rs-10-000-to-scammers-for-cyber-fraud-arrested-police-101798514029846.html",
+            "title": "956 candidates clear first-ever National Eligibility-cum-Entrance Test Pre-Ayurveda",
+            "link": "https://www.hindustantimes.com/india-news/956-candidates-clear-first-ever-national-eligibility-cum-entrance-test-preayurveda-101798517444494.html",
             "source": "Hindustan Times",
-            "summary": "Police said a complainant alleged that an unidentified person had hacked his friend's Facebook account and used it to send messages seeking money.&nbsp;",
-            "published": "2026-12-29T08:58:03+05:30"
+            "summary": "The Central Sanskrit University held the first edition of the nationwide examination on October 18 and November 5",
+            "published": "2026-12-29T09:40:43+05:30"
           },
           {
-            "title": "'Imprisoned solely for political beliefs': Awami League condemns Mortaza's arrest",
-            "link": "https://timesofindia.indiatimes.com/world/south-asia/ex-bangladesh-cricket-captain-mashrafe-mortaza-arrested-awami-league-condemns-action/articleshow/137126499.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-29T08:51:22+05:30"
+            "title": "Nearly half of India’s road deaths involve two-wheelers, but helmet use remains low",
+            "link": "https://www.thehindu.com/data/nearly-half-of-indias-road-deaths-involve-two-wheelers-but-helmet-use-remains-low/article71866264.ece",
+            "source": "The Hindu",
+            "summary": "The share of those not wearing helmets continue to account for more than half the deaths even as fatalities of two-wheeler users in road accidents go up",
+            "published": "2026-12-29T09:38:35+05:30"
           },
           {
-            "title": "Dense fog disrupts train services in Delhi, several trains delayed by over 2 hours",
-            "link": "https://www.hindustantimes.com/india-news/dense-fog-disrupts-train-services-in-delhi-several-trains-delayed-by-over-2-hours-101798513956678.html",
-            "source": "Hindustan Times",
-            "summary": "The IMD has forecast very dense fog at isolated places in the northern plains during the night and early morning hours on Tuesday.",
-            "published": "2026-12-29T08:51:03+05:30"
+            "title": "TB wards to be set up in five government hospitals in Tamil Nadu",
+            "link": "https://www.thehindu.com/news/national/tamil-nadu/tb-wards-to-be-set-up-in-five-government-hospitals-in-tamil-nadu/article71865367.ece",
+            "source": "The Hindu",
+            "summary": "The wards will be set up at government medical college hospitals at Erode, Kanniyakumari, Tiruvarur, Dharmapuri, and Government Hospital, Capper Hill at Cuddalore, at a cost of ₹5.30 crore",
+            "published": "2026-12-29T09:37:01+05:30"
+          },
+          {
+            "title": "45 deaths, 243 heart attacks this season: Why Sabarimala’s steep climbs and long queues are raising cardiac risks",
+            "link": "https://www.thehindu.com/news/national/kerala/45-deaths-243-heart-attacks-this-season-why-sabarimalas-steep-climbs-and-long-queues-are-raising-cardiac-risks/article71864493.ece",
+            "source": "The Hindu",
+            "summary": "Data compiled by Keralam Health authorities indicate there have been 45 deaths at Sabarimala in 2025-2026 season, of which 44 were due to cardiac events, in addition to cardiac-related deaths along the forest route and at referral centres",
+            "published": "2026-12-29T09:36:34+05:30"
           }
         ],
         "World": [
+          {
+            "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+            "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+            "published": "2026-12-29T03:57:13+00:00"
+          },
           {
             "title": "At least two dead, several missing in western Germany building collapse",
             "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
@@ -267,22 +274,15 @@
             "source": "BBC World",
             "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
             "published": "2026-12-29T00:08:40+00:00"
-          },
-          {
-            "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-            "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
-            "published": "2026-12-29T00:02:30+00:00"
           }
         ],
         "Business": [
           {
-            "title": "Oil edges up as Hormuz attacks stoke supply concern",
-            "link": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
+            "title": "Ola Electric shares rally 7%, Meesho &amp; Welspun Corp gain as NSE to add F&amp;O contracts from Jan 27. What this means for investors?",
+            "link": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-ola-electric-meesho-other-stocks-in-focus-as-nse-to-add-fo-contracts-from-jan-27-what-this-means-for-investors/articleshow/137126870.cms",
             "source": "Economic Times",
-            "summary": "Oil prices edged higher in Asian trading as attacks on shipping in the Strait of Hormuz kept fears of Gulf supply disruptions alive. Brent reached $90.56 a barrel, while WTI rose to $80.33 after Monday's drop. Traders shrugged off the earlier rally tied to US strikes on Havana. Iran rejected talks without sanctions relief and an end to the blockade, as tankers were hit near Oman.",
-            "published": "2026-12-29T07:37:57+05:30"
+            "summary": "NSE adds futures and options on seven stocks, including Ola Electric, Meesho and Tata Motors, from January 27. Ola Electric shares rose nearly 7% Tuesday after the announcement; Meesho and Welspun Corp also gained, while Welspun returned more than 187% in 2026. Contracts offer hedging and share-price trading opportunities. NSE will publish lot sizes and strike schemes separately, as seven other stocks enter…",
+            "published": "2026-12-29T09:14:01+05:30"
           },
           {
             "title": "D-Street poised for positive start as GIFT Nifty signals gains",
@@ -627,18 +627,67 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "दो साल का 'वनवास', 15 साल की आंधी: कैसा रहा ईशान किशन और वैभव सूर्यवंशी के लिए साल 2026?",
+            "link": "https://www.bbc.com/hindi/articles/cmwyypjj9j90o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Hindi",
+            "summary": "",
+            "published": "2026-12-29T04:22:51+00:00"
+          },
+          {
+            "title": "विराट कोहली को 'संन्यासी' क्यों बोले हर्षा भोगले?: अनुष्का शर्मा और राहुल द्रविड़ को लेकर क्या सच बताया? जानें",
+            "link": "https://www.amarujala.com/cricket/why-did-rahul-dravid-call-anushka-sharma-the-best-thing-for-virat-kohli-harsha-bhogle-reveals-all-2026-12-29",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-29T09:47:54+05:30"
+          },
+          {
+            "title": "8th Pay Commission: 8वें वेतन आयोग से पेंशनर्स बाहर नहीं, सरकार ने लोकसभा में दिया अपडेट, NPS का पूरा गणित",
+            "link": "https://hindi.oneindia.com/news/india/8th-pay-commission-pensioners-pension-hike-government-lok-sabha-reply-nps-grievances-update-1713861.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-29T09:46:28+05:30"
+          },
+          {
+            "title": "शाहरुख खान की 'किंग' पर नया बवाल, बुर्का पहनी महिला के सीन पर विवाद, मुस्लिम समुदाय ने दर्ज कराई शिकायत",
+            "link": "https://hindi.oneindia.com/news/entertainment/shah-rukh-khan-king-new-controversy-scene-of-burqa-woman-dispute-muslim-community-lodge-complaint-1713859.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-29T09:43:14+05:30"
+          },
+          {
+            "title": "बॉक्स ऑफिस: मंडे टेस्ट में शाहरुख खान की 'किंग' फेल हुई या पास? 'डूम्सडे' और 'ड्यून' की कमाई में आई गिरावट",
+            "link": "https://www.amarujala.com/entertainment/box-office-collection-shahrukh-khan-king-doomsday-and-dune-3-report-2026-12-29",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-29T09:36:24+05:30"
+          },
+          {
+            "title": "द बोनस मार्केट अपडेट: भारतीय बाजार में सुस्ती, सेंसेक्स 105 अंक फिसला, निफ्टी 25,350 के नीचे आया",
+            "link": "https://www.amarujala.com/business/bazaar/sensex-opening-bell-share-market-opening-sensex-nifty-share-market-news-and-updates-2026-12-29",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-29T09:33:43+05:30"
+          },
+          {
+            "title": "एसबीआई के 4,280 ग्राहकों का डेटा हुआ लीक: सरकार ने संसद में दिया जवाब, डार्क वेब पर सामने आए थे रिकॉर्ड",
+            "link": "https://www.amarujala.com/technology/tech-diary/sbi-data-breach-4280-customers-dark-web-customer-data-leak-cyber-security-rbi-customer-protection-2026-12-29",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-29T09:15:47+05:30"
+          },
+          {
+            "title": "शमी की सियासी पारी: आजम खां को लगी मिर्ची; 'घर की इज्जत आबरू तक पहुंची बात', ये क्या कह गए इमरान मसूद?",
+            "link": "https://www.amarujala.com/photo-gallery/lucknow/rld-social-outreach-ahead-of-up-elections-jayant-to-expand-reach-among-muslims-with-shami-help-2026-12-29",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-29T09:02:29+05:30"
+          },
+          {
             "title": "Bandhan Bank में साइबर अटैक! क्या खतरे में हैं बैंक अकाउंट, UPI और ऑनलाइन पेमेंट? 9 बैंकों तक पहुंचा मामला",
             "link": "https://hindi.oneindia.com/news/india/bandhan-bank-cyber-attack-upi-digital-banking-impact-9-indian-banks-jeevansathi-zwayam-data-breach-1713855.html",
             "source": "Oneindia Hindi",
             "summary": "",
             "published": "2026-12-29T08:33:01+05:30"
-          },
-          {
-            "title": "छत्तीसगढ़: ओबीसी समाज की समस्याओं पर बनेगी रणनीति, डिप्टी सीएम अरुण साव की अध्यक्षता में 35 सदस्यीय समिति गठित",
-            "link": "https://www.amarujala.com/chhattisgarh/raipur/chhattisgarh-strategy-to-be-formulated-regarding-issues-faced-by-the-obc-community-2026-12-29",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-29T08:32:47+05:30"
           },
           {
             "title": "सीएम कमल योजना: आधार, वोटर कार्ड और बैंक में अलग-अलग हैं सरनेम, तो 10 हजार मिलेंगे या नहीं? जानें क्या है नियम",
@@ -660,58 +709,16 @@
             "source": "Oneindia Hindi",
             "summary": "",
             "published": "2026-12-29T08:05:21+05:30"
-          },
-          {
-            "title": "सपा-कांग्रेस गठबंधन: आज दिल्ली की बैठक में अंतिम फैसला सुनाएगी सपा, सीटों की संख्या पर लगेगी मुहर",
-            "link": "https://www.amarujala.com/lucknow/sp-congress-alliance-sp-to-announce-final-decision-at-today-s-meeting-in-delhi-number-of-seats-to-be-finaliz-2026-12-29",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-29T08:00:24+05:30"
-          },
-          {
-            "title": "क्यूबा पर हमले के ज़रिए क्या हासिल करना चाहते हैं डोनाल्ड ट्रंप, अमेरिका के सामने क्या है चुनौती?",
-            "link": "https://www.bbc.com/hindi/articles/cqgll048r9r0o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Hindi",
-            "summary": "",
-            "published": "2026-12-29T02:13:33+00:00"
-          },
-          {
-            "title": "कैलिफोर्निया के गुरुद्वारे में हिंसा: पुलिस बोली- वारदात 'घृणा अपराध' नहीं, फायरिंग में एक की मौत; कितने घायल?",
-            "link": "https://www.amarujala.com/world/man-dies-after-california-in-usa-sikh-temple-shooting-police-say-no-evidence-of-faith-based-hate-crime-2026-12-29",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-29T07:39:28+05:30"
-          },
-          {
-            "title": "परीक्षा पे चर्चा: पीएम मोदी से सवाल पूछने का मौका, एक लाख से ज्यादा लोगों ने कराया पंजीकरण; जानें प्रक्रिया",
-            "link": "https://www.amarujala.com/education/pariksha-pe-charcha-2027-over-1-lakh-registrations-received-students-can-submit-questions-to-pm-modi-2026-12-29",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-29T07:22:33+05:30"
-          },
-          {
-            "title": "भारत ने शेख़ हसीना पर इतना बड़ा दांव क्यों लगाया? जानिए चार वजहें",
-            "link": "https://www.bbc.com/hindi/articles/cq0kk507jgvyo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Hindi",
-            "summary": "",
-            "published": "2026-12-29T01:09:52+00:00"
-          },
-          {
-            "title": "बॉक्स ऑफिस पर सिर्फ दो फिल्मों का राज: रामायण और धुरंधर 2 ने मिलकर कमाए 3,770 करोड़, बाकी फिल्मों का कैसा हाल?",
-            "link": "https://www.amarujala.com/entertainment/bollywood/from-ramayana-to-dhurandhar-2-and-hanuman-ansh-difference-between-hindi-films-box-office-collection-in-2026-2026-12-28",
-            "source": "Amar Ujala",
-            "summary": "",
-            "published": "2026-12-29T06:30:03+05:30"
-          },
-          {
-            "title": "UP Chunav 2027: Mayawati ने 101 सीटों पर उतारे उम्मीदवार, 22 मुस्लिम-16 ब्राह्मणों पर दांव! सपा से कहां टक्कर?",
-            "link": "https://hindi.oneindia.com/news/uttar-pradesh/up-chunav-2027-mayawati-announces-candidates-101-seats-muslims-brahmin-caste-clash-bsp-sp-1713851.html",
-            "source": "Oneindia Hindi",
-            "summary": "",
-            "published": "2026-12-29T06:05:26+05:30"
           }
         ],
         "Entertainment": [
+          {
+            "title": "शाहरुख खान की 'किंग' पर नया बवाल, बुर्का पहनी महिला के सीन पर विवाद, मुस्लिम समुदाय ने दर्ज कराई शिकायत",
+            "link": "https://hindi.oneindia.com/news/entertainment/shah-rukh-khan-king-new-controversy-scene-of-burqa-woman-dispute-muslim-community-lodge-complaint-1713859.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-29T09:43:14+05:30"
+          },
           {
             "title": "इलियाना डिक्रूज के लिए 2026 रहा जिंदगी का सबसे मुश्किल साल, बुरी तरह टूट गईं एक्ट्रेस, क्या हुआ?",
             "link": "https://hindi.oneindia.com/news/entertainment/ileana-d-cruz-2026-was-most-difficult-year-of-her-life-actress-left-completely-shattered-1713831.html",
@@ -788,13 +795,6 @@
             "source": "Oneindia Hindi",
             "summary": "वर्ष 2026 के समापन पर ओटीटी प्लेटफॉर्म्स पर प्रसारित हुई वेब सीरीज की एक विशेष सूची सामने आई है, जिसने दर्शकों का भरपूर मनोरंजन किया है। इस वर्ष 'राख' की रहस्यमयी दुनिया से लेकर 'मुसाफिर कैफे' के भावुक रिश्तों तक, दर्शकों को कहानियों में काफी विविधता देखने को मिली है। साल की 8 सबसे प्रभावशाली वेब सीरीज की इस लिस्ट में 'कोहरा सीजन 2' और बहुप्रतीक्षित 'मटका किंग' जैसे शोज भी शामिल हैं, जिन्होंने अपनी दिलचस्प पटकथा और कलाकारों के बेहतरीन अभिनय के दम पर खूब सुर्खियां बटोरी हैं। इन सीरीज की सफलता यह दर्शाती है कि ओटीटी दर्शकों की पसंद अब कितनी बदल चुकी है और वे केवल मसाला एंटरटेनमेंट के बजाय गंभीर व चुनौतीपूर्ण विषयों को भी काफी पसंद कर रहे हैं। इन सीरीज में शामिल कलाकारों ने अपने किरदारों को बखूबी निभाया है, जिससे ये शो दर्शकों के जेहन में लंबे समय तक याद रहेंगे। क्रिटिक्स का मानना है कि वर्ष 2026 कंटेंट के मामले में काफी समृद्ध रहा और इन शोज ने अपनी कहानी के स्तर को काफी ऊपर उठाया है। यदि आप भी ओटीटी के शौकीन हैं, तो यह लिस्ट उन बेहतरीन शोज को फिर से याद करने का एक शानदार जरिया है जिन्होंने साल भर ओटीटी प्लेटफॉर्म्स पर अपना जलवा बिखेरा है।",
             "published": "2026-12-27T08:05:21+05:30"
-          },
-          {
-            "title": "'इंडियन आइडल 17' में जज नहीं होंगे विशाल ददलानी, पोस्ट पढ़कर फैन ने पूछा- आपको निकाला गया या खुद छोड़ा शो?",
-            "link": "https://hindi.oneindia.com/news/entertainment/vishal-dadlani-not-judge-on-inndian-idol-17-fan-asked-were-you-removed-or-did-you-leave-the-show-1712629.html",
-            "source": "Oneindia Hindi",
-            "summary": "मशहूर संगीतकार और गायक विशाल ददलानी ने हाल ही में घोषणा की है कि वह आगामी 'इंडियन आइडल 17' शो को जज नहीं करेंगे, जिससे उनके प्रशंसकों के बीच काफी निराशा देखी जा रही है। विशाल की इस घोषणा के बाद सोशल मीडिया पर अटकलों का बाजार गर्म हो गया है और फैंस लगातार उनसे सवाल पूछ रहे हैं कि क्या उन्हें शो से निकाला गया है या उन्होंने किसी निजी कारण से इसे खुद छोड़ने का फैसला लिया है। विशाल ने अपनी सोशल मीडिया पोस्ट के माध्यम से इस खबर की पुष्टि तो कर दी, लेकिन उन्होंने शो छोड़ने के स्पष्ट कारणों का खुलासा अभी नहीं किया है। प्रशंसक इस बात को लेकर काफी उत्सुक हैं कि शो के नए सीजन में जजों की कुर्सी पर कौन बैठेगा और क्या उनकी जगह कोई और अनुभवी कलाकार लेगा। 'इंडियन आइडल' जैसे बड़े सिंगिंग रियलिटी शो में विशाल ददलानी की मौजूदगी हमेशा से चर्चा का विषय रही है, क्योंकि वह अपने स्पष्ट और तकनीकी सुझावों के लिए जाने जाते हैं। दर्शक अब इस बात का बेसब्री से इंतजार कर रहे हैं कि मेकर्स इस बारे में कोई आधिकारिक बयान जारी करें कि शो की जजिंग पैनल में अब आगे क्या बदलाव देखने को मिल सकते हैं।",
-            "published": "2026-12-27T06:05:08+05:30"
           }
         ]
       }
@@ -1072,6 +1072,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "బ్యాంకులపై సైబర్ అటాక్ వేళ.. స్తంభించిన ఎస్బీఐ నెట్ బ్యాంకింగ్, యోనో యాప్: కొన్ని గంటల్లో.. !!",
+            "link": "https://telugu.oneindia.com/news/business/state-bank-of-india-faced-a-major-error-that-went-on-well-and-restored-into-the-early-hours-today-521171.html",
+            "source": "Oneindia Telugu",
+            "summary": "",
+            "published": "2026-12-29T09:43:14+05:30"
+          },
+          {
             "title": "ఢాకాలో షేక్ హసీనా పార్టీ హెడ్ క్వార్టర్ నేలమట్టం",
             "link": "https://telugu.oneindia.com/news/international/national-citizen-party-have-staged-hanging-of-sheikh-hasina-effigy-and-bulldozed-her-awami-league-hq-521167.html",
             "source": "Oneindia Telugu",
@@ -1121,25 +1128,11 @@
             "published": "2026-12-29T08:23:26+05:30"
           },
           {
-            "title": "Anantapur: బడికి ‘లక్ష్మీ’కళ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQlhaSG5nSnlhM0htbDVuMWJtRTZNYUtiVFBDQ0F6QW1EQldVcXM5aVp0UGlhWlpqQzcwT0pOM3ZtRmE3QzdVY1prRGFfamFlSWVqbWVISHZpdlJwVUZPazNQVU81QUVhb1haWkdWWk1IMEJjMXRlQkkyb3BnLXV4TkN6c0IyWGQyZHFzVWpvVFhUemV4dDFobWtQTFhaWjBueXdGZ3kyTFVpV0JTRjREcnc1Qy1DMU9vTWxnQjdaU2t3clhBbm1wRkNyQjVES0VrTHd6NEwwbEl2RjA5Qkd3?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-29T02:24:00+00:00"
-          },
-          {
             "title": "జనవరిలో తిరుమలలో విశేష ఉత్సవాల వివరాలు",
             "link": "https://telugu.oneindia.com/news/andhra-pradesh/plan-your-visit-to-tirumala-in-january-for-srivari-darshan-as-festivals-and-events-to-be-observed-521157.html",
             "source": "Oneindia Telugu",
             "summary": "",
             "published": "2026-12-29T07:04:15+05:30"
-          },
-          {
-            "title": "Driving Licence: 60 దాటితేనే లైసెన్స్‌కు ‘మెడికల్‌’ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNVhKVGxBRm9ndlJLUnJiZzNMN29fNS03TlY4aXBfVjhjT1JPdE1xLVpyVjkwbTNNdFF1eUxJV2tHTVJMYTBLanRCZU91NVpOcUVqclpHdGlqSEdQWmM1Sm5hRXdEb29tOFBxSDhKTkh5bWJ3MHJ2bkpDQjJ2REVwU0E0TzM3Q3hJNDJPQ0lFRXFLa29JZVc4aXFn0gGaAUFVX3lxTE01WEpUbEFGb2d2UktScmJnM0w3b181LTdOVjhpcF9WOGNPUk90TXEtWnJWOTBtM010UXV5TElXa0dNUkxhMEtqdEJlT3U1Wk5xRWpyWkd0aWpIR1BaYzVKbmFFd0Rvb204UHFIOEpOSHltYncwcnZuSkNCMnZERXBTQTRPMzdDeEk0Mk9DSUVFcUtrb0llVzhpcWc?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2026-12-29T01:22:00+00:00"
           },
           {
             "title": "డిజిటల్‌ అరెస్ట్‌ పేరుతో రూ.73 లక్షలు స్వాహా - Eenadu",
@@ -1149,11 +1142,18 @@
             "published": "2026-12-29T01:04:24+00:00"
           },
           {
-            "title": "పాలమూరు-రంగారెడ్డి ఎత్తిపోతల ఎప్పటికి పూర్తయ్యేనో? - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGFGTDFiRjF1bE1BaWhVRG1UR25MSlhoeXkydHo5YWczSzNicjRiaGVEZ2xjdXUzY1hLT244c3NQTzNfd1VTQndLUTRncnZZZGFxSy1VTkFvZkxaUkRMZkdkWHZNaV9KQUxjTTFUYkVxSzNGMG1JNERPYnhUWjVGRw?oc=5",
+            "title": "ఉద్యోగ నిధికి కన్నం - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYktWRHhrYVVXZHNqUTZOMDdfZnRBbUFXZEI4b3kwX3NuS0l2aUtCTm5zLUJmbHJVN0ZhX0RsUGs2M1N3NXR5Zm1YeHRhX1pfemdyb21JN0Y0ZjVsenRzT1piNkktZlJtNW16V285MlJJd0UxZDh5MnFVdnY4dmp0RUJsRjgxdw?oc=5",
             "source": "Eenadu",
             "summary": "",
-            "published": "2026-12-29T01:02:40+00:00"
+            "published": "2026-12-29T01:02:33+00:00"
+          },
+          {
+            "title": "యువతి అపహరణ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGMxSW0zbXU4Q2c3amRaUTlBLXNPN3pRellycGFBNWZGOXVaYlptbnZ5T1BSQ1FjcjNxTE00bXZWMHdEM0xoRWpDQlJPcXE5eXdrVTlRTlpSWkUtbVA5UGQ3aEx2UFhIVVNhMHJwbmF5bXZoVC04X2NGVENzbkZFNw?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2026-12-29T01:02:13+00:00"
           }
         ],
         "Entertainment": [
@@ -1249,6 +1249,13 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "KAS ಮೇನ್ಸ್‌ ಪರೀಕ್ಷೆ 2027 ವೇಳಾಪಟ್ಟಿ ಪ್ರಕಟ: ಫೆ.18ರಿಂದ ಪರೀಕ್ಷೆ ಆರಂಭ, ಅರ್ಜಿ ಸಲ್ಲಿಕೆಗೆ ಕೊನೆಯ ದಿನಾಂಕ ಯಾವುದು?",
+            "link": "https://kannada.oneindia.com/news/karnataka/kpsc-kas-mains-exam-2027-timetable-out-check-exam-dates-online-application-and-fee-details-here-479139.html",
+            "source": "Oneindia Kannada",
+            "summary": "",
+            "published": "2026-12-29T09:57:47+05:30"
+          },
+          {
             "title": "ಉಪಚುನಾವಣೆ ಎದುರಿಸಲು ಕೈ-ಕಮಲ ಸಜ್ಜು; ಧಾರವಾಡ ಟಿಕೆಟ್‌ಗಾಗಿ ಆಕಾಂಕ್ಷಿಗಳ ಪೈಪೋಟಿ! ಡಿಕೆಶಿ ಮಹತ್ವದ ಘೋಷಣೆ",
             "link": "https://kannada.oneindia.com/news/karnataka/dharwad-by-election-dharwad-constituency-election-who-will-get-congress-ticket-in-place-of-vinay-479137.html",
             "source": "Oneindia Kannada",
@@ -1324,13 +1331,6 @@
             "source": "Oneindia Kannada",
             "summary": "",
             "published": "2026-12-28T17:18:50+05:30"
-          },
-          {
-            "title": "Video Viral: ಮೈಕೊರೆವ ಚಳಿಯಲ್ಲಿ ಅಪಾಯಕಾರಿ ಸಾಹಸ: ಬೆಟ್ಟಿಂಗ್ ಹುಚ್ಚಿಗೆ ಜೀವದ ಜೊತೆ ಚೆಲ್ಲಾಟ, ಪೊಲೀಸ್ ಕ್ರಮ",
-            "link": "https://kannada.oneindia.com/news/india/viral-video-man-bathes-atop-moving-car-in-meerut-over-rs-5-100-bet-police-launch-probe-see-more-479099.html",
-            "source": "Oneindia Kannada",
-            "summary": "",
-            "published": "2026-12-28T16:43:47+05:30"
           }
         ],
         "Entertainment": [
@@ -1426,6 +1426,20 @@
       "categories": {
         "Top Stories": [
           {
+            "title": "সংরক্ষণ বিতর্ক এড়াতে চান বিব্রত বিজেপি নেতৃত্ব - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONTFCQVNBbWJMeko3UzFDRzhOMFE2cF83RjhpalgtZ1p2OXgtakVJeXprNV9ROHRfaDhsNGZ5eDFLV2M5dElpcWdocGJEUklIMXpiblo4dEV0SjVDNm4xLUF6Um1ueWNCRWU0eDNyaWV1YnRTU3NGN3NIaUNxbmZhZmdCN2VRLVhkd1BuZS13TmpLWngwY2xIelpqWmVhTXpNdVVWaWxLZw?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-29T04:03:00+00:00"
+          },
+          {
+            "title": "গতিসীমা ছাড়ালে বিপুল জরিমানা চায় কেন্দ্র - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ192Rk1zSG1KX29SXzdtcTl4bTBTUDZpajY1TmhNT0ZJNGRwWGlkRUdsOURhaTlJVTVOVXRuc0h6c3VZeTk2R0o0UzRNSC00WTJ3cGJNVHpLZXBIYU9SYU41aWk1YndVZ0lKYmJuNmFsVkRqMnY1T0UxMUM3SDhKZF9VR2dyNzNWa1NkaFlSVWlhd3pGMFJ6S1FkaUY2Ymg5cklTMUVvZ2o0NmM?oc=5",
+            "source": "Anandabazar Patrika",
+            "summary": "",
+            "published": "2026-12-29T03:57:05+00:00"
+          },
+          {
             "title": "সরকারি প্রকল্পে রাজ্যে বিশেষ ছাড় ঠিকাদারদের - Anandabazar Patrika",
             "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSi1wMnFNcUQ2dWNBRVNCR2wyazM4TjdWeXFiOC1JUU5BZUludFVsTGdhQ1NPV25TZ0Z5TVRodHBhaHRZbFpMS1dCUkR0bEtWT3VpZmYxT1BpS21IV2ZOc3ItX25tcDdOSXQ3cHdNYWhUUGZMTkEtS3RaQWZWbkRjVkxYbjZhMWFJcExjYVBnLUx6alBkWF85cVdfcTJrVHdDQ3ZzTWxJd0VUanpCc2ZCdElmZnllbUpYSGZFTU93?oc=5",
             "source": "Anandabazar Patrika",
@@ -1489,25 +1503,11 @@
             "published": "2026-12-28T15:20:08+00:00"
           },
           {
-            "title": "‘হাত খোলা আছে’, কালীগঞ্জে রুবেল শেখের এনকাউন্টার বিতর্কের মাঝেই পুলিশকে বার্তা মুখ্যমন্ত্রী শুভেন্দুর - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaUNjcGtXdzM3NFJxdUNxUTdCNVJLOHlRR3FDMmJfYmZkck9hSXByQmItXzdBc0stVDliM0xqWlhING50RnloVjcwZVJRcE9aVElyeFRITHl2SnAxS3YybW5WUlJvSnlMRmRSSjhpMS1id0stOE1MdXlZZHp0OEIzTXFnUDlXUGdOcUhuM3dqZmd3WndzUkFpSlhoRU4zbl80M2pHSVkzeklqal9Zblp5aGRmbFI5R0tKeFlQNUZPY1laUlAxMU1GVDZJRUxDUzVYam5zVzVqWGRWT253UlJBQzBkWmthTXfSAewBQVVfeXFMUGpYejhSY3lGZERUa2JxN3M1Uko3Y3gteG55THFsSnFpMjU2NU0yX1VYM19UbXg5cmVmTGcwNHI4VW96NHpTOWFtZ0RRdW9nbl9USXc1MzBUeWZFdDM5TVNPNUlmVnNVMXFpYUdqRDJWdGpwUDlYS1E3U2pOU0xaYkl0ZXhTckFvTHVYSWc1N1FodXotTWZjQ1VJLU1uX25XSWY1OU9IaXJEbDJVTkp0WHZrVjIyZjh1VzFYWW8wWENweGJqcUFXSUtmLXgyTXd3MS1URmpodjJFcF9HVVhicWdZaXljZW10cUotdW8?oc=5",
+            "title": "দিনে ধারাবাহিক, রাতে ছবির শুটিং! বড়পর্দায় অভিষেকের নেপথ্যকাহিনি শোনালেন স্বস্তিকা - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUlRPeXVhdnJ4bEpvcXlqUWpDYmEydHNaQXNwdUVFRUVhaktQcksyZXJ1ZmgxNDBZcFZyV0xFaEpsaXFZdHBERlA2QU1UODNwWVB6b2k4WFV0dHZXQktwemY5LVF3QmNhd2VNdk9VQ1J4Yl9nVEZ2TmpJWk5WeHNOVEpxQlg1VW9sTGZNN0JLd2Z4ZW1wZzRVdnByX0I1cnFhV2MzWkJZYk12TDRSVG1BcThtd2dUM1ZVYlgzVGZxOXNkamQ4VGxkMXdFZXgwVHFVNFRIVlNPSlVWRC1FMnFOVDNSMEJVM09xei1MM0tsejhNMEVhR2JjUGd4VkNiWXNP0gGGAkFVX3lxTFBpSk5rSHhhanVPQlFMRVJaSmdHZE9ZN1RlVkpMRWxXeHE0cHdybmNPcDlfQ1ZaQUhPdGN3OFVqWWNpU1NHT1R6bTRuNmx2UkFvaWdnbWJBdzVudGUxamo3aFlEc3c2aTY3MzJQeVRVNUsyY2RuRzROcXZ2QkRuVThxaHhEQldEUEZobkZRb25YRFExUUdUQXZRdEVadTZXM0RySlMweE9JZEI1YkswdDNBTjN2QXBFOVBNUEVoZ3MyT3g0SVN1VXNEbUExRWF1NnRXSGtfclJIdFNVUHhzYlRDblZ5SG5NXzRYNUtoRF9OSTlGZUpFUGtrLTMwUnM3Z1NoZGd0RUE?oc=5",
             "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-28T12:34:59+00:00"
-          },
-          {
-            "title": "বদলি শুরু আগামী বছরের গোড়া থেকেই! নবম-দশমের শিক্ষকেরা আসবেন এমএসকে, জুনিয়র হাই স্কুলে - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRW13dG14dFJRYk1Yek56ZUNwVFVUNkNZaEsySW9Nd0dJYzgzX1BBNzZvSk5jaW80emZyaWhwMk5JYzZ4Tk40OVNRWWdEMnphWTVibTg2UFE0a0szZnVjZkFBZ1NteTNBaTR3cEVNYWUzNE53Mm1HQkpZOU91bWtvd0t4MVRlS25qX2k1Z3dmaUNFSU5sdXpuYnZEWDZkeW9TX2FqSUpNQ0VkSXQ1VnM1YmJBRWJtQWVjTk5QdGRXTTg3aTZ5aTJnSHBn0gHPAUFVX3lxTE5ZdXV4aFBRdHM5QkR4R1Z6RVBSVXVOcjBHNWx2UjlnbUFrNEtoRVZXVlRzWTk3OFdScVhuR3B4Yll4eDBWYWNrRElTZDg2N0VTdHM0TUJLbFdsRW8zY0hQWk9QZmdUZDV3Y2hsOS1sd0VURnpWOWtkYmprRmI4V080dnZCYW1oUTF2dXJfLXcwcjdmYVo4Y2RuQzJVTW9nVVdRcWFPbi12OG8zaHY5YVA5RzhqbVR3aTlOSTlMeDNNMnppQU10TUpZTUhUcmNOTQ?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-28T12:16:46+00:00"
-          },
-          {
-            "title": "আপনার আজকের দিন- ২৯ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVGpfUjdFMjQzNGNUQlM3QmNtZ2RRc1BaRDAyVUNWNVZFS19BVW5VZGZlLUhIVTNjcElVY2hFdWVoMjhTVkpGb01JVEJIMEliTlctVUM4UEVVRnlyVUxzMkNPTVFsa0xHMEVOMlFCN3JzV256dkNLSGxKcENlUTRhVUk1T0c0S2o4UTBBbVVjWG1nMzE5ZHprVnZhWnIxeHhRLXJyZ0RFVHEwZl8xQzNLRzJDV0VGSUVJRXZ0X9IBwgFBVV95cUxNQWwwSkpudzgzLXB6MkJIblBLYU1GYVV5TXBNT0ZUa25QRmtRS21PakpkVmJUN0x0V1JBcWo2Nk9yVkdyX0w1VDlFOFE5ckhwTFVNWXhLMmJNLU9vY0ZJZWdqZFdjNzV5Mm9zQk5xVmI1cDZueFdaYTF2ZjJ6N01GS1dvaHBNaXRTSURHMXFzQ0RJWEhaWlI0VEZ2d1MyMUhPQVdRdFU0bTUwOVJBS00yZDhaVng4Zmg4WWtyMzd0STRTQQ?oc=5",
-            "source": "Anandabazar Patrika",
-            "summary": "",
-            "published": "2026-12-28T11:22:34+00:00"
+            "published": "2026-12-28T14:17:20+00:00"
           }
         ]
       }
