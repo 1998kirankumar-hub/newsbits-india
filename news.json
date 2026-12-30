@@ -1,16 +1,51 @@
 {
-  "updated_at": "2026-12-30T00:01:35.683696+00:00",
+  "updated_at": "2026-12-30T00:31:48.122879+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
+            "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+            "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Border residents weigh security concerns against family ties and livelihoods.",
+            "published": "2026-12-30T00:01:08+00:00"
+          },
+          {
+            "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+            "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "US president says Iran &#039;holding out&#039; over Democratic &#039;retribution&#039; threats once the party takes Congress on January 3.",
+            "published": "2026-12-30T00:00:00+00:00"
+          },
+          {
+            "title": "Astronauts complete spacewalk to repair ISS cooling system",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+            "published": "2026-12-29T23:58:34+00:00"
+          },
+          {
+            "title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
+            "link": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece",
+            "source": "The Hindu",
+            "summary": "Railway Minister Ashwini Vaishnaw stated that the legislation is a necessary overhaul to strengthen passenger safety, curb sabotage, and establish a legal framework for high-speed rail and emerging transport technologies",
+            "published": "2026-12-30T05:28:08+05:30"
+          },
+          {
             "title": "Watch: Two US F-16 Fighter Jets Collide, Catches Fire On Runway At Airport",
             "link": "https://www.ndtv.com/world-news/two-us-f-16-fighter-jets-collide-on-runway-at-tucson-international-airport-12528355#publisher=newsstand",
             "source": "NDTV",
             "summary": "Two F-16 jets collided on the ground Tuesday at Tucson International Airport, causing fires on both aircraft. The Federal Aviation Administration said the collision occurred after an air traffic controller instructed one F-16 to stop while it was taxiing.",
             "published": "2026-12-30T05:22:10+05:30"
+          },
+          {
+            "title": "Manchester City draw at Everton to stumble in Premier League title race",
+            "link": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+            "published": "2026-12-29T23:52:07+00:00"
           },
           {
             "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
@@ -67,44 +102,16 @@
             "source": "Times of India",
             "summary": "",
             "published": "2026-12-30T04:56:22+05:30"
-          },
-          {
-            "title": "Mississippi fossil hunter finds rib with marks that may be from early humans",
-            "link": "https://timesofindia.indiatimes.com/science/archaeology/a-mississippi-fossil-hunter-pulled-an-ancient-rib-from-creek-gravel-believed-to-belong-to-a-mastodon-it-bears-unusual-straight-marks-that-may-offer-clues-to-early-human-activity/articleshow/137133795.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2026-12-30T04:55:00+05:30"
-          },
-          {
-            "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-            "link": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
-            "published": "2026-12-29T23:24:49+00:00"
-          },
-          {
-            "title": "Raj Thackeray's MNS Pune Chief Arrested For 'Harassing' Woman Official",
-            "link": "https://www.ndtv.com/india-news/raj-thackerays-mns-pune-chief-sainath-babar-arrested-for-harassing-woman-official-12528339#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "Many international airlines, including the Spanish carrier Iberia, had already suspended direct flights to Cuba after the Trump administration tightened a fuel blockade at the beginning of this year.",
-            "published": "2026-12-30T04:49:16+05:30"
-          },
-          {
-            "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
-            "published": "2026-12-29T23:12:08+00:00"
-          },
-          {
-            "title": "Trump Considering Fresh Military Action Against Iran: Report",
-            "link": "https://www.ndtv.com/world-news/donald-trump-considering-fresh-military-action-against-iran-report-12528315#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "According to Axios, Trump is considering renewed major combat operations against Tehran, although he indicated last week that he was in no hurry to make his next move, claiming that Iran was already in a weakened position.",
-            "published": "2026-12-30T04:20:37+05:30"
           }
         ],
         "India": [
+          {
+            "title": "Lok Sabha passes Bill to upgrade railways amid Opposition’s concerns",
+            "link": "https://www.thehindu.com/news/national/railways-amendment-bill-parliament-debate-december-29-2026/article71869988.ece",
+            "source": "The Hindu",
+            "summary": "Railway Minister Ashwini Vaishnaw stated that the legislation is a necessary overhaul to strengthen passenger safety, curb sabotage, and establish a legal framework for high-speed rail and emerging transport technologies",
+            "published": "2026-12-30T05:28:08+05:30"
+          },
           {
             "title": "Watch: Two US F-16 Fighter Jets Collide, Catches Fire On Runway At Airport",
             "link": "https://www.ndtv.com/world-news/two-us-f-16-fighter-jets-collide-on-runway-at-tucson-international-airport-12528355#publisher=newsstand",
@@ -181,16 +188,37 @@
             "source": "The Hindu",
             "summary": "Government’s priority is to ensure 24x7 quality supply to domestic consumers, farmers, and industries at no extra cost, says Additional Chief Secretary (Energy) Vijayanand",
             "published": "2026-12-30T04:09:41+05:30"
-          },
-          {
-            "title": "Kim Jong Un Condemns Cuba Attack, But Says Ties With Trump Are \"Excellent\"",
-            "link": "https://www.ndtv.com/world-news/kim-jong-un-says-he-has-positive-feelings-toward-trump-12528270#publisher=newsstand",
-            "source": "NDTV",
-            "summary": "North Korean leader Kim Jong Un said he still had \"excellent personal relations\" with US President Donald Trump, even as he condemned the US attack on Cuba as the gravest violation of its sovereignty.",
-            "published": "2026-12-30T04:09:04+05:30"
           }
         ],
         "World": [
+          {
+            "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+            "link": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Border residents weigh security concerns against family ties and livelihoods.",
+            "published": "2026-12-30T00:01:08+00:00"
+          },
+          {
+            "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+            "link": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "US president says Iran &#039;holding out&#039; over Democratic &#039;retribution&#039; threats once the party takes Congress on January 3.",
+            "published": "2026-12-30T00:00:00+00:00"
+          },
+          {
+            "title": "Astronauts complete spacewalk to repair ISS cooling system",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to repair a faulty cooling pump.",
+            "published": "2026-12-29T23:58:34+00:00"
+          },
+          {
+            "title": "Manchester City draw at Everton to stumble in Premier League title race",
+            "link": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Gianluigi Donnarumma benched, but City fail to find a way past struggling Everton; Arsenal have chance to go six clear.",
+            "published": "2026-12-29T23:52:07+00:00"
+          },
           {
             "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
             "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
@@ -246,34 +274,6 @@
             "source": "BBC World",
             "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
             "published": "2026-12-29T21:34:32+00:00"
-          },
-          {
-            "title": "Driver rescued alive after four days buried under snow in Kashmir",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
-            "published": "2026-12-29T21:17:55+00:00"
-          },
-          {
-            "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-            "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
-            "published": "2026-12-29T21:06:31+00:00"
-          },
-          {
-            "title": "Why a white man is fighting to keep a Caribbean island Black",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
-            "published": "2026-12-29T20:45:22+00:00"
-          },
-          {
-            "title": "Why has Trump attacked Cuba now?",
-            "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Western allies say the US strike violates international law.",
-            "published": "2026-12-29T20:42:46+00:00"
           }
         ],
         "Business": [
@@ -634,39 +634,11 @@
             "published": "2026-12-30T12:32:59+05:30"
           },
           {
-            "title": "उत्तर भारत के 13 राज्यों में कड़ाके की ठंड-कोहरा:श्रीनगर में डल झील जमी; कश्मीर-लद्दाख में रेस्क्यू के लिए वायुसेना पहुंची, अब तक 23 मौतें",
-            "link": "https://www.bhaskar.com/national/news/srinagar-dal-lake-frozen-kashmir-ladakh-snowfall-rescue-iaf-140138565.html",
-            "source": "Dainik Bhaskar",
-            "summary": "",
-            "published": "2026-12-29T23:35:00+00:00"
-          },
-          {
-            "title": "खबर हटके- डांस देख काजी का निकाह कराने से इनकार:59 साल बाद पहुंची चिट्ठी; एग्जाम देने के लिए करना होगा अंगदान",
-            "link": "https://www.bhaskar.com/national/news/khabar-hatke-qazi-refuses-nikah-over-wedding-dance-59-year-old-letter-arrives-organ-donation-condition-for-exam-viral-news-140138480.html",
-            "source": "Dainik Bhaskar",
-            "summary": "",
-            "published": "2026-12-29T23:35:00+00:00"
-          },
-          {
             "title": "क्यूबा के समर्थन में उतरा रूस: पुतिन ने डियाज से की बात, अमेरिकी हमलों को बताया अंतरराष्ट्रीय कानून का उल्लंघन",
             "link": "https://www.amarujala.com/world/putin-expresses-firm-solidarity-with-cuba-s-diaz-canel-condemns-us-strikes-as-violation-of-international-law-2026-12-30",
             "source": "Amar Ujala",
             "summary": "",
             "published": "2026-12-30T05:04:08+05:30"
-          },
-          {
-            "title": "संसद के शीतकालीन सत्र का आज आखिरी दिन:हंगामे के आसार; कल खड़गे ने कहा था- माओवादी खत्म कर सकते हैं, विचारधारा नहीं",
-            "link": "https://www.bhaskar.com/national/news/parliament-winter-session-last-day-kharge-maoist-ideology-debate-140137934.html",
-            "source": "Dainik Bhaskar",
-            "summary": "",
-            "published": "2026-12-29T23:30:00+00:00"
-          },
-          {
-            "title": "मॉर्निंग न्यूज ब्रीफ:बांग्लादेश का दावा- हसीना दोबारा बॉर्डर पर नहीं जाएंगी; अब बुर्का विवाद में फंसी 'किंग'; कश्मीर में बर्फीला तूफान, 23 मौतें",
-            "link": "https://www.bhaskar.com/national/news/dainik-bhaskar-morning-news-brief-sheikh-hasina-extradition-bangladesh-burqa-controversy-jammu-snowstorm-140138322.html",
-            "source": "Dainik Bhaskar",
-            "summary": "",
-            "published": "2026-12-29T23:10:00+00:00"
           },
           {
             "title": "'पराक्रम' और 'प्रशस्त' से बढ़ेगी समुद्री ताकत: मशीनों की खराबी का पहले ही पता लगाएंगे नए जहाज; कैसे?",
@@ -676,25 +648,11 @@
             "published": "2026-12-30T03:22:46+05:30"
           },
           {
-            "title": "नए साल पर धार्मिक स्थलों पर लाखों की भीड़:काशी, अयोध्या, मथुरा, उज्जैन, तिरुपति में सड़कें फुल, होटलों में जगह नहीं बची",
-            "link": "https://www.bhaskar.com/national/news/ayodhya-kashi-mathura-ujjain-tirupati-new-year-crowd-hotel-booking-140140485.html",
-            "source": "Dainik Bhaskar",
-            "summary": "",
-            "published": "2026-12-29T21:40:12+00:00"
-          },
-          {
             "title": "पिनाका के आधुनिक रॉकेट का सफल परीक्षण: अब लंबी दूरी तक लक्ष्य भेदेगा भारत; कितनी बढ़ेगी सेना की ताकत?",
             "link": "https://www.amarujala.com/india-news/drdo-test-fires-advanced-version-of-pinaka-long-range-guided-rocket-mod-calls-it-major-milestone-2026-12-30",
             "source": "Amar Ujala",
             "summary": "",
             "published": "2026-12-30T02:42:17+05:30"
-          },
-          {
-            "title": "95% विदेशी मरीज इलाज का बिल नकद चुका रहे:संसदीय समिति ने केंद्र सरकार से कहा- पैसे के स्रोत की जांच कराए सरकार",
-            "link": "https://www.bhaskar.com/national/news/parliamentary-committee-probe-foreign-patients-cash-payments-india-140140230.html",
-            "source": "Dainik Bhaskar",
-            "summary": "",
-            "published": "2026-12-29T21:01:29+00:00"
           },
           {
             "title": "बैंक ऑफ महाराष्ट्र में साइबर ठगी: अब तक ₹21.2 करोड़ बरामद और फ्रीज, जानें कितने बैंकों में फैला पूरा लेनदेन",
@@ -709,6 +667,48 @@
             "source": "Amar Ujala",
             "summary": "",
             "published": "2026-12-30T01:50:04+05:30"
+          },
+          {
+            "title": "देहरादून: उत्तराखंड में गन्ना किसानों को बड़ी सौगात, सरकार ने गन्ने का दाम 405 से बढ़ाकर किया 455 रुपये कुंतल",
+            "link": "https://www.amarujala.com/dehradun/major-boon-for-sugarcane-farmers-in-uttarakhand-government-has-increased-sugarcane-price-from-405-to-455-per-2026-12-30",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-30T01:28:26+05:30"
+          },
+          {
+            "title": "बांग्लादेश में बढ़ी अराजकता: थानों से लेकर पार्टी दफ्तरों तक हमले; तारिक रहमान सरकार ने अब क्या कदम उठाया?",
+            "link": "https://www.amarujala.com/world/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasina-s-failed-return-bid-2026-12-30",
+            "source": "Amar Ujala",
+            "summary": "",
+            "published": "2026-12-30T01:17:05+05:30"
+          },
+          {
+            "title": "School Closed 30 December: दिल्ली-UP-उत्तराखंड में खुलेंगे स्कूल या बंद? जानें 30 दिसंबर का अपडेट",
+            "link": "https://hindi.oneindia.com/news/india/school-closed-30-december-2026-delhi-up-uttarakhand-latest-holiday-weather-updates-news-hindi-1714497.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-29T23:36:05+05:30"
+          },
+          {
+            "title": "Kashmir Snowfall: कश्मीर में बर्फ का कहर! 23 की मौत-2 दर्जन से ज्यादा हिमस्खलन, 10 फीट तक बर्फ ही बर्फ",
+            "link": "https://hindi.oneindia.com/news/jammu-and-kashmir/jammu-kashmir-snowfall-23-dead-as-avalanches-hit-valley-snow-reaches-10-feet-sonamarg-gurez-1714463.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-29T22:51:32+05:30"
+          },
+          {
+            "title": "दिल्ली में क्लाउड सीडिंग से बारिश के दावे पर विशेषज्ञों ने क्यों उठाए सवाल",
+            "link": "https://www.bbc.com/hindi/articles/cwg770d2lrg5o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC Hindi",
+            "summary": "",
+            "published": "2026-12-29T15:40:41+00:00"
+          },
+          {
+            "title": "Delhi Police Transfer: दिल्ली पुलिस में बड़ा फेरबदल, 38 IPS-DANIPS अफसरों के तबादले कहां?",
+            "link": "https://hindi.oneindia.com/news/delhi/delhi-police-transfer-list-38-ips-danips-officers-get-new-posts-from-1-jan-2027-1714347.html",
+            "source": "Oneindia Hindi",
+            "summary": "",
+            "published": "2026-12-29T20:39:24+05:30"
           }
         ],
         "Entertainment": [
@@ -1072,88 +1072,88 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "ముయిజ్జు సహాయకునికి ప్రవేశం నిరాకరించిన భారత్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OOUlmc29fRjBmTkZtY3R6VUNfX1NHaXpjZUNTeUJhSFQ1VmVFT3Z0SGduUW50RUpEQXhLY2ZMeUtNRTV2clJkbXJ4Q1JMZ3lkaU12Zk9lZ01XY3owbExTdTFEcmY2LV8wWkZVM1NBajPSAXBBVV95cUxPTjlJZnNvX0YwZk5GbWN0elVDX19TR2l6Y2VDU3lCYUhUNVZlRU92dEhnblFudEVKREF4S2NmTHlLTUU1dnJSZG1yeENSTGd5ZGlNdmZPZWdNV2N6MGxMU3UxRHJmNi1fMFpGVTNTQWoz?oc=5",
-            "source": "Eenadu",
+            "title": "వైఎస్సార్‌ విద్యుత్‌ ఎంప్లాయీస్‌ యూనియన్‌ కేలండర్, డైరీ ఆవిష్కరణ",
+            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/ys-jagan-unveils-ysr-electricity-employees-union-calendar-and-diaries",
+            "source": "Sakshi",
             "summary": "",
-            "published": "2026-12-29T23:57:18+00:00"
+            "published": "2026-12-30T00:21:09+00:00"
           },
           {
-            "title": "మావోయిస్టుల ఆయుధ తయారీ కేంద్రం గుర్తింపు - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR0g2ckpKaU42b3dFVWJ1OTNnMUI4WmFXYjVDX085MmliQ24zVWtnVEtTeHQyR0VzSEJiNFpURzU0ajJETWY2YzhiNDE0amlJb1kyWG5zV0prb24tYTA3eDJVb0ZUX19KaVNrWkNaRlDSAXBBVV95cUxNYkdINnJKSmlONm93RVVidTkzZzFCOFphV2I1Q19POTJpYkNuM1VrZ1RLU3h0MkdFc0hCYjRaVEc1NGoyRE1mNmM4YjQxNGppSW9ZMlhuc1dKa29uLWEwN3gyVW9GVF9fSmlTa1pDWkZQ?oc=5",
-            "source": "Eenadu",
+            "title": "రామగుండంలో 800 మెగావాట్ల విద్యుత్‌ ప్లాంట్‌",
+            "link": "https://www.sakshi.com/telugu-news/telangana/mallu-bhatti-vikramarka-says-800-mw-power-plant-ramagundam-3000563",
+            "source": "Sakshi",
             "summary": "",
-            "published": "2026-12-29T23:44:55+00:00"
+            "published": "2026-12-30T00:16:47+00:00"
           },
           {
-            "title": "వాహన్‌ పోర్టల్‌లో సమస్యలు పరిష్కరించండి - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBaY2RNdUFoelFPRTNMaEN5NFpBZkZHU1dHWXpYZ1RHQ21la05GN0I2b3F4cldPSmdBc2RVUTNjWkZmTkYtTVZtM3R4UElLRUtuQWVBd2VFWDYtS0IzNnF2dzRMWWVjVzBsN1g2TWZWc3REd2FLMWhhWjR6MVPSAXxBVV95cUxQWmNkTXVBaHpRT0UzTGhDeTRaQWZGR1NXR1l6WGdUR0NtZWtORjdCNm9xeHJXT0pnQXNkVVEzY1pGZk5GLU1WbTN0eFBJS0VLbkFlQXdlRVg2LUtCMzZxdnc0TFllY1cwbDdYNk1mVnN0RHdhSzFoYVo0ejFT?oc=5",
-            "source": "Eenadu",
+            "title": "అనుమతుల మాటున ముడుపుల దందా!",
+            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/controversy-ap-real-estate-sector-3000562",
+            "source": "Sakshi",
             "summary": "",
-            "published": "2026-12-29T23:39:41+00:00"
+            "published": "2026-12-30T00:16:45+00:00"
           },
           {
-            "title": "ఎల్‌ఎల్‌ఎం పరీక్షకు హాజరైన సీతక్క - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJN20yTHlaN0FMNGt1MXZIOXF1RV9ZMlhmV2RNODhnZUpEQTVpT01hdXJLZGxfd0syMUt1ZjZBa3FTbzgwdFcxQlJLNTdaZ2VFbmhDaHdjbHdUdHFHOFlFZV9DY0hHRHpkQ0JqVVdaZmZ0cks2YmfSAXZBVV95cUxQSTdtMkx5WjdBTDRrdTF2SDlxdUVfWTJYZldkTTg4Z2VKREE1aU9NYXVyS2RsX3dLMjFLdWY2QWtxU284MHRXMUJSSzU3WmdlRW5oQ2h3Y2x3VHRxRzhZRWVfQ2NIR0R6ZENCalVXWmZmdHJLNmJn?oc=5",
-            "source": "Eenadu",
+            "title": "రైతుల సమక్షంలోనే సర్వే",
+            "link": "https://www.sakshi.com/telugu-news/telangana/ponguleti-srinivasa-reddy-says-land-survey-presence-farmers-3000561",
+            "source": "Sakshi",
             "summary": "",
-            "published": "2026-12-29T23:39:03+00:00"
+            "published": "2026-12-30T00:12:29+00:00"
           },
           {
-            "title": "విద్యుత్‌ వినియోగంపై రియల్‌టైమ్‌లో పర్యవేక్షణ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1PVHREM1R4cVQ3RUx4MkdmTmJQZ2cySkp1eGJfVU8xeUEyQnpLS0JSV1NyTzZKX2tiQnN2N0xqV09LYWd4Xzlnc1V1VHVuX3VhZ2s2SGxXOG5DcG81a1JKT2xZVGpWeXZSeHRaTTJ1R2hvblM0MUdFME5iWjLSAXxBVV95cUxNT1R0RDNUeHFUN0VMeDJHZk5iUGdnMkpKdXhiX1VPMXlBMkJ6S0tCUldTck82Sl9rYkJzdjdMaldPS2FneF85Z3NVdVR1bl91YWdrNkhsVzhuQ3BvNWtSSk9sWVRqVnl2Unh0Wk0ydUdob25TNDFHRTBOYloy?oc=5",
-            "source": "Eenadu",
+            "title": "తండ్రీకొడుకులు మళ్లీ మాయం ఎక్కడికెళ్లారు?",
+            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/chandrababu-and-lokesh-foreign-tours-andhra-pradesh-3000560",
+            "source": "Sakshi",
             "summary": "",
-            "published": "2026-12-29T23:20:26+00:00"
+            "published": "2026-12-30T00:05:50+00:00"
           },
           {
-            "title": "6 నెలల్లోనే అడ్డంకులు లేని టోల్‌ విధానం - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TT19oVTlRTEtkVGxIZmZ3Ymxkd3p1N3VsZ3U1amt2ZXZ5SFFSZGNaLXRoekV1ZmpwN3E3ZlF3TUVHS19mQUNKS3F4djRqa1hOZFdickNkcDlWN3FHcW02SWJSVVFJS29jaHMyam1VWDBueGNi0gF0QVVfeXFMT1NPX2hVOVFMS2RUbEhmZndibGR3enU3dWxndTVqa3ZldnlIUVJkY1otdGh6RXVmanA3cTdmUXdNRUdLX2ZBQ0pLcXh2NGprWE5kV2JyQ2RwOVY3cUdxbTZJYlJVUUlLb2NoczJqbVVYMG54Y2I?oc=5",
-            "source": "Eenadu",
+            "title": "ఆలయాల ధ్వంసంపై సమగ్ర విచారణ చేయాలి",
+            "link": "https://www.sakshi.com/telugu-news/national/mp-gurumurthy-speech-lok-sabha-over-ap-temples-demolition-3000559",
+            "source": "Sakshi",
             "summary": "",
-            "published": "2026-12-29T22:48:16+00:00"
+            "published": "2026-12-29T23:59:22+00:00"
           },
           {
-            "title": "movie roundup: వావ్‌... అనే విజయాలు తక్కువే - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZy1WYjR3OW9OMUVEU05obFhrRV9LUC0wWXRqZFVXSndYUjhlazlPTXJlQVpac3dCQUYwN0JOdnZIUndpTklBdG90ZS1RLVlwdUdialkybWpDVXF3NWNFTUVJNjVPY3Q2MVI5RUlEN296TjI3djBnY2JLdE5KSnlxSUUwZHVjWTTSAYcBQVVfeXFMTmctVmI0dzlvTjFFRFNOaGxYa0VfS1AtMFl0amRVV0p3WFI4ZWs5T01yZUFaWnN3QkFGMDdCTnZ2SFJ3aU5JQXRvdGUtUS1ZcHVHYmpZMm1qQ1VxdzVjRU1FSTY1T2N0NjFSOUVJRDdvek4yN3YwZ2NiS3ROSkp5cUlFMGR1Y1k0?oc=5",
-            "source": "Eenadu",
+            "title": "బాక్సైట్‌ తవ్వకాలపై మీకెందుకు అంత వ్యామోహం?: వైఎస్‌ జగన్‌",
+            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/ys-jagan-mohan-reddy-fires-over-cm-chandrababu-govt-3000558",
+            "source": "Sakshi",
             "summary": "",
-            "published": "2026-12-29T22:43:40+00:00"
+            "published": "2026-12-29T23:58:09+00:00"
           },
           {
-            "title": "బంగ్లాదేశ్‌ మాజీ కెప్టెన్‌ మొర్తజా అరెస్ట్‌ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PbGgtb290QzZNWWd6ZUlQQUJzOUZ6MXVKenVpS3NkU016S0VFa0FXcl9SYThTaDhNYWN4NVZhdlpLbGl4YzRFbWxhQklhbmFsS01MMFVSNUNRUDhZdkJaS0V2U2lvZTQ4aW4ydkRfeDJYZ9IBckFVX3lxTE9PbGgtb290QzZNWWd6ZUlQQUJzOUZ6MXVKenVpS3NkU016S0VFa0FXcl9SYThTaDhNYWN4NVZhdlpLbGl4YzRFbWxhQklhbmFsS01MMFVSNUNRUDhZdkJaS0V2U2lvZTQ4aW4ydkRfeDJYZw?oc=5",
-            "source": "Eenadu",
+            "title": "హత్యలు, అల్లర్లు పెరిగాయి: డీజీపీ హరీష్‌ గుప్తా",
+            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/murders-and-rioting-cases-increased-andhra-pradesh-dgp-harish-gupta",
+            "source": "Sakshi",
             "summary": "",
-            "published": "2026-12-29T22:38:29+00:00"
+            "published": "2026-12-29T23:46:39+00:00"
           },
           {
-            "title": "లంక క్రికెటర్‌ పర్స్‌ దొరికింది - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE50X3dxVFYyNDJuRl9Ral9tOFVEcE5zWExVLTFpMHdta2Ntd3RIYXlJV0luaFFkVU9ZVWNJcW9HX2JXN3RLSXMxdV8yMWc1a1VKMlI0a0ZSdUdMUlNZY0k1T21WSzJ0UkYtZzZjU2RzZV9HZ9IBckFVX3lxTE50X3dxVFYyNDJuRl9Ral9tOFVEcE5zWExVLTFpMHdta2Ntd3RIYXlJV0luaFFkVU9ZVWNJcW9HX2JXN3RLSXMxdV8yMWc1a1VKMlI0a0ZSdUdMUlNZY0k1T21WSzJ0UkYtZzZjU2RzZV9HZw?oc=5",
-            "source": "Eenadu",
+            "title": "బువ్వ లేదు.. కునుకు కరువు.. సంక్షోభ గృహాలు!",
+            "link": "https://www.sakshi.com/telugu-news/andhra-pradesh/students-worry-chandrababu-govt-welfare-hostels-facilities-3000556",
+            "source": "Sakshi",
             "summary": "",
-            "published": "2026-12-29T22:35:27+00:00"
+            "published": "2026-12-29T23:41:53+00:00"
           },
           {
-            "title": "స్టాక్‌ ఎక్స్ఛేంజీల ద్వారా నిధుల సేకరణపై.. ఎంఎస్‌ఎంఈలకు అవగాహన - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45amJ6dno5UTlsaktFd2VwWmpneVA4RVZPUTE0QjU4Z0pzaDBKd1A1bFNybnc0X2FrWnBIa1BQQ1ZRS19PbFE3N0p2MFIzTEJBTUFpYTJoNWtBX1lBYWJTODhxeUZWR0s4cVItWjBrOUxLTHUyREprTWVucjbSAXxBVV95cUxOOWpienZ6OVE5bGpLRXdlcFpqZ3lQOEVWT1ExNEI1OGdKc2gwSndQNWxTcm53NF9ha1pwSGtQUENWUUtfT2xRNzdKdjBSM0xCQU1BaWEyaDVrQV9ZQWFiUzg4cXlGVkdLOHFSLVowazlMS0x1MkRKa01lbnI2?oc=5",
-            "source": "Eenadu",
+            "title": ".",
+            "link": "https://www.sakshi.com/web-stories/astrology/rasi-phalalu-daily-horoscope-30-12-2026-telugu-3000555",
+            "source": "Sakshi",
             "summary": "",
-            "published": "2026-12-29T22:32:44+00:00"
+            "published": "2026-12-29T23:24:58+00:00"
           },
           {
-            "title": "రాష్ట్రంలోని మాదిగలంతా ఏకం కావాలి - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5eEIyRkdBWlQycnVSeTEzYjZ6VTE2UmxmYTk3RndNWUxkcWgzc1JmOGtJM1JPWURzOGtnMU9iSm5zWThhWHo1TURRYnQ4M2lOWFhlTTI3SVU1MGRNWjZGNEVYLUFodVhuY0hZWHJOLUR0TjloeU1aR1lB?oc=5",
-            "source": "Eenadu",
+            "title": "సిబిల్ స్కోర్ తక్కువగా ఉందని.. నిశ్చితార్థానికి ఒక రోజు ముందు పెళ్లి రద్దు.. ఎక్కడంటే..?",
+            "link": "https://telugu.oneindia.com/news/telangana/cibil-score-is-low-marriage-cancelled-a-day-before-engagement-incident-in-malkajigiri-hyderabad-521291.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-29T20:07:59+00:00"
+            "published": "2026-12-29T23:45:23+05:30"
           },
           {
-            "title": "23 ఏళ్ల తర్వాత.. ముంబయి పోలీస్‌ కమిషనరేట్‌ పునర్వ్యవస్థీకరణ - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4xblFrQ3VjSzhSUXNXN2FXTklEeXZYOFVfNmNWeFFuZUFlXzF5U2xBMmlwZUhCYjIwamkyUEtBcjVYZlJCdEtFMW5rNUxnc1V3dThGQi1waEFHVkEtb3VLMDQwNmNXZllEOGxlMnBHRWpZQlpMcmVZaDZn?oc=5",
-            "source": "Eenadu",
+            "title": "మందు బాబులకు తెలంగాణ ప్రభుత్వం గుడ్ న్యూస్.. న్యూ ఇయర్ వేళ..",
+            "link": "https://telugu.oneindia.com/news/telangana/telangana-government-good-news-for-drug-addicts-wines-open-till-12-midnight-on-december-31-news-521289.html",
+            "source": "Oneindia Telugu",
             "summary": "",
-            "published": "2026-12-29T20:06:36+00:00"
+            "published": "2026-12-29T23:15:18+05:30"
           }
         ],
         "Entertainment": [
@@ -1426,88 +1426,88 @@
       "categories": {
         "Top Stories": [
           {
-            "title": "তুরস্ক থেকে কোন ধরনের সামরিক হেলিকপ্টার কিনছে বাংলাদেশ?",
-            "link": "https://www.bbc.com/bengali/articles/c6kggz3ympx1o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "সীমান্তে চালু বাণিজ্য ও যাত্রী পারাপার - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcTIxVjBZaC1iSkpXWERKN0pnSFR0cTExSVlBUDQwVC1QWEpHajlLSXFlT0pJSWZUS2NZR3MwZGN6NnhIdWlmOE55b1hsSUZXYXJrUEZWVzV2Q2huemN2S2VSSlZiRHdDbzRDd2ZnWExHZ3IyYTlJZGFlTnpURUxGU2loOTByQlZxYjA0Yl9QUkQtV1l5cElsc2ZjXzEwMFhpLWpHaGpmQktOUQ?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-29T13:31:32+00:00"
+            "published": "2026-12-30T00:23:00+00:00"
           },
           {
-            "title": "বেনাপোল ও গোপালগঞ্জের পরিস্থিতি এখন কেমন?",
-            "link": "https://www.bbc.com/bengali/articles/c6grr2x08zejo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "রুবেলের কবর পাহারা দিচ্ছেন গ্রামবাসীরা - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUndienVRTTkzTXliWDdiV1BOelVfX1RBaWNTbUdGaTFfR0NnTHU4QzQzYlhZXzNDeXBEWkxoLVhfeVZqYnNlbktUdFRFbkhsTG9IbGlnX0Z6RE9rYXNXNmlPZ05CaTNFRjZGeS1HMVRBQ2pSQjNzdGlnU2R2WHZ6UlpOMnRCYjNCeEVMY3Q2Q1dndV9oMXFKamVOZktteDAtZ3E3ZmZTdWdINDJwVkFwdF9KamRrODQzaE1RX0lQcXHSAcABQVVfeXFMTlJ3Ynp1UU05M015Ylg3YldQTnpVX19UQWljU21HRmkxX0dDZ0x1OEM0M2JYWV8zQ3lwRFpMaC1YX3lWamJzZW5LVHRURW5IbExvSGxpZ19GekRPa2FzVzZpT2dOQmkzRUY2RnktRzFUQUNqUkIzc3RpZ1Nkdlh2elJaTjJ0QmIzQnhFTGN0NkNXZ3VfaDFxSmplTmZLbXgwLWdxN2ZmU3VnSDQycFZBcHRfSmpkazg0M2hNUV9JUHFx?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-29T13:05:05+00:00"
+            "published": "2026-12-30T00:19:24+00:00"
           },
           {
-            "title": "শেখ হাসিনাকে নিয়ে ভারত এতো বড় জুয়া কেন খেলতে গেল?",
-            "link": "https://www.bbc.com/bengali/articles/cq7778nrj60go?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "সবই, সবাই তাঁর আপনার - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa2ZaVk9pTWYyb2trdzJUc2VHVjZwWnJLOWRTcjJnM21rUEd4SFVla3UzSTUybmUxT0hxMzRTaFhnMHFRdlBTSmZfU2dWUVRldGpsSnREU3NIdG5xdThOWnJ3REFGcC1pbUxZakFWZ2Q5UFI0TlhUTUJfUWZaRlk4WmtTQ2Q5NkNMdDFfQUlHV00yZjFXN21BQVM2SU9CbEp2d3hyMklMMFpVdFd2a284?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-29T08:30:48+00:00"
+            "published": "2026-12-30T00:08:35+00:00"
           },
           {
-            "title": "কিউবায় মার্কিন হামলার প্রতিবাদে বিশ্বজুড়ে বিক্ষোভ, জরুরি বৈঠক ডেকেছে জাতিসংঘ",
-            "link": "https://www.bbc.com/bengali/articles/c9zrrnle8zn8o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আলগা ফাঁস - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUVBHY1hjT3JUUHlPVy16aW8zUEJnUFRnamdmS2ZSaWtMR2sxNE8tbF9LSnRpcTVibzlmMkIzMlNCOWhMamxnQ3BpY3p0YjNzWWowN1hpX3FVSWdpX2pnZjl2VTBuNUlrSzRVM1JGUkU5ZU91cG9qMDZ3Q1U4ZC1iVEJLWjU5TmxfRnBETFo4Q2tFMHMxWHZDUWtXLW1EWXpSSnpIYXVGNk9PNzRDc2xYdk03QXl3NHNtSkxCc3ZGRmJ0LTBVT2JKbUpoSjI3YklJSXpIZ190SQ?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-29T06:02:01+00:00"
+            "published": "2026-12-29T23:42:40+00:00"
           },
           {
-            "title": "পত্রিকা: 'সর্বদলীয় বৈঠকে আওয়ামী লীগকে প্রতিরোধের ডাক'",
-            "link": "https://www.bbc.com/bengali/articles/cr0qq1dx11n0o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "পরিবর্তন - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcGRiM1pFbTBxM0dhUllrNnhZMEJTVlpWOVprUUlTSTk0Qk9SY0JCc3c4NnowMTVEQ3BwZ3ZJZmliS09wdERnbUdpYU9jV2JSSVNfRGFKZGFZaWNkY1lnOWI0U2hrMHNMRmhuTzJDWFI3S0VveHVGSVJlNjJiZnhoWFlNTmYyajZZb0VHZk1jYjY5Mmp6NWdhcTU3NmZZMUt1RER0Mk9DRW01d0x5SDMtYUEzOV81dm8?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-29T02:43:15+00:00"
+            "published": "2026-12-29T23:26:57+00:00"
           },
           {
-            "title": "শেখ হাসিনার দেশে ফেরার চেষ্টা ঘিরে সংঘর্ষে অন্তত ১০ জন নিহত, আ'লীগ-জাপা কার্যালয়ে ভাঙচুর-আগুন",
-            "link": "https://www.bbc.com/bengali/articles/cklyynj78n4go?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "রাস্তার ধারে রেলিংয়ে, ফুটপাতে জামাকাপড় মেলা যাবে না আর! শহরে যৌথ অভিযানে নামতে চলেছে পুরসভা এবং লালবাজার - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPNHBrYUpBUElzSlBtcDAwRzRoMTl2WUxGNGlaaUlRU2I4RTlsSWlKc19vUEE0NnFUUlgxS2dUTzEzdy1BVHdXU1NsNUwxM2N6M2tmWTBTTFpYZHhQaHdzamxkUDhzZjJuUDJKbGFwbVBDTEpvaVFHZ0c2QnU0T21ISUpvVmxTNkpXNDQ3bEZuUE9TSnVGa2l3SHJXd1pSMkVGaWhrZDVhX2NKc0RIZ1l4T1BhMzg5STJTT0V5V2NwUFkzQkZYdzlZUlhZTkhHb3lGcHdOR0Z1ZVl2OEh6Z1M4VC1NTmxZNjRYanF2bFZPVkhvb1hBZkNFUkhwWjRlNlNJT1RJRmJ6RGVrclVmYmtuYzR0Q3ZaeFFkNE85Y0kzalFzV2FlSGNDeXRjbTBKSUFndXhtUDhDcXA4Z3dOM3I3ZUhMZVVLbC1SRkQ5U2130gHOAkFVX3lxTE80cGthSkFQSXNKUG1wMDBHNGgxOXZZTEY0aVppSVFTYjhFOWxJaUpzX29QQTQ2cVRSWDFLZ1RPMTN3LUFUd1dTU2w1TDEzY3oza2ZZMFNMWlhkeFBod3NqbGRQOHNmMm5QMkpsYXBtUENMSm9pUUdnRzZCdTRPbUhJSm9WbFM2Slc0NDdsRm5QT1NKdUZraXdIcld3WlIyRUZpaGtkNWFfY0pzREhnWXhPUGEzODlJMlNPRXlXY3BQWTNCRlh3OVlSWFlOSEdveUZwd05HRnVlWXY4SHpnUzhULU1ObFk2NFhqcXZsVk9WSG9vWEFmQ0VSSHBaNGU2U0lPVElGYnpEZWtyVWZia25jNHRDdlp4UWQ0TzljSTNqUXNXYWVIY0N5dGNtMEpJQWd1eG1QOENxcDhnd04zcjdlSExlVUtsLVJGRDlTbXc?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-28T16:03:33+00:00"
+            "published": "2026-12-29T19:05:35+00:00"
           },
           {
-            "title": "শেখ হাসিনার বাংলাদেশে ফেরার চেষ্টা ঘিরে সোমবার সারাদিন যা ঘটেছে",
-            "link": "https://www.bbc.com/bengali/articles/c65yy7z43kvzo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মেষ রাশি- ৩০ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUkd2MHN3U2p0MldKeU5yb1QzSXprZDkzV0VtRFVjeFRiNVhWclFZdjlBLU8xMGFTOURiYzdKZ0M0VEJ4YTE3V25MSVdXN0tZalhlamE2QlNCLS1XZ3U2Y1ZFZXN6bzRJT0VSaHFobTNpTnZETlQ1TzNlYnJOVHpjSmZlMmN3MXNqcjVRNDI3UUdxRjZvcWo3LTdrMmYycUFLdEpmTEtaYjBNckNj0gGyAUFVX3lxTE50ZVBSYzZ1UlJvS2h6MThXQmdkTUY5SWlUZlpnc1pGZC1SWlZWSWtLTkJaQ3JNNjQwcElJQW41M0VSc1dxTmRMWGpjNHVZbDFVV2R2QWt3amN6MTgtT2hpZjlTazZpbU5Lb1A3a2E0cnJhLTJlRmRFYW9BSG1ZbmRhTVM4MXZVOGVkVWtzMngzVXVRZUpMcGpTbDlVdlNfRFFEY09rSXpYaVBEWjZGN09BUmc?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-28T11:11:46+00:00"
+            "published": "2026-12-29T18:34:54+00:00"
           },
           {
-            "title": "রাজনৈতিক অস্থিরতা-সংঘাতের দিকে এগোচ্ছে বাংলাদেশ?",
-            "link": "https://www.bbc.com/bengali/articles/cm62270lx5gjo?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মিথুন রাশি- ৩০ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjZ2bVpuTlg1Yk43WDFJOHMzR3Y3U2daZnRyY0dKWXNUdkJBVlZSaTRYeUZXNUtnaWlHcjA2YkkwaGdWU0JiUnNVNkRtX1cxM0NyZkpxRkJmRHlYNVBaQ1hnN3pqOEhHaVExejRWQzJzNHFFOEp0ekZSSzBhVVB2cWRNcG5pVmtXamxIZmRRWWlCUkx3NmZRLXo0M3h1R2xYWGRZaXlpMzFIX3F5RDNratIBtgFBVV95cUxPajF1U1M5dF9sRG1lN2gzeU5mNklVT0doXzNoWkxERjZIcXVrazE0Qk02eEJtYzVIMHVxZ0trVDRPSW9xbDB5aTRZSzNEUFctUS1rSElsUlRZdVJsanJ1azhrazhwX0YzTXhmWHdlT0xZZ3RaeHpkUjZBWmRVQnQ3VDl1ODdxMEdCYmp2bDVVQlJSdkNHbHlyZmtsTGtWeDBEY3BnRnRKTGFKWlV2OUp5RVRkY2dWUQ?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-26T15:39:22+00:00"
+            "published": "2026-12-29T18:34:54+00:00"
           },
           {
-            "title": "শেখ হাসিনার ফেরার ঘোষণা ঘিরে সহিংসতা ও বলপ্রয়োগে কার লাভ, কার ক্ষতি?",
-            "link": "https://www.bbc.com/bengali/articles/cqn88gj1p2e3o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "সুন্দরবনে মাছ ধরতে গিয়ে বাঘের কবলে! বৈঠা-লাঠি নিয়ে লড়েও মৎস্যজীবীকে বাঁচাতে পারলেন না সঙ্গীরা - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPd1pyWkFmZHk2dUIxcmZiQ3E1VlVWT0ZmSzcwZHRheGhNVXNacm1ldWR5VGVqUVJyY3B3dE5oOXFJN3BkWVBsSVNfeEFPVUt0VHhtSnhmRkprQi1NdEhFR1pJT1NmWWpJUEpXTTc5T0N0TDJMS3dLQXl0SlEtcmw4WWJlZFNWbEhjRThaeW9NRllDM1g1MDNjNGFteVBmNWJibi12cmNjYUhUUWQtUXBGVDljYzRoSjl4WXBQSmppWmJWRmhGc2lTbGxzYkdmWmfSAc8BQVVfeXFMT3daclpBZmR5NnVCMXJmYkNxNVZVVk9GZks3MGR0YXhoTVVzWnJtZXVkeVRlalFScmNwd3ROaDlxSTdwZFlQbElTX3hBT1VLdFR4bUp4ZkZKa0ItTXRIRUdaSU9TZllqSVBKV003OU9DdEwyTEt3S0F5dEpRLXJsOFliZWRTVmxIY0U4WnlvTUZZQzNYNTAzYzRhbXlQZjViYm4tdnJjY2FIVFFkLVFwRlQ5Y2M0aEo5eFlwUEpqaVpiVkZoRnNpU2xsc2JHZlpn?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-26T01:49:16+00:00"
+            "published": "2026-12-29T17:32:54+00:00"
           },
           {
-            "title": "শেখ হাসিনার দেশে ফেরার চেষ্টায় দিল্লি কী করে, সেদিকেই ঢাকার নজর",
-            "link": "https://www.bbc.com/bengali/articles/c6gmmv3zn80do?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "আজকের দিন মেষ রাশি- ২৯ ডিসেম্বর, ২০২৬ - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRVRVblpfNEpIOXZ4UWw1a0ZGNndLYmVVZ2FyaDNTZ1B1ZnBhVlhiZjhBUlZTd1hja1h6OTUyeUVMMGFhaVJ3VmRPemJDN29DR0czZ3dFS0ZlcWVuRGo4VmhtYjZFQk5NMmhiVUR6RF91dF9heGFNNnNiUG5CZnh0X1VjNUhNTzJhaFM5ekFiQTVkaUFNdnBqdjg2SDRGcUs5Y1ZDRFJaOC1OWU1K0gGyAUFVX3lxTE4xbHVVTldjS3dDUnBuZlh3X2pBR084REZNbFlxZldad1ZNY0pOSzVmOThSTjRUTGN0dGhhN1ZXQTV4QmtFbk11M190NW92QlJfU1BERm5sanpIbEptTlVzNGQzRGxpU1JudUFjTVhJNGdrU0Y0Z09tSWIwdFR3UmJVSEV6bXIyOERuSU95Vnc2dk1PRTBtMXdKdm9LbTBjX3hPOWZoTzRwQ2g0S1FoYnNVX2c?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2026-12-25T09:41:34+00:00"
+            "published": "2026-12-29T16:20:55+00:00"
           },
           {
-            "title": "গৃহবধূ থেকে যেভাবে বাংলাদেশের ইতিহাসে অন্যতম নেতা হয়ে উঠেছিলেন খালেদা জিয়া",
-            "link": "https://www.bbc.com/bengali/articles/cd9zqj82073o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "প্রাথমিক স্কুলে পুজোর ছুটি একটানা, মাধ্যমিকে নয়! এক রাজ্যে দু’নিয়ম নিয়ে প্রশ্ন শিক্ষকদের একাংশের - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZnB6dTFod2x3YmhKeEpLX3pteERNMWNNaUhLUzNXNHkyLVBod2N6TDdvbzByUC1LYV9sQUYyQjA5MkxuSmxCeXREQzJtd0cyWm1xMXRQbF9hZnpCUnEwQld5Nm0wbk0xS0VVZzZxMUNrb0J0SnU0amZXNnVuSENBR0ZHWmVFSF8ybzF4VEVFRElhX1Y0SGNLZ0VDVktyZVpkWmk2MmdnbVpFcjRfd1dXY3BnVEM0c3lXNXdBa3FwZW5XajhsSk1DREJyS1RlWmg5azhDYTNB?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": "2025-12-30T02:16:11+00:00"
+            "published": "2026-12-29T13:58:55+00:00"
           },
           {
-            "title": "সারা দেশে 'অল ফোর্স অল আউট অপারেশন' চলছে: স্বরাষ্ট্রমন্ত্রী",
-            "link": "https://www.bbc.co.uk/bengali/live/c60qq112gww9t?at_medium=RSS&at_campaign=rss",
-            "source": "BBC Bangla",
+            "title": "প্রাতরাশে কী বানাবেন, তা নিয়ে রোজকার মাথাব্যথা? সাত দিনের জন্য রইল সাত রকম জলখাবার - Anandabazar Patrika",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWkNMaHJndXZIQW91V2hseENabkNPbFVHNVNha0NTbDJWQVB4X0FJYnhHdGtGNmRlQnU5ekdZT3RCMVBrUnhfaFRUbkEySm1GdDhDWElldXh4YnpmRmh0eWJZNFVJYjk5LWJRV2FHRG1yakJtdHFsdlJTOWpUNldSYmVDQldoZlgyXzloUHJ0WmgycnIyWXEzcHlwTdIBoAFBVV95cUxNell3NGpUVVZXNHplWG5XTzlod1E2dnJNNDZ5ZWtVUFVUdGhhMlFRWG96ZUtqdm1aRjgxcEtGVFlyU3N4YUdiVmV6TmNRTG1wcndQemRvOWhSalFEVFJlNHFGVkdOQ2FBaDZScDFXc0JfRkd5Ukd4alBra29QWENsQ2FvbDg0TjFpaGo1Y2lZUU9uaDFkbVhKT2NzWC04TE9O?oc=5",
+            "source": "Anandabazar Patrika",
             "summary": "",
-            "published": null
+            "published": "2026-12-29T13:44:39+00:00"
           }
         ]
       }
