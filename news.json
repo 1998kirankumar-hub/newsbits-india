@@ -1,11 +1,95 @@
 {
-  "updated_at": "2027-01-01T20:01:32.674950+00:00",
+  "updated_at": "2027-01-01T20:31:40.076141+00:00",
   "languages": {
     "en": {
       "label": "English",
       "categories": {
         "Top Stories": [
           {
+            "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+            "link": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+            "source": "The Hindu",
+            "summary": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
+            "published": "2027-01-02T01:53:28+05:30"
+          },
+          {
+            "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+            "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+            "published": "2027-01-01T20:18:34+00:00"
+          },
+          {
+            "title": "Two teenagers drown during New Year sea outing in Kollam",
+            "link": "https://www.thehindu.com/news/national/kerala/two-teenagers-drown-during-new-year-sea-outing-in-kollam/article71881314.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2027-01-02T01:45:34+05:30"
+          },
+          {
+            "title": "2026 was 'year of resistance', 2027 will be very exciting: Rahul Gandhi",
+            "link": "https://timesofindia.indiatimes.com/india/2026-was-year-of-resistance-2027-will-be-very-exciting-rahul-gandhi/articleshow/137233685.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2027-01-02T01:44:12+05:30"
+          },
+          {
+            "title": "Satish Chandra Sharma hits the ground running, delimit panel writes to LS, states",
+            "link": "https://timesofindia.indiatimes.com/india/sharma-hits-the-ground-running-delimit-panel-writes-to-lok-sabha-states/articleshow/137233663.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2027-01-02T01:39:47+05:30"
+          },
+          {
+            "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+            "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+            "published": "2027-01-01T20:09:27+00:00"
+          },
+          {
+            "title": "Hormuz crisis turns Indian ports into transshipment hubs",
+            "link": "https://timesofindia.indiatimes.com/india/hormuz-crisis-turns-indian-ports-into-transshipment-hubs/articleshow/137233605.cms",
+            "source": "Times of India",
+            "summary": "Indian ports, particularly government-owned major ports, are emerging as safe havens for vessels amid attacks on ships around the Strait of Hormuz. Container transshipment surged over 270% during April-November year-on-year. Kandla port handled 35.8 million tonnes of transshipment cargo till December 26, compared with 1.2 million tonnes last year, as shipowners increasingly shift cargo transfers to India's west…",
+            "published": "2027-01-02T01:33:44+05:30"
+          },
+          {
+            "title": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
+            "link": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2027-01-02T01:31:06+05:30"
+          },
+          {
+            "title": "Thousands take part in Dutch new year dive into sea",
+            "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+            "published": "2027-01-01T20:00:43+00:00"
+          },
+          {
+            "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+            "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+            "published": "2027-01-01T19:59:05+00:00"
+          },
+          {
+            "title": "ATF price for domestic flights cut by Rs 19.6/litre",
+            "link": "https://timesofindia.indiatimes.com/business/india-business/atf-price-for-domestic-flights-cut-by-rs-19-6/litre/articleshow/137233568.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2027-01-02T01:26:57+05:30"
+          },
+          {
+            "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+            "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+            "published": "2027-01-01T19:52:32+00:00"
+          },
+          {
             "title": "MCC lets aspirants who quit seats re-enter NEET-PG Round 3",
             "link": "https://timesofindia.indiatimes.com/india/mcc-lets-aspirants-who-quit-seats-re-enter-neet-pg-round-3/articleshow/137233420.cms",
             "source": "Times of India",
@@ -18,94 +102,59 @@
             "source": "NDTV",
             "summary": "The incident took place at a mango orchard in Aonla town on Thursday night when some men allegedly forcibly joined a New Year party, leading to a dispute between two groups.",
             "published": "2027-01-02T01:02:47+05:30"
-          },
-          {
-            "title": "Miami Heat Bench Andrew Wiggins And Bobby Portis As Losing Streak Reaches Five",
-            "link": "https://sports.ndtv.com/us/nba/miami-heat-bench-andrew-wiggins-and-bobby-portis-as-losing-streak-reaches-five-12539894#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Miami's losing streak has reached five games, and Andrew Wiggins and Bobby Portis were both left out of the rotation against Oklahoma City.",
-            "published": "2027-01-02T01:01:26+05:30"
-          },
-          {
-            "title": "Bigg Boss 20's Scout OP confirms his breakup with fiancée Kaashvi",
-            "link": "https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20s-scout-op-confirms-his-breakup-with-fiancee-kaashvi-takes-responsibility-for-his-actions-says-meri-galtiyaan-hain-/articleshow/137233396.cms",
-            "source": "Times of India",
-            "summary": "Scout OP confirmed his breakup with Kaashvi Hiranandani during a livestream, saying they would remain friends. He linked the split to his past behavior and actions inside Bigg Boss 20, taking full responsibility without blaming anyone else. Meanwhile, speculation connected him to Love Gill, with reports claiming she stayed at his Mumbai studio. A clip showed a woman resembling Gill entering a building, though her…",
-            "published": "2027-01-02T01:00:14+05:30"
-          },
-          {
-            "title": "Jauan Jennings Set For Commanders Debut Against Jaguars After Practice Squad Call-Up: Report",
-            "link": "https://sports.ndtv.com/us/nfl/jauan-jennings-set-for-commanders-debut-against-jaguars-after-practice-squad-call-up-report-12539937#publisher=newsstand",
-            "source": "NDTV Sports",
-            "summary": "Jauan Jennings is reportedly set to face Jacksonville just days after joining Washington, with injuries leaving the Commanders short at receiver.",
-            "published": "2027-01-02T01:00:13+05:30"
-          },
-          {
-            "title": "Arizona homeowners paid $1.75m to build house; court orders further proceedings",
-            "link": "https://timesofindia.indiatimes.com/world/us/two-arizona-owners-paid-1-75-million-towards-a-custom-home-but-the-manager-admits-spending-only-727333-on-it-they-won-more-than-half-a-million-dollars-and-appeals-judges-have-now-sent-the-case-back-to-court/articleshow/137188226.cms",
-            "source": "Times of India",
-            "summary": "",
-            "published": "2027-01-02T00:59:00+05:30"
-          },
-          {
-            "title": "Mandsaur farmer spent five years developing garlic variety; wins legal protection",
-            "link": "https://timesofindia.indiatimes.com/life-style/people/a-farmer-from-madhya-pradeshs-mandsaur-spent-nearly-five-years-experimenting-with-garlic-with-guidance-from-agricultural-scientists-his-dhamnar-kranti-variety-has-now-received-national-legal-protection/articleshow/137193283.cms",
-            "source": "Times of India",
-            "summary": "Farmer Badrilal Dhakad developed Dhamnar Kranti in Madhya Pradesh through years of selection, experimentation and scientific guidance. The garlic variety received national registration as a farmers’ variety from PPV&amp;FRA in November 2026. Dhakad said its covered bulbs and storage potential could help growers retain planting material for subsequent seasons. Scientists observed bulb characteristics and insect…",
-            "published": "2027-01-02T00:57:00+05:30"
-          },
-          {
-            "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2027-01-02T00:56:00+05:30"
-          },
-          {
-            "title": "Two held in Tirupattur for possession of ganja",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/two-held-in-tirupattur-for-possession-of-ganja/article71880258.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2027-01-02T00:55:35+05:30"
-          },
-          {
-            "title": "Scientists use natural scent to lure coral-eating starfish at Great Barrier Reef",
-            "link": "https://timesofindia.indiatimes.com/science/wildlife/scientists-released-a-natural-scent-into-australias-great-barrier-reef-and-filmed-a-wild-crown-of-thorns-starfish-moving-towards-it-a-first-step-towards-controlling-a-species-that-can-eat-10-sq-m-of-coral-a-year/articleshow/137187944.cms",
-            "source": "Times of India",
-            "summary": "At One Tree Island lagoon, researchers used a pump to release a spine-derived attractant into seawater near a wild crown-of-thorns starfish. Filming captured the animal moving toward the source, testing whether such signals can guide starfish in natural reef conditions. The result suggests lures could help divers find outbreak animals, though further trials must account for ocean currents before wider management use.",
-            "published": "2027-01-02T00:55:00+05:30"
-          },
-          {
-            "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
-            "link": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
-            "source": "The Hindu",
-            "summary": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
-            "published": "2027-01-02T00:54:35+05:30"
-          },
-          {
-            "title": "Vellore Corporation demolishes encroachments at new bus terminus",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/vellore-corporation-demolishes-encroachments-at-new-bus-terminus/article71880263.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2027-01-02T00:54:14+05:30"
-          },
-          {
-            "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-            "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "",
-            "published": "2027-01-01T19:23:44+00:00"
-          },
-          {
-            "title": "Telangana High Court sets norms for AI usage in administration",
-            "link": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
-            "source": "The Hindu",
-            "summary": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and without independent verification and application of mind cannot be permitted; lays down protocols to be followed by the authorities in the use of AI",
-            "published": "2027-01-02T00:52:55+05:30"
           }
         ],
         "India": [
           {
+            "title": "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
+            "link": "https://www.thehindu.com/news/national/assam/assam-cm-hopes-state-becomes-a-rare-earth-minerals-hub-in-10-years/article71880694.ece",
+            "source": "The Hindu",
+            "summary": "Chief Minister Himanta Biswa Sarma says the State is exploring rare earth mineral deposits in 16 locations, and Karbi Anglong’s Jashora block has been identified for potential auction",
+            "published": "2027-01-02T01:53:28+05:30"
+          },
+          {
+            "title": "Two teenagers drown during New Year sea outing in Kollam",
+            "link": "https://www.thehindu.com/news/national/kerala/two-teenagers-drown-during-new-year-sea-outing-in-kollam/article71881314.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2027-01-02T01:45:34+05:30"
+          },
+          {
+            "title": "2026 was 'year of resistance', 2027 will be very exciting: Rahul Gandhi",
+            "link": "https://timesofindia.indiatimes.com/india/2026-was-year-of-resistance-2027-will-be-very-exciting-rahul-gandhi/articleshow/137233685.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2027-01-02T01:44:12+05:30"
+          },
+          {
+            "title": "Satish Chandra Sharma hits the ground running, delimit panel writes to LS, states",
+            "link": "https://timesofindia.indiatimes.com/india/sharma-hits-the-ground-running-delimit-panel-writes-to-lok-sabha-states/articleshow/137233663.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2027-01-02T01:39:47+05:30"
+          },
+          {
+            "title": "Hormuz crisis turns Indian ports into transshipment hubs",
+            "link": "https://timesofindia.indiatimes.com/india/hormuz-crisis-turns-indian-ports-into-transshipment-hubs/articleshow/137233605.cms",
+            "source": "Times of India",
+            "summary": "Indian ports, particularly government-owned major ports, are emerging as safe havens for vessels amid attacks on ships around the Strait of Hormuz. Container transshipment surged over 270% during April-November year-on-year. Kandla port handled 35.8 million tonnes of transshipment cargo till December 26, compared with 1.2 million tonnes last year, as shipowners increasingly shift cargo transfers to India's west…",
+            "published": "2027-01-02T01:33:44+05:30"
+          },
+          {
+            "title": "1.69 lakh commute on Kochi Metro, Water Metro, electric feeder buses on New Year",
+            "link": "https://www.thehindu.com/news/national/kerala/169-lakh-commuteon-kochi-metro-water-metro-electric-feeder-buses-on-new-year/article71879623.ece",
+            "source": "The Hindu",
+            "summary": "",
+            "published": "2027-01-02T01:31:06+05:30"
+          },
+          {
+            "title": "ATF price for domestic flights cut by Rs 19.6/litre",
+            "link": "https://timesofindia.indiatimes.com/business/india-business/atf-price-for-domestic-flights-cut-by-rs-19-6/litre/articleshow/137233568.cms",
+            "source": "Times of India",
+            "summary": "",
+            "published": "2027-01-02T01:26:57+05:30"
+          },
+          {
             "title": "MCC lets aspirants who quit seats re-enter NEET-PG Round 3",
             "link": "https://timesofindia.indiatimes.com/india/mcc-lets-aspirants-who-quit-seats-re-enter-neet-pg-round-3/articleshow/137233420.cms",
             "source": "Times of India",
@@ -139,58 +188,44 @@
             "source": "Times of India",
             "summary": "Farmer Badrilal Dhakad developed Dhamnar Kranti in Madhya Pradesh through years of selection, experimentation and scientific guidance. The garlic variety received national registration as a farmers’ variety from PPV&amp;FRA in November 2026. Dhakad said its covered bulbs and storage potential could help growers retain planting material for subsequent seasons. Scientists observed bulb characteristics and insect…",
             "published": "2027-01-02T00:57:00+05:30"
-          },
-          {
-            "title": "Farmers demand water release from Kuppanatham dam in Tiruvannamalai for standing crops",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/farmers-demand-water-release-from-kuppanatham-dam-in-tiruvannamalai-for-standing-crops/article71880268.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2027-01-02T00:56:00+05:30"
-          },
-          {
-            "title": "Two held in Tirupattur for possession of ganja",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/two-held-in-tirupattur-for-possession-of-ganja/article71880258.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2027-01-02T00:55:35+05:30"
-          },
-          {
-            "title": "Scientists use natural scent to lure coral-eating starfish at Great Barrier Reef",
-            "link": "https://timesofindia.indiatimes.com/science/wildlife/scientists-released-a-natural-scent-into-australias-great-barrier-reef-and-filmed-a-wild-crown-of-thorns-starfish-moving-towards-it-a-first-step-towards-controlling-a-species-that-can-eat-10-sq-m-of-coral-a-year/articleshow/137187944.cms",
-            "source": "Times of India",
-            "summary": "At One Tree Island lagoon, researchers used a pump to release a spine-derived attractant into seawater near a wild crown-of-thorns starfish. Filming captured the animal moving toward the source, testing whether such signals can guide starfish in natural reef conditions. The result suggests lures could help divers find outbreak animals, though further trials must account for ocean currents before wider management use.",
-            "published": "2027-01-02T00:55:00+05:30"
-          },
-          {
-            "title": "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
-            "link": "https://www.thehindu.com/news/national/karnataka/karnataka-tomato-prices-plunge-farmers-struggle-to-recover-money-invested-for-cultivation/article71880389.ece",
-            "source": "The Hindu",
-            "summary": "While the wholesale price at most APMCs is ₹15 per kg, APMCs in Kolar and Bengaluru South district recorded prices as low as ₹6 and ₹8 per kg, respectively, on Friday (January 1, 2027). Bangarpet APMC recorded ₹10 per kg.",
-            "published": "2027-01-02T00:54:35+05:30"
-          },
-          {
-            "title": "Vellore Corporation demolishes encroachments at new bus terminus",
-            "link": "https://www.thehindu.com/news/national/tamil-nadu/vellore-corporation-demolishes-encroachments-at-new-bus-terminus/article71880263.ece",
-            "source": "The Hindu",
-            "summary": "",
-            "published": "2027-01-02T00:54:14+05:30"
-          },
-          {
-            "title": "Telangana High Court sets norms for AI usage in administration",
-            "link": "https://www.thehindu.com/news/national/telangana/officer-passing-orders-using-ai-is-responsible-for-legality-consequences-hc/article71881214.ece",
-            "source": "The Hindu",
-            "summary": "Justice N.V. Shravan Kumar makes it clear that permitting AI to digitally sign or issue official proceedings on behalf of a competent authority and without independent verification and application of mind cannot be permitted; lays down protocols to be followed by the authorities in the use of AI",
-            "published": "2027-01-02T00:52:55+05:30"
-          },
-          {
-            "title": "BJP earned 5.8 times over Cong, spent 3.3 times more in FY26",
-            "link": "https://www.hindustantimes.com/india-news/bjp-earned-five-times-over-cong-spent-3-3-times-more-in-fy26-101798831299632.html",
-            "source": "Hindustan Times",
-            "summary": "BJP reported ₹3,178 crore income and ₹1,789 crore spending in 2025-26, far above Congress, as both parties’ finances fell from election-year highs.",
-            "published": "2027-01-02T00:51:39+05:30"
           }
         ],
         "World": [
+          {
+            "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+            "link": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+            "published": "2027-01-01T20:18:34+00:00"
+          },
+          {
+            "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+            "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+            "published": "2027-01-01T20:09:27+00:00"
+          },
+          {
+            "title": "Thousands take part in Dutch new year dive into sea",
+            "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+            "published": "2027-01-01T20:00:43+00:00"
+          },
+          {
+            "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+            "link": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+            "source": "Al Jazeera",
+            "summary": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+            "published": "2027-01-01T19:59:05+00:00"
+          },
+          {
+            "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+            "link": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
+            "source": "BBC World",
+            "summary": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+            "published": "2027-01-01T19:52:32+00:00"
+          },
           {
             "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
             "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
@@ -239,41 +274,6 @@
             "source": "BBC World",
             "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
             "published": "2027-01-01T18:18:02+00:00"
-          },
-          {
-            "title": "Cuba relying on China to develop drones, US intel assessment claims",
-            "link": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "The new report reveals Havana&#039;s growing military ties with Beijing amid growing questions over the US attack.",
-            "published": "2027-01-01T17:42:13+00:00"
-          },
-          {
-            "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-            "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-            "published": "2027-01-01T17:37:50+00:00"
-          },
-          {
-            "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-            "link": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-            "published": "2027-01-01T17:33:51+00:00"
-          },
-          {
-            "title": "Inside Havana shipyard targeted by US strikes",
-            "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
-            "source": "BBC World",
-            "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
-            "published": "2027-01-01T17:12:38+00:00"
-          },
-          {
-            "title": "New Year floods and landslides hit Indonesia",
-            "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-            "source": "Al Jazeera",
-            "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-            "published": "2027-01-01T17:11:11+00:00"
           }
         ],
         "Business": [
@@ -1100,11 +1100,25 @@
             "published": "2027-01-01T17:04:38+00:00"
           },
           {
+            "title": "Andhra Pradesh: పన్నుల వసూళ్లలో ఆంధ్రప్రదేశ్‌ మరింత పురోగతి - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQek02ZUMxbVh4YkRSRDUxQm0xcjdmbVlBQ3psTmNTYjNBSWR4d1RZZEVKSkVXTTN5R2JqRkk0RmMtVGhQbVQyREFVT2NpZXp2LUdaSEs1UzRxU2NDN0dCVjJkUUp3eDAtMTBNa1BBWnlkRDBwOTJscUJBeHVSemF2NHQ3UHNfUjJMU09lVTlBMU5SM1VMTFlkbFcwV1RWd29iMmdaSnd2emZIRVVrTzEw0gGvAUFVX3lxTFB6TTZlQzFtWHhiRFJENTFCbTFyN2ZtWUFDemxOY1NiM0FJZHh3VFlkRUpKRVdNM3lHYmpGSTRGYy1UaFBtVDJEQVVPY2llenYtR1pISzVTNHFTY0M3R0JWMmRRSnd4MC0xME1rUEFaeWREMHA5MmxxQkF4dVJ6YXY0dDdQc19SMkxTT2VVOUExTlIzVUxMWWRsVzBXVFZ3b2IyZ1pKd3Z6ZkhFVWtPMTA?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2027-01-01T16:47:51+00:00"
+          },
+          {
             "title": "PM Modi replies to Tarique Rahman: బంగ్లాదేశ్‌ ప్రధాని విషెస్‌.. స్పందించిన మోదీ - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZWU1akRfanBicnBocXBMMmtuajFrQ1V4UFJYZlhkdmdQT2lUMTJDbzBtUVhBNzZfeFlRYTJVZWhRNFNCQlJCYjBabUZUNnF4Z3ozU0FEVkVDcEFNUDdYalhqekNhNUNfX0FsNXo4R3hvX2JTdFBLbmtJOGFnTEx1UWpJVm5JWF9QVEJJc0xOdXM2YTlXX0VoWDRZUzU3bkJuWDdZakt3ekRDUdIBqgFBVV95cUxNZWU1akRfanBicnBocXBMMmtuajFrQ1V4UFJYZlhkdmdQT2lUMTJDbzBtUVhBNzZfeFlRYTJVZWhRNFNCQlJCYjBabUZUNnF4Z3ozU0FEVkVDcEFNUDdYalhqekNhNUNfX0FsNXo4R3hvX2JTdFBLbmtJOGFnTEx1UWpJVm5JWF9QVEJJc0xOdXM2YTlXX0VoWDRZUzU3bkJuWDdZakt3ekRDUQ?oc=5",
             "source": "Eenadu",
             "summary": "",
             "published": "2027-01-01T16:33:19+00:00"
+          },
+          {
+            "title": "NV Ramana: కృత్రిమ మేధను కట్టడి చేయాల్సిన బాధ్యత ప్రభుత్వాలదే: జస్టిస్‌ ఎన్వీ రమణ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRlZERkMzQTRhanJvaFRwdUl6a0VHQ3RqejA5b09Na0g5a19JcmVzNk5TNWJ2VXVLZFJZMlk2VG9JcVJXSlVIeFczc1pmeHFKTFlpUFM3XzNKLWNvczZwdzk5RFlnb2h3YlF2OHY4dExGX3UyNTF1TDNZQzRSeUoyamhGdElJeFZoX19GeHBLZFhLdnU3SEcwVmVESdIBmwFBVV95cUxNRlZERkMzQTRhanJvaFRwdUl6a0VHQ3RqejA5b09Na0g5a19JcmVzNk5TNWJ2VXVLZFJZMlk2VG9JcVJXSlVIeFczc1pmeHFKTFlpUFM3XzNKLWNvczZwdzk5RFlnb2h3YlF2OHY4dExGX3UyNTF1TDNZQzRSeUoyamhGdElJeFZoX19GeHBLZFhLdnU3SEcwVmVESQ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2027-01-01T16:16:02+00:00"
           },
           {
             "title": "2027లో భారత్‌కు సొంత మొబైల్ బ్రాండ్.. కేంద్రం కీలక ప్రకటన!",
@@ -1121,6 +1135,13 @@
             "published": "2027-01-01T15:54:27+00:00"
           },
           {
+            "title": "US Cab driver: రూ.1700కు క్యాబ్‌ బుక్‌ చేసుకుంటే.. రూ.24లక్షలు లూటీ చేసిన డ్రైవర్‌ - Eenadu",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSnFGMmExN2VFR1laZ3VVSERnMndueGVIaHQxTzE3NzFrYkpDUGtJcHB5ZmV5MVY3Ykt1ZUJ4TTdDMzdaUHlRQWV3eTVEVGdwQVlkWmNhaXp0cDV3cU9fRmJnZE9IZHVYNG95Qkd2UkZTN3U1MHZRMWctdm12dkh4bGFXdUhkRkFiQVJaZVR2X1ljXzFvZ0hISm5oTXljNFJGai1waV9EeXVibm0zMnU4dEV6VE5MTWtWeldTTjNPVnE2ZmNvR0h6Z1VGRk9TVlnSAc8BQVVfeXFMTkpxRjJhMTdlRUdZWmd1VUhEZzJ3bnhlSGh0MU8xNzcxa2JKQ1BrSXBweWZleTFWN2JLdWVCeE03QzM3WlB5UUFld3k1RFRncEFZZFpjYWl6dHA1d3FPX0ZiZ2RPSGR1WDRveUJHdlJGUzd1NTB2UTFnLXZtdnZIeGxhV3VIZEZBYkFSWmVUdl9ZY18xb2dISEpuaE15YzRSRmotcGlfRHl1Ym5tMzJ1OHRFelROTE1rVnpXU04zT1ZxNmZjb0dIemdVRkZPU1ZZ?oc=5",
+            "source": "Eenadu",
+            "summary": "",
+            "published": "2027-01-01T15:53:29+00:00"
+          },
+          {
             "title": "బ్రా.. ఎన్ని రోజులకోసారి ఉతకాలి? - Eenadu",
             "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYWhKRmVKakZDOEQxM3VpWGVhTGRqM1JqRVg2NVd4MGpuSU9icWVtMlpZR0NyTGtpSXBYMTlKQWwwaGRIRFZmQXFrUUtCX3pfUjg2VG5uazdqcXlISkZmeXpBYzJXcExfRm9OWUpxNGl6d0sySngwcEVBMEZfTDFwNG56WU9hMXo4MVpiZ0VIYTRpNGZYaE9HNG1Pck9CN1J0NWc1TlRlQWFOc3JJU3NqblNhYVRyTXZrYWZoRHN6aTZXSWYwOWV2MtIByAFBVV95cUxNYWhKRmVKakZDOEQxM3VpWGVhTGRqM1JqRVg2NVd4MGpuSU9icWVtMlpZR0NyTGtpSXBYMTlKQWwwaGRIRFZmQXFrUUtCX3pfUjg2VG5uazdqcXlISkZmeXpBYzJXcExfRm9OWUpxNGl6d0sySngwcEVBMEZfTDFwNG56WU9hMXo4MVpiZ0VIYTRpNGZYaE9HNG1Pck9CN1J0NWc1TlRlQWFOc3JJU3NqblNhYVRyTXZrYWZoRHN6aTZXSWYwOWV2Mg?oc=5",
             "source": "Eenadu",
@@ -1133,27 +1154,6 @@
             "source": "Eenadu",
             "summary": "",
             "published": "2027-01-01T15:20:23+00:00"
-          },
-          {
-            "title": "‘కపుల్ స్వాపింగ్’ దందా.. భార్యలనే మోసం చేసి రహస్య పార్టీలకు..!",
-            "link": "https://telugu.oneindia.com/news/india/kerala-couple-swapping-racket-busted-husbands-accused-of-deceiving-wives-into-secret-parties-521693.html",
-            "source": "Oneindia Telugu",
-            "summary": "",
-            "published": "2027-01-01T20:02:49+05:30"
-          },
-          {
-            "title": "ఒకదాని తర్వాత మరొకటి ఛాలెంజ్‌గా స్వీకరిస్తే.. - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUDI3SFRGSDUxUU1vVG83VmpYd2JQWjhaa0lmWllXYzU3M0ZwUnZMWnRhN0tCOE5iWHptZDRfaExhNFYydjdDcmJfRGFoYlpvWkdpYU41NU5BRG9WNldVUnRqZW90Q0lrYWFkUDZFbjR5a3ZWOU5hNWtkTVR2OXp3a25BWkNuU2R5VGtBanpIYzIzWDEwRkNBOWJNaWxTWnYtR2VidkMzUXBWVGVaWEhlYTlwblFwb3RLSmJsOWxfVW5lZ3Vfb0RfWmxIZEdSUnhtZGNXRtIB1AFBVV95cUxOUDI3SFRGSDUxUU1vVG83VmpYd2JQWjhaa0lmWllXYzU3M0ZwUnZMWnRhN0tCOE5iWHptZDRfaExhNFYydjdDcmJfRGFoYlpvWkdpYU41NU5BRG9WNldVUnRqZW90Q0lrYWFkUDZFbjR5a3ZWOU5hNWtkTVR2OXp3a25BWkNuU2R5VGtBanpIYzIzWDEwRkNBOWJNaWxTWnYtR2VidkMzUXBWVGVaWEhlYTlwblFwb3RLSmJsOWxfVW5lZ3Vfb0RfWmxIZEdSUnhtZGNXRg?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2027-01-01T14:23:53+00:00"
-          },
-          {
-            "title": "Avalanche: జమ్మూకశ్మీర్లో మరో హిమోత్పాతం.. 13 మంది మృతి - Eenadu",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNzNiTGFXY3JOX1lBT1paRld0bHQ2U0Y4UGJVa2EtSDNqYVVqa09fZ1dNWEJoWndvVGZxYkFsQTEzN2N6RVdYZ3Y2VFBZOXBJY05RUHhwaVJPaEFTQW9EVk1XR3RRRVpCMVdYQ0xkVHAzSEhRRVltdGJFbklncS1iY05mdU10YmowbjdJTGd4aEN6eWpYZTY4bW9rRU5MN3NvLUtkcF9KN1R3XzU5TS0zRWt1WXVSNi1DY3ZJeHM5Nnpna18zZUHSAcYBQVVfeXFMTTczYkxhV2NyTl9ZQU9aWkZXdGx0NlNGOFBiVWthLUgzamFVamtPX2dXTVhCaFp3b1RmcWJBbEExMzdjekVXWGd2NlRQWTlwSWNOUVB4cGlST2hBU0FvRFZNV0d0UUVaQjFXWENMZFRwM0hIUUVZbXRiRW5JZ3EtYmNOZnVNdGJqMG43SUxneGhDenlqWGU2OG1va0VOTDdzby1LZHBfSjdUd181OU0tM0VrdVl1UjYtQ2N2SXhzOTZ6Z2tfM2VB?oc=5",
-            "source": "Eenadu",
-            "summary": "",
-            "published": "2027-01-01T14:18:47+00:00"
           }
         ],
         "Entertainment": [
